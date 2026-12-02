@@ -1,0 +1,502 @@
+[
+ {
+  "id": "tur77-0",
+  "kind": "attr",
+  "tr": "Fibromiyalji nedir, nasıl tanınır, nasıl tedavi edilir? Güçlü öneri alan tek tedavi olan egzersize nasıl başlanır? 2016 tanı ölçütleri, EULAR ve NICE karşılaştırması, çok disiplinli tedavi ve hasta-hekim ilişkisi üzerine güncel literatür, kısa tarihçe, evde altı egzersiz, tai chi videosu ve uyarı işaretleri."
+ },
+ {
+  "id": "tur77-1",
+  "kind": "text",
+  "tr": "Türkiye Fiziksel Tıp ve Rehabilitasyon Derneği 46 uzmanın uzlaşısıyla ulusal önerilerini yayımladı: çok disiplinli ya da disiplinlerarası tedavi, kişiye göre egzersiz ve hastalıkla başa çıkma eğitimi güçlü öneri aldı."
+ },
+ {
+  "id": "tur77-2",
+  "kind": "text",
+  "tr": "Fransa Sağlık Yüksek Otoritesi (HAS) ilk fibromiyalji önerisini yayımladı: hastayı dinlemek ve acısını tanımak tedavinin ön koşulu; ilk sırada uzman eşliğinde fiziksel aktivite; bakımı aile hekimi koordine ediyor, gerektiğinde kronik ağrı merkezine başvuruluyor."
+ },
+ {
+  "id": "tur77-3",
+  "kind": "text",
+  "tr": "Güncel literatür"
+ },
+ {
+  "id": "tur77-4",
+  "kind": "text",
+  "tr": "Çok yönlü tedavi: ilgi ve şefkat de tedavinin parçası mı?"
+ },
+ {
+  "id": "tur77-5",
+  "kind": "text",
+  "tr": "Fibromiyalji hastalarıyla çalışan pek çok hekim ve fizyoterapist, bu hastaların egzersiz ve fizik tedavinin yanında dinlenmeye, anlaşılmaya ve şefkate de ihtiyaç duyduğunu gözlemler. Güncel kılavuzlar bu gözlemi büyük ölçüde destekliyor. Yalnız “sevgi” ya da “ilgi” yerine daha somut bir dil kullanıyorlar: hastayı dinlemek, ağrısının gerçek olduğunu kabul etmek, tanıyı açıkça konuşmak ve tedaviyi birlikte planlamak."
+ },
+ {
+  "id": "tur77-6",
+  "kind": "text",
+  "tr": "Tedavinin kendisi için önerilen model ise çok bileşenli ya da çok disiplinli tedavi: en az bir hareket temelli yöntemin (dayanıklılık, kuvvet ya da esneklik egzersizi) en az bir psikolojik yöntemle (hasta eğitimi ya da bilişsel davranışçı terapi) birleştirilmesi ve bunun bir ekip tarafından yürütülmesi."
+ },
+ {
+  "id": "tur77-7",
+  "kind": "text",
+  "tr": "Hekim"
+ },
+ {
+  "id": "tur77-8",
+  "kind": "text",
+  "tr": "Psikolog"
+ },
+ {
+  "id": "tur77-9",
+  "kind": "text",
+  "tr": "Hemşire"
+ },
+ {
+  "id": "tur77-10",
+  "kind": "text",
+  "tr": "Sosyal hizmet"
+ },
+ {
+  "id": "tur77-11",
+  "kind": "text",
+  "tr": "Yakınlarınız"
+ },
+ {
+  "id": "tur77-12",
+  "kind": "text",
+  "tr": "İnanmak"
+ },
+ {
+  "id": "tur77-13",
+  "kind": "text",
+  "tr": "Birlikte karar"
+ },
+ {
+  "id": "tur77-14",
+  "kind": "text",
+  "tr": "ve hedefleriniz"
+ },
+ {
+  "id": "tur77-15",
+  "kind": "text",
+  "tr": "Çok yönlü tedavinin üç halkası: merkezde kişinin kendi hedefleri, onu çevreleyen ilişki ve en dışta ihtiyaca göre bir araya gelen ekip."
+ },
+ {
+  "id": "tur77-16",
+  "kind": "text",
+  "tr": "<b>Siz ve hedefleriniz</b>Ağrıyı sıfırlamak yerine yürüyebilmek, çalışabilmek, uyuyabilmek gibi gerçekçi hedefler birlikte belirlenir."
+ },
+ {
+  "id": "tur77-17",
+  "kind": "text",
+  "tr": "<b>İlişki</b>Dinlemek, ağrının gerçek olduğunu kabul etmek, tanıyı ve seçenekleri açıkça konuşmak, kararları birlikte vermek."
+ },
+ {
+  "id": "tur77-18",
+  "kind": "text",
+  "tr": "<b>Ekip</b>Hekim tanıyı koyar ve tedaviyi yönetir; fizyoterapist egzersiz programını kişiye göre kurar ve ilerletir; psikolog ağrıyla, uykuyla ve stresle başa çıkma becerileri üzerinde çalışır. Gerektiğinde hemşire, sosyal hizmet uzmanı ve yakınlar da sürece katılır."
+ },
+ {
+  "id": "tur77-19",
+  "kind": "text",
+  "tr": "Kılavuzlar ne diyor?"
+ },
+ {
+  "id": "tur77-20",
+  "kind": "text",
+  "tr": "Türkiye, 2019"
+ },
+ {
+  "id": "tur77-21",
+  "kind": "text",
+  "tr": "Kurum"
+ },
+ {
+  "id": "tur77-22",
+  "kind": "text",
+  "tr": "Türkiye Fiziksel Tıp ve Rehabilitasyon Derneği; 46 uzmanın iki turlu uzlaşısı."
+ },
+ {
+  "id": "tur77-23",
+  "kind": "text",
+  "tr": "Öneri"
+ },
+ {
+  "id": "tur77-24",
+  "kind": "text",
+  "tr": "Çok disiplinli ya da disiplinlerarası tedavi: güçlü öneri, en yüksek kanıt düzeyi."
+ },
+ {
+  "id": "tur77-25",
+  "kind": "text",
+  "tr": "Ayrıca"
+ },
+ {
+  "id": "tur77-26",
+  "kind": "text",
+  "tr": "Kişiye göre aerobik ve güçlendirme egzersizi ile hastalıkla başa çıkma eğitimi güçlü öneri aldı; eğitimin tek başına yeterli olmadığı, tedavi planının parçası olması gerektiği vurgulandı."
+ },
+ {
+  "id": "tur77-27",
+  "kind": "text",
+  "tr": "Almanya, 2017"
+ },
+ {
+  "id": "tur77-28",
+  "kind": "text",
+  "tr": "Disiplinlerarası ulusal kılavuz (S3); şu an güncelleniyor."
+ },
+ {
+  "id": "tur77-29",
+  "kind": "text",
+  "tr": "Çok bileşenli tedavi önerilmeli (güçlü öneri): en az bir hareket temelli yöntem ile en az bir psikolojik yöntem birlikte."
+ },
+ {
+  "id": "tur77-30",
+  "kind": "text",
+  "tr": "İlişki"
+ },
+ {
+  "id": "tur77-31",
+  "kind": "text",
+  "tr": "Tanı hastaya açıkça söylenmeli; yakınmalarının gerçek olduğu ve kendi etkinliğinin belirtileri hafifletebileceği anlatılmalı; hedefler birlikte ve gerçekçi biçimde belirlenmeli."
+ },
+ {
+  "id": "tur77-32",
+  "kind": "text",
+  "tr": "İngiltere, 2021"
+ },
+ {
+  "id": "tur77-33",
+  "kind": "text",
+  "tr": "NICE kronik ağrı kılavuzu (fibromiyalji kronik birincil ağrı içinde)."
+ },
+ {
+  "id": "tur77-34",
+  "kind": "text",
+  "tr": "Kronik ağrısı olan kişiyle iş birliğine dayalı ve destekleyici bir ilişki kurulmalı."
+ },
+ {
+  "id": "tur77-35",
+  "kind": "text",
+  "tr": "Kişi merkezli: ağrının kişinin hayatını, hayatının da ağrıyı nasıl etkilediği sorulmalı."
+ },
+ {
+  "id": "tur77-36",
+  "kind": "text",
+  "tr": "Fransa, 2025"
+ },
+ {
+  "id": "tur77-37",
+  "kind": "text",
+  "tr": "Sağlık Yüksek Otoritesi (HAS), ilk fibromiyalji önerisi."
+ },
+ {
+  "id": "tur77-38",
+  "kind": "text",
+  "tr": "Hastayı dinlemek ve acısını tanımak, tedaviye katılımının ön koşulu sayılıyor."
+ },
+ {
+  "id": "tur77-39",
+  "kind": "text",
+  "tr": "Basamaklar"
+ },
+ {
+  "id": "tur77-40",
+  "kind": "text",
+  "tr": "İlk sırada uzman eşliğinde fiziksel aktivite ve kişinin zamanla tek başına güvenle sürdürebileceği bir program. Bakımı aile hekimi koordine ediyor; gerektiğinde kronik ağrı merkezinde çok disiplinli değerlendirme. İlaç ikinci sırada."
+ },
+ {
+  "id": "tur77-41",
+  "kind": "text",
+  "tr": "<b>Çok bileşenli tedavi işe yarıyor, ama etkisi kendiliğinden kalıcı olmuyor</b>9 çalışmayı ve 1.119 kişiyi birleştiren 2009 tarihli meta-analizde çok bileşenli tedavi, tedavi bitiminde ağrıyı, yorgunluğu ve çökkün duygudurumu azalttı; yaşam kalitesini ve fiziksel kondisyonu iyileştirdi. Ortanca 7 aylık izlemde yalnızca kondisyondaki kazanç korunmuştu. Yazarlar kazanımları uzun dönemde koruyacak yolların geliştirilmesi gerektiğini vurguladı."
+ },
+ {
+  "id": "tur77-42",
+  "kind": "text",
+  "tr": "<b>Empati ağrıyı küçük ama gerçek bir ölçüde azaltıyor</b>28 randomize çalışmayı (6.017 kişi) inceleyen 2018 tarihli bir meta-analizde, empatiyi artırmayı sınayan çalışmalarda empatik görüşmeler ağrıyı ve kaygıyı küçük ölçüde azalttı, memnuniyeti artırdı. Ağrı çalışmalarında bu, 0–10'luk ölçekte ortalama yarım puanlık ek azalma demek. Çalışmalar farklı hastalıklarda yapıldı; fibromiyaljiye özgü değil."
+ },
+ {
+  "id": "tur77-43",
+  "kind": "text",
+  "tr": "<b>İnanılmamak zarar veriyor</b>Fibromiyaljinin de aralarında bulunduğu 13 hastalıkta 151 nitel çalışmayı (11.307 kişi) inceleyen 2025 tarihli bir derlemeye göre yakınmaların küçümsenmesi ya da göz ardı edilmesi; kendinden şüphe ve utanç, sağlık çalışanlarına güvenin azalması, sağlık hizmetinden kaçınma ve tanının gecikmesiyle ilişkili bulundu. Bazı hastalar abartıyor görünmemek için belirtilerini olduğundan hafif anlattığını söyledi."
+ },
+ {
+  "id": "tur77-44",
+  "kind": "text",
+  "tr": "<b>Damgalanma güveni sarsıyor</b>Fibromiyaljili kişilerin deneyimlerini inceleyen nitel çalışmaların 2025 tarihli sentezine göre damgalanma; belirtilerin görünmez olmasından, tanının uzun sürmesinden ve özellikle kadınlara yönelik kalıp yargılardan kaynaklanan inanmamadan doğuyor. Kişinin onurunu zedeleyebiliyor, sağlık çalışanlarına güveni sarsabiliyor ve acıyı artırabiliyor."
+ },
+ {
+  "id": "tur77-45",
+  "kind": "text",
+  "tr": "Böyle bir protokol ne zaman her hastanede olacak?"
+ },
+ {
+  "id": "tur77-46",
+  "kind": "text",
+  "tr": "Kesin bir tarih vermek mümkün değil. Ama bir ayrım önemli: protokolün kendisi aslında yazılı. Almanya 2017'de, Türkiye Fiziksel Tıp ve Rehabilitasyon Derneği 2019'da, Fransa 2025'te çok yönlü tedaviyi önerdi. Asıl mesele, bu önerinin hastanelerin günlük işleyişine dönüşmesi."
+ },
+ {
+  "id": "tur77-47",
+  "kind": "text",
+  "tr": "Var olan"
+ },
+ {
+  "id": "tur77-48",
+  "kind": "text",
+  "tr": "Kılavuzlar ve kanıt: egzersiz temelli, eğitim ve psikolojik destekle birleşen, bir ekip tarafından yürütülen ve kişiyle birlikte planlanan tedavi."
+ },
+ {
+  "id": "tur77-49",
+  "kind": "text",
+  "tr": "Uygulama için gereken"
+ },
+ {
+  "id": "tur77-50",
+  "kind": "text",
+  "tr": "Muayeneye yeterli süre, aynı hastayı birlikte izleyen bir ekip, programların karşılanması ve tedavi bittikten sonra takip. Bu yazı hazırlanırken Türkiye için hastanelerde bu basamakları tarif eden ulusal bir fibromiyalji bakım yolu bulunamadı."
+ },
+ {
+  "id": "tur77-51",
+  "kind": "text",
+  "tr": "Son adım"
+ },
+ {
+  "id": "tur77-52",
+  "kind": "text",
+  "tr": "Fransa'nın 2025 önerisi yalnızca neyin işe yaradığını değil, bakımın nasıl örgütleneceğini de tarif ediyor: aile hekiminin koordinasyonu, uzman eşliğinde fiziksel aktivite ve gerektiğinde kronik ağrı merkezi. Önerinin uygulamaya dönüşmesi yönünde atılmış en yeni adımlardan biri."
+ },
+ {
+  "id": "tur77-53",
+  "kind": "text",
+  "tr": "<b>Bugünden yapabilecekleriniz:</b> Tanıyı ve ağrının neden sürdüğünü hekiminizle açıkça konuşun; sorularınızı not alarak gidin. Egzersizi bir kür değil, alışkanlık olarak düşünün: araştırmalarda tedavi bittikten sonra en uzun süren kazanç kondisyondaki iyileşmeydi. Fizyoterapi ve psikolojik destek seçeneklerini hekiminize sorun; uyku ve stres de tedavinin parçasıdır (<a href=\"uyku.html\">iyi uyku</a>, <a href=\"gorunmez-canta.html\">Görünmez Çanta</a>). Kötü günlerde kendinize karşı da anlayışlı olun: bırakmak yerine azaltın."
+ },
+ {
+  "id": "tur77-54",
+  "kind": "text",
+  "tr": "İlgi ve şefkat de tedavinin bir parçası mı?"
+ },
+ {
+  "id": "tur77-55",
+  "kind": "text",
+  "tr": "Kılavuzlar buna yakın bir şey söylüyor: hastayı dinlemek, ağrısının gerçek olduğunu kabul etmek, tanıyı açıkça konuşmak ve tedaviyi birlikte planlamak tedavinin ön koşulu sayılıyor. Farklı hastalıklarda yapılan çalışmalarda empatik görüşmelerin ağrıyı küçük ölçüde azalttığı görüldü. Ama ilgi ve anlayış egzersizin yerine geçmez; ikisi birlikte yürür."
+ },
+ {
+  "id": "tur77-56",
+  "kind": "text",
+  "tr": "Deutsche Schmerzgesellschaft. <a href=\"https://register.awmf.org/assets/guidelines/145-004k_S3_Fibromyalgiesyndrom_2019-07-abgelaufen.pdf\" target=\"_blank\" rel=\"noopener\">Definition, Pathophysiologie, Diagnostik und Therapie des Fibromyalgiesyndroms (S3-Leitlinie, AWMF 145/004, Kurzfassung)</a>. 20 Mart 2017; güncellenmesi sürüyor."
+ },
+ {
+  "id": "tur77-57",
+  "kind": "text",
+  "tr": "Haute Autorité de Santé. <a href=\"https://has-sante.fr/jcms/p_3634512/fr/fibromyalgie-de-l-adulte-conduite-diagnostique-et-strategie-therapeutique\" target=\"_blank\" rel=\"noopener\">Fibromyalgie de l'adulte: conduite diagnostique et stratégie thérapeutique</a>. Temmuz 2025."
+ },
+ {
+  "id": "tur77-58",
+  "kind": "text",
+  "tr": "Ağrı ağacı"
+ },
+ {
+  "id": "tur77-59",
+  "kind": "text",
+  "tr": "Ağrınız hangi dala uyuyor?"
+ },
+ {
+  "id": "tur77-60",
+  "kind": "text",
+  "tr": "Ağacı gizle"
+ },
+ {
+  "id": "tur77-61",
+  "kind": "text",
+  "tr": "Ağacı göster"
+ },
+ {
+  "id": "tur77-62",
+  "kind": "text",
+  "tr": "Bel ve boyun ağrısının pek çok nedeni var. Bir bölge seçin: ağrı dallara ayrılır, her dal hangi durumda akla gelmesi gerektiğiyle anlatılır ve ilgili rehberlere götürür. Bu şema tanı koymaz, bir yol haritasıdır; bir ağrı birden fazla dala uyabilir."
+ },
+ {
+  "id": "tur77-63",
+  "kind": "attr",
+  "tr": "Bölge"
+ },
+ {
+  "id": "tur77-64",
+  "kind": "text",
+  "tr": "<b>16</b> rehber"
+ },
+ {
+  "id": "tur77-65",
+  "kind": "text",
+  "tr": "<b>12</b> rehber"
+ },
+ {
+  "id": "tur77-66",
+  "kind": "text",
+  "tr": "<b>16</b> hastalık rehberi"
+ },
+ {
+  "id": "tur77-67",
+  "kind": "text",
+  "tr": "<b>7</b> dal"
+ },
+ {
+  "id": "tur77-68",
+  "kind": "text",
+  "tr": "Belin kendisi: mekanik ağrı"
+ },
+ {
+  "id": "tur77-69",
+  "kind": "text",
+  "tr": "Bel ağrılarının çoğunun altında ciddi bir hastalık yoktur ve yeni başlayan ağrının çoğu birkaç haftada belirgin şekilde azalır. Ağrının yeri ipucu verir: belin en altında bir yanda saplanan ağrı sakroiliak eklemi, oturunca artan ağrı kuyruk sokumunu düşündürür."
+ },
+ {
+  "id": "tur77-70",
+  "kind": "text",
+  "tr": "Bacağa yayılan ağrı: sinir ve kanal"
+ },
+ {
+  "id": "tur77-71",
+  "kind": "text",
+  "tr": "Ağrı dizin altına iniyor, uyuşma ya da karıncalanma eşlik ediyorsa sinir kökünün tahrişi akla gelir. Yürüyünce artıp oturunca ya da öne eğilince rahatlayan bacak ağrısı dar kanalı, kalçada oturunca artan ağrı piriformis sendromunu düşündürür."
+ },
+ {
+  "id": "tur77-72",
+  "kind": "text",
+  "tr": "Omurganın yapısı ve kemik"
+ },
+ {
+  "id": "tur77-73",
+  "kind": "text",
+  "tr": "Kayma, eğrilik ya da kamburluk filmde görülür; ama görüntüdeki her bulgu ağrının nedeni değildir, bulguya yakınmalar ve muayeneyle birlikte bakılır. Kemik erimesi olan birinde hafif bir zorlanmadan sonra başlayan ani sırt ağrısı omurga kırığını düşündürür."
+ },
+ {
+  "id": "tur77-74",
+  "kind": "text",
+  "tr": "İltihaplı bel ağrısı"
+ },
+ {
+  "id": "tur77-75",
+  "kind": "text",
+  "tr": "Genç yaşta (çoğunlukla 40 yaşından önce) sinsice başlayan, üç aydan uzun süren, dinlenmekle geçmeyip hareketle azalan, sabaha karşı uyandıran ve sabah tutukluğu yapan bel ağrısı romatizmal bir nedeni düşündürür; hekim değerlendirmesi gerekir."
+ },
+ {
+  "id": "tur77-76",
+  "kind": "text",
+  "tr": "Sırt ve göğüs kafesi"
+ },
+ {
+  "id": "tur77-77",
+  "kind": "text",
+  "tr": "Kürek kemikleri arasındaki ya da kaburgalardaki ağrı çoğunlukla kas, eklem ya da darbe kaynaklıdır. Göğüste sıkışma, nefes darlığı ya da terleme eşlik ediyorsa, ya da ağrı aniden yırtılır gibi başladıysa beklemeden 112'yi arayın."
+ },
+ {
+  "id": "tur77-78",
+  "kind": "text",
+  "tr": "Gebelikte bel ve leğen kuşağı ağrısı sıktır; egzersiz çoğu gebede güvenle sürdürülebilir ve ağrının şiddetini azaltabilir. Kanama, sıvı gelmesi ya da düzenli kasılmalarda egzersizi bırakıp beklemeden başvurun."
+ },
+ {
+  "id": "tur77-79",
+  "kind": "text",
+  "tr": "Stres ve sinir sistemi"
+ },
+ {
+  "id": "tur77-80",
+  "kind": "text",
+  "tr": "Uzun süren ağrıda sinir sistemi daha hassas hâle gelebilir; stres, uykusuzluk ve korku ağrıyı besleyebilir. Bu dal diğerlerinin yerine geçmez, onlarla birlikte yürür."
+ },
+ {
+  "id": "tur77-81",
+  "kind": "text",
+  "tr": "<b>Beklemeyin:</b> idrar ya da dışkı kontrolünde değişiklik ya da kasık ve makatta uyuşma varsa hemen acil servise gidin; karın ağrısıyla birlikte ani başlayan çok şiddetli bel ağrısında 112'yi arayın. İki bacakta birden ya da giderek artan güçsüzlük, ateş ya da kanser öyküsüyle birlikte ağrı varsa beklemeden bir hekime başvurun. <a href=\"bel-agrisi.html#uyari\">Tüm uyarı işaretleri →</a>"
+ },
+ {
+  "id": "tur77-82",
+  "kind": "text",
+  "tr": "<b>12</b> hastalık rehberi"
+ },
+ {
+  "id": "tur77-83",
+  "kind": "text",
+  "tr": "Kas, eklem ve duruş"
+ },
+ {
+  "id": "tur77-84",
+  "kind": "text",
+  "tr": "Boyun ağrısı çoğunlukla kas ve eklem kaynaklıdır ve zararsızdır. Sabah aniden gelen tutulmada kas spazmı çoğu zaman bir iki günde gevşer; röntgendeki düzleşme ise ağrısı olmayanlarda da sık görülür."
+ },
+ {
+  "id": "tur77-85",
+  "kind": "text",
+  "tr": "Kola yayılan ağrı: sinir sıkışması"
+ },
+ {
+  "id": "tur77-86",
+  "kind": "text",
+  "tr": "Ağrı kola ve ele iniyor, uyuşma, karıncalanma ya da güçsüzlük eşlik ediyorsa sinir kökünün sıkışması akla gelir. Ellerde beceriksizlik ve yürürken dengesizlik omurilik basısının işareti olabilir; beklemeden değerlendirilmelidir."
+ },
+ {
+  "id": "tur77-87",
+  "kind": "text",
+  "tr": "Baş ağrısı ve baş dönmesi"
+ },
+ {
+  "id": "tur77-88",
+  "kind": "text",
+  "tr": "Başı bir bant gibi saran, iki yanlı, sıkıştırıcı ağrı gerilim tipi baş ağrısını; boyun hareketleriyle tetiklenen tek yanlı ağrı boyun kaynaklı baş ağrısını düşündürür. Yatarken ya da dönerken başlayan, genellikle bir dakikadan kısa süren dönme hissi çoğunlukla iç kulaktan kaynaklanır."
+ },
+ {
+  "id": "tur77-89",
+  "kind": "text",
+  "tr": "Gerilim tipi ve boyun kaynaklı baş ağrısı"
+ },
+ {
+  "id": "tur77-90",
+  "kind": "text",
+  "tr": "Diş sıkma ve gıcırdatma çene kaslarını, çene eklemini ve boynu birlikte yorabilir. Çene ağrısı, klik sesi ya da ağzı açmada kısıtlılık çene eklemi dalına gider."
+ },
+ {
+  "id": "tur77-91",
+  "kind": "text",
+  "tr": "Diş sıkma ve gıcırdatma"
+ },
+ {
+  "id": "tur77-92",
+  "kind": "text",
+  "tr": "Kaza ve darbe"
+ },
+ {
+  "id": "tur77-93",
+  "kind": "text",
+  "tr": "Kaza, düşme ya da darbeden sonra başlayan boyun ağrısı ve baş ağrısı önce ciddi bir yaralanma açısından değerlendirilir; ardından kademeli olarak harekete dönmek iyileşmeyi destekler."
+ },
+ {
+  "id": "tur77-94",
+  "kind": "text",
+  "tr": "Bebeklik"
+ },
+ {
+  "id": "tur77-95",
+  "kind": "text",
+  "tr": "Bebeğin başı hep bir yana eğik, yüzü diğer yana dönükse çoğunlukla doğumsal kas tortikolisidir. Düzenli germeler, doğru taşıma ve oyunla çoğu bebek boynunu tam olarak hareket ettirebilir hâle gelir."
+ },
+ {
+  "id": "tur77-96",
+  "kind": "text",
+  "tr": "Stres ense ve omuz kaslarını gerer; diş sıkmayı ve baş ağrısını artırabilir. Her yere yayılan ağrıya yorgunluk ve uyku sorunu da eşlik ediyorsa fibromiyalji de düşünülür."
+ },
+ {
+  "id": "tur77-97",
+  "kind": "text",
+  "tr": "<b>Beklemeyin:</b> ani başlayan, hayatınızın en şiddetli baş ağrısında, ateşle birlikte ense sertliğinde, yüzde kaymada, bir kolda ya da bacakta ani güçsüzlükte ya da konuşma ve yutma güçlüğünde 112'yi arayın. Kollarda ya da bacaklarda giderek artan güç kaybı, ellerde beceriksizlik ya da yürürken dengesizlik varsa beklemeden bir hekime başvurun. <a href=\"boyun-agrisi.html#uyari\">Tüm uyarı işaretleri →</a>"
+ },
+ {
+  "id": "tur77-98",
+  "kind": "text",
+  "tr": "Stres boyna ve bele nasıl yansır? Ortak yol, boyun ve bel için ayrı ayrı araştırmalar, neyin işe yaradığı ve evde altı egzersiz."
+ },
+ {
+  "id": "tur77-99",
+  "kind": "text",
+  "tr": "Stresin yükü boynunuzda mı, belinizde mi? Gerginlik haritası, 6 dakikalık sesli seans, her gün bir taş ve bir bilim kartı."
+ }
+]

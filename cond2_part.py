@@ -323,6 +323,7 @@ FB_FAQ = [
  ("Fibromiyalji gerçek bir hastalık mı?", "Evet. Ağrı gerçektir; fibromiyaljideki ağrının kaynağı kaslarda ya da eklemlerde bir hasar değil, sinir sisteminin ağrı sinyallerini işleme biçimindeki değişikliktir. Bu yüzden kan tahlilleri ve görüntülemeler çoğunlukla normal çıkar. Yine de kireçlenme gibi başka bir ağrı nedeni de eşlik edebilir; yeni ya da farklı bir ağrıyı hekiminize gösterin."),
  ("Egzersiz yapınca ağrım artıyor, yine de devam etmeli miyim?", "Evet, ama dozu ayarlayarak. İlk haftalarda hafif bir artış olağandır ve vücut alıştıkça genellikle azalır. Ağrı ertesi gün belirgin şekilde artmışsa bir sonraki seansta süreyi ve yoğunluğu azaltın; tamamen bırakmayın. Ağrı birkaç gün içinde azalmıyorsa, şişlik ya da yeni bir ağrı varsa hekiminize ya da fizyoterapistinize danışın."),
  ("Hangi egzersiz daha iyi?", "Düzenli yapabileceğiniz egzersiz. Aerobik egzersizin, güçlendirmenin ve su içi egzersizin faydası gösterildi; tai chi de bir çalışmada aerobik egzersiz kadar ya da daha etkili bulundu. Yürüyüşü birkaç güçlendirme hareketiyle birleştirmek iyi bir başlangıçtır."),
+ ("İlgi ve şefkat de tedavinin bir parçası mı?", "Kılavuzlar buna yakın bir şey söylüyor: hastayı dinlemek, ağrısının gerçek olduğunu kabul etmek, tanıyı açıkça konuşmak ve tedaviyi birlikte planlamak öneriliyor. Fransa'nın 2025 önerisi dinlemeyi ve acıyı tanımayı tedaviye katılımın ön koşulu sayıyor. Farklı hastalıklarda yapılan çalışmalarda empatik görüşmelerin ağrıyı küçük ölçüde azalttığı görüldü. Ama ilgi ve anlayış egzersizin yerine geçmez; ikisi birlikte yürür."),
  ("Fibromiyalji geçer mi?", "Genellikle uzun süreli bir durumdur ve şikâyetler dönem dönem artıp azalabilir. Düzenli egzersiz, uyku düzeni ve ağrıyla başa çıkma becerileriyle birçok kişide belirtiler hafifleyebilir."),
 ]
 
@@ -336,6 +337,13 @@ FB_SRC = [
  "Deare JC, Zheng Z, Xue CCL, et al. " + ext("https://www.cochrane.org/evidence/CD007070_acupuncture-fibromyalgia", "Acupuncture for treating fibromyalgia") + ". Cochrane Database Syst Rev. 2013;(5):CD007070.",
  "Heidari F, Afshari M, Moosazadeh M. " + ext("https://link.springer.com/article/10.1007/s00296-017-3725-2", "Prevalence of fibromyalgia in general population and patients, a systematic review and meta-analysis") + ". Rheumatol Int. 2017;37(9):1527-1539.",
  "Wolfe F, Clauw DJ, Fitzcharles MA, et al. " + ext("https://doi.org/10.1016/j.semarthrit.2016.08.012", "2016 Revisions to the 2010/2011 fibromyalgia diagnostic criteria") + ". Semin Arthritis Rheum. 2016;46(3):319–329.",
+ "Evcik D, Ketenci A, Sindel D. " + ext("https://pmc.ncbi.nlm.nih.gov/articles/PMC6706830", "The Turkish Society of Physical Medicine and Rehabilitation (TSPMR) guideline recommendations for the management of fibromyalgia syndrome") + ". Turk J Phys Med Rehabil. 2019;65(2):111-123.",
+ "Deutsche Schmerzgesellschaft. " + ext("https://register.awmf.org/assets/guidelines/145-004k_S3_Fibromyalgiesyndrom_2019-07-abgelaufen.pdf", "Definition, Pathophysiologie, Diagnostik und Therapie des Fibromyalgiesyndroms (S3-Leitlinie, AWMF 145/004, Kurzfassung)") + ". 20 Mart 2017; güncellenmesi sürüyor.",
+ "Haute Autorité de Santé. " + ext("https://has-sante.fr/jcms/p_3634512/fr/fibromyalgie-de-l-adulte-conduite-diagnostique-et-strategie-therapeutique", "Fibromyalgie de l'adulte: conduite diagnostique et stratégie thérapeutique") + ". Temmuz 2025.",
+ "Häuser W, Bernardy K, Arnold B, Offenbächer M, Schiltenwolf M. " + ext("https://doi.org/10.1002/art.24276", "Efficacy of multicomponent treatment in fibromyalgia syndrome: a meta-analysis of randomized controlled clinical trials") + ". Arthritis Rheum. 2009;61(2):216-224.",
+ "Howick J, Moscrop A, Mebius A, et al. " + ext("https://pmc.ncbi.nlm.nih.gov/articles/PMC6047264", "Effects of empathic and positive communication in healthcare consultations: a systematic review and meta-analysis") + ". J R Soc Med. 2018;111(7):240-252.",
+ "Bontempo AC, Bontempo JM, Duberstein PR. " + ext("https://pubmed.ncbi.nlm.nih.gov/40310228/", "Ignored, dismissed, and minimized: understanding the harmful consequences of invalidation in health care. A systematic meta-synthesis of qualitative research") + ". Psychol Bull. 2025;151(4):399-427.",
+ "Colombo B, Zanella E, Galazzi A, Arcadi P. " + ext("https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12460976/", "The experience of stigma in people affected by fibromyalgia: a metasynthesis") + ". J Adv Nurs. 2025. doi:10.1111/jan.16773.",
 ]
 
 FB_TL = [
@@ -347,8 +355,33 @@ FB_TL = [
  ("2016", "Avrupa Romatoloji Birliği (EULAR), 12 Avrupa ülkesinden uzmanlarla 107 sistematik derlemeyi inceleyerek önerilerini güncelledi: güçlü öneri alan tek tedavi egzersiz oldu."),
  ("2017", "13 çalışmayı ve 839 kişiyi kapsayan Cochrane derlemesi: aerobik egzersiz muhtemelen yaşam kalitesini iyileştirdi; ağrıyı ve günlük işlevi de bir miktar iyileştirebileceği görüldü (kanıtın kesinliği düşük ile orta arasında)."),
  ("2018", "226 kişiyle yapılan çalışmada (BMJ) tai chi, aerobik egzersiz kadar ya da daha fazla yarar sağladı."),
+ ("2019", "Türkiye Fiziksel Tıp ve Rehabilitasyon Derneği 46 uzmanın uzlaşısıyla ulusal önerilerini yayımladı: çok disiplinli ya da disiplinlerarası tedavi, kişiye göre egzersiz ve hastalıkla başa çıkma eğitimi güçlü öneri aldı."),
  ("2021", "İngiltere'nin ulusal sağlık kılavuzu kurumu NICE, fibromiyaljinin de dahil olduğu kronik birincil ağrı kılavuzunu yayımladı: gözetimli grup egzersiz programı önerildi; TENS, ultrason ve enterferansiyel akım önerilmedi."),
+ ("2025", "Fransa Sağlık Yüksek Otoritesi (HAS) fibromiyalji için ilk iyi uygulama önerisini yayımladı: hastayı dinlemek ve acısını tanımak tedavinin ön koşulu; ilk sırada fiziksel aktivite, gerekirse uzman eşliğinde; bakımı aile hekimi koordine ediyor, gerektiğinde kronik ağrı merkezine başvuruluyor."),
 ]
+
+FB_CY_CSS = """
+  .cy-grid{display:grid;grid-template-columns:auto minmax(0,1fr);gap:34px;align-items:center;margin:22px 0 8px}
+  @media (max-width:760px){.cy-grid{grid-template-columns:1fr;gap:14px;justify-items:center}}
+  .cy-fig{margin:0;max-width:340px}
+  @media (max-width:380px){.cy-r{transform:scale(.9);transform-origin:top center;margin-bottom:-34px}}
+  .cy-fig figcaption{margin-top:10px;font-size:13.5px;line-height:1.5;color:var(--muted);text-align:center}
+  .cy-r{--R:142px;--Rm:82px;position:relative;width:340px;height:340px;max-width:100%}
+  .cy-o,.cy-m{position:absolute;left:50%;top:50%;border-radius:50%;transform:translate(-50%,-50%)}
+  .cy-o{width:calc(var(--R) * 2);height:calc(var(--R) * 2);border:2px dashed rgba(143,164,118,.55);animation:cySpin 80s linear infinite}
+  .cy-m{width:calc(var(--Rm) * 2);height:calc(var(--Rm) * 2);border:2px solid rgba(216,178,94,.55);background:radial-gradient(circle,rgba(216,178,94,.10),transparent 70%)}
+  .cy-t{position:absolute;left:50%;top:50%;white-space:nowrap;font-size:12.5px;line-height:1;padding:6px 9px;border-radius:999px;background:var(--ground-2);border:1px solid rgba(143,164,118,.6);color:var(--ink);
+    transform:translate(-50%,-50%) rotate(var(--a)) translateY(calc(var(--R) * -1)) rotate(calc(var(--a) * -1))}
+  .cy-tm{border-color:rgba(216,178,94,.7);color:var(--foil);transform:translate(-50%,-50%) rotate(calc(var(--a) + 60deg)) translateY(calc(var(--Rm) * -1)) rotate(calc((var(--a) + 60deg) * -1))}
+  .cy-i{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:82px;height:82px;border-radius:50%;display:grid;place-content:center;text-align:center;background:var(--foil);color:var(--ground);box-shadow:0 0 0 6px rgba(216,178,94,.16);animation:cyBeat 4.8s ease-in-out infinite}
+  .cy-i b{font-family:var(--display);font-weight:400;font-size:22px;line-height:1}
+  .cy-i small{font-size:10.5px;line-height:1.2;margin-top:3px;max-width:70px}
+  @keyframes cySpin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+  @keyframes cyBeat{0%,100%{box-shadow:0 0 0 6px rgba(216,178,94,.16)}50%{box-shadow:0 0 0 12px rgba(216,178,94,.06)}}
+  .cy-list{list-style:none;margin:0;padding:0;display:grid;gap:12px;max-width:62ch}
+  .cy-list li{border-left:3px solid var(--foil);padding:4px 0 4px 14px;color:var(--ink-soft);font-size:15.5px}
+  .cy-list b{display:block;color:var(--ink);font-size:16.5px;margin-bottom:2px}
+"""
 
 FB_BODY = f'''<header class="page">
   <div class="wrap">
@@ -356,7 +389,7 @@ FB_BODY = f'''<header class="page">
     <p class="eyebrow">Hastalık rehberi</p>
     <h1>Fibromiyalji</h1>
     <p class="lede">Vücudun birçok yerinde süren yaygın ağrı, yorgunluk ve dinlendirmeyen uykuyla seyreden bir durumdur. Ağrı gerçektir; fibromiyalji kaslarda ya da eklemlerde hasar yapmaz, sinir sisteminin ağrıyı işleme biçiminin değiştiği düşünülmektedir. Tedavide en güçlü kanıta sahip yöntem egzersizdir.</p>
-    <p class="meta">Son güncelleme: 6 Kasım 2026</p>
+    <p class="meta">Son güncelleme: 1 Aralık 2026</p>
   </div>
 </header>
 <main>
@@ -368,7 +401,7 @@ FB_BODY = f'''<header class="page">
         <div class="stat"><b>107</b><span>EULAR'ın önerilerini hazırlarken incelediği sistematik derleme sayısı</span></div>
         <div class="stat"><b>226</b><span>Tai chi'nin aerobik egzersiz kadar ya da daha etkili bulunduğu çalışmadaki hasta sayısı</span></div>
       </div>
-      {g_toc([("nedir", "Nedir?"), ("tani", "Tanı ölçütleri"), ("egzersiz", "Egzersiz neden temel tedavi?"), ("tarihce", "Geçmişten bugüne"), ("tedavi", "Tedavi seçenekleri"), ("egzersizler", "Egzersizler"), ("videolar", "Video"), ("akupunktur", "Akupunktur"), ("sss", "Sık sorulan sorular"), ("uyari", "Uyarı işaretleri")])}
+      {g_toc([("nedir", "Nedir?"), ("tani", "Tanı ölçütleri"), ("egzersiz", "Egzersiz neden temel tedavi?"), ("tarihce", "Geçmişten bugüne"), ("tedavi", "Tedavi seçenekleri"), ("cok-yonlu", "Çok yönlü tedavi"), ("egzersizler", "Egzersizler"), ("videolar", "Video"), ("akupunktur", "Akupunktur"), ("sss", "Sık sorulan sorular"), ("uyari", "Uyarı işaretleri")])}
     </div>
   </section>
   <section id="nedir">
@@ -444,6 +477,61 @@ FB_BODY = f'''<header class="page">
       </div>
     </div>
   </section>
+  <section id="cok-yonlu">
+    <div class="wrap">
+      <p class="eyebrow">Güncel literatür</p>
+      <h2>Çok yönlü tedavi: ilgi ve şefkat de tedavinin parçası mı?</h2>
+      <p class="soft">Fibromiyalji hastalarıyla çalışan pek çok hekim ve fizyoterapist, bu hastaların egzersiz ve fizik tedavinin yanında dinlenmeye, anlaşılmaya ve şefkate de ihtiyaç duyduğunu gözlemler. Güncel kılavuzlar bu gözlemi büyük ölçüde destekliyor. Yalnız “sevgi” ya da “ilgi” yerine daha somut bir dil kullanıyorlar: hastayı dinlemek, ağrısının gerçek olduğunu kabul etmek, tanıyı açıkça konuşmak ve tedaviyi birlikte planlamak.</p>
+      <p class="soft">Tedavinin kendisi için önerilen model ise çok bileşenli ya da çok disiplinli tedavi: en az bir hareket temelli yöntemin (dayanıklılık, kuvvet ya da esneklik egzersizi) en az bir psikolojik yöntemle (hasta eğitimi ya da bilişsel davranışçı terapi) birleştirilmesi ve bunun bir ekip tarafından yürütülmesi.</p>
+      <div class="cy-grid">
+        <figure class="cy-fig">
+          <div class="cy-r" aria-hidden="true">
+            <div class="cy-o"></div><div class="cy-m"></div>
+            <span class="cy-t" style="--a:0deg">Hekim</span>
+            <span class="cy-t" style="--a:60deg">Fizyoterapist</span>
+            <span class="cy-t" style="--a:120deg">Psikolog</span>
+            <span class="cy-t" style="--a:180deg">Hemşire</span>
+            <span class="cy-t" style="--a:240deg">Sosyal hizmet</span>
+            <span class="cy-t" style="--a:300deg">Yakınlarınız</span>
+            <span class="cy-t cy-tm" style="--a:0deg">Dinlemek</span>
+            <span class="cy-t cy-tm" style="--a:240deg">İnanmak</span>
+            <span class="cy-t cy-tm" style="--a:120deg">Birlikte karar</span>
+            <div class="cy-i"><b>Siz</b><small>ve hedefleriniz</small></div>
+          </div>
+          <figcaption>Çok yönlü tedavinin üç halkası: merkezde kişinin kendi hedefleri, onu çevreleyen ilişki ve en dışta ihtiyaca göre bir araya gelen ekip.</figcaption>
+        </figure>
+        <ul class="cy-list">
+          <li><b>Siz ve hedefleriniz</b>Ağrıyı sıfırlamak yerine yürüyebilmek, çalışabilmek, uyuyabilmek gibi gerçekçi hedefler birlikte belirlenir.</li>
+          <li><b>İlişki</b>Dinlemek, ağrının gerçek olduğunu kabul etmek, tanıyı ve seçenekleri açıkça konuşmak, kararları birlikte vermek.</li>
+          <li><b>Ekip</b>Hekim tanıyı koyar ve tedaviyi yönetir; fizyoterapist egzersiz programını kişiye göre kurar ve ilerletir; psikolog ağrıyla, uykuyla ve stresle başa çıkma becerileri üzerinde çalışır. Gerektiğinde hemşire, sosyal hizmet uzmanı ve yakınlar da sürece katılır.</li>
+        </ul>
+      </div>
+      <h3 class="g-h3">Kılavuzlar ne diyor?</h3>
+      <div class="kinds g-cmp">
+        <div class="kind"><h3>Türkiye, 2019</h3><dl><dt>Kurum</dt><dd>Türkiye Fiziksel Tıp ve Rehabilitasyon Derneği; 46 uzmanın iki turlu uzlaşısı.</dd><dt>Öneri</dt><dd>Çok disiplinli ya da disiplinlerarası tedavi: güçlü öneri, en yüksek kanıt düzeyi.</dd><dt>Ayrıca</dt><dd>Kişiye göre aerobik ve güçlendirme egzersizi ile hastalıkla başa çıkma eğitimi güçlü öneri aldı; eğitimin tek başına yeterli olmadığı, tedavi planının parçası olması gerektiği vurgulandı.</dd></dl></div>
+        <div class="kind"><h3>Almanya, 2017</h3><dl><dt>Kurum</dt><dd>Disiplinlerarası ulusal kılavuz (S3); geçerlilik süresi doldu, güncellenmesi sürüyor.</dd><dt>Öneri</dt><dd>Çok bileşenli tedavi önerilmeli (güçlü öneri): en az bir hareket temelli yöntem ile en az bir psikolojik yöntem birlikte.</dd><dt>İlişki</dt><dd>Tanı hastaya açıkça söylenmeli; yakınmalarının gerçek olduğu ve kendi etkinliğinin belirtileri hafifletebileceği anlatılmalı; hedefler birlikte ve gerçekçi biçimde belirlenmeli.</dd></dl></div>
+        <div class="kind"><h3>İngiltere, 2021</h3><dl><dt>Kurum</dt><dd>NICE kronik ağrı kılavuzu (fibromiyalji kronik birincil ağrı içinde).</dd><dt>Öneri</dt><dd>Kronik ağrısı olan kişiyle iş birliğine dayalı ve destekleyici bir ilişki kurulmalı.</dd><dt>Değerlendirme</dt><dd>Kişi merkezli: ağrının kişinin hayatını, hayatının da ağrıyı nasıl etkilediği sorulmalı.</dd></dl></div>
+        <div class="kind"><h3>Fransa, 2025</h3><dl><dt>Kurum</dt><dd>Sağlık Yüksek Otoritesi (HAS); fibromiyalji için ilk iyi uygulama önerisi (2010'da bir durum değerlendirmesi raporu yayımlamıştı).</dd><dt>İlişki</dt><dd>Hastayı dinlemek ve acısını tanımak, tedaviye katılımının ön koşulu sayılıyor.</dd><dt>Basamaklar</dt><dd>İlk sırada fiziksel aktivite; etkinlik düzeyi yetersizse uzman eşliğinde, kişinin zamanla tek başına güvenle sürdürebileceği bir program. Bakımı aile hekimi koordine ediyor; gerektiğinde kronik ağrı merkezinde çok disiplinli değerlendirme. İlaç ikinci sırada.</dd></dl></div>
+      </div>
+      <h3 class="g-h3">Araştırmalar ne gösteriyor?</h3>
+      <ol class="g-facts">
+        <li><b>Çok bileşenli tedavi işe yarıyor, ama etkisi kendiliğinden kalıcı olmuyor</b>9 çalışmayı ve 1.119 kişiyi birleştiren 2009 tarihli meta-analizde çok bileşenli tedavi, tedavi bitiminde ağrıyı, yorgunluğu ve çökkün duygudurumu azalttı; yaşam kalitesini ve fiziksel kondisyonu iyileştirdi. Ortanca 7 aylık izlemde yalnızca kondisyondaki kazanç korunmuştu. Yazarlar kazanımları uzun dönemde koruyacak yolların geliştirilmesi gerektiğini vurguladı.</li>
+        <li><b>Empati ağrıyı küçük bir ölçüde azaltabiliyor</b>28 randomize çalışmayı (6.017 kişi) inceleyen 2018 tarihli bir meta-analizde, empatiyi sınayan 7 çalışmada empatik görüşmeler ağrıyı ve kaygıyı küçük ölçüde azalttı, memnuniyeti artırdı. Ağrıda bu, 0–10'luk ölçekte yaklaşık yarım puanlık küçük bir fark demek. Çalışmalar farklı hastalıklarda yapıldı; fibromiyaljiye özgü değil.</li>
+        <li><b>İnanılmamanın zararları</b>Fibromiyaljinin de aralarında bulunduğu 13 hastalıkta 151 nitel çalışmayı (11.307 kişi) inceleyen 2025 tarihli bir derlemeye göre yakınmaların küçümsenmesi ya da göz ardı edilmesi; kendinden şüphe ve utanç, sağlık çalışanlarına güvenin azalması, sağlık hizmetinden kaçınma ve tanının gecikmesiyle ilişkili bulundu. Bazı hastalar abartıyor görünmemek için belirtilerini olduğundan hafif anlattığını söyledi.</li>
+        <li><b>Damgalanma güveni sarsabiliyor</b>Fibromiyaljili kişilerin deneyimlerini inceleyen 12 nitel çalışmanın 2025 tarihli sentezine göre damgalanma; belirtilerin görünmez olmasından, tanının uzun sürmesinden ve özellikle kadınlara yönelik kalıp yargılardan kaynaklanan inanmamadan doğuyor. Kişinin onurunu zedeleyebiliyor, sağlık çalışanlarına güveni sarsabiliyor ve acıyı artırabiliyor.</li>
+      </ol>
+      <h3 class="g-h3">Böyle bir protokol ne zaman her hastanede olacak?</h3>
+      <p class="soft">Kesin bir tarih vermek mümkün değil. Ama bir ayrım önemli: protokolün kendisi aslında yazılı. Almanya 2017'de, Türkiye Fiziksel Tıp ve Rehabilitasyon Derneği 2019'da, Fransa 2025'te çok yönlü tedaviyi önerdi. Asıl mesele, bu önerinin hastanelerin günlük işleyişine dönüşmesi.</p>
+      <div class="kinds">
+        <div class="kind"><h3>Var olan</h3><p>Kılavuzlar ve kanıt: egzersiz temelli, eğitim ve psikolojik destekle birleşen, bir ekip tarafından yürütülen ve kişiyle birlikte planlanan tedavi.</p></div>
+        <div class="kind"><h3>Uygulama için gereken</h3><p>Muayeneye yeterli süre, aynı hastayı birlikte izleyen bir ekip, programların karşılanması ve tedavi bittikten sonra takip. Bu yazı hazırlanırken Türkiye için hastanelerde bu basamakları tarif eden ulusal bir fibromiyalji bakım yolu bulunamadı.</p></div>
+        <div class="kind"><h3>Son adım</h3><p>Fransa'nın 2025 önerisi yalnızca neyin işe yaradığını değil, bakımın nasıl örgütleneceğini de tarif ediyor: aile hekiminin koordinasyonu, uzman eşliğinde fiziksel aktivite ve gerektiğinde kronik ağrı merkezi. Önerinin uygulamaya dönüşmesi yönünde atılmış en yeni adımlardan biri.</p></div>
+      </div>
+      <div class="callout">
+        <p><b>Bugünden yapabilecekleriniz:</b> Tanıyı ve ağrının neden sürdüğünü hekiminizle açıkça konuşun; sorularınızı not alarak gidin. Egzersizi bir kür değil, alışkanlık olarak düşünün: çok bileşenli tedavi araştırmalarında tedavi bittikten sonra en uzun süren kazanç kondisyondaki iyileşmeydi. Fizyoterapi ve psikolojik destek seçeneklerini hekiminize sorun; uyku ve stres de tedavinin parçasıdır (<a href="uyku.html">iyi uyku</a>, <a href="gorunmez-canta.html">Görünmez Çanta</a>). Kötü günlerde kendinize karşı da anlayışlı olun: bırakmak yerine azaltın.</p>
+      </div>
+    </div>
+  </section>
   <section id="egzersizler">
     <div class="wrap">
       <p class="eyebrow">Evde egzersiz</p>
@@ -514,8 +602,8 @@ FB_BODY = f'''<header class="page">
 </main>'''
 
 page("fibromiyalji.html", "Fibromiyalji",
-     "Fibromiyalji nedir, nasıl tanınır, nasıl tedavi edilir? Güçlü öneri alan tek tedavi olan egzersize nasıl başlanır? 2016 tanı ölçütleri, EULAR ve NICE karşılaştırması, kısa tarihçe, evde altı egzersiz, tai chi videosu ve uyarı işaretleri.",
-     "fibromiyalji.html", NECK_CSS, FB_BODY, YT_JS,
+     "Fibromiyalji nedir, nasıl tanınır, nasıl tedavi edilir? Güçlü öneri alan tek tedavi olan egzersize nasıl başlanır? 2016 tanı ölçütleri, EULAR ve NICE karşılaştırması, çok disiplinli tedavi ve hasta-hekim ilişkisi üzerine güncel literatür, kısa tarihçe, evde altı egzersiz, tai chi videosu ve uyarı işaretleri.",
+     "fibromiyalji.html", NECK_CSS + FB_CY_CSS, FB_BODY, YT_JS,
      seo_title="Fibromiyalji: Belirtiler, Tedavi ve Egzersizler | İhsan Eren",
      condition="Fibromiyalji", faq_items=FB_FAQ)
 

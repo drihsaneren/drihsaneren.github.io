@@ -125,6 +125,8 @@ EN = {
     "demans-egzersiz.html": "dementia-and-exercise.html",
     "dizin-12-sirri.html": "knee-12-secrets.html",
     "uc-kapi.html": "three-doors.html",
+    "stres-boyun-bel.html": "stress-neck-and-back-pain.html",
+    "gorunmez-canta.html": "invisible-backpack.html",
     "oturma-suresi.html": "sitting-time-calculator.html",
     "dustukten-sonra-kalkma.html": "getting-up-after-a-fall.html",
     "tempolu-yuruyus.html": "brisk-walking-metronome.html",
