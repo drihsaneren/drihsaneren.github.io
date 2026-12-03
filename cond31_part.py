@@ -36,8 +36,8 @@ LC_BODY = f'''<header class="page">
     <a class="back" href="bilgi.html">{BACK}Bilgi köşesi</a>
     <p class="eyebrow">Hastalık rehberi</p>
     <h1>Gece bacak krampları</h1>
-    <p class="lede">Gece uykudan baldırınızdaki ani ve sert bir kasılmayla uyanmak çok yorucu olabilir. Bacak krampları çok yaygındır ve çoğu zaman zararsızdır. Çoğu zaman belirgin bir nedeni bulunmaz, ama yaş, bazı ilaçlar, gebelik ve sıvı kaybı riski artırabilir. Yatmadan önce düzenli germe, araştırmalarda krampları azaltmaya yardımcı olmuştur.</p>
-    <p class="meta">Son güncelleme: 27 Ekim 2026</p>
+    <p class="lede">Gece uykudan baldırınızdaki ani ve sert bir kasılmayla uyanmak çok yorucu olabilir. Bacak krampları çok yaygındır ve çoğu zaman zararsızdır. Çoğu zaman belirgin bir nedeni bulunmaz, ama yaş, bazı ilaçlar, gebelik ve sıvı kaybı riski artırabilir. Yatmadan önce düzenli germe bir araştırmada krampları azalttı; ancak her çalışmada aynı sonuç alınmadı.</p>
+    <p class="meta">Son güncelleme: 3 Aralık 2026</p>
   </div>
 </header>
 
@@ -107,7 +107,7 @@ LC_BODY = f'''<header class="page">
         <div class="kind"><span class="n">1</span><h3>Yatmadan önce germe</h3><p>55 yaş üstü 80 kişinin katıldığı bir araştırmada, 6 hafta boyunca her gece yatmadan önce baldır ve arka uyluk germe yapanlarda kramplar daha seyrek ve daha hafif oldu.</p></div>
         <div class="kind"><span class="n">2</span><h3>Gün içinde de germe</h3><p>Baldır germeyi günde 3 kez yapabilirsiniz. Kramplar seyrekleşirse günde 1–2 kez yeterli olabilir. Germe krampları tamamen durdurmayabilir.</p></div>
         <div class="kind"><span class="n">3</span><h3>İlaçlarınıza bakın</h3><p>Kramplar yeni bir ilaçtan sonra başladıysa ilacı kendiniz bırakmadan hekiminizle konuşabilirsiniz.</p></div>
-        <div class="kind"><span class="n">4</span><h3>Yeterince sıvı</h3><p>Sıvı kaybı kramplarla ilişkilidir; özellikle sıcak havada ve egzersizde yeterince su içmeye dikkat edebilirsiniz.</p></div>
+        <div class="kind"><span class="n">4</span><h3>Yeterince sıvı</h3><p>Yeterince sıvı almamak kramplara yol açabilecek etkenler arasında sayılır; özellikle sıcak havada ve egzersizde yeterince su içmeye dikkat edebilirsiniz.</p></div>
       </div>
       <p class="soft" style="margin-top:18px">Kramplar uykunuzu bölüyorsa <a href="uyku.html">uyku rehberi</a> de işinize yarayabilir.</p>
     </div>

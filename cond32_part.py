@@ -6,10 +6,10 @@ _ex2("gg_wrist", "dq_wrist", "Bileği aşağı yukarı hareket ettirme", "Ön ko
 _ex2("gg_rot", "ge_rot", "Ön kolu içe-dışa çevirme", "Ön kolunuz masada dursun. Elinizin sırtı masadayken başlayın, sonra avucunuz aşağı bakacak şekilde yavaşça çevirin ve geri dönün. Ağırlık kullanmanız gerekmez.", "10 tekrar, günde 2–3 kez")
 
 GG_FAQ = [
- ("Ganglion kisti kendiliğinden geçer mi?", "Çoğu zaman evet. Birçok kist tedavi gerekmeden kaybolur; bu birkaç aydan bir yıla kadar sürebilir. Ağrı, uyuşma ya da kaygı yaratmıyorsa genellikle tedavi önerilmez. 236 hastanın ortalama 6 yıl izlendiği bir çalışmada, tedavi edilmeyen bilek kistlerinin %58’i kendiliğinden kayboldu; kist boşaltılanların %58’inde, ameliyatla alınanların %39’unda yeniden oluştu ve uzun dönemde iki tedavi de belirtiler açısından tedavisiz izlemeye üstün değildi."),
+ ("Ganglion kisti kendiliğinden geçer mi?", "Çoğu zaman evet. Birçok kist tedavi gerekmeden kaybolur; bu birkaç aydan bir yıla kadar sürebilir. Ağrı, uyuşma ya da kaygı yaratmıyorsa genellikle tedavi önerilmez. 236 hastanın ortalama 6 yıl izlendiği bir çalışmada, tedavi edilmeyen, bileğin sırtındaki kistlerin %58’i kendiliğinden kayboldu; kist boşaltılanların %58’inde, ameliyatla alınanların %39’unda yeniden oluştu ve uzun dönemde iki tedavi de belirtiler açısından tedavisiz izlemeye üstün değildi."),
  ("Kisti kitapla vurarak ya da bastırarak patlatabilir miyim?", "Hayır. Kisti kendiniz patlatmaya çalışmak enfeksiyona ve cilt hasarına yol açabilir."),
  ("İğneyle boşaltmak işe yarar mı?", "Kistlerin bir kısmı boşaltmayla geçer, ama bilekteki kistlerin çoğu yeniden dolar; yeniden dolan kist ağrısız olabilir. Bileğin iç yüzündeki kistler nabız alınan atardamara yakın olabildiği için boşaltma dikkat gerektirir."),
- ("Ameliyattan sonra tekrarlar mı?", "Tekrarlayabilir. El cerrahları derneğinin bilgilendirmesine göre bileğin sırtındaki kistlerde ameliyat sonrası tekrarlama yaklaşık %10, bileğin iç yüzündekilerde yaklaşık %30. Ameliyat sonrası bilek ve el işlevi 4–6 hafta kadar kısıtlı kalabilir; iz, ağrı ve hareket kaybı gibi riskler de vardır."),
+ ("Ameliyattan sonra tekrarlar mı?", "Tekrarlayabilir. El cerrahları derneğinin bilgilendirmesine göre bileğin sırtındaki kistlerde ameliyat sonrası tekrarlama yaklaşık %10, bileğin iç yüzündekilerde yaklaşık %30. Ameliyattan sonra kalıcı ağrı, bilek hareketinde kayıp ve izde sinir dallarının sıkışması gibi sorunlar da olabilir."),
 ]
 
 GG_SRC = [
@@ -26,7 +26,7 @@ GG_BODY = f'''<header class="page">
     <p class="eyebrow">Hastalık rehberi</p>
     <h1>Ganglion kisti (el bileği kisti)</h1>
     <p class="lede">Ganglion kisti, çoğunlukla el bileğinde ya da elde, bir eklemin ya da kiriş kılıfının yanında beliren, içi sıvı dolu yumuşak bir şişliktir. Görünümü kaygı verebilir, ama zararsızdır ve çoğu zaman kendiliğinden kaybolur. Ağrı, uyuşma ya da elinizi kullanmanızı kısıtlamıyorsa genellikle tedavi gerekmez.</p>
-    <p class="meta">Son güncelleme: 27 Ekim 2026</p>
+    <p class="meta">Son güncelleme: 3 Aralık 2026</p>
   </div>
 </header>
 

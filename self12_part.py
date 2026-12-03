@@ -44,8 +44,8 @@ GD_STAGE = "\n".join(
 GD_FAQ = [
  ("Neden haftada 2 gün?", "Dünya Sağlık Örgütü, 18 yaş üstü herkese haftada en az 150 dakika orta yoğunlukta hareketin yanında, haftanın en az 2 günü büyük kas gruplarını çalıştıran güçlendirme egzersizleri öneriyor. Bu devre bacak, kalça, göğüs, kol ve sırt kaslarını bir arada çalıştırır."),
  ("Ne kadar yeterli?", "16 gözlemsel çalışmayı birleştiren bir meta-analizde, kas güçlendirme egzersizi yapanlarda ölüm, kalp-damar hastalığı, kanser, diyabet ve akciğer kanseri riski %10–17 daha düşüktü. Ölüm, kalp-damar hastalığı ve kanserde en büyük azalma haftada yaklaşık 30–60 dakikada görüldü; bundan çok daha fazlasında ek yarar belirgin değildi. Güçlendirmeyi aerobik egzersizle birleştirenlerde ölüm riski %40 daha düşüktü. Bunlar ilişki gösteren çalışmalardır; neden-sonuç kanıtlamaz."),
- ("Kısa seanslar işe yarar mı?", "ABD’de Penn State Üniversitesi’nde 65 yaş üstü 97 kişiyle yapılan ve 2026’da PLOS One’da yayımlanan bir randomize çalışmada, katılımcılar her gün yaklaşık 4 dakika süren bir program yaptı: şınav, sandalyeden kalkma, lastik bantla kürek çekme ve basamak çıkma; her hareket 30 saniye, ardından 30 saniye dinlenme. Program, egzersiz yapmayan gruba göre 30 saniyede sandalyeden kalkma sayısını 4,2 tekrar, tek ayak üstünde durma süresini 3,6 saniye artırdı. Katılımcılar programı günlerin %81’inde yaptı."),
- ("Ağırlık kullanmam gerekir mi?", "Başlamak için gerekmez. 178 çalışmayı birleştiren 2023 tarihli bir analizde, incelenen bütün direnç egzersizi biçimleri hiç egzersiz yapmamaya göre kas gücünü ve kas kütlesini artırdı. Kas gücündeki en büyük artış ise daha ağır yüklerle ve birden fazla setle elde edildi. Vücut ağırlığınız ve bir lastik bantla başlayıp hareketler kolaylaştıkça zorlaştırabilirsiniz."),
+ ("Kısa seanslar işe yarar mı?", "ABD’de Penn State Üniversitesi’nde 65 yaş üstü 97 kişiyle yapılan ve 2026’da PLOS One’da yayımlanan bir randomize çalışmada, katılımcılar her gün yaklaşık 4 dakika süren bir program yaptı: şınav, sandalyeden kalkma, lastik bantla kürek çekme ve basamak çıkma; her hareket 30 saniye, ardından 30 saniye dinlenme. Program, herhangi bir program verilmeyen gruba göre 30 saniyede sandalyeden kalkma sayısını 4,2 tekrar, tek ayak üstünde durma süresini 3,6 saniye artırdı. Katılımcılar programı günlerin %81’inde yaptı."),
+ ("Ağırlık kullanmam gerekir mi?", "Başlamak için gerekmez. Sağlıklı yetişkinlerde yapılmış randomize çalışmaları birleştiren 2023 tarihli bir analizde (kas gücü için 178, kas kütlesi için 119 çalışma), incelenen bütün direnç egzersizi biçimleri hiç egzersiz yapmamaya göre kas gücünü ve kas kütlesini artırdı. Kas gücündeki en büyük artış ise daha ağır yüklerle ve birden fazla setle elde edildi. Vücut ağırlığınız ve bir lastik bantla başlayıp hareketler kolaylaştıkça zorlaştırabilirsiniz."),
  ("Ne zaman zorlaştırmalıyım?", "Çalışma süresinin sonunda hâlâ birkaç tekrar daha yapabilecek gibi hissediyorsanız hareketi zorlaştırabilirsiniz: duvar yerine tezgâhta şınav, daha sert bir bant, tutunmadan topuk yükseltme ya da tek bacakla köprü gibi. Tekrar sayısını yavaş yavaş artırmak da bir yoldur."),
  ("Kimler dikkatli olmalı?", "Kalp hastalığınız, kontrolsüz yüksek tansiyonunuz varsa, yakın zamanda ameliyat olduysanız ya da hekiminiz egzersizi kısıtladıysa önce danışın. Egzersiz sırasında nefesinizi tutmayın; göğüs ağrısı, baş dönmesi ya da keskin bir eklem ağrısı olursa durun."),
 ]
@@ -56,7 +56,7 @@ GD_BODY = f'''<header class="page">
     <p class="eyebrow">Kendine iyi bak</p>
     <h1>Evde güç devresi</h1>
     <p class="lede">Kaslarınızı güçlendirmek için spor salonuna gitmeniz gerekmiyor. Bu zamanlayıcı sizi evde, vücut ağırlığınız ve bir lastik bantla yapılan dört ya da altı hareketlik bir devreden geçirir: her hareket için çalışma ve dinlenme süresini sayar, sıradaki hareketi gösterir. Dünya Sağlık Örgütü kas güçlendirme egzersizlerini haftada en az 2 gün öneriyor; zamanlayıcı bu haftaki günlerinizi de sayar.</p>
-    <p class="meta">Son güncelleme: 22 Ekim 2026</p>
+    <p class="meta">Son güncelleme: 3 Aralık 2026</p>
   </div>
 </header>
 
@@ -166,7 +166,7 @@ GD_BODY = f'''<header class="page">
         <ul class="dots">
           <li>Hızdan çok kontrol: her tekrarı yavaş ve tam yapın.</li>
           <li>Zorlandığınız kısımda nefes verin, nefesinizi tutmayın.</li>
-          <li>Çömelme ve şınavda sırtınızı düz tutun; kalkarken kollarınızla değil bacaklarınızla itin.</li>
+          <li>Sandalyeden kalkışta ve şınavda sırtınızı düz tutun; kalkarken kollarınızla değil bacaklarınızla itin.</li>
           <li>Hafif bir kas yorgunluğu normaldir; keskin eklem ağrısı olursa o hareketi atlayın.</li>
         </ul>
       </div>
