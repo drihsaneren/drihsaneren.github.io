@@ -44,7 +44,7 @@ SV["tf_splint"] = fig(_PALM +
     '<path d="M92 20 a10 10 0 1 0 8 14 a8 8 0 0 1 -8 -14z" fill="#C8963E"><animate attributeName="opacity" values=".45;1;.45" dur="3.2s" repeatCount="indefinite"/></path>',
     "Gece ateli")
 
-_ex2("hv_calf", "calf", "Duvarda baldır germe", "Yüzünüz duvara dönük durun, ellerinizi duvara dayayın. Ağrılı taraftaki bacağınızı arkaya alın ve baldırınızı nazikçe gerin. Gergin baldır, yürürken ayağın ön kısmına binen yükü artırır.", "30 saniye, günde 5–10 kez")
+_ex2("hv_calf", "calf", "Duvarda baldır germe", "Yüzünüz duvara dönük durun, ellerinizi duvara dayayın. Ağrılı taraftaki bacağınızı arkaya alın ve baldırınızı nazikçe gerin. Baldırı nazikçe germek, etkilenen eklemdeki baskıyı ve ağrıyı azaltmaya yardımcı olabilir.", "30 saniye, günde 5–10 kez")
 _ex2("hv_short", "ff_short", "Ayak kavsini kaldırma", "Oturun, ayağınız yere düz bassın. Ayak tabanınızdaki kasları sıkarak kavsinizi yükseltin; parmaklarınız kıvrılmasın. Birkaç saniye tutup gevşetin.", "10 tekrar")
 _ex2("hv_press", "ff_press", "Başparmakları birbirine bastırma", "Oturun. İki ayak başparmağınızın iç kenarlarını birbirine bastırın ve öylece tutun. Ağrı oluyorsa bu hareketi atlayın.", "5 saniye tutun, 10 tekrar")
 _ex2("hv_heel", "heel2", "Tezgâha tutunarak topuk yükseltme", "Tezgâha tutunarak dik durun. İki topuğunuzu birlikte kaldırın ve yavaşça inin. Başparmak ekleminiz ağrıyorsa yükselme miktarını azaltın.", "10 tekrar, 2–3 set")
@@ -82,7 +82,7 @@ HV_BODY = f'''<header class="page">
     <p class="eyebrow">Hastalık rehberi</p>
     <h1>Halluks valgus: ayak başparmağı çıkıntısı</h1>
     <p class="lede">Halluks valgus, ayak başparmağının diğer parmaklara doğru yatması ve ekleminin iç yanda kemiksi bir çıkıntı yapmasıdır. Çıkıntı kendi başına yok edilemez ve egzersizle düzelmez; ama doğru ayakkabı, ped ve tabanlıkla ağrı çoğu zaman azaltılabilir. Ağrı hayatı belirgin biçimde etkiliyorsa ameliyat seçeneği vardır.</p>
-    <p class="meta">Son güncelleme: 8 Ekim 2026</p>
+    <p class="meta">Son güncelleme: 4 Aralık 2026</p>
   </div>
 </header>
 
@@ -103,7 +103,7 @@ HV_BODY = f'''<header class="page">
       <div>
         <h2>Nedir?</h2>
         <p class="soft">Ayak başparmağının kökündeki eklemin hizası bozulur: Parmak ikinci parmağa doğru yatar, eklem iç yana doğru çıkıntı yapar. Çıkıntının büyüklüğü ile ağrı arasında doğrudan bir ilişki yoktur; büyük bir çıkıntı hiç ağrımayabilir.</p>
-        <p class="soft">Çoğu zaman tek bir neden bulunmaz. Kalıtsal ayak yapısı en güçlü etkendir; romatoid artrit gibi eklem hastalıkları, içe basan ayak ve fazla kilo da rol oynar. Dar ve sivri burunlu ayakkabıların çıkıntıya yol açıp açmadığı tartışmalıdır; ama var olan çıkıntıyı sıkıştırıp ağrıttığı konusunda kaynaklar birleşiyor.</p>
+        <p class="soft">Çoğu zaman tek bir neden bulunmaz. En sık neden kalıtsal ayak yapısıdır, çıkıntı çoğu zaman ailede de görülür; romatoid artrit gibi eklem hastalıkları, içe basan ayak ve fazla kilo da rol oynar. Dar ve sivri burunlu ayakkabıların çıkıntıya yol açıp açmadığı tartışmalıdır; ama var olan çıkıntıyı sıkıştırıp ağrıttığı konusunda kaynaklar birleşiyor.</p>
       </div>
       <div>
         <h2>Belirtiler</h2>
@@ -139,7 +139,7 @@ HV_BODY = f'''<header class="page">
   <section>
     <div class="wrap">
       <h2>Ameliyat ne zaman?</h2>
-      <p class="soft">Ameliyat, çıkıntı çok ağrılı olduğunda ya da hayatı belirgin biçimde etkilediğinde ve diğer yöntemler yeterince denendikten sonra düşünülür; yalnızca ayağın görünüşünü düzeltmek için yapılmaz. En sık uygulanan yöntemde çıkıntı alınır, kemik kesilerek düzeltilir ve vidalarla sabitlenir.</p>
+      <p class="soft">Ameliyat, çıkıntı çok ağrılı olduğunda ya da hayatı belirgin biçimde etkilediğinde ve diğer yöntemler yeterince denendikten sonra düşünülür; yalnızca ayağın görünüşünü düzeltmek için yapılmaz. En sık uygulanan yöntemde çıkıntı alınır, kemik kesilerek düzeltilir ve vida ya da metal zımbalarla sabitlenir.</p>
       <p class="soft">25 çalışmayı (1.597 yetişkin) inceleyen Cochrane derlemesinde, ameliyatı tedavisiz izlemle karşılaştıran çalışmada bir yıl sonra ağrı puanı ameliyat olanlarda 100 üzerinden 21, izlenenlerde 39'du; işlevdeki kazanç daha küçüktü, yaşam kalitesinde fark görülmedi. Yazarlar kanıtın kesinliğini düşük buluyor; yeniden ameliyat ve yan etki oranları konusunda net bir şey söylenemiyor.</p>
       <div class="callout">
         <p>Ameliyat ayağı “eski hâline” getirmez: Parmak daha sert ya da zayıf kalabilir, tam düz olmayabilir, ağrı sürebilir ve çıkıntı bazen yeniden oluşur. Kararı bu beklentilerle, cerrahınızla birlikte verebilirsiniz.</p>
@@ -151,7 +151,7 @@ HV_BODY = f'''<header class="page">
     <div class="wrap">
       <p class="eyebrow">Evde egzersiz</p>
       <h2>Ayağı rahatlatan altı hareket</h2>
-      <p class="soft">Dürüst olmak gerekirse: Egzersizlerin çıkıntıyı küçülttüğüne ya da ilerlemesini önlediğine dair kanıt yok. Bu hareketlerin amacı eklemi hareketli, baldırı esnek ve ayağın küçük kaslarını güçlü tutmaktır. İlk ikisi hastane broşürlerinden; diğerleri genel ayak güçlendirme hareketleridir. Ağrı yapan hareketi bırakın.</p>
+      <p class="soft">Dürüst olmak gerekirse: Egzersizlerin çıkıntıyı küçülttüğüne ya da ilerlemesini önlediğine dair kanıt yok. Bu hareketlerin amacı eklemi hareketli, baldırı esnek ve ayağın küçük kaslarını güçlü tutmaktır. İlk ikisi NHS hasta broşürlerinden; diğerleri genel ayak güçlendirme hareketleridir. Ağrı yapan hareketi bırakın.</p>
       {ex_grid(["hv_toe", "hv_calf", "hv_short", "hv_press", "hv_heel", "hv_sls"])}
     </div>
   </section>
@@ -193,7 +193,7 @@ HV_BODY = f'''<header class="page">
         <li>Günlük işlerinizi yapmanızı engelleyen ağrı</li>
         <li>Çıkıntının giderek büyümesi</li>
         <li>Diyabetiniz varsa: ayak sorunları daha ciddi seyredebilir</li>
-        <li>Ayakkabı sürtünmesiyle açıklanamayan kızarıklık, sıcaklık ve şişlik</li>
+        <li>Artan hareket ya da ayakkabı sürtünmesiyle açıklanamayan, geçmeyen kızarıklık, sıcaklık, ağrı ve şişlik</li>
         <li>Gelip geçen, kızarık, sıcak ve şiş bir eklem (gut olabilir)</li>
       </ul>
       {CTA_CARD("Ayak başparmağı çıkıntısına bağlı ağrınız", "halluks valgus")}

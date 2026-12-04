@@ -32,6 +32,8 @@ _ex2("gb_bridge", "bridge", "Köprü", "Sırtüstü yatın, dizleriniz bükülü
 _ex2("gb_sts", "sts", "Sandalyeden kalkıp oturma", "Sağlam bir sandalyenin ön kısmına oturun. Öne eğilip ellerinizden gerektiği kadar destek alarak ayağa kalkın, sonra yavaşça oturun. Güçlendikçe el desteğini azaltın.", "5–10 tekrar, 1–2 set")
 _ex2("gb_heel", "heel2", "Tezgâha tutunarak topuk yükseltme", "Tezgâha tutunarak dik durun. İki topuğunuzu birlikte kaldırın ve yavaşça inin. Ayak bileği gücü çoğu zaman en son dönen güçtür; sabırla çalışın.", "8–10 tekrar")
 _ex2("gb_walk", "walk", "Kısa ve sık yürüyüş", "Uzun tek bir yürüyüş yerine gün içine yayılmış kısa yürüyüşler yapın. Gerekirse yürüteç ya da baston kullanın. Ertesi gün belirgin yorgunluk ya da güçsüzlük oluyorsa mesafeyi azaltın.", "Günde birkaç kez, azar azar artırarak")
+SV["gb_walk"] = SV["walk"].replace("<figcaption>Tempolu yürüyüş</figcaption>", "<figcaption>Kısa ve sık yürüyüş</figcaption>")
+assert "Kısa ve sık yürüyüş</figcaption>" in SV["gb_walk"]
 
 # ============================================================== GOLFÇÜ DİRSEĞİ
 GE_FAQ = [
@@ -221,7 +223,7 @@ GB_BODY = f'''<header class="page">
     <p class="eyebrow">Rehabilitasyon rehberi</p>
     <h1>Guillain-Barré sendromu</h1>
     <p class="lede">Guillain-Barré sendromu, bağışıklık sisteminin çevresel sinirlere saldırdığı, seyrek görülen ve acil hastane tedavisi gerektiren bir hastalıktır. Güçsüzlük günler ve haftalar içinde ilerler, sonra yavaş yavaş geri döner: Çoğu kişi altı ay içinde yürür, bir yıl içinde toparlanır. İyileşme döneminde fizyoterapi, gücü ve bağımsızlığı geri kazanmanın temelidir.</p>
-    <p class="meta">Son güncelleme: 8 Ekim 2026</p>
+    <p class="meta">Son güncelleme: 4 Aralık 2026</p>
   </div>
 </header>
 
@@ -232,7 +234,7 @@ GB_BODY = f'''<header class="page">
         <div class="stat"><b>2–4 hafta</b><span>Belirtilerin genellikle kötüleşmeye devam ettiği süre</span></div>
         <div class="stat"><b>3'te 1</b><span>Solunum kasları etkilenen hastaların oranı (DSÖ)</span></div>
         <div class="stat"><b>6 ay</b><span>Çoğu kişinin yeniden yürüdüğü süre; toparlanma bir yılı bulabilir</span></div>
-        <div class="stat"><b>16 çalışma</b><span>İyileşme döneminde egzersizi inceleyen 2025 tarihli derleme</span></div>
+        <div class="stat"><b>16 araştırma</b><span>İyileşme döneminde egzersizi inceleyen 2025 tarihli derleme</span></div>
       </div>
       <div class="note warn" style="margin-top:22px"><strong>Bu bir acil durumdur.</strong> Ayaklarda ve ellerde başlayıp yukarı doğru yayılan karıncalanma ve güçsüzlük varsa aynı gün hekime başvurun. Nefes almakta, yutmakta ya da konuşmakta güçlük, yüzde sarkma varsa 112'yi arayın. Bu sayfa, hastane tedavisinden sonraki iyileşme dönemi içindir.</div>
     </div>
@@ -262,7 +264,7 @@ GB_BODY = f'''<header class="page">
   <section>
     <div class="wrap">
       <h2>Hastanede tedavi</h2>
-      <p class="soft">Tedavi hastanede, çoğunlukla birkaç hafta sürer. Bağışıklık sisteminin sinirlere saldırısını durdurmak için iki yöntemden biri kullanılır: damardan immünoglobulin (IVIG) ya da plazma değişimi. Cochrane derlemesine göre ağır hastalarda, ilk iki hafta içinde başlanan IVIG iyileşmeyi plazma değişimi kadar hızlandırıyor; ikisini art arda vermek ek yarar sağlamıyor.</p>
+      <p class="soft">Tedavi hastanede, çoğunlukla birkaç hafta sürer. Bağışıklık sisteminin sinirlere saldırısını durdurmak için iki yöntemden biri kullanılır: damardan immünoglobulin (IVIG) ya da plazma değişimi. Cochrane derlemesine göre ağır hastalarda, ilk iki hafta içinde başlanan IVIG iyileşmeyi plazma değişimi kadar hızlandırıyor; plazma değişiminden sonra ayrıca IVIG vermek belirgin ek yarar sağlamıyor.</p>
       <p class="soft">Bunun yanında solunum, nabız ve tansiyon yakından izlenir; gerekirse solunum cihazı desteği verilir. Yürüyemeyen hastalarda bacak damarlarında pıhtı oluşmasını önlemek için ilaç ve bası çorabı, sinir ağrısı için ilaç kullanılır.</p>
     </div>
   </section>

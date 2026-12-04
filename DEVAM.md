@@ -885,3 +885,4 @@ SIRADAKİ İŞ (kullanıcı isteği, 7 Kasım 21:33): diş sıkma (bruksizm) reh
 
 3 Aralık 2026: günlük denetim — ganglion kisti, gece bacak krampları, evde güç devresi (DENETIM.md). Ganglion SSS'deki kaynaksız "4–6 hafta" çıkarıldı. Çeviri tur79. Sonraki batch: tur80 (önce i18n/done içindeki en büyük numaraya bakın).
 
+4 Aralık 2026: günlük denetim — Guillain-Barré sendromu, halluks valgus, hareket atıştırmalıkları (DENETIM.md). GBS'de ortak "16 çalışma" birimi EN'de "16 trials" çıktığı için "16 araştırma" yapıldı; GBS yürüyüş çizim başlığı sayfaya özel (SV["gb_walk"]); atıştırmalık zamanlayıcısında ses kilidi (unlock) ve gece yarısı sayaç düzeltmesi. Çeviri tur80. Sonraki batch: tur81 (önce i18n/done içindeki en büyük numaraya bakın).
