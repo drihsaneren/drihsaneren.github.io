@@ -17,7 +17,7 @@ GL_FAQ = [
  ("Ne kadar protein almalıyım?", "Amerikan beslenme ve obezite dernekleri, kas kaybını sınırlamak için güç egzersiziyle birlikte yeterli protein alınmasını öneriyor. İştah azaldığında her öğüne bir protein kaynağı (yumurta, yoğurt, peynir, baklagil, et, tavuk ya da balık) eklemek işe yarar. Devam eden bir araştırmada günde vücut ağırlığının kilogramı başına 1,6 gram protein hedefleniyor. Böbrek hastalığınız varsa protein miktarını hekiminizle belirleyin."),
  ("Egzersiz ilacın etkisini artırır mı?", "Bir çalışma bunu destekliyor. Düşük kalorili diyetle ortalama 13 kilo vermiş 195 kişi bir yıl izlendiğinde, kiloyu en iyi koruyanlar liraglutid ile egzersizi birlikte uygulayanlardı: plaseboya göre 9,5 kilo daha az kiloya sahiplerdi ve vücut yağ oranları en çok bu grupta azaldı. Yağsız dokuyu koruyan tek grup ise egzersiz grubuydu."),
  ("İlacı bırakınca ne olur?", "Kilonun bir kısmı geri gelebilir. Semaglutidi 68 hafta kullanıp bırakan 327 kişinin izlendiği çalışmada, bir yıl içinde verilen kilonun yaklaşık üçte ikisi geri alındı ve kalp-damar sağlığındaki iyileşmeler de büyük ölçüde başa döndü. Bu yüzden güç egzersizi ve beslenme alışkanlıklarını ilaç kullanırken kazanmak önemlidir."),
- ("Güç egzersizinin bu ilaçlarla birlikte yararı kanıtlandı mı?", "Henüz tam değil. 2026'da yayımlanan bir araştırma protokolünün yazarlarına göre semaglutid ya da tirzepatid kullanırken güç egzersizinin etkisini sınayan tamamlanmış bir çalışma yok; bu soruyu yanıtlamak için 232 kişilik bir çalışma sürüyor. Yine de güç egzersizinin diyetle kilo verirken kası koruduğu iyi biliniyor ve kılavuzlar bu ilaçlarla birlikte güç egzersizini öneriyor."),
+ ("Güç egzersizinin bu ilaçlarla birlikte yararı kanıtlandı mı?", "Kanıtlar yeni gelmeye başladı. Kasım 2026'da yayımlanan 120 kişilik T-REx çalışmasında, tirzepatid kullanırken haftada 3 gün gözetim altında güç egzersizi yapanlar yağsız dokudan yaklaşık dörtte bir daha az kaybetti ve güçlendi; yalnızca ilaç kullananların gücü azaldı. Bu tek bir çalışma ve egzersiz kaybı tamamen önlemedi; 232 kişinin alınması planlanan başka bir çalışma da sürüyor. Güç egzersizinin diyetle kilo verirken kası koruduğu zaten iyi biliniyor ve kılavuzlar bu ilaçlarla birlikte güç egzersizini öneriyor."),
 ]
 
 GL_SRC = [
@@ -29,6 +29,7 @@ GL_SRC = [
  "D'Souza AC, Lau KJ, Phillips SM. " + ext("https://bjsm.bmj.com/content/56/13/771", "Exercise in the maintenance of weight loss: health benefits beyond lost weight on the scale") + ". Br J Sports Med. 2022;56(13):771.",
  "Villareal DT, Aguirre L, Gurney AB, et al. Aerobic or resistance exercise, or both, in dieting obese older adults. N Engl J Med. 2017;376(20):1943–1955. Özet: " + ext("https://aafp.org/pubs/afp/issues/2017/0901/p331.html", "American Family Physician") + ".",
  "Alawadhi AA, Alroudhan D, Alsaeed DJ, et al. " + ext("https://eprints.gla.ac.uk/384367/2/384367.pdf", "LEAN mass Preservation with Resistance Exercise and Protein during semaglutide and tirzepatide therapy (LEAN-PREP study): a protocol for a randomised controlled trial") + ". BMJ Open. 2026;16:e116911.",
+ "Green DJ, Haynes A, Underwood DR, et al. " + ext("https://doi.org/10.1038/s41591-026-04752-5", "Resistance exercise to attenuate lean mass loss during tirzepatide therapy for obesity: a randomized controlled trial") + ". Nat Med. 2026. Özet: " + ext("https://www.sciencedaily.com/releases/2026/11/261128193128.htm", "University of Western Australia (ScienceDaily), 1 December 2026") + ".",
  "Bull FC, Al-Ansari SS, Biddle S, et al. " + ext("https://bjsm.bmj.com/content/54/24/1451", "World Health Organization 2020 guidelines on physical activity and sedentary behaviour") + ". Br J Sports Med. 2020;54(24):1451–1462.",
  "Patient Care. " + ext("https://www.patientcareonline.com/view/fda-approves-orforglipron-first-oral-glp-1-receptor-agonist-for-weight-loss-with-no-food-or-water-restrictions", "FDA approves orforglipron, first oral GLP-1 receptor agonist for weight loss with no food or water restrictions") + ". 1 April 2026 (ilaç sınıfının yan etki ve uyarıları: pankreatit, sıvı kaybına bağlı böbrek hasarı, insülin ya da sülfonilürelerle şeker düşmesi).",
 ]
@@ -39,7 +40,7 @@ GL_BODY = f'''<header class="page">
     <p class="eyebrow">Rehabilitasyon rehberi</p>
     <h1>Zayıflama ilacı kullanırken kaslarınızı koruyun</h1>
     <p class="lede">Semaglutid ve tirzepatid gibi GLP-1 ilaçları, obezite tedavisinde güçlü bir kilo kaybı sağlıyor. Ancak hızlı kilo kaybında yağın yanında kas da kaybedilebilir; bu da güç ve hareket kabiliyetini etkileyebilir. Bu rehber, ilaç kullanırken kaslarınızı korumak için güç egzersizinin, yeterli proteinin ve düzenli hareketin neden önemli olduğunu ve evde yapabileceğiniz altı egzersizi anlatıyor.</p>
-    <p class="meta">Son güncelleme: 24 Ekim 2026</p>
+    <p class="meta">Son güncelleme: 6 Aralık 2026</p>
   </div>
 </header>
 
@@ -79,7 +80,7 @@ GL_BODY = f'''<header class="page">
       <p class="soft">Danimarka'da düşük kalorili diyetle ortalama 13,1 kilo vermiş 195 kişi bir yıl boyunca egzersiz, liraglutid, ikisi birden ya da plasebo grubuna ayrıldı. Plaseboya göre egzersiz grubu 4,1, liraglutid grubu 6,8, ikisini birlikte uygulayanlar 9,5 kilo daha az kiloya sahipti. Vücut yağ oranı birlikte uygulayanlarda 3,9 puanla en çok azaldı; yağsız dokuyu koruyan tek grup ise egzersiz grubuydu.</p>
       <p class="soft">Obez ve kırılganlığı olan 65 yaş üstü 160 kişiyle yapılan 6 aylık bir çalışmada, kilo vermeyi aerobik ve güç egzersizlerinin ikisiyle birlikte yapanların bedensel işlevi en çok iyileşti.</p>
       <div class="callout">
-        <p>Semaglutid ya da tirzepatid kullanırken güç egzersizinin kası ne kadar koruduğunu sınayan tamamlanmış bir çalışma henüz yok; bu konuda 232 kişilik bir randomize çalışma sürüyor. Bu çalışmada haftada 3 gün evde güç egzersizi ve günde kilogram başına 1,6 gram protein hedefleniyor.</p>
+        <p>Kasım 2026'da yayımlanan T-REx çalışmasında, diyabeti olmayan, hareketsiz 50–70 yaş arası 120 kişi 40 hafta boyunca tirzepatid kullandı; rastgele seçilen yarısı ayrıca haftada 3 gün, gözetim altında giderek ağırlaşan güç egzersizi yaptı. İki grup da yaklaşık 22 kilo verdi. Egzersiz yapanlar yağsız dokudan yaklaşık dörtte bir daha az kaybetti (3,6 kg'a karşı 4,7 kg) ve güçleri arttı; yalnızca ilaç kullananların ise gücü azaldı. Egzersiz kaybı azalttı, ama durdurmadı. Semaglutid ya da tirzepatide yeni başlayanlarda haftada 3 gün evde güç egzersizi ve günde kilogram başına 1,6 gram protein hedefini sınayan, 232 kişinin alınması planlanan başka bir randomize çalışma da sürüyor.</p>
       </div>
     </div>
   </section>
