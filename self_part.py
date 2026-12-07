@@ -341,10 +341,10 @@ def DAYS(name, sel):
             '</div>')
 
 MOVE_FAQ = [
- ("Günde 10.000 adım atmak şart mı?", "Hayır. 57 çalışmayı bir araya getiren 2025 tarihli bir derlemede günde 7.000 adım atanlarda ölüm riski, 2.000 adım atanlara göre %47 daha düşüktü ve bu fayda 10.000 adımdakine çok yakındı. Bazı sonuçlarda 7.000 adımdan sonra fayda düzleşiyor. Az adım atıyorsanız her artış değerlidir. 15 kohortu birleştiren 2022 tarihli bir başka analizde yarar, 60 yaş üstünde günde yaklaşık 6.000–8.000, daha gençlerde 8.000–10.000 adımda düzleşti."),
- ("Ev işleri ve merdiven çıkmak sayılır mı?", "Evet. Dünya Sağlık Örgütü her hareketin sayıldığını vurguluyor. Egzersiz yapmayan 25 binden fazla kişinin izlendiği bir çalışmada, günde 1–2 dakikalık üç kısa ve tempolu hareket (merdiven çıkmak, çok hızlı yürümek gibi) yapanlarda ölüm riski belirgin şekilde daha düşük bulundu."),
+ ("Günde 10.000 adım atmak şart mı?", "Hayır. 57 çalışmayı inceleyen (31'inin verileri birleştirilen) 2025 tarihli bir derlemede günde 7.000 adım atanlarda ölüm riski, 2.000 adım atanlara göre %47 daha düşüktü ve bu fayda 10.000 adımdakine çok yakındı. Bazı sonuçlarda 7.000 adımdan sonra fayda düzleşiyor. Az adım atıyorsanız her artış değerlidir. 15 kohortu birleştiren 2022 tarihli bir başka analizde yarar, 60 yaş ve üstünde günde yaklaşık 6.000–8.000, 60 yaşın altındakilerde 8.000–10.000 adımda düzleşti."),
+ ("Ev işleri ve merdiven çıkmak sayılır mı?", "Evet. Dünya Sağlık Örgütü her hareketin sayıldığını vurguluyor. Egzersiz yapmayan 25 binden fazla kişinin izlendiği bir çalışmada, günde 1–2 dakikalık üç kısa ve yüksek yoğunlukta (nefes nefese bırakan) hareket (merdivenleri hızla çıkmak, çok hızlı yürümek gibi) yapanlarda ölüm riski belirgin şekilde daha düşük bulundu."),
  ("Kas güçlendirme için spor salonu gerekir mi?", "Hayır. Sandalyeden kalkıp oturma, duvar şınavı, lastik bantla egzersizler ya da ağır alışveriş torbalarını taşımak da kaslarınızı çalıştırır. Önemli olan, tüm büyük kas gruplarını haftada en az 2 gün yormaktır."),
- ("Hiç hareket etmiyorum, nereden başlamalıyım?", "Az da olsa hareket, hiç hareket etmemekten iyidir. Küçük başlayın ve süreyi, sıklığı ve yoğunluğu zamanla artırın; örneğin günlük kısa bir yürüyüşle başlayıp her hafta birkaç dakika ekleyebilirsiniz. Kalp hastalığınız ya da yeni başlayan bir şikâyetiniz varsa önce hekiminize danışın. 2026'da The Lancet'te yayımlanan ve 135 binden fazla kişinin hareketinin cihazla ölçüldüğü bir analizde, en az hareket eden %20'lik grubun günde yalnızca 5 dakika daha tempolu yürümesinin ölümlerin tahminen %6'sını önleyebileceği hesaplandı."),
+ ("Hiç hareket etmiyorum, nereden başlamalıyım?", "Az da olsa hareket, hiç hareket etmemekten iyidir. Küçük başlayın ve süreyi, sıklığı ve yoğunluğu zamanla artırın; örneğin günlük kısa bir yürüyüşle başlayıp her hafta birkaç dakika ekleyebilirsiniz. Kalp hastalığınız ya da yeni başlayan bir şikâyetiniz varsa önce hekiminize danışın. 2026'da The Lancet'te yayımlanan ve hareketin cihazla ölçüldüğü kohort verilerine dayanan bir modelleme çalışmasında, en az hareket eden yaklaşık %20'lik grup günde 5 dakika daha fazla orta ya da yüksek yoğunlukta hareket etseydi (örneğin tempolu yürüyüş), ölümlerin yaklaşık %6'sının önlenebileceği tahmin edildi. Bu bir tahmindir; neden-sonuç ilişkisini kanıtlamaz."),
 ]
 
 MOVE_BODY = f'''<header class="page">
@@ -353,7 +353,7 @@ MOVE_BODY = f'''<header class="page">
     <p class="eyebrow">Kendine iyi bak</p>
     <h1>Ne kadar hareket yeterli?</h1>
     <p class="lede">Hareketin faydasını görmek için spor salonuna gitmek şart değil. Dünya Sağlık Örgütü'nün önerileri, günlük adım sayısı ve gün içine serpiştirilen kısa hareketler hakkındaki güncel bulgular. Kendi haftanızı da aşağıdaki ölçerle hesaplayın.</p>
-    <p class="meta">Son güncelleme: 24 Ekim 2026</p>
+    <p class="meta">Son güncelleme: 7 Aralık 2026</p>
   </div>
 </header>
 
@@ -364,7 +364,7 @@ MOVE_BODY = f'''<header class="page">
         <div class="stat"><b>150–300 dk</b><span>Yetişkinler için önerilen haftalık orta yoğunlukta hareket</span></div>
         <div class="stat"><b>2 gün</b><span>Haftada en az kas güçlendirme egzersizi yapılması önerilen gün sayısı</span></div>
         <div class="stat"><b>%47</b><span>Günde 7.000 adım atanlarda, 2.000 adım atanlara göre daha düşük ölüm riski</span></div>
-        <div class="stat"><b>3 × 1–2 dk</b><span>Gün içine yayılan kısa ve tempolu hareket: egzersiz yapmayanlarda daha düşük ölüm riskiyle ilişkili</span></div>
+        <div class="stat"><b>3 × 1–2 dk</b><span>Gün içine yayılan kısa ve yüksek yoğunlukta hareket: egzersiz yapmayanlarda daha düşük ölüm riskiyle ilişkili</span></div>
       </div>
     </div>
   </section>
@@ -426,7 +426,7 @@ MOVE_BODY = f'''<header class="page">
       <ul class="dots" style="align-self:center">
         <li><strong>Yetişkinler:</strong> haftada 150–300 dakika orta yoğunlukta ya da 75–150 dakika yüksek yoğunlukta hareket veya ikisinin eşdeğer bir karışımı.</li>
         <li><strong>Kas güçlendirme:</strong> tüm büyük kas gruplarını çalıştıran egzersizler, haftada en az 2 gün.</li>
-        <li><strong>65 yaş ve üstü:</strong> bunlara ek olarak, düşmeleri önlemek için denge ve kuvveti birlikte çalıştıran hareketler, haftada en az 3 gün.</li>
+        <li><strong>65 yaş ve üstü:</strong> bunlara ek olarak, günlük işlevleri güçlendirmek ve düşmeleri önlemek için denge ve kuvvete ağırlık veren çeşitli hareketler; orta ya da daha yüksek yoğunlukta, haftada en az 3 gün.</li>
         <li><strong>Oturma süresi:</strong> uzun oturmaları sınırlayıp yerine her yoğunlukta hareket koymak.</li>
       </ul>
     </div>
@@ -435,7 +435,7 @@ MOVE_BODY = f'''<header class="page">
   <section>
     <div class="wrap">
       <h2>Adım sayısı: 10.000 sihirli bir sayı değil</h2>
-      <p class="soft">57 çalışmayı bir araya getiren ve 2025'te <em>The Lancet Public Health</em>'te yayımlanan bir derlemede, günde 7.000 adım atanlar 2.000 adım atanlarla karşılaştırıldı:</p>
+      <p class="soft">57 çalışmayı inceleyen (31'inin verileri birleştirilen) ve 2025'te <em>The Lancet Public Health</em>'te yayımlanan bir derlemede, günde 7.000 adım atanlar 2.000 adım atanlarla karşılaştırıldı:</p>
       <div class="stats">
         <div class="stat"><b>%47</b><span>Daha düşük ölüm riski</span></div>
         <div class="stat"><b>%47</b><span>Daha düşük kalp-damar hastalığından ölüm riski</span></div>
@@ -450,7 +450,7 @@ MOVE_BODY = f'''<header class="page">
     <div class="wrap two">
       <div>
         <h2>Hareket atıştırmalıkları</h2>
-        <p class="soft">Egzersiz yapmayan ve ortalama 62 yaşındaki 25.241 kişinin bileklerine takılan cihazlarla ölçülen bir çalışmada, günlük hayatın içindeki kısa ve tempolu hareket patlamaları incelendi. Ortalama 7 yıllık izlemde, günde 1–2 dakikalık 3 kısa hareket yapanlarda hiç yapmayanlara göre genel ve kanser kaynaklı ölüm riski %38–40, kalp-damar kaynaklı ölüm riski %48–49 daha düşüktü.</p>
+        <p class="soft">Egzersiz yapmayan ve ortalama 62 yaşındaki 25.241 kişinin bileklerine takılan cihazlarla ölçülen bir çalışmada, günlük hayatın içindeki kısa ve yüksek yoğunlukta (nefes nefese bırakan) hareketler incelendi. Ortalama 7 yıllık izlemde, günde 1–2 dakikalık 3 kısa hareket yapanlarda hiç yapmayanlara göre genel ve kanser kaynaklı ölüm riski %38–40, kalp-damar kaynaklı ölüm riski %48–49 daha düşüktü.</p>
       </div>
       <ul class="dots" style="align-self:center">
         <li>Merdivenleri tempolu çıkın.</li>
@@ -490,7 +490,7 @@ MOVE_BODY = f'''<header class="page">
       <p class="eyebrow">Kaynaklar</p>
       {src_list([
         "Bull FC, Al-Ansari SS, Biddle S, et al. " + ext("https://pubmed.ncbi.nlm.nih.gov/33239350/", "World Health Organization 2020 guidelines on physical activity and sedentary behaviour") + ". Br J Sports Med. 2020;54(24):1451-1462.",
-        "Ding D, et al. " + ext("https://www.thelancet.com/journals/lanpub/article/PIIS2468-2667(25)00164-1/fulltext", "Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis") + ". Lancet Public Health. 2025.",
+        "Ding D, et al. " + ext("https://www.thelancet.com/journals/lanpub/article/PIIS2468-2667(25)00164-1/fulltext", "Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis") + ". Lancet Public Health. 2025;10(8):e668–e681.",
         "Department of Health and Social Care. " + ext("https://www.gov.uk/government/publications/physical-activity-guidelines-uk-chief-medical-officers-report", "UK Chief Medical Officers’ physical activity guidelines") + ". 7 September 2019",
         "Stamatakis E, Ahmadi MN, Gill JMR, et al. " + ext("https://www.nature.com/articles/s41591-022-02100-x", "Association of wearable device-measured vigorous intermittent lifestyle physical activity with mortality") + ". Nat Med. 2022;28:2521-2529.",
         "Paluch AE, Bajpai S, Bassett DR, et al. " + ext("https://doi.org/10.1016/S2468-2667(21)00302-9", "Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts") + ". Lancet Public Health. 2022;7(3):e219–e228.",

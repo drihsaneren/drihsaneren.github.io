@@ -320,10 +320,10 @@ AD_ROWS = "\n".join(f'<tr data-i="{i}"><td>{a}</td><td>{f[1]}–{f[3]}</td><td>{
                     for i, (a, f, m) in enumerate(zip(AD_AGES, AD_F, AD_M)))
 
 AD_FAQ = [
- ("Bu test neyi ölçer?", "Aerobik dayanıklılığınızı, yani yürümek, merdiven çıkmak ve günlük işleri yorulmadan sürdürebilmek için gereken kondisyonu. 60 yaş üstü kişiler için geliştirilen Kıdemli Fitness Testi’nin bir parçasıdır; uzun bir yürüme alanı gerektirmediği için evde de yapılabilir. Küçük çalışmalarda sonuçları, 1 mil (yaklaşık 1,6 km) yürüme süresiyle ve koşu bandı testiyle iyi uyum gösterdi."),
+ ("Bu test neyi ölçer?", "Aerobik dayanıklılığınızı, yani yürümek, merdiven çıkmak ve günlük işleri yorulmadan sürdürebilmek için gereken kondisyonu. 60 yaş üstü kişiler için geliştirilen Kıdemli Fitness Testi’nin bir parçasıdır; uzun bir yürüme alanı gerektirmediği için evde de yapılabilir. Yaklaşık 25'er kişilik iki küçük, yayımlanmamış çalışmada sonuçları 1 mil (yaklaşık 1,6 km) yürüme süresiyle ve koşu bandı testiyle iyi düzeyde ilişkili bulundu (r = 0,73 ve 0,74)."),
  ("Dizimi ne kadar kaldırmalıyım?", "Diz kapağınızın ortası ile kalça kemiğinizin en üst noktası (leğen kemiği kenarı) arasındaki mesafenin yarısına kadar. Bu yüksekliği ayakta dururken bir mezurayla bulun ve yanınızdaki duvara bir bantla işaretleyin. Yalnızca sağ dizinizin bu işarete ulaştığı adımlar sayılır."),
  ("Tutunabilir miyim?", "Evet. Dengeniz iyi değilse bir duvara, masaya ya da sandalye arkalığına tutunarak yapabilirsiniz. Güvenlik için yanınızda biri bulunsun; adımları o da sayabilir."),
- ("Değerler neye göre?", "Tablodaki aralıklar, ABD’de 60–94 yaş arası 7.183 kişiden elde edilen değerlerde yaşıtların ortadaki yarısını (25. ile 75. yüzdelik) gösterir. Bağımsızlık eşikleri ise aynı araştırmacıların 2013’te yayımladığı ve 90’lı yaşlara kadar kendi başına yaşamayı sürdürmek için gereken kondisyonu hedefleyen değerlerdir. Bu eşikler, ileride beklenen düşüş hesaba katılarak belirlendiği için genç yaş gruplarında ortalamanın biraz üstündedir."),
+ ("Değerler neye göre?", "Tablodaki aralıklar, ABD’de 60–94 yaş arası 7.183 kişiden elde edilen değerlerde yaşıtların ortadaki yarısını (25. ile 75. yüzdelik) gösterir. Bağımsızlık eşikleri ise aynı araştırmacıların 2013’te yayımladığı ve 90’lı yaşlara kadar kendi başına yaşamayı sürdürmek için gereken kondisyonu hedefleyen değerlerdir. Bu eşikler, yaşla beklenen olağan düşüşe pay bırakacak biçimde belirlendiği için 60'lı yaşlarda yaşıtların ortalamasına eşit ya da biraz üstündedir."),
  ("60 yaşından gencim, sonucum neyi gösterir?", "Bu testin karşılaştırma değerleri 60–94 yaş için. Daha genç yaştaysanız sonucunuzu kaydedip birkaç haftada bir tekrarlayarak kendi gidişatınızı izleyebilirsiniz."),
  ("Sonucumu nasıl iyileştiririm?", "Düzenli aerobik hareketle: Dünya Sağlık Örgütü haftada en az 150 dakika orta yoğunlukta hareket öneriyor; tempolu yürüyüş bunun en kolay yolu. Bacak kaslarını güçlendirmek de yardımcı olur. Testi birkaç haftada bir aynı koşullarda tekrarlayın; tek seferlik küçük farklar ölçüm hatası olabilir, eğilime bakın."),
 ]
@@ -334,7 +334,7 @@ AD_BODY = f'''<header class="page">
     <p class="eyebrow">Kendine iyi bak</p>
     <h1>2 dakika adım testi</h1>
     <p class="lede">Kondisyonunuzu ölçmek için koşu bandına ya da uzun bir koridora gerek yok. 2 dakika boyunca yerinde adım atıp sağ dizinizin belirli bir yüksekliğe kaç kez ulaştığını sayarsınız. Bu sayfa süreyi tutar, adımları saymanıza yardım eder ve 60–94 yaş için sonucunuzu yaşıtlarınızla ve ileri yaşlarda bağımsızlıkla ilişkilendirilen eşikle karşılaştırır.</p>
-    <p class="meta">Son güncelleme: 22 Ekim 2026</p>
+    <p class="meta">Son güncelleme: 7 Aralık 2026</p>
   </div>
 </header>
 
@@ -344,7 +344,7 @@ AD_BODY = f'''<header class="page">
       <div class="stats">
         <div class="stat"><b>2 dakika</b><span>Yerinde adım atma süresi; sağ dizin hedef yüksekliğe ulaştığı adımlar sayılır</span></div>
         <div class="stat"><b>7.183 kişi</b><span>Yaşa ve cinsiyete göre karşılaştırma değerlerinin elde edildiği 60–94 yaş arası yetişkinler</span></div>
-        <div class="stat"><b>0,90</b><span>Testin tekrarlandığında tutarlılığı (ICC; 1 en yüksek)</span></div>
+        <div class="stat"><b>0,90</b><span>82 yaşlı yetişkinde testin tekrarlandığında tutarlılığı (ICC; 1 en yüksek)</span></div>
         <div class="stat"><b>60–106</b><span>Yaşa ve cinsiyete göre bağımsızlık eşikleri (adım)</span></div>
       </div>
     </div>
