@@ -13,7 +13,7 @@ FAI_FAQ = [
 
 FAI_SRC = [
  "Griffin DR, Dickenson EJ, O’Donnell J, et al. The Warwick Agreement on femoroacetabular impingement syndrome (FAI syndrome): an international consensus statement. Br J Sports Med. 2016;50(19):1169–1176. " + ext("https://bjsm.bmj.com/content/50/19/1169.full", "bjsm.bmj.com") + ".",
- "NIHR Evidence. " + ext("https://evidence.nihr.ac.uk/alert/keyhole-surgery-is-more-effective-than-physiotherapy-for-hip-impingement/", "Keyhole surgery is more effective than physiotherapy for hip impingement") + ". 2 October 2018 (UK FASHIoN çalışmasının özeti: Griffin DR, et al. Lancet. 2018).",
+ "NIHR Evidence. " + ext("https://evidence.nihr.ac.uk/alert/keyhole-surgery-is-more-effective-than-physiotherapy-for-hip-impingement/", "Keyhole surgery is more effective than physiotherapy for hip impingement") + ". 2 October 2018 (UK FASHIoN çalışmasının özeti: Griffin DR, et al. Lancet. 2018;391(10136):2225–2235).",
  "Midlands Partnership University NHS Foundation Trust. " + ext("https://mpft.nhs.uk/services/msk/self-help/hip/hip-impingement-fai", "Hip impingement (FAI)") + ".",
  "George Eliot Hospital NHS Trust. " + ext("https://www.geh.nhs.uk/patients-and-visitors/patients/patient-leaflets/hip-impingement-fai", "Hip impingement (FAI)") + ". GEH-5029-1-2025, approved 20 August 2025.",
  "Kemp JL, Risberg MA, Mosler A, et al. " + ext("https://bjsm.bmj.com/content/54/9/504", "Physiotherapist-led treatment for young to middle-aged active adults with hip-related pain: consensus recommendations from the International Hip-related Pain Research Network, Zurich 2018") + ". Br J Sports Med. 2020;54(9):504–511.",
@@ -26,7 +26,7 @@ FAI_BODY = f'''<header class="page">
     <p class="eyebrow">Hastalık rehberi</p>
     <h1>Kalça sıkışması (FAI)</h1>
     <p class="lede">Kalça sıkışması (femoroasetabular sıkışma, FAI), uyluk kemiğinin başı ya da leğen kemiğindeki yuvası farklı şekilli olduğu için kalçanın hareket ederken düzgün kayamaması ve çevresindeki dokuların tahriş olmasıdır. En sık kasıkta, hareketle artan bir ağrıya yol açar. Bu kemik şekli ağrısı olmayan pek çok kişide de görülür; bu yüzden tanı, şikâyetler, muayene ve görüntüleme birlikte değerlendirilerek konur. Tedavi çoğu zaman fizyoterapi ve zorlayan hareketleri azaltmakla başlar.</p>
-    <p class="meta">Son güncelleme: 27 Ekim 2026</p>
+    <p class="meta">Son güncelleme: 8 Aralık 2026</p>
   </div>
 </header>
 
@@ -34,7 +34,7 @@ FAI_BODY = f'''<header class="page">
   <section>
     <div class="wrap">
       <div class="stats">
-        <div class="stat"><b>348 kişi</b><span>Kalça artroskopisini kişiye özel fizyoterapiyle karşılaştıran İngiltere çalışması</span></div>
+        <div class="stat"><b>348 kişi</b><span>Kalça artroskopisini kişiye özel fizyoterapiyle karşılaştıran Birleşik Krallık çalışması</span></div>
         <div class="stat"><b>6–10 seans</b><span>Bu çalışmadaki fizyoterapi programı; 12–24 haftaya yayıldı</span></div>
         <div class="stat"><b>6,8 puan</b><span>12. ayda artroskopi lehine fark (100 puanlık ölçekte); anlamlı sayılan eşik 6,1 puan</span></div>
         <div class="stat"><b>24–48 saat</b><span>Egzersizden sonra artan ağrının eski düzeyine dönmesi beklenen süre</span></div>
@@ -69,8 +69,8 @@ FAI_BODY = f'''<header class="page">
       </div>
       <div>
         <h2>Fizyoterapi mi, ameliyat mı?</h2>
-        <p class="soft">İngiltere’de 23 hastanede yapılan bir çalışmada 348 kişi ya kalça artroskopisine (kapalı ameliyat) ya da kişiye özel fizyoterapiye ayrıldı. 12 ay sonra iki grup da iyileşti; artroskopi grubunda yaşam kalitesi puanı 6,8 puan daha fazla arttı. Ancak sahte ameliyat grubu yoktu, yarar en çok cam tipinde görüldü ve uzun dönem sonuçlar henüz bilinmiyor.</p>
-        <p class="soft">Uluslararası Kalça Ağrısı Araştırma Ağı’nın 2018 uzlaşısı, genç ve orta yaşlı aktif yetişkinlerde kalça, gövde ve işlevsel güçlendirmeye dayanan, en az 3 ay süren, fizyoterapist eşliğinde bir egzersiz programını öneriyor; daha uzun programlar daha büyük etki gösterdi.</p>
+        <p class="soft">Birleşik Krallık’ta 23 hastanede yapılan bir çalışmada 348 kişi ya kalça artroskopisine (kapalı ameliyat) ya da kişiye özel fizyoterapiye ayrıldı. 12 ay sonra iki grup da iyileşti; artroskopi grubunda yaşam kalitesi puanı 6,8 puan daha fazla arttı. Ancak sahte ameliyat grubu yoktu, yarar yalnızca cam tipinde anlamlı bulundu (sayıların küçük olduğu bir alt grup analizi) ve uzun dönem sonuçlar henüz bilinmiyor.</p>
+        <p class="soft">Uluslararası Kalçayla İlişkili Ağrı Araştırma Ağı’nın 2018 uzlaşısı, genç ve orta yaşlı aktif yetişkinlerde en az 3 ay süren, fizyoterapist eşliğinde egzersize dayalı bir tedaviyi öneriyor.</p>
         <p class="soft">Ameliyat genellikle diğer tedavilerle geçmeyen belirtilerde düşünülür; herkesin ameliyata ihtiyacı yoktur.</p>
       </div>
     </div>
@@ -80,7 +80,7 @@ FAI_BODY = f'''<header class="page">
     <div class="wrap">
       <h2>Neler iyi gelir?</h2>
       <div class="kinds">
-        <div class="kind"><span class="n">1</span><h3>Aktif kalın</h3><p>Düzenli hareket ağrıyı ve tutukluğu azaltır, kaslarınızı güçlendirir. Yüzme gibi kalçayı daha az zorlayan egzersizleri deneyebilirsiniz.</p></div>
+        <div class="kind"><span class="n">1</span><h3>Aktif kalın</h3><p>Düzenli hareket ağrıyı ve tutukluğu azaltmaya, kaslarınızı güçlendirmeye yardımcı olabilir. Yüzme gibi kalçayı daha az zorlayan egzersizleri deneyebilirsiniz.</p></div>
         <div class="kind"><span class="n">2</span><h3>Zorlayan hareketleri azaltın</h3><p>Derin çömelme, hamle (lunge), leg press, deadlift, yüksek kutu sıçraması ve kürek makinesi ağrıyı artırabilir. Ağrı yatışana kadar bunlara ara verebilirsiniz.</p></div>
         <div class="kind"><span class="n">3</span><h3>Günlük hayatta</h3><p>Bağdaş kurmak ve kalçayı derin bükmek rahatsızlık verebilir. Çorap giyerken ya da arabaya binerken kalçanızı fazla bükmeden hareket etmeyi deneyebilirsiniz.</p></div>
         <div class="kind"><span class="n">4</span><h3>Ağrı kesici, sıcak, soğuk</h3><p>Sıcak ya da soğuk uygulama rahatlatabilir; ağrı kesici ya da ağrı kesici jel için hekiminize danışın.</p></div>

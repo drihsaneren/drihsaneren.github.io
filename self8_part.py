@@ -13,6 +13,8 @@ SELF8_CSS = SELF7_CSS + """
 
 # ------------------------------------------------------------------ 1 · KALK VE YÜRÜ TESTİ (TUG)
 # Bohannon 2006: ortalama (95% GA) saniye
+# Kalk ve yürü sayfasına özel kalkma kartı (cs_sts'deki "Testin kendisi…" cümlesi bu test için geçerli değil; denetim 8 Aralık 2026)
+_ex2("tug_sts", "sts", "Sandalyeden kalkıp oturma", "Sağlam, kolsuz bir sandalyede kollarınız göğsünüzde çapraz, kontrollü bir hızla kalkın ve oturun. Zor geliyorsa önce kollarınızdan destek alarak ya da daha yüksek bir sandalyeyle başlayın.", "8–12 tekrar, 2–3 set, haftada 2–3 gün")
 TUG_NORM = [("60–69", 8.1, 7.1, 9.0), ("70–79", 9.2, 8.2, 10.2), ("80–99", 11.3, 10.0, 12.7)]
 TUG_ROWS = "\n".join(f'<tr data-i="{i}"><td>{a}</td><td>{str(m).replace(".", ",")}</td><td>{str(lo).replace(".", ",")}–{str(hi).replace(".", ",")}</td></tr>' for i, (a, m, lo, hi) in enumerate(TUG_NORM))
 TUG_OBS = ["Yavaş, çekingen adımlar", "Denge kaybı", "Kısa adımlar", "Kolların az sallanması ya da hiç sallanmaması", "Duvara ya da eşyalara tutunma", "Ayakları sürüme", "Dönerken bütün gövdeyle, tek parça dönme", "Baston ya da yürütecin doğru kullanılmaması"]
@@ -21,8 +23,8 @@ TUG_OBSH = "\n".join(f'<label class="mz-chk"><input type="checkbox" class="tug-o
 TUG_FAQ = [
  ("Testi tek başıma yapabilir miyim?", "Hayır. Süreyi tutacak ve güvenliğiniz için yanınızda yürüyecek birinin olması gerekir. Test 1991’de bir geriatri gündüz hastanesine başvuran 60 yaşlıyla geliştirildi; süre, denge ölçeği ve günlük yaşamda bağımsızlıkla güçlü bir ilişki gösterdi."),
  ("Baston ya da yürüteçle yapabilir miyim?", "Evet. Her zamanki ayakkabılarınızla ve günlük hayatta kullandığınız yürüme yardımcısıyla yapın. Zaman içinde karşılaştırmak için her seferinde aynı şekilde yapmanız yeterli."),
- ("Sürem 12 saniyenin üzerinde çıktı, ne yapmalıyım?", "Bu bir tanı değildir. ABD Hastalık Kontrol ve Önleme Merkezleri (CDC), testi 12 saniye ya da daha uzun sürede tamamlayan yaşlıları düşme açısından riskli kabul ediyor ve daha ayrıntılı değerlendirme öneriyor. Bir hekim ya da fizyoterapistle konuşabilir, aşağıdaki güç ve denge egzersizleriyle başlayabilirsiniz."),
- ("Bu test düşüp düşmeyeceğimi kesin olarak söyler mi?", "Hayır. İngiltere’nin ulusal sağlık kılavuzu NICE (2025), düşme riskini tahmin etmek için tek başına bir test ya da puanlama aracı kullanılmamasını öneriyor; bu tür testler yürüme ve denge sorunlarını fark etmeye yardım eder. Sağlıklı ve bağımsız yaşayan yaşlılarda yapılan çalışmalar da bu testin tek başına düşmeleri öngörmediğini gösteriyor. Bu yüzden son bir yılda düştüyseniz, sonucunuz ne olursa olsun bunu hekiminize söyleyin. Birden fazla kez düştüyseniz, düşmede yaralandıysanız, bilincinizi kaybettiyseniz ya da yerden yardımsız kalkamadıysanız kapsamlı bir düşme değerlendirmesi isteyebilirsiniz. 25 çalışmayı inceleyen bir derlemede, 13,5 saniye eşiği kullanıldığında test düşen kişilerin yalnızca yaklaşık üçte birini (%31) doğru belirledi; yazarlar testin tek başına kullanılmamasını öneriyor."),
+ ("Sürem 12 saniye ya da daha uzun çıktı, ne yapmalıyım?", "Bu bir tanı değildir. ABD Hastalık Kontrol ve Önleme Merkezleri (CDC), testi 12 saniye ya da daha uzun sürede tamamlayan yaşlıları düşme açısından riskli kabul ediyor. Bir hekim ya da fizyoterapistle konuşabilir, aşağıdaki güç ve denge egzersizleriyle başlayabilirsiniz."),
+ ("Bu test düşüp düşmeyeceğimi kesin olarak söyler mi?", "Hayır. İngiltere’de NICE’ın 2025 kılavuzu, bir kişinin düşme riskini tahmin etmek için düşme riski tahmin araçlarının kullanılmamasını öneriyor; bu tür testler yürüme ve denge sorunlarını fark etmeye yardım eder. Toplumda bağımsız yaşayan yaşlılarda yapılan çalışmalar da bu testin düşmeleri tek başına öngörmede sınırlı kaldığını gösteriyor. Bu yüzden son bir yılda düştüyseniz, sonucunuz ne olursa olsun bunu hekiminize söyleyin. Birden fazla kez düştüyseniz, düşmede yaralandıysanız, bilincinizi kaybettiyseniz ya da yerden yardımsız kalkamadıysanız kapsamlı bir düşme değerlendirmesi isteyebilirsiniz. 25 çalışmayı inceleyen bir derlemenin 10 çalışmayı birleştiren analizinde, 13,5 saniye ve üzeri eşiği kullanıldığında test düşen kişilerin yalnızca yaklaşık üçte birini (%31) doğru belirledi; yazarlar testin tek başına kullanılmamasını öneriyor."),
  ("Daha genç yaştaysam ne olacak?", "Buradaki karşılaştırma değerleri 60 yaş ve üstü kişilerden elde edildi. Daha genç yaştaysanız sürenizi kaydedip zaman içindeki değişimini izleyebilirsiniz."),
 ]
 
@@ -32,7 +34,7 @@ TUG_BODY = f'''<header class="page">
     <p class="eyebrow">Kendine iyi bak</p>
     <h1>Kalk ve yürü testi</h1>
     <p class="lede">Sandalyeden kalkıp 3 metre yürümek, dönüp geri gelmek ve yeniden oturmak kaç saniyenizi alıyor? “Süreli kalk ve yürü testi” (Timed Up and Go, kısaca TUG), hareketliliği ve düşme riskini değerlendirmek için kullanılan basit bir test. ABD Hastalık Kontrol ve Önleme Merkezleri (CDC), testi 12 saniye ya da daha uzun sürede tamamlayan yaşlıları düşme açısından riskli kabul ediyor. Yanınızda biriyle, aşağıdaki süreölçerle deneyin.</p>
-    <p class="meta">Son güncelleme: 24 Ekim 2026</p>
+    <p class="meta">Son güncelleme: 8 Aralık 2026</p>
   </div>
 </header>
 
@@ -95,7 +97,7 @@ TUG_BODY = f'''<header class="page">
           <span data-k="donec">İsterseniz testi bir kez daha yapabilirsiniz.</span>
           <span data-k="lab">Süreniz: {{s}} saniye</span>
           <span data-k="noage">Yaş grubunuzun ortalamasıyla karşılaştırmak için yaşınızı girin.</span>
-          <span data-k="young">Buradaki karşılaştırma değerleri 60 yaş ve üstü kişilerden elde edildi.</span>
+          <span data-k="young">Buradaki karşılaştırma değerleri 60–99 yaş arası kişilerden elde edildi.</span>
           <span data-k="avg">Yaş grubunuzun ortalaması {{m}} saniye.</span>
           <span data-k="fast">Ortalama kadar ya da daha hızlısınız.</span>
           <span data-k="mid">Ortalamaya yakınsınız.</span>
@@ -141,7 +143,7 @@ TUG_BODY = f'''<header class="page">
       <p class="eyebrow">Güç ve denge</p>
       <h2>Evde dört egzersiz</h2>
       <p class="soft">Kalkmak, yürümek ve dönmek bacak gücü ve denge ister. Ayrıntılı öneriler için <a href="dusme-onleme.html">düşmeleri önleme</a> rehberine, bacak gücünüz için <a href="sandalye-testi.html">30 saniye sandalye testine</a> bakabilirsiniz.</p>
-      {ex_grid(["cs_sts", "cs_heel", "tandem", "sls"], "ex four")}
+      {ex_grid(["tug_sts", "cs_heel", "tandem", "sls"], "ex four")}
     </div>
   </section>
 
@@ -158,7 +160,7 @@ TUG_BODY = f'''<header class="page">
       <p class="eyebrow">Kaynaklar</p>
       {src_list([
         "Centers for Disease Control and Prevention (STEADI). " + ext("https://www.cdc.gov/steadi/pdf/steadi-assessment-tug-508.pdf", "Assessment: Timed Up & Go (TUG)") + ". 2017.",
-        "Bohannon RW. " + ext("https://read.qxmd.com/doi/10.1519/00139143-200608000-00004", "Reference values for the timed up and go test: a descriptive meta-analysis") + ". J Geriatr Phys Ther. 2006.",
+        "Bohannon RW. " + ext("https://read.qxmd.com/doi/10.1519/00139143-200608000-00004", "Reference values for the timed up and go test: a descriptive meta-analysis") + ". J Geriatr Phys Ther. 2006:64–68.",
         "Browne W, Nair BR. " + ext("https://doi.org/10.5694/mja2.12045", "The Timed Up and Go test") + ". Med J Aust. 2019;210(1):13–14.",
         "NICE. " + ext("https://www.nice.org.uk/guidance/ng249", "Falls: assessment and prevention in older people and in people 50 and over at higher risk") + ". NICE guideline NG249, 29 April 2025.",
         "Podsiadlo D, Richardson S. " + ext("https://doi.org/10.1111/j.1532-5415.1991.tb01616.x", "The timed “Up & Go”: a test of basic functional mobility for frail elderly persons") + ". J Am Geriatr Soc. 1991;39(2):142–148.",

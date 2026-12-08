@@ -24,13 +24,15 @@ _ex2("kb_deep", "kb_breath", "Yavaş ve derin nefes", "Dik oturun, ellerinizi al
 _ex2("kb_sup", "kb_cough", "Yastıkla destekli öksürük", "Öksürmeniz gerektiğinde kırık bölgenin üzerine bir yastık ya da katlanmış bir havlu bastırın ve öyle öksürün. Balgamı tutmayın: öksürmek göğüs enfeksiyonunu önlemeye yardım eder.", "Her öksürmeniz gerektiğinde")
 _ex2("kb_shrug", "ly_shrug", "Omuzları hareket ettirme", "Gün içinde ara sıra omuzlarınızı yavaşça yukarı kaldırıp indirin ve geriye doğru çevirin. Omuz ve sırtınızın tutulmasını önler; ağrıya doğru zorlamayın.", "Gün içinde ara sıra, birkaç tekrar")
 _ex2("kb_walk", "walk", "Kısa ve sık yürüyüş", "Uzun süre yatmayın ve hareketsiz kalmayın. Evde ya da dışarıda az az ve sık yürüyün; kendinizi zorlamadan süreyi kademeli artırın.", "Gün içinde sık sık")
+SV["kb_walk"] = SV["walk"].replace("<figcaption>Tempolu yürüyüş</figcaption>", "<figcaption>Kısa ve sık yürüyüş</figcaption>")  # denetim 8 Aralık 2026
+assert "Kısa ve sık yürüyüş</figcaption>" in SV["kb_walk"]
 
 KB_FAQ = [
  ("Röntgen çekilmesi gerekir mi?", "Çoğu zaman gerekmez. Kaburgalar diğer kemikler gibi alçıya alınamaz ya da sarılamaz; kırık da olsa morarma da olsa genellikle kendiliğinden iyileşir. Hekiminiz akciğer ya da başka bir organın etkilendiğinden şüphelenirse görüntüleme isteyebilir."),
  ("Neden nefes egzersizleri bu kadar önemli?", "Ağrı, derin nefes almanızı ve öksürmenizi engelleyebilir. Akciğerleriniz tam havalanmaz ve balgam birikirse göğüs enfeksiyonu riski artar. Düzenli derin nefes, gerektiğinde öksürme ve hareketli kalmak bunu önlemeye yardım eder. ABD Doğu Travma Cerrahisi Derneği’nin (EAST) yaşlılarda çoklu kaburga kırığı kılavuzu da akciğer sorunlarını azaltmak için, iyi tolere edilen ve ucuz olan nefes egzersiz aletinin (insentif spirometre) kullanılmasını öneriyor; ağrı kontrolünün temeli birden fazla ağrı kesici yöntemin birlikte kullanılması."),
  ("Ne zaman işe ve spora dönerim?", "Gerekirse işe ara verip dinlenin. Bir NHS broşürüne göre ağır yük kaldırma ve bedensel işlerden en az 4 hafta, temas sporlarından en az 6 hafta uzak durun. Ağrınızı artıran spor ve egzersizleri yapmayın."),
  ("İyileşme ne kadar sürer?", "Kaburga kırığı ya da morarması genellikle 2–6 haftada iyileşir; kırıklar için bu süre çoğunlukla 4–6 haftadır. Bu süreden sonra da bir süre hafif bir sızı kalabilir. Ağrınız birkaç hafta içinde azalmıyorsa hekiminize başvurun."),
- ("Kimler daha dikkatli olmalı?", "Göğüs duvarı yaralanmalarını inceleyen sistematik derlemelere göre 65 yaş ve üstü olmak, üç ya da daha fazla kaburganın kırılması ve önceden var olan bir hastalık, özellikle kalp ya da akciğer hastalığı, ciddi sonuç riskini yaklaşık iki kat artırıyor; sonradan gelişen zatürre de riski belirgin şekilde yükseltiyor. Bu gruptaysanız hekiminizle bir takip planı konuşabilir; ateş, renkli balgam ya da artan nefes darlığında beklemeden başvurabilirsiniz."),
+ ("Kimler daha dikkatli olmalı?", "Göğüs duvarı yaralanmalarını inceleyen sistematik derlemelere göre 65 yaş ve üstü olmak, üç ya da daha fazla kaburganın kırılması ve önceden var olan bir hastalık, özellikle kalp ya da akciğer hastalığı, yaklaşık iki ila üç kat daha yüksek ölüm riskiyle ilişkili bulundu; sonradan gelişen zatürre de belirgin şekilde daha yüksek ölüm riskiyle ilişkiliydi. Bu gruptaysanız hekiminizle bir takip planı konuşabilir; ateş, renkli balgam ya da artan nefes darlığında beklemeden başvurabilirsiniz."),
  ("Sigara içiyorum, önemli mi?", "Evet. Sigara göğüs enfeksiyonu riskini artırır; iyileşme döneminde içmeyin. Bırakmak için hekiminizden destek isteyebilirsiniz."),
 ]
 
@@ -48,7 +50,7 @@ KB_BODY = f'''<header class="page">
     <p class="eyebrow">Hastalık rehberi</p>
     <h1>Kaburga kırığı ve morarması</h1>
     <p class="lede">Bir düşme, göğse alınan bir darbe ya da çok şiddetli öksürük kaburgaları kırabilir ya da morartabilir. Nefes alırken ve öksürürken ağrı çok rahatsız edici olabilir, ama kaburgalar çoğu zaman kendiliğinden iyileşir. Bu dönemde en önemli iş, ağrıya rağmen derin nefes almayı ve hareket etmeyi sürdürmektir: böylece göğüs enfeksiyonunun önüne geçilir.</p>
-    <p class="meta">Son güncelleme: 19 Ekim 2026</p>
+    <p class="meta">Son güncelleme: 8 Aralık 2026</p>
   </div>
 </header>
 
@@ -78,7 +80,7 @@ KB_BODY = f'''<header class="page">
       <div>
         <h2>Neler iyi gelir?</h2>
         <ul class="dots">
-          <li>Hekiminize danışarak düzenli ağrı kesici kullanın; ağrı kontrol altındayken nefes almak ve hareket etmek kolaylaşır.</li>
+          <li>Ağrı kesici kullanmanız gerekiyorsa hangisinin size uygun olduğunu hekiminize sorun; ağrı kontrol altındayken nefes almak ve hareket etmek kolaylaşır.</li>
           <li>İlk günlerde havluya sarılı buzu ya da donmuş bezelye paketini düzenli olarak kaburgalarınıza tutun.</li>
           <li>Normal nefes alın ve öksürmeniz gerektiğinde öksürün; göğsünüze bir yastık bastırın.</li>
           <li>İlk birkaç gece biraz daha dik uyuyun.</li>
@@ -95,7 +97,7 @@ KB_BODY = f'''<header class="page">
         <li><span><strong>Rahat nefes:</strong> Bir elinizi karnınıza koyun, sakinleşene kadar burnunuzdan yavaşça nefes alıp verin.</span></li>
         <li><span><strong>Derin nefes:</strong> Kaburgalarınızın yanlara genişlediğini hissedecek kadar derin nefes alın, 2–3 saniye tutun, yavaşça verin. 4 kez tekrarlayın.</span></li>
         <li><span><strong>Yeniden rahat nefes.</strong></span></li>
-        <li><span><strong>Hırıltılı nefes verme:</strong> Ağzınız açık, aynayı buğulandırır gibi uzun ve sürekli nefes verin. Balgam yukarı geldiğinde derin bir nefes alıp kısa ve hızlı bir nefes verin.</span></li>
+        <li><span><strong>Hırıltılı nefes verme:</strong> Küçük bir nefes alın; ağzınız açık, aynayı buğulandırır gibi sürekli ama kuvvetlice nefes verin. Balgam yukarı geldiğinde derin bir nefes alıp kısa ve hızlı bir nefes verin.</span></li>
         <li><span><strong>Yeniden rahat nefes.</strong></span></li>
         <li><span><strong>Destekli öksürük:</strong> Balgam varsa kırık bölgeye yastık bastırarak öksürün.</span></li>
       </ol>
