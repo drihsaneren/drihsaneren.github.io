@@ -20,20 +20,20 @@ SV["kb_cough"] = fig(GRD + CHAIR_L +
     '<path d="M62 30 H72 M62 26 L71 21 M62 35 L71 39"/></g>',
     "Destekli öksürük")
 
-_ex2("kb_deep", "kb_breath", "Yavaş ve derin nefes", "Dik oturun, ellerinizi alt kaburgalarınıza koyun. Burnunuzdan kaburgalarınızın yanlara genişlediğini hissedecek kadar derin nefes alın, 2–3 saniye tutun ve yavaşça verin. Ağrı kesicinin etkili olduğu saatlere denk getirin.", "4 tekrar, günde en az 4 kez")
+_ex2("kb_deep", "kb_breath", "Yavaş ve derin nefes", "Dik oturun. Burnunuzdan kaburgalarınızın yanlara genişlediğini hissedecek kadar derin nefes alın, 2–3 saniye tutun ve yavaşça verin. Ağrı kesicinin etkili olduğu saatlere denk getirin.", "4 tekrar, günde en az 4 kez")
 _ex2("kb_sup", "kb_cough", "Yastıkla destekli öksürük", "Öksürmeniz gerektiğinde kırık bölgenin üzerine bir yastık ya da katlanmış bir havlu bastırın ve öyle öksürün. Balgamı tutmayın: öksürmek göğüs enfeksiyonunu önlemeye yardım eder.", "Her öksürmeniz gerektiğinde")
-_ex2("kb_shrug", "ly_shrug", "Omuzları hareket ettirme", "Gün içinde ara sıra omuzlarınızı yavaşça yukarı kaldırıp indirin ve geriye doğru çevirin. Omuz ve sırtınızın tutulmasını önler; ağrıya doğru zorlamayın.", "Gün içinde ara sıra, birkaç tekrar")
+_ex2("kb_shrug", "ly_shrug", "Omuzları hareket ettirme", "Gün içinde ara sıra omuzlarınızı yavaşça yukarı kaldırıp indirin ve geriye doğru çevirin. Bu, nefes almanıza ve akciğerlerinizdeki balgamı atmanıza yardım eder; ağrıya doğru zorlamayın.", "Gün içinde ara sıra, birkaç tekrar")
 _ex2("kb_walk", "walk", "Kısa ve sık yürüyüş", "Uzun süre yatmayın ve hareketsiz kalmayın. Evde ya da dışarıda az az ve sık yürüyün; kendinizi zorlamadan süreyi kademeli artırın.", "Gün içinde sık sık")
 SV["kb_walk"] = SV["walk"].replace("<figcaption>Tempolu yürüyüş</figcaption>", "<figcaption>Kısa ve sık yürüyüş</figcaption>")  # denetim 8 Aralık 2026
 assert "Kısa ve sık yürüyüş</figcaption>" in SV["kb_walk"]
 
 KB_FAQ = [
- ("Röntgen çekilmesi gerekir mi?", "Çoğu zaman gerekmez. Kaburgalar diğer kemikler gibi alçıya alınamaz ya da sarılamaz; kırık da olsa morarma da olsa genellikle kendiliğinden iyileşir. Hekiminiz akciğer ya da başka bir organın etkilendiğinden şüphelenirse görüntüleme isteyebilir."),
+ ("Röntgen çekilmesi gerekir mi?", "Çoğu zaman gerekmez. Kaburgalar diğer kemikler gibi kolayca alçıya alınamaz ya da sarılamaz; bu yüzden genellikle kendi kendine iyileşmeye bırakılır."),
  ("Neden nefes egzersizleri bu kadar önemli?", "Ağrı, derin nefes almanızı ve öksürmenizi engelleyebilir. Akciğerleriniz tam havalanmaz ve balgam birikirse göğüs enfeksiyonu riski artar. Düzenli derin nefes, gerektiğinde öksürme ve hareketli kalmak bunu önlemeye yardım eder. ABD Doğu Travma Cerrahisi Derneği’nin (EAST) yaşlılarda çoklu kaburga kırığı kılavuzu da akciğer sorunlarını azaltmak için, iyi tolere edilen ve ucuz olan nefes egzersiz aletinin (insentif spirometre) kullanılmasını öneriyor; ağrı kontrolünün temeli birden fazla ağrı kesici yöntemin birlikte kullanılması."),
  ("Ne zaman işe ve spora dönerim?", "Gerekirse işe ara verip dinlenin. Bir NHS broşürüne göre ağır yük kaldırma ve bedensel işlerden en az 4 hafta, temas sporlarından en az 6 hafta uzak durun. Ağrınızı artıran spor ve egzersizleri yapmayın."),
  ("İyileşme ne kadar sürer?", "Kaburga kırığı ya da morarması genellikle 2–6 haftada iyileşir; kırıklar için bu süre çoğunlukla 4–6 haftadır. Bu süreden sonra da bir süre hafif bir sızı kalabilir. Ağrınız birkaç hafta içinde azalmıyorsa hekiminize başvurun."),
- ("Kimler daha dikkatli olmalı?", "Göğüs duvarı yaralanmalarını inceleyen sistematik derlemelere göre 65 yaş ve üstü olmak, üç ya da daha fazla kaburganın kırılması ve önceden var olan bir hastalık, özellikle kalp ya da akciğer hastalığı, yaklaşık iki ila üç kat daha yüksek ölüm riskiyle ilişkili bulundu; sonradan gelişen zatürre de belirgin şekilde daha yüksek ölüm riskiyle ilişkiliydi. Bu gruptaysanız hekiminizle bir takip planı konuşabilir; ateş, renkli balgam ya da artan nefes darlığında beklemeden başvurabilirsiniz."),
- ("Sigara içiyorum, önemli mi?", "Evet. Sigara göğüs enfeksiyonu riskini artırır; iyileşme döneminde içmeyin. Bırakmak için hekiminizden destek isteyebilirsiniz."),
+ ("Kimler daha dikkatli olmalı?", "Göğüs duvarı yaralanmalarını inceleyen sistematik derlemelere göre 65 yaş ve üstü olmak, üç ya da daha fazla kaburganın kırılması ve önceden var olan bir hastalık, özellikle kalp ya da akciğer hastalığı, yaklaşık iki ila üç kat daha yüksek hayati riskle ilişkili bulundu; sonradan gelişen zatürre de belirgin şekilde daha yüksek hayati riskle ilişkiliydi. Bu gruptaysanız hekiminizle bir takip planı konuşabilir; ateş, renkli balgam ya da artan nefes darlığında beklemeden başvurabilirsiniz."),
+ ("Sigara içiyorum, önemli mi?", "Evet. NHS iyileşme döneminde sigara içilmemesini öneriyor; bırakmak için hekiminizden destek isteyebilirsiniz."),
 ]
 
 KB_SRC = [
@@ -97,7 +97,7 @@ KB_BODY = f'''<header class="page">
         <li><span><strong>Rahat nefes:</strong> Bir elinizi karnınıza koyun, sakinleşene kadar burnunuzdan yavaşça nefes alıp verin.</span></li>
         <li><span><strong>Derin nefes:</strong> Kaburgalarınızın yanlara genişlediğini hissedecek kadar derin nefes alın, 2–3 saniye tutun, yavaşça verin. 4 kez tekrarlayın.</span></li>
         <li><span><strong>Yeniden rahat nefes.</strong></span></li>
-        <li><span><strong>Hırıltılı nefes verme:</strong> Küçük bir nefes alın; ağzınız açık, aynayı buğulandırır gibi sürekli ama kuvvetlice nefes verin. Balgam yukarı geldiğinde derin bir nefes alıp kısa ve hızlı bir nefes verin.</span></li>
+        <li><span><strong>Zorlu nefes verme (huff):</strong> Küçük bir nefes alın; ağzınız açık, aynayı buğulandırır gibi sürekli ama kuvvetlice nefes verin. Balgam yukarı geldiğinde derin bir nefes alıp kısa ve hızlı bir nefes verin.</span></li>
         <li><span><strong>Yeniden rahat nefes.</strong></span></li>
         <li><span><strong>Destekli öksürük:</strong> Balgam varsa kırık bölgeye yastık bastırarak öksürün.</span></li>
       </ol>
@@ -126,7 +126,7 @@ KB_BODY = f'''<header class="page">
       <h2>Ne zaman acile ya da hekime başvurmalı?</h2>
       <ul class="dots redflags">
         <li>Yaralanma araba kazası gibi ciddi bir kazada olduysa</li>
-        <li>Nefes darlığınız ya da göğüs ağrınız giderek artıyorsa</li>
+        <li>Nefes darlığınız aniden kötüleştiyse ya da nefes darlığınız veya göğüs ağrınız giderek artıyorsa</li>
         <li>Karnınızda ya da omzunuzda ağrı varsa</li>
         <li>Kanlı öksürüyorsanız</li>
         <li>Sarı ya da yeşil balgam çıkarıyorsanız, yüksek ateşiniz varsa ya da üşüyüp titriyorsanız</li>
