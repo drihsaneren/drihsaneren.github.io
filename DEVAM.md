@@ -13,6 +13,8 @@ Kullanıcı skolyoz sayfasında art arda hata buldu (belirsiz "büyümenin önem
 6. **Sayfa içi tutarlılık**: yeni eklenen bilgi sayfanın geri kalanıyla (istatistik kutuları, giriş, SSS) çelişmez; çelişki varsa eski metin düzeltilir ve kullanıcıya söylenir.
 7. **Görseller/çizimler** ekran görüntüsüyle bakılarak anatomik doğruluk açısından kontrol edilir.
 8. Raporda neyin birincil kaynaktan, neyin ikincil kaynaktan doğrulandığı ve neyin çıkarıldığı açıkça yazılır.
+9. **Kaynaksız gerekçe/açıklama** (ör. "tutulmayı önler", "enfeksiyon riskini artırır"): kaynağın kendi ifadesine çevrilir; kaynakta karşılığı yoksa çıkarılır. Kullanıcıya sorulmaz, kesin düzeltme sayılır (kullanıcı onayı, 8 Aralık 2026). Klinik deneyim kutuları bunun dışındadır.
+10. **Ölüm ifadesi:** okura dönük risk cümlelerinde "ölüm riski" yerine **"hayati risk"** yazılır (EN "risk to life"); sayılar ve "ilişkili" gibi ifade gücü kaynağa uygun kalır (kullanıcı onayı, 8 Aralık 2026).
 
 ## Kurulum (yeni oturum)
 
