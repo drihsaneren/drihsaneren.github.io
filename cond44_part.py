@@ -2,14 +2,14 @@
 # Yeni rehber (44): Doğum sonrası karın kası ayrılması (diastazis rekti). cond43_part.py'den sonra exec edilir. Video yok.
 # Egzersizler Royal Devon (2020) ve Oxford University Hospitals (2022) NHS broşürlerine göre, hazır çizimlerle.
 
-_ex2("dr_flat", "ptilt", "Karın düzleştirme", "Sırtüstü yatın, dizleriniz bükülü, ayaklarınız yerde olsun. Karın kaslarınızı nazikçe içeri çekin ve belinizin çukurunu yatağa doğru düzleştirin. 3–5 saniye tutun, sonra gevşeyin. Rahat ettikçe yan yatarak, otururken ya da ayakta da deneyin.", "Önce 5 tekrar, günde 5–6 kez")
-_ex2("dr_tra", "pf_sit", "Derin karın kasını çalıştırma", "Dik oturun. Göbeğinizin altındaki karın kaslarınızı hafifçe omurganıza doğru ve biraz yukarı çekin; rahat ettiğiniz kadar tutun. Nefesinizi tutmayın: nefesi tutuyorsanız fazla sıkıyorsunuzdur.", "Gün içinde sık sık; kaldırma ve taşıma öncesinde")
+_ex2("dr_flat", "ptilt", "Karın düzleştirme", "Sırtüstü yatın, dizleriniz bükülü, ayaklarınız yerde olsun. Karın kaslarınızı nazikçe içeri çekin ve belinizin çukurunu yatağa doğru düzleştirin. 3–5 saniye tutun, sonra gevşeyin. Rahat ettikçe yan yatarak, otururken ya da ayakta da deneyin.", "Önce 5 tekrar, günde en az 5–6 kez")
+_ex2("dr_tra", "pf_sit", "Derin karın kasını çalıştırma", "Dik oturun. Göbeğinizin altındaki karın kaslarınızı hafifçe omurganıza doğru ve biraz yukarı çekin; rahat ettiğiniz kadar tutun. Nefesinizi tutmadan yapmaya çalışın; nefesinizi tutuyorsanız durun.", "Gün içinde sık sık; kaldırma ve taşıma öncesinde")
 _ex2("dr_pfs", "pf_lie", "Pelvik taban: uzun kasılma", "Sırtüstü yatın, dizleriniz bükülü olsun. Gaz ve idrarı tutuyormuş gibi ön ve arka çıkış çevresindeki kasları sıkıp içe ve yukarı çekin. Normal nefes alıp vermeye devam edin.", "10 saniye tutun, 10 tekrara kadar")
 _ex2("dr_pfq", "pf_stand", "Pelvik taban: hızlı kasılma", "Aynı kasları hızla sıkın, bir saniye tutun ve tamamen gevşetin. Yatarak rahatça yapabildiğinizde oturarak, sonra ayakta deneyin.", "10–15 tekrar")
 
 DR_FAQ = [
  ("Ayrılmayı kendim nasıl kontrol ederim?", "Sırtüstü yatın, dizleriniz bükülü olsun. Bir elinizin parmaklarını göbeğinizin hemen altına koyun. Karın kaslarınızı içeri çekip başınızı ve omuzlarınızı yavaşça kaldırın; iki kas şeridinin ortada sıkılaştığını hissedersiniz. Aradaki boşluğun kaç parmak genişliğinde olduğunu sayın."),
- ("Mekik ve diğer karın egzersizlerini yapabilir miyim?", "Bir NHS hastane broşürü, aralık iki parmaktan genişse diğer karın egzersizlerini aralık daralana kadar erteleyip yukarıdaki egzersizlere odaklanmayı öneriyor. Bu bir uygulama önerisidir; hangi karın egzersizinin ne zaman güvenli olduğunu gösteren güçlü araştırma kanıtı henüz yok. Gövdeyi aşırı burkan ya da yana büken hareketlerden kaçının. Spora ve ağır egzersize kademeli dönmek, bel ve leğen ağrısı riskini azaltır."),
+ ("Mekik ve diğer karın egzersizlerini yapabilir miyim?", "Bir NHS hastane broşürü, aralık iki parmaktan genişse diğer karın egzersizlerini aralık daralana kadar erteleyip yukarıdaki egzersizlere odaklanmayı öneriyor. Bu bir uygulama önerisidir; hangi karın egzersizinin ne zaman güvenli olduğunu gösteren güçlü araştırma kanıtı henüz yok. Gövdeyi aşırı burkan ya da yana büken hareketlerden kaçının. Bir NHS broşürüne göre spora ya da olağan fiziksel etkinliğinize çok erken dönmek bel ya da leğen ağrısı riskini artırır; bu yüzden kademeli dönmeniz önerilir."),
  ("Egzersiz aralığı kapatır mı?", "Belirli bir egzersiz programının aralığı kapattığına dair kanıt şu an çok zayıf: 381 annenin katıldığı 7 çalışmayı inceleyen bir derleme, belirli bir program önermek için yeterli kanıt bulamadı. Yine de derin karın ve pelvik taban egzersizleri güvenli ve kasları güçlendirmek için iyi bir başlangıçtır. 13 çalışmayı birleştiren 2025 tarihli bir meta-analizde karın egzersizleri göbeğin altındaki aralığı, karın bandına ya da hiçbir şey yapmamaya göre biraz daha çok daralttı; göbeğin üstündeki aralıkta belirgin bir etki görülmedi. Daha eski bir derlemede gebelikte egzersiz yapanlarda doğumdan sonra ayrılma görülme sıklığı %35 daha azdı, ama çalışmaların kalitesi düşüktü."),
  ("Bel ağrısına yol açar mı?", "300 annenin izlendiği bir araştırmada, doğumdan 12 ay sonra karın kası ayrılması olan ve olmayan anneler aynı düzeyde bel ve leğen ağrısı bildirdi."),
  ("Korse işe yarar mı?", "Sıkı giysiler, korse ya da karın bandı iyileşme döneminde destek sağlayabilir. Ancak kaslarınızı çalıştırmanın yerini tutmaz."),
@@ -30,7 +30,7 @@ DR_BODY = f'''<header class="page">
     <p class="eyebrow">Hastalık rehberi</p>
     <h1>Doğum sonrası karın kası ayrılması (diastazis rekti)</h1>
     <p class="lede">Doğumdan sonra yataktan kalkarken ya da öksürürken karnınızın ortasında kubbe gibi bir kabarıklık mı görüyorsunuz? Gebelikte karın kaslarını ortada birleştiren bağ dokusu, bebeğe yer açmak için yumuşar ve gerilir; kaslar arasında bir aralık oluşur. Bu tehlikeli değildir ve çok sık görülür. Doğru günlük alışkanlıklar ve basit egzersizlerle karın duvarınızı yeniden güçlendirebilirsiniz.</p>
-    <p class="meta">Son güncelleme: 16 Ekim 2026</p>
+    <p class="meta">Son güncelleme: 9 Aralık 2026</p>
   </div>
 </header>
 

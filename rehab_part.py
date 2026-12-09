@@ -356,17 +356,17 @@ _ex("cx_scap", "scap", "Kürek kemiği sıkıştırma",
 
 CX_FAQ = [
  ("Kemoterapi sırasında egzersiz yapabilir miyim?", "Çoğu kişi için evet; kılavuzlar tedavi sırasında da egzersizi öneriyor. Yorgun hissettiğiniz günlerde süreyi ve yoğunluğu azaltın. Ateşiniz, bir enfeksiyonunuz varsa ya da kan değerleriniz çok düşükse egzersize ara verin ve tedavi ekibinize danışın."),
- ("Çok yorgunum, dinlenmem daha iyi değil mi?", "Uzun süre dinlenmek yorgunluğu çoğu zaman artırır. 113 çalışmayı ve 11.525 kişiyi kapsayan bir meta-analizde egzersiz ve psikolojik destek, kansere bağlı yorgunlukta ilaçlardan daha etkili bulundu; araştırmacılar bu yaklaşımları ilk tercih olarak öneriyor. Kısa ve hafif başlayın, yavaş yavaş artırın."),
+ ("Çok yorgunum, dinlenmem daha iyi değil mi?", "Kılavuzlar, hareketsiz kalmaktan kaçınmayı ve olabildiğince aktif olmayı öneriyor. 113 çalışmayı ve 11.525 kişiyi kapsayan bir meta-analizde egzersiz ve psikolojik destek, kansere bağlı yorgunlukta ilaçlardan daha etkili bulundu; araştırmacılar bu yaklaşımları ilk tercih olarak öneriyor. Kısa ve hafif başlayın, yavaş yavaş artırın."),
  ("Lenfödem riskim var, ağırlık kaldırabilir miyim?", "Yavaş yavaş artırılan ağırlık çalışması güvenli görünüyor. Koltuk altından lenf bezi alınmış 154 meme kanseri hastasıyla yapılan bir çalışmada, kontrollü ağırlık programına katılanlarda lenfödem gelişme oranı %11, katılmayanlarda %17 oldu. Başlarken bir fizyoterapist eşliğinde, hafif ağırlıklarla başlayın."),
- ("Hangi egzersizi seçmeliyim?", "En iyisi, yürüyüş gibi aerobik bir egzersizi kas güçlendirme hareketleriyle birleştirmek. Kılavuz haftada üç kez, yaklaşık 30 dakikalık aerobik ve direnç egzersizini öneriyor. Bu hedef size uzak geliyorsa daha kısa sürelerle başlayın; az da olsa hareket, hiç hareket etmemekten iyidir. 21 randomize çalışmayı ve 8.449 hastayı kapsayan 2026 tarihli bir meta-analizde, yapılandırılmış egzersiz programlarına katılanlarda ölüm olasılığı %23, nüks olasılığı %17 daha düşüktü; aerobik egzersiz tek başına ya da kuvvet egzersiziyle birlikte daha iyi sağkalımla ilişkiliydi."),
+ ("Hangi egzersizi seçmeliyim?", "En iyisi, yürüyüş gibi aerobik bir egzersizi kas güçlendirme hareketleriyle birleştirmek. Kılavuz haftada en az 3 kez, en az 30 dakika orta yoğunlukta aerobik egzersiz ve haftada en az 2 kez direnç (kas güçlendirme) egzersizi öneriyor. Bu hedef size uzak geliyorsa daha kısa sürelerle başlayın; az da olsa hareket, hiç hareket etmemekten iyidir. 21 randomize çalışmayı ve 8.449 hastayı kapsayan 2026 tarihli bir meta-analizde, yapılandırılmış egzersiz programlarına katılanlarda ölüm olasılığı %23, nüks olasılığı %17 daha düşüktü; aerobik egzersiz tek başına ya da kuvvet egzersiziyle birlikte daha iyi sağkalımla ilişkiliydi."),
 ]
 
 CX_SRC = [
  "Campbell KL, Winters-Stone KM, Wiskemann J, et al. " + ext("https://www.sciencedaily.com/releases/2019/10/191016131226.htm", "Exercise guidelines for cancer survivors: consensus statement from international multidisciplinary roundtable") + ". Med Sci Sports Exerc. 2019;51(11):2375-2390.",
  "Mustian KM, Alfano CM, Heckler C, et al. " + ext("https://jamanetwork.com/journals/jamaoncology/fullarticle/2606439", "Comparison of pharmaceutical, psychological, and exercise treatments for cancer-related fatigue: a meta-analysis") + ". JAMA Oncol. 2017;3(7):961-968.",
  "Schmitz KH, Ahmed RL, Troxel AB, et al. " + ext("https://www.nejm.org/doi/full/10.1056/NEJMoa0810118", "Weight lifting in women with breast-cancer-related lymphedema") + ". N Engl J Med. 2009;361(7):664-673.",
- "Schmitz KH, et al. " + ext("https://ecancer.org/en/news/1437-weight-lifting-reduces-risk-of-lymphedema-among-breast-cancer-survivors", "Weight lifting for women at risk for breast cancer-related lymphedema: a randomized trial") + ". JAMA. 2010.",
- "Courneya KS, Vardy JL, O'Callaghan CJ, et al. " + ext("https://www.nejm.org/doi/abs/10.1056/NEJMoa2502760", "Structured exercise after adjuvant chemotherapy for colon cancer") + ". N Engl J Med. 2025.",
+ "Schmitz KH, Ahmed RL, Troxel AB, et al. " + ext("https://ecancer.org/en/news/1437-weight-lifting-reduces-risk-of-lymphedema-among-breast-cancer-survivors", "Weight lifting for women at risk for breast cancer-related lymphedema: a randomized trial") + ". JAMA. 2010;304(24):2699–2705. doi:10.1001/jama.2010.1837.",
+ "Courneya KS, Vardy JL, O'Callaghan CJ, et al. " + ext("https://www.nejm.org/doi/abs/10.1056/NEJMoa2502760", "Structured exercise after adjuvant chemotherapy for colon cancer") + ". N Engl J Med. 2025;393(1):13–25.",
  "Br J Sports Med. 2026. doi:10.1136/bjsports-2026-111664 (21 randomize çalışmanın meta-analizi). Basın bülteni: " + ext("https://bmjgroup.com/structured-exercise-linked-to-longer-cancer-survival-and-time-free-of-disease/", "BMJ Group, 15 September 2026") + ".",
 ]
 
@@ -376,7 +376,7 @@ CX_BODY = f'''<header class="page">
     <p class="eyebrow">Rehabilitasyon rehberi</p>
     <h1>Kanser tedavisi sırasında ve sonrasında egzersiz</h1>
     <p class="lede">Eskiden kanser tedavisi sırasında dinlenmek önerilirdi. Bugün kılavuzlar tersini söylüyor: uygun dozda egzersiz yorgunluğu, kaygıyı ve çökkünlüğü azaltıyor, beden işlevini ve yaşam kalitesini iyileştiriyor. Bazı kanserlerde hastalığın seyrini de olumlu etkileyebiliyor.</p>
-    <p class="meta">Son güncelleme: 24 Ekim 2026</p>
+    <p class="meta">Son güncelleme: 9 Aralık 2026</p>
   </div>
 </header>
 
@@ -384,7 +384,7 @@ CX_BODY = f'''<header class="page">
   <section>
     <div class="wrap">
       <div class="stats">
-        <div class="stat"><b>3 × 30 dk</b><span>Kılavuzun önerdiği haftalık aerobik ve direnç egzersizi</span></div>
+        <div class="stat"><b>3 × 30 dk</b><span>Kılavuzun önerdiği haftalık en az aerobik egzersiz; buna ek olarak haftada en az 2 gün direnç egzersizi</span></div>
         <div class="stat"><b>113</b><span>Egzersizin kansere bağlı yorgunlukta ilaçlardan daha etkili bulunduğu meta-analizdeki çalışma sayısı</span></div>
         <div class="stat"><b>%28</b><span>Kemoterapisini bitirmiş kolon kanseri hastalarında egzersiz programıyla kanserin geri dönme, yeni kanser ya da ölüm riskindeki göreli azalma</span></div>
         <div class="stat"><b>%90</b><span>Aynı çalışmada egzersiz grubunda 8 yıllık yaşam oranı (sağlık eğitimi grubunda %83)</span></div>
@@ -396,7 +396,7 @@ CX_BODY = f'''<header class="page">
     <div class="wrap two">
       <div>
         <h2>Egzersiz ne sağlar?</h2>
-        <p class="soft">2019'da uluslararası uzmanların hazırladığı kılavuza göre kanser tedavisi sırasında ve sonrasında egzersiz yorgunluğu, kaygıyı ve çökkünlüğü azaltıyor, beden işlevini ve yaşam kalitesini iyileştiriyor ve lenfödemi kötüleştirmiyor. Kılavuz, eskiden önerilen haftada 150 dakikadan daha ulaşılabilir bir hedef koyuyor: haftada üç kez, yaklaşık 30 dakikalık aerobik ve direnç egzersizi.</p>
+        <p class="soft">2019'da uluslararası uzmanların hazırladığı kılavuza göre kanser tedavisi sırasında ve sonrasında egzersiz yorgunluğu, kaygıyı ve çökkünlüğü azaltıyor, beden işlevini ve yaşam kalitesini iyileştiriyor ve meme kanserine bağlı kol lenfödemini kötüleştirmiyor. Kılavuz, eskiden önerilen haftada 150 dakikadan daha ulaşılabilir bir hedef koyuyor: haftada en az 3 kez, en az 30 dakika orta yoğunlukta aerobik egzersiz ve haftada en az 2 kez direnç egzersizi.</p>
       </div>
       <div>
         <h2>Kansere bağlı yorgunluk</h2>
