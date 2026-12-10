@@ -594,7 +594,7 @@ PMR_FULL = [
  ("neck", "Boyun", "Yüzünüz önde, başınızı yavaşça geriye, tavana bakar gibi götürün. Zorlamayın."),
  ("shoulders", "Omuzlar", "Omuzlarınızı kulaklarınıza doğru kaldırın."),
  ("chest", "Sırt", "Kürek kemiklerinizi geriye doğru sıkıştırın, göğsünüzü öne itin."),
- ("chest belly", "Göğüs ve karın", "Derin bir nefes alın; göğsünüzü ve karnınızı havayla doldurun."),
+ ("chest belly", "Göğüs ve karın", "Derin bir nefes alın; akciğerlerinizi ve göğsünüzü havayla doldurun."),
  ("hips", "Kalçalar", "Kalça kaslarınızı birbirine doğru sıkın."),
  ("thigh-r", "Sağ uyluk", "Sağ uyluğunuzun kaslarını sıkın."),
  ("calf-r", "Sağ baldır", "Sağ ayak parmaklarınızı yavaşça kendinize doğru çekin. Kramp girmemesi için yavaş olun."),
@@ -647,7 +647,7 @@ PMR_SRC = [
  "Edinger JD, Arnedt JT, Bertisch SM, et al. Behavioral and psychological treatments for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline. J Clin Sleep Med. 2021;17(2):255–262. Özet: " + ext("https://www.ajmc.com/view/new-aasm-guidelines-support-behavioral-psychological-treatments-for-insomnia", "AJMC, New AASM guidelines support behavioral, psychological treatments for insomnia") + ", 5 January 2021.",
  "Centre for Clinical Interventions (Government of Western Australia). " + ext("https://www.cci.health.wa.gov.au/-/media/CCI/Mental-Health-Professionals/Social-Anxiety/Social-Anxiety---Information-Sheets/Social-Anxiety-Information-Sheet---04---Progressive-Muscle-Relaxation.pdf", "Progressive muscle relaxation") + ". Information sheet.",
  "University College London Hospitals NHS Foundation Trust. " + ext("https://uclh.nhs.uk/patients-and-visitors/patient-information-pages/relaxation-techniques", "Relaxation techniques") + ". Last updated 29 May 2024.",
- "Anxiety Canada. " + ext("https://admin.heretohelp.bc.ca/infosheet/how-to-do-progressive-muscle-relaxation", "How to do progressive muscle relaxation") + ". HeretoHelp.",
+ "Anxiety Canada. " + ext("https://www.heretohelp.bc.ca/infosheet/how-to-do-progressive-muscle-relaxation", "How to do progressive muscle relaxation") + ". HeretoHelp.",
 ]
 
 PMR_BODY = f'''<header class="page">
@@ -655,8 +655,8 @@ PMR_BODY = f'''<header class="page">
     <a class="back" href="bilgi.html">{BACK}Bilgi köşesi</a>
     <p class="eyebrow">Kendine iyi bak</p>
     <h1>Kas gevşetme: sesli rehberle</h1>
-    <p class="lede">Aşamalı kas gevşetme, 1920'lerde Edmund Jacobson'ın geliştirdiği bir yöntemdir: Bir kas grubunu birkaç saniye sıkar, sonra bırakır ve aradaki farkı fark edersiniz. Araştırmalar stres, kaygı ve uykusuzlukta yararlı olabildiğini gösteriyor. Aşağıdaki zamanlayıcı her adımı söyler; gözlerinizi kapatıp izleyebilirsiniz.</p>
-    <p class="meta">Son güncelleme: 10 Ekim 2026</p>
+    <p class="lede">Aşamalı kas gevşetme, Edmund Jacobson'ın geliştirdiği bir yöntemdir: Bir kas grubunu birkaç saniye sıkar, sonra bırakır ve aradaki farkı fark edersiniz. Araştırmalar stres, kaygı ve uykusuzlukta yararlı olabildiğini gösteriyor. Aşağıdaki zamanlayıcı her adımı söyler; gözlerinizi kapatıp izleyebilirsiniz.</p>
+    <p class="meta">Son güncelleme: 10 Aralık 2026</p>
   </div>
 </header>
 
@@ -664,8 +664,8 @@ PMR_BODY = f'''<header class="page">
   <section>
     <div class="wrap">
       <div class="stats">
-        <div class="stat"><b>46 çalışma</b><span>Yetişkinlerde kas gevşetmeyi inceleyen 2024 tarihli sistematik derleme; 3.402 kişi, 16 ülke</span></div>
-        <div class="stat"><b>27 çalışma</b><span>Kaygıda gevşeme eğitimini inceleyen analiz; orta-büyük düzeyde etki</span></div>
+        <div class="stat"><b>46 çalışma</b><span>Yetişkinlerde kas gevşetmeyi inceleyen 2024 tarihli sistematik derleme; 3.400'ü aşkın kişi, 16 ülke</span></div>
+        <div class="stat"><b>27 araştırma</b><span>Kaygıda gevşeme eğitimini inceleyen analiz; orta-büyük düzeyde etki</span></div>
         <div class="stat"><b>5 + 10 sn</b><span>Her kas grubunu yaklaşık 5 saniye sıkın, 10 saniye bırakın</span></div>
         <div class="stat"><b>6 dakika</b><span>18 bölgelik tam sürüm; kısa sürüm yaklaşık 3 dakika</span></div>
       </div>
@@ -713,7 +713,7 @@ PMR_BODY = f'''<header class="page">
           <span data-k="rel">Bırakın</span>
           <span data-k="rels">Gerginliğin akıp gittiğini, kaslarınızın ağırlaştığını fark edin.</span>
           <span data-k="outro">Tüm bedeniniz gevşek</span>
-          <span data-k="outros">Bir süre böyle kalın, nefesinizi izleyin. Kalkmadan önce birkaç dakika oturun.</span>
+          <span data-k="outros">Bir süre böyle kalın, nefesinizi izleyin. Kalkmadan önce bir süre oturup kendinize gelin.</span>
           <span data-k="done">Tamamlandı</span>
           <span data-k="dones">Nasıl hissediyorsunuz? Bu rehberi her gün, özellikle yatmadan önce tekrarlayabilirsiniz.</span>
           <span data-k="paused">Duraklatıldı</span>

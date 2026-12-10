@@ -4,16 +4,16 @@
 
 _ex2("ss_calf", "calf", "Duvarda baldır germe", "Ellerinizi duvara dayayın, bir bacağınızı arkaya alın. Arkadaki dizinizi düz, topuğunuzu yerde tutarak kalçanızı duvara doğru ilerletin; baldırınızda gerginlik hissedin. Egzersizden sonra yapmanız önerilir.", "20–30 saniye, her bacakla 2–3 kez")
 _ex2("ss_soleus", "soleus", "Dizi bükük baldır germe", "Aynı pozisyonda arkadaki ayağınızı biraz öne alın ve dizinizi bükün. Topuğunuz yerden kalkmadan kalçanızı aşağı indirin; gerilmeyi baldırın alt kısmında hissedin.", "20–30 saniye, her bacakla 2–3 kez")
-_ex2("ss_toe", "dm_toe", "Ayak ucu ve topuk kaldırma", "Oturun, ayaklarınız yere düz bassın. Topuklarınız yerde kalarak ayak uçlarınızı kaldırın, sonra indirip bu kez topuklarınızı kaldırın. Kaval kemiğinin önündeki ve baldırdaki kasları ağrısız çalıştırır.", "10–15 tekrar, günde 2 kez")
+_ex2("ss_toe", "dm_toe", "Ayak ucu ve topuk kaldırma", "Oturun, ayaklarınız yere düz bassın. Topuklarınız yerde kalarak ayak uçlarınızı kaldırın, sonra indirip bu kez topuklarınızı kaldırın. Kaval kemiğinin önündeki ve baldırdaki kasları çalıştırır; ağrısız bir aralıkta yapın.", "10–15 tekrar, günde 2 kez")
 _ex2("ss_heel", "heel", "Tezgâha tutunarak topuk yükseltme", "Tezgâha tutunarak dik durun. İki topuğunuzu birlikte kaldırıp parmak uçlarınızda yükselin, 2 saniye bekleyip yavaşça inin. Ağrı yapmıyorsa zamanla tek ayakla yapabilirsiniz.", "10–15 tekrar, 2–3 set")
 _ex2("ss_arch", "ff_short", "Ayak kavsini kaldırma", "Oturun, ayağınız yere düz bassın. Ayak tabanınızdaki kasları sıkarak ayağınızı kısaltır gibi kavsinizi yükseltin; parmaklarınız kıvrılmasın, yerde düz kalsın. Birkaç saniye tutup gevşetin.", "10 tekrar, günde 2 kez")
 _ex2("ss_sls", "sls", "Tek ayak üzerinde durma", "Tezgâhın önünde dik durun, gerekirse bir elinizle hafifçe tutunun. Bir ayağınızı yerden kaldırıp dengede durun. Kolaylaştıkça tutunmadan ya da gözleriniz kapalı deneyin.", "30 saniye, her ayakla 3 kez")
 
 SS_FAQ = [
  ("Ne kadar dinlenmeliyim?", "Ağrıya yol açan aktiviteye en az iki-üç hafta ara verip sonra kademeli olarak dönmeniz önerilir. Bu sürede yüzme, bisiklet, eliptik bisiklet ya da yoga gibi kaval kemiğini daha az zorlayan hareketlerle aktif kalabilirsiniz."),
- ("Stres kırığı olup olmadığını nasıl anlarım?", "Kaval kemiği ağrısı genellikle iki bacakta ve 5 santimetreden geniş bir alanda olur. Ağrı küçük bir noktada toplanıyorsa, çoğunlukla tek bacaktaysa ve şişlik varsa stres kırığı olabilir. Röntgen başlangıçta normal görünebilir; bu durumda hekiminize başvurabilirsiniz. Kaval kemiği ağrısının tanısı çoğunlukla öykü ve muayeneyle konur: 46 sporcuyla yapılan bir çalışmada iki hekim birbirinden habersiz olarak hastaların %96’sında aynı tanıya vardı."),
- ("Tabanlık kullanmalı mıyım?", "Düz tabanlık ya da içe basma varsa bir ayak uzmanı tabanlık önerebilir. Ancak bir araştırmada tabanlık kullananlarda kaval kemiği ağrısı daha sık görülmüştü; bu, tabanlığın ağrıya yol açtığını değil, zaten risk taşıyan kişilerin tabanlık kullandığını gösteriyor olabilir. Kararı bir uzmanla birlikte verebilirsiniz."),
- ("Kimlerde daha sık görülür?", "Koşucuların yüzde 5 ile 35’inde görülür. Araştırmalarda kadınlarda, vücut kitle indeksi yüksek olanlarda, ayak kavsi belirgin çökenlerde, daha önce aynı ağrıyı yaşamış olanlarda ve koşuya yeni başlayanlarda daha sık bulunmuştur."),
+ ("Stres kırığı olup olmadığını nasıl anlarım?", "Kaval kemiği ağrısı genellikle iki bacakta ve 5 santimetreden geniş bir alanda olur. Ağrı küçük bir noktada toplanıyorsa stres kırığı olabilir; stres kırığında ağrı çoğunlukla tek bacaktadır ve bazen şişlik de olur. Stres kırığından şüpheleniyorsanız hekiminize başvurun; röntgen normal görünebileceği için daha ayrıntılı bir görüntüleme gerekebilir. Kaval kemiği ağrısının tanısı çoğunlukla öykü ve muayeneyle konur: 46 sporcuyla yapılan bir çalışmada iki klinisyen birbirinden habersiz olarak hastaların %96’sında aynı tanıya vardı."),
+ ("Tabanlık kullanmalı mıyım?", "Düz tabanlık ya da içe basma varsa bir ayak uzmanı tabanlık önerebilir. Ancak araştırmaları birleştiren bir analizde daha önce tabanlık kullanmış olanlarda kaval kemiği ağrısı daha sık görülmüştü; bu, tabanlığın ağrıya yol açtığını değil, zaten risk taşıyan kişilerin tabanlık kullandığını gösteriyor olabilir. Kararı bir uzmanla birlikte verebilirsiniz."),
+ ("Kimlerde daha sık görülür?", "Koşucuların yüzde 5 ile 35’inde görülür. Araştırmalarda kadınlarda, vücut kitle indeksi yüksek olanlarda, ayak kavsi belirgin çökenlerde, daha önce aynı ağrıyı yaşamış olanlarda ve koşu deneyimi daha az olanlarda daha sık bulunmuştur."),
 ]
 
 SS_SRC = [
@@ -21,7 +21,7 @@ SS_SRC = [
  "nidirect. " + ext("https://nidirect.gov.uk/conditions/shin-splints", "Shin splints") + ". Last updated 10 January 2025.",
  "Newman P, Witchalls J, Waddington G, Adams R. " + ext("https://doaj.org/article/63035df9eaf04e42ac9b4e87e645fcc3", "Risk factors associated with medial tibial stress syndrome in runners: a systematic review and meta-analysis") + ". Open Access Journal of Sports Medicine. 2013;4:229–241.",
  "Winters M, Eskes M, Weir A, et al. " + ext("https://doi.org/10.1007/s40279-013-0087-0", "Treatment of medial tibial stress syndrome: a systematic review") + ". Sports Med. 2013;43(12):1315–1333",
- "Winters M, Bakker EWP, Moen MH, Barten CC, Teeuwen R, Weir A. " + ext("https://bjsm.bmj.com/content/52/19/1267", "Medial tibial stress syndrome can be diagnosed reliably using history and physical examination") + ". Br J Sports Med. 2018;52(19):1267.",
+ "Winters M, Bakker EWP, Moen MH, Barten CC, Teeuwen R, Weir A. " + ext("https://bjsm.bmj.com/content/52/19/1267", "Medial tibial stress syndrome can be diagnosed reliably using history and physical examination") + ". Br J Sports Med. 2018;52(19):1267–1272.",
 ]
 
 SS_BODY = f'''<header class="page">
@@ -30,7 +30,7 @@ SS_BODY = f'''<header class="page">
     <p class="eyebrow">Hastalık rehberi</p>
     <h1>Kaval kemiği ağrısı (shin splints)</h1>
     <p class="lede">Koşmaya yeni başladınız ya da antrenmanı hızla artırdınız ve bacaklarınızın önünde, kaval kemiği boyunca sızı mı başladı? Kaval kemiği ağrısı, bacağa fazla yük binmesiyle, çoğu zaman koşu ve zıplama gibi tekrarlı darbelerle ortaya çıkar. Ciddi bir sorun değildir ve çoğu zaman birkaç haftada düzelir; asıl önemli olan, aynı hatayı tekrarlamadan kademeli olarak geri dönmektir.</p>
-    <p class="meta">Son güncelleme: 27 Ekim 2026</p>
+    <p class="meta">Son güncelleme: 10 Aralık 2026</p>
   </div>
 </header>
 
@@ -39,7 +39,7 @@ SS_BODY = f'''<header class="page">
     <div class="wrap">
       <div class="stats">
         <div class="stat"><b>%5–35</b><span>Koşucularda görülme oranı</span></div>
-        <div class="stat"><b>2–3 hafta</b><span>Ağrıya yol açan aktiviteye önerilen ara</span></div>
+        <div class="stat"><b>En az 2–3 hafta</b><span>Ağrıya yol açan aktiviteye önerilen ara</span></div>
         <div class="stat"><b>5 cm’den geniş</b><span>Tipik ağrı alanı; daha küçük bir noktadaki ağrı stres kırığını düşündürebilir</span></div>
         <div class="stat"><b>Birkaç hafta</b><span>Düzelmenin başlaması için gereken süre</span></div>
       </div>
@@ -116,7 +116,7 @@ SS_BODY = f'''<header class="page">
       <h2>Ne zaman hekime başvurmalı?</h2>
       <ul class="dots redflags">
         <li>Evde önlemlere rağmen ağrı geçmiyor ya da artıyorsa</li>
-        <li>Ağrı küçük bir noktada toplanıyor, çoğunlukla tek bacakta ve şişlikle birlikteyse (stres kırığı olabilir)</li>
+        <li>Ağrı küçük bir noktada toplanıyorsa (stres kırığı olabilir; çoğunlukla tek bacakta, bazen şişlikle birlikte)</li>
         <li>Egzersiz sırasında giderek artan, kramp gibi bir ağrı olup dinlenince hızla geçiyorsa</li>
         <li>Aynı gün: ağrı çok şiddetliyse ya da bacağınızı yaraladıysanız</li>
       </ul>

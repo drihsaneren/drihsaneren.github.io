@@ -35,13 +35,13 @@ SV["ks_band"] = fig(GRD +
 
 _ex2("ks_sq", "ks_ball", "Dizlerle top sıkma", "Sırtüstü uzanın, dizleriniz bükülü, ayaklarınız dizlerinizle aynı hizada olsun. Dizlerinizin arasına bir top ya da yastık koyun ve dizlerinizi birbirine bastırarak nazikçe sıkın.", "5 saniye tutun, 10–20 tekrar, günde 2 kez")
 _ex2("ks_br", "ks_bridge", "Toplu köprü", "Aynı pozisyonda, dizlerinizin arasında top ya da yastık varken kalça ve karın kaslarınızı sıkarak kalçanızı kaldırın. Yukarı çıkarken topu da hafifçe sıkın, birkaç saniye tutup yavaşça inin.", "10–20 tekrar, günde 2 kez")
-_ex2("ks_lo", "ks_low", "Alttaki bacağı kaldırma", "Ağrılı tarafınızın üzerine yan yatın. Üstteki bacağınızı dizden bükerek öne, yere koyun; alttaki bacağınız düz kalsın. Kalçanızı sabit tutarak alttaki bacağınızı yukarı kaldırın, 5 saniye tutup indirin.", "10–20 tekrar, günde 2 kez")
+_ex2("ks_lo", "ks_low", "Alttaki bacağı kaldırma", "Ağrılı tarafınızın üzerine yan yatın. Üstteki bacağınızı dizden bükerek öne, yere koyun; alttaki bacağınız düz kalsın. Kalçanızı sabit tutarak alttaki bacağınızı yukarı kaldırın, sonra yavaşça indirin.", "10–20 tekrar, günde 2 kez")
 _ex2("ks_bd", "ks_band", "Lastik bantla bacağı içe çekme", "Lastik bandı sabit bir yere bağlayın ve ağrılı bacağınızın ayak bileğine geçirin. Bacağınız yana açıkken dizleriniz birbirine değene kadar bacağınızı içe çekin, yavaşça geri bırakın.", "10–12 tekrar, günde 2–3 kez")
 
 KS_FAQ = [
  ("Egzersiz yaparken ağrı olursa ne yapmalıyım?", "Hafif bir rahatsızlık kabul edilebilir, ama egzersizler belirtilerinizi belirgin şekilde artırmamalı. Bir egzersiz çok ağrıtıyorsa tekrar sayısını ya da sıklığını azaltın; yine de ağrıtıyorsa bırakın ve bir hekime ya da fizyoterapiste danışın."),
  ("Buz mu, sıcak mı?", "İlk 2–3 günde buz kullanın: nemli bir havluya sarılı buzu ya da donmuş bezelye paketini 15–20 dakika, 2–3 saatte bir uygulayın; buz yanığına dikkat edin. Bu dönemde sıcak banyo, sıcak uygulama, alkol ve masajdan kaçının; şişliği artırabilirler."),
- ("Ne zaman koşabilirim, spora dönebilirim?", "Zorlanmaların çoğu yaklaşık 2 haftada belirgin şekilde düzelir. Yeniden zarar görmemek için koşu gibi zorlu egzersizlerden 8 haftaya kadar kaçınmanız önerilir; ciddi zorlanmaların iyileşmesi aylar sürebilir. Spora, ağrısız yürüyebildiğinizde ve gücünüz neredeyse tamamen geri döndüğünde, bir fizyoterapistle birlikte kademeli dönmek en güvenlisidir. Norveç'te 35 yarı profesyonel futbol takımıyla (652 oyuncu) yapılan bir çalışmada, sezon öncesinde haftada üç, sezon boyunca haftada bir kez yapılan Kopenhag addüksiyon egzersizi programı kasık sorunlarının görülme olasılığını %41 azalttı; spora döndükten sonra bu tür bir güçlendirme programına devam etmek yararlı olabilir."),
+ ("Ne zaman koşabilirim, spora dönebilirim?", "Zorlanmaların çoğu 2 hafta sonra daha iyi hissettirir. Yeniden zarar görmemek için koşu gibi zorlu egzersizlerden 8 haftaya kadar kaçınmanız önerilir; ciddi zorlanmaların iyileşmesi aylar sürebilir. Bir NHS broşürüne göre spora dönmeden önce şişlik kalmamış olmalı, kalçanızı rahatça hareket ettirebilmeli, gücünüz tam ya da tama yakın geri dönmüş olmalı ve bacağınıza topallamadan yük verebilmelisiniz. Norveç'te 35 yarı profesyonel futbol takımıyla (652 oyuncu) yapılan bir çalışmada, sezon öncesinde haftada üç, sezon boyunca haftada bir kez yapılan Kopenhag addüksiyon egzersizi programı kasık sorunlarının görülme olasılığını %41 azalttı; spora döndükten sonra bu tür bir güçlendirme programına devam etmek yararlı olabilir."),
  ("Koltuk değneği kullanmalı mıyım?", "Gerekirse ilk birkaç gün kısa süreliğine koltuk değneği ya da başka bir yürüme yardımcısı kullanabilirsiniz. Rahat ettikçe bacağınızı korurken nazikçe hareket ettirmeye başlayın; erken ve hafif hareket iyileşmeyi destekler, tutukluğu ve güç kaybını önler."),
 ]
 
@@ -59,8 +59,8 @@ KS_BODY = f'''<header class="page">
     <a class="back" href="bilgi.html">{BACK}Bilgi köşesi</a>
     <p class="eyebrow">Hastalık rehberi</p>
     <h1>Kasık zorlanması</h1>
-    <p class="lede">Futbolda ani bir yön değiştirme, dönme ya da tekme atma ya da ıslak zeminde kayma sırasında kasıkta veya iç uylukta ağrı mı başladı? Bu genellikle iç uyluk kaslarının fazla gerilmesiyle olan bir kasık zorlanmasıdır. İlk günlerde doğru bakım ve ardından kademeli güçlendirme egzersizleriyle çoğu kişi birkaç hafta içinde belirgin şekilde düzelir.</p>
-    <p class="meta">Son güncelleme: 24 Ekim 2026</p>
+    <p class="lede">Futbolda ani bir yön değiştirme, dönme ya da tekme atma ya da ıslak zeminde kayma sırasında kasıkta veya iç uylukta ağrı mı başladı? Bu genellikle iç uyluk kaslarının fazla gerilmesiyle olan bir kasık zorlanmasıdır. İlk günlerde doğru bakım ve ardından kademeli güçlendirme egzersizleriyle çoğu kişi birkaç hafta içinde daha iyi hisseder.</p>
+    <p class="meta">Son güncelleme: 10 Aralık 2026</p>
   </div>
 </header>
 
@@ -69,7 +69,7 @@ KS_BODY = f'''<header class="page">
     <div class="wrap">
       <div class="stats">
         <div class="stat"><b>48–72 saat</b><span>İlk bakım dönemi; egzersizlere bundan sonra başlanır</span></div>
-        <div class="stat"><b>2 hafta</b><span>Zorlanmaların çoğunun belirgin şekilde düzeldiği süre</span></div>
+        <div class="stat"><b>2 hafta</b><span>Zorlanmaların çoğunun daha iyi hissettirdiği süre</span></div>
         <div class="stat"><b>8 hafta</b><span>Koşu gibi zorlu egzersizlerden kaçınma süresi</span></div>
         <div class="stat"><b>5–7 gün</b><span>Hâlâ yürümekte zorlanıyorsanız hekime başvurun</span></div>
       </div>
