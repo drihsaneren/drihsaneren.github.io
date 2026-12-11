@@ -908,3 +908,5 @@ Aynı gün: Katılım belgelerinin altına "Kişisel gelişim sertifikaları" (A
 
 10 Aralık 2026: günlük denetim — kas gevşetme, kasık zorlanması, kaval kemiği ağrısı (DENETIM.md). Kas gevşetmedeki "27 çalışma" kutusu "27 araştırma" yapıldı (EN bellekte DOST molası için "27 trials" birimi var). Çeviri tur93. Sonraki batch: tur94 (önce i18n/done içindeki en büyük numaraya bakın).
 10 Aralık 2026 (kullanıcı isteği): Sertifikalar listesinde "Athletic Pubalgia Course" satırına kurum eklendi: "· Primephysio (İngiltere)" (site/index.bak_fb.html; kurum bilgisi artık bekleniyor değil). Çeviri tur94. Sonraki batch: tur95.
+
+11 Aralık 2026: günlük denetim — köprücük kemiği kırığı, koşucu dizi, kübital tünel sendromu (DENETIM.md). Kübital tünelde kortizon %28/%30 ters yazılmıştı (iğne %30, plasebo %28). Köprücükteki araç/spor/ağır yük süreleri ameliyat sonrası (ORIF) broşüründen; atıf açıkça yazıldı. Çeviri tur95. Sonraki batch: tur96 (önce i18n/done içindeki en büyük numaraya bakın).

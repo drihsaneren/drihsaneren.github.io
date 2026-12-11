@@ -16,10 +16,10 @@ _ex2("cu_roll", "ly_shrug", "Omuz çevirme", "Dik oturun ya da ayakta durun, omu
 
 CU_FAQ = [
  ("Karpal tünel sendromundan farkı ne?", "Karpal tünel sendromunda bilekteki median sinir sıkışır ve daha çok başparmak, işaret ve orta parmak uyuşur. Kübital tünel sendromunda ise dirsekteki ulnar sinir etkilenir; uyuşma serçe parmakta ve yüzük parmağının serçe parmak tarafındaki yarısındadır."),
- ("Gece ateli işe yarar mı?", "Dirseği gece daha düz tutmak sinirin gerilmesini azaltır. Bir NHS broşürü, atelin ya da havlu sargısının 6–8 hafta her gece kullanılmasını, düzelme sürüyorsa 12 haftaya kadar devam edilmesini öneriyor. Hafif ve orta düzeyde belirtisi olan 51 kişide yapılan küçük bir araştırmada ise yalnızca yazılı bilgilendirme, iş etkinliklerini iyileştirmede ve gece ağrısını azaltmada atel ya da sinir kaydırma eklemek kadar etkili bulundu; kanıtın kalitesi düşük. Bu çalışmanın yayınında 6. ayda hastaların yaklaşık %90’ının düzeldiği bildirildi; araştırmacılara göre şikâyetin nedenlerini ve onu artıran hareketleri öğrenmek, bu hastalarda iyi sonucun anahtarı."),
- ("Kortizon iğnesi yardımcı olur mu?", "55 kişilik bir araştırmada kortizon iğnesi 3. ayda plaseboya göre fark yaratmadı: olumlu sonuç oranı iğne grubunda %28, plasebo grubunda %30’du."),
+ ("Gece ateli işe yarar mı?", "Dirseği gece daha düz tutmak sinirin gerilmesini azaltır. Bir NHS broşürü, atelin ya da havlu sargısının 6–8 hafta her gece kullanılmasını, düzelme sürüyorsa 12 haftaya kadar devam edilmesini öneriyor. Hafif ve orta düzeyde belirtisi olan 51 kişide yapılan küçük bir araştırmada ise yalnızca yazılı bilgilendirme, iş etkinliklerini iyileştirmede ve gece ağrısını azaltmada atel ya da sinir kaydırma eklemek kadar etkili bulundu; kanıtın kalitesi düşük. Bu çalışmanın yayınında 6. ayda hastaların yaklaşık %90’ının düzeldiği bildirildi; araştırmacılara göre hafif ve orta düzeyde belirtisi olanlar, şikâyetin nedenleri ve siniri zorlayan hareketlerden kaçınma konusunda bilgilendirildiğinde gidiş iyidir."),
+ ("Kortizon iğnesi yardımcı olur mu?", "55 kişilik bir araştırmada kortizon iğnesi 3. ayda plaseboya göre fark yaratmadı: olumlu sonuç oranı iğne grubunda %30, plasebo grubunda %28’di."),
  ("Ameliyat ne zaman gerekir?", "Belirtiler ağırsa ya da atel, öneriler ve egzersizlere rağmen ilerliyorsa ameliyat düşünülebilir. Ameliyatın asıl amacı güçsüzlüğün ve kas erimesinin ilerlemesini önlemektir. Araştırmalarda sinir üzerindeki dokuyu gevşetmek ile siniri yerinden taşımak benzer sonuç verdi (6–12 ayda yaklaşık %70’e karşı %75 düzelme); siniri taşımada yara enfeksiyonu daha sıktı."),
- ("Ameliyattan sonra ne zaman işe dönerim?", "Bir NHS broşürüne göre hafif işlere 1–2 hafta, ağır işlere yaklaşık 3–6 hafta sonra dönülebilir; ilk 4 hafta ağır kaldırma ve sıkı kavramadan kaçınılır. Uyuşma çoğu zaman düzelir ama bu yavaş olabilir; güç kaybının toparlanması da zaman alır ve tam olmayabilir."),
+ ("Ameliyattan sonra ne zaman işe dönerim?", "Bir NHS broşürüne göre hafif işlere 1–2 hafta, ağır işlere yaklaşık 3–6 hafta sonra dönülebilir; ilk 4 hafta kola aşırı yük bindiren hareketlerden (örneğin sandalyeden kollarınızla itilerek kalkmak ya da sıkı kavramak) kaçınılır. Uyuşma çoğu zaman düzelir ama bu yavaş olabilir; güç kaybının toparlanması da zaman alır ve tam olmayabilir."),
 ]
 
 CU_SRC = [
@@ -36,7 +36,7 @@ CU_BODY = f'''<header class="page">
     <p class="eyebrow">Hastalık rehberi</p>
     <h1>Kübital tünel sendromu (dirsekte sinir sıkışması)</h1>
     <p class="lede">Serçe parmağınız ve yüzük parmağınızın yarısı uyuşuyor ya da karıncalanıyor mu; özellikle sabah uyandığınızda ya da telefonla uzun konuştuktan sonra? Dirseğin iç yanından geçen ulnar sinir sıkıştığında ya da tahriş olduğunda kübital tünel sendromu ortaya çıkar. Çoğu kişide dirseği uzun süre bükülü tutmamak ve geceleri dirseği düz tutmak gibi basit önlemlerle belirtiler yatışır.</p>
-    <p class="meta">Son güncelleme: 16 Ekim 2026</p>
+    <p class="meta">Son güncelleme: 11 Aralık 2026</p>
   </div>
 </header>
 
@@ -46,7 +46,7 @@ CU_BODY = f'''<header class="page">
       <div class="stats">
         <div class="stat"><b>Gece ve sabah</b><span>Belirtilerin en sık görüldüğü zamanlar</span></div>
         <div class="stat"><b>6–8 hafta</b><span>Gece ateli ya da havlu sargısının önerilen kullanım süresi</span></div>
-        <div class="stat"><b>%28</b><span>Kortizon iğnesinde olumlu sonuç oranı; plaseboda %30</span></div>
+        <div class="stat"><b>%30</b><span>Kortizon iğnesinde olumlu sonuç oranı; plaseboda %28 (anlamlı fark yok)</span></div>
         <div class="stat"><b>%70</b><span>Ameliyatla siniri gevşetenlerde 6–12 ayda düzelme oranı</span></div>
       </div>
     </div>
@@ -82,7 +82,7 @@ CU_BODY = f'''<header class="page">
         <div class="kind"><span class="n">1</span><h3>Geceleri dirseği düz tutun</h3><p>Katlanmış bir el havlusunu dirseğinize sarıp çok sıkmadan bantlayabilir ya da eczaneden bir dirsek ateli alabilirsiniz. Düzelme birkaç hafta sürebilir.</p></div>
         <div class="kind"><span class="n">2</span><h3>Dirseğe yaslanmayın</h3><p>Dirseğinizin iç yanına yaslanmaktan ve baskı yapmaktan kaçının. Sinirin üzerine gelen bir dirsek pedi işe yarayabilir.</p></div>
         <div class="kind"><span class="n">3</span><h3>Bükülü kalmayı azaltın</h3><p>Telefonda kulaklık kullanın, klavyeyi masanın kenarına yakın tutun. Sık ara verin, el pozisyonunuzu değiştirin ve tuttuğunuz şeyleri sıkı kavramayın.</p></div>
-        <div class="kind"><span class="n">4</span><h3>Bilgi de tedavidir</h3><p>Belirtileri artıran pozisyonları bilmek ve değiştirmek, erken dönemde en önemli tedavidir. Çoğu kişi basit önerilerle düzelir; ameliyat nadiren gerekir.</p></div>
+        <div class="kind"><span class="n">4</span><h3>Bilgi de tedavidir</h3><p>Belirtileri artıran hareket ve pozisyonlardan kaçınmak ya da onları değiştirmek, erken dönemde temel tedavidir. Çoğu kişi basit önerilerle düzelir; ameliyat nadiren gerekir.</p></div>
       </div>
     </div>
   </section>
@@ -91,7 +91,7 @@ CU_BODY = f'''<header class="page">
     <div class="wrap">
       <p class="eyebrow">Evde egzersiz</p>
       <h2>Sinire iyi gelen iki egzersiz</h2>
-      <p class="soft">Egzersiz sırasında hafif bir rahatsızlık olabilir, ama kısa sürede geçmeli. Belirtileriniz artarsa tekrar sayısını azaltın ya da egzersizi bırakıp bir uzmana danışın.</p>
+      <p class="soft">Egzersizden sonra kısa süren hafif bir rahatsızlık normaldir. Belirtileriniz artarsa tekrar sayısını azaltın ya da egzersizi bırakıp bir uzmana danışın.</p>
       {ex_grid(["cu_glide", "cu_roll"], "ex four")}
     </div>
   </section>

@@ -11,9 +11,9 @@ _ex2("kl_stick", "cf_stickf", "Sopa ile dışa döndürme", "3. haftadan sonra b
 
 KL_FAQ = [
  ("Ameliyat gerekir mi?", "Nadiren. Köprücük kemiği kırıklarının çoğu kol askısı ve egzersizlerle iyileşir; ameliyat yalnızca çok kötü kırıklarda gerekir. Karar röntgen ve muayene sonrası hekiminizle birlikte verilir. İngiltere'de yerinden oynamış orta bölüm kırığı olan 301 yetişkinle yapılan bir çalışmada, 9. ayda kemiğin kaynamama oranı ameliyat edilenlerde %0,8, ameliyatsız izlenenlerde %11 oldu; omuz işlevi puanları ise yalnızca 6. hafta ve 3. ayda ameliyat grubunda daha iyiydi."),
- ("Kırık yerindeki şişlik kalıcı mı?", "Kırığın üzerinde bir tümsek oluşması beklenen bir durumdur. Bu tümsek 12 ay içinde küçülür, ama küçük bir tümsek kalabilir."),
- ("Ne zaman araba kullanabilirim?", "Bir NHS broşürüne göre kendinizi yeterli ve güvende hissediyorsanız 4. haftadan itibaren. Askıyı takarken araç kullanmayın."),
- ("Spora ne zaman dönebilirim?", "Bir NHS broşürüne göre kurbağalama yüzmeye 6–8 hafta, serbest stil yüzme ve golfe 3 ay, futbol, raket sporları ve binicilik gibi temas ve düşme riski olan sporlara 6 ay sonra dönülebilir. Ağır yük kaldırmaya en az 3 ay ara verin. Kesin süreyi hekiminiz belirler."),
+ ("Kırık yerindeki tümsek kalıcı mı?", "Kırığın üzerinde bir tümsek oluşması beklenen bir durumdur. Bu tümsek 12 ay içinde küçülür, ama küçük bir tümsek kalabilir."),
+ ("Ne zaman araba kullanabilirim?", "Ameliyat olan hastalar için hazırlanmış bir NHS broşürüne göre, kendinizi yeterli ve güvende hissediyorsanız 4. haftadan itibaren. Ameliyatsız tedavide süreyi hekiminize sorun. Askıyı takarken araç kullanmayın."),
+ ("Spora ne zaman dönebilirim?", "Ameliyat olan hastalar için hazırlanmış bir NHS broşürüne göre kurbağalama yüzmeye 6–8 hafta, serbest stil yüzme ve golfe 3 ay, futbol, raket sporları ve binicilik gibi temas ve düşme riski olan sporlara 6 ay sonra dönülebilir; ağır yük kaldırmaya ameliyattan sonra en az 3 ay ara verilir. Ameliyatsız tedavi gören hastalar için hazırlanmış başka bir NHS broşürü, ağır yük kaldırmaktan ilk 6 hafta boyunca kaçınmayı öneriyor. Kesin süreyi hekiminiz belirler."),
  ("Çocuklarda iyileşme farklı mı?", "Evet, daha hızlıdır. Çocuklarda köprücük kemiği kırığı genellikle 3–4 haftada, yetişkinlerde 6–8 haftada iyileşir."),
 ]
 
@@ -21,7 +21,7 @@ KL_SRC = [
  "NHS. " + ext("https://www.nhs.uk/conditions/broken-collarbone/", "Broken collarbone") + ". Page last reviewed: 2 August 2023.",
  "East Sussex Healthcare NHS Trust. " + ext("https://www.esht.nhs.uk/wp-content/uploads/2026/01/2025.pdf", "Clavicle (collar bone) fracture (displaced)") + ". November 2025.",
  "Oxford University Hospitals NHS Foundation Trust. " + ext("https://www.ouh.nhs.uk/media/mlfjrk0i/116943clavicle.pdf", "Clavicle fracture") + ". October 2025.",
- "United Lincolnshire Teaching Hospitals NHS Trust. " + ext("https://www.ulh.nhs.uk/wp-content/uploads/2025/07/Clavicle-fracture.pdf", "Clavicle fracture") + ". ULHT-LFT-4054, June 2025.",
+ "United Lincolnshire Teaching Hospitals NHS Trust. " + ext("https://www.ulh.nhs.uk/wp-content/uploads/2025/07/Clavicle-fracture.pdf", "Clavicle fracture ORIF (open reduction, internal fixation): physiotherapy advice for patients after surgery") + ". ULHT-LFT-4054 v1, June 2025.",
  "Lenza M, Faloppa F. " + ext("https://www.cochrane.org/evidence/CD007121_non-surgical-interventions-treating-broken-collarbone-adolescents-and-adults", "Conservative interventions for treating middle third clavicle fractures in adolescents and adults") + ". Cochrane Database Syst Rev. 2016;(12):CD007121",
  "Ahrens PM, Garlick NI, Barber J, Tims EM. " + ext("https://discovery.ucl.ac.uk/id/eprint/1571994/", "The Clavicle Trial: a multicenter randomized controlled trial comparing operative with nonoperative treatment of displaced midshaft clavicle fractures") + ". J Bone Joint Surg Am. 2017;99(16):1345–1354.",
 ]
@@ -32,7 +32,7 @@ KL_BODY = f'''<header class="page">
     <p class="eyebrow">Hastalık rehberi</p>
     <h1>Köprücük kemiği kırığı</h1>
     <p class="lede">Düşerken omzunuzun ya da elinizin üzerine mi geldiniz, omzunuzda şişlik ve şekil değişikliği mi var? Köprücük kemiği kırıklarının çoğu ameliyatsız, kol askısıyla iyileşir. Yetişkinlerde iyileşme yaklaşık 6–8 hafta, çocuklarda 3–4 hafta sürer. Bu dönemde dirsek, el ve omuz egzersizleri tutukluğu önler ve kolunuzu yeniden kullanmanızı kolaylaştırır.</p>
-    <p class="meta">Son güncelleme: 10 Kasım 2026</p>
+    <p class="meta">Son güncelleme: 11 Aralık 2026</p>
   </div>
 </header>
 
@@ -43,7 +43,7 @@ KL_BODY = f'''<header class="page">
         <div class="stat"><b>2–3 hafta</b><span>Kol askısının genellikle kullanıldığı süre</span></div>
         <div class="stat"><b>6–8 hafta</b><span>Yetişkinlerde iyileşme süresi</span></div>
         <div class="stat"><b>3–4 hafta</b><span>Çocuklarda iyileşme süresi</span></div>
-        <div class="stat"><b>3 ay</b><span>Ağır yük kaldırmaya dönmeden önce beklenmesi önerilen en kısa süre</span></div>
+        <div class="stat"><b>3 ay</b><span>Ameliyat sonrasında ağır yük kaldırmaya dönmeden önce önerilen en kısa süre</span></div>
       </div>
     </div>
   </section>
@@ -87,7 +87,7 @@ KL_BODY = f'''<header class="page">
     <div class="wrap">
       <p class="eyebrow">Evde egzersiz</p>
       <h2>Kolu hareketli tutan altı egzersiz</h2>
-      <p class="soft">İlk dört egzersize hemen, günde 3–5 kez başlayabilirsiniz. Masada kaydırma ve sopa ile dışa döndürme genellikle sonraki haftalarda eklenir. Hareketleri yavaş yapın; şiddetli ağrı olursa durun. 6. haftadan sonra, ağrının izin verdiği ölçüde kolunuzu baş üstüne kaldırmaya başlayabilirsiniz.</p>
+      <p class="soft">İlk dört egzersize hemen, günde 4–5 kez başlayabilirsiniz. Masada kaydırma ve sopa ile dışa döndürme genellikle sonraki haftalarda eklenir. Hareketleri yavaş yapın; şiddetli ağrı olursa durun. 6. haftadan sonra, ağrının izin verdiği ölçüde kolunuzu baş üstüne kaldırmaya başlayabilirsiniz.</p>
       {ex_grid(["kl_post", "kl_elbow", "kl_grip", "kl_pend", "kl_slide", "kl_stick"])}
     </div>
   </section>
