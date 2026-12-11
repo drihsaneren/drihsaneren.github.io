@@ -1807,6 +1807,31 @@ IL_COGENG = '''<svg viewBox="0 0 320 180" aria-hidden="true"><rect width="320" h
 <circle cx="236" cy="108" r="8" fill="#8fa476" stroke="none"/><path d="M236 120 V146 M236 128 L224 138 M236 128 L248 140"/></g>
 <circle cx="158" cy="122" r="8" fill="#e2ab47"/><path d="M158 134 V150 M158 140 L146 134 M158 140 L170 134" fill="none" stroke="#e2ab47" stroke-width="6" stroke-linecap="round"/>
 <path d="M100 130 H138 M178 130 H216" stroke="rgba(236,229,207,.35)" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 6"/></svg>'''
+IL_SOAI = '''<svg viewBox="0 0 320 180" aria-hidden="true"><rect width="320" height="180" fill="#223020"/>
+<path d="M30 160 H290" stroke="rgba(236,229,207,.18)" stroke-width="2"/>
+<path d="M120 26 V152" stroke="rgba(236,229,207,.32)" stroke-width="2" stroke-dasharray="4 6"/>
+<g>
+<path d="M60 116 V74 C60 50 100 50 100 74 V88 C108 80 118 86 113 96 L101 110 V116 Z" fill="#ece5cf" opacity=".92"/>
+<g fill="#8fa476"><circle cx="80" cy="74" r="4"/><circle cx="80" cy="92" r="4"/><circle cx="71" cy="83" r="4"/><circle cx="89" cy="83" r="4"/></g><circle cx="80" cy="83" r="3.5" fill="#e2ab47"/>
+<rect x="56" y="116" width="48" height="26" rx="5" fill="#ece5cf" opacity=".92"/>
+<path d="M60 129 l6 -6 l6 6 l6 -6 l6 6 l6 -6 l6 6 l6 -6" fill="none" stroke="#e2ab47" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M64 142 V150 M96 142 V150" stroke="rgba(236,229,207,.6)" stroke-width="2"/>
+<circle cx="64" cy="152" r="4.5" fill="#e2ab47"/><circle cx="96" cy="152" r="4.5" fill="#8fa476"/>
+</g>
+<g transform="translate(240 0) scale(-1 1)">
+<path d="M60 116 V74 C60 50 100 50 100 74 V88 C108 80 118 86 113 96 L101 110 V116 Z" fill="#ece5cf" opacity=".92"/>
+<g fill="#8fa476"><circle cx="80" cy="74" r="4"/><circle cx="80" cy="92" r="4"/><circle cx="71" cy="83" r="4"/><circle cx="89" cy="83" r="4"/></g><circle cx="80" cy="83" r="3.5" fill="#e2ab47"/>
+<rect x="56" y="116" width="48" height="26" rx="5" fill="#ece5cf" opacity=".92"/>
+<path d="M60 129 l6 -6 l6 6 l6 -6 l6 6 l6 -6 l6 6 l6 -6" fill="none" stroke="#e2ab47" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M64 142 V150 M96 142 V150" stroke="rgba(236,229,207,.6)" stroke-width="2"/>
+<circle cx="64" cy="152" r="4.5" fill="#e2ab47"/><circle cx="96" cy="152" r="4.5" fill="#8fa476"/>
+</g>
+<path d="M236 24 L252 78 M284 24 L268 78" stroke="#8fa476" stroke-width="11" stroke-linecap="butt"/>
+<path d="M236 24 L252 78 M284 24 L268 78" stroke="rgba(236,229,207,.35)" stroke-width="3"/>
+<circle cx="260" cy="106" r="28" fill="#e2ab47"/>
+<circle cx="260" cy="106" r="20" fill="none" stroke="#223020" stroke-opacity=".35" stroke-width="3"/>
+<path d="M245 95 A18 18 0 0 1 262 87" fill="none" stroke="rgba(255,255,255,.45)" stroke-width="3" stroke-linecap="round"/>
+<path d="M260 94 L263.5 102.5 L272.4 102.9 L265.5 108.6 L267.8 117.3 L260 112.4 L252.2 117.3 L254.5 108.6 L247.6 102.9 L256.5 102.5 Z" fill="#223020" fill-opacity=".3"/></svg>'''
 NEWS = [
  dict(il=IL_NOBEL, g="beyin", cat="Nobel 2026", feat=True, date="Ekim 2026",
       title="Işık, ayna ve buz: 2026 Nobel ödülleri",
@@ -1814,6 +1839,12 @@ NEWS = [
       point="Üçünün de çıkış noktası, o gün hiçbir işe yaramayacak gibi görünen bir meraktı: bir gölet yosunu, hesaba uymayan bir tepkime ve buzun dibinde çakan bir ışık. Üçünü de canlandırmalarla, sade bir dille anlattım.",
       src=[("STAT, 5 Ekim 2026", "https://www.statnews.com/2026/10/05/nobel-prize-medicine-2026-winner-deisseroth-hegemann-nagel/"), ("IceCube, 6 Ekim 2026", "https://icecube.wisc.edu/news/awards/2026/10/francis-halzen-icecube-principal-investigator-wins-2026-physics-nobel-prize/"), ("Forbes, 7 Ekim 2026", "https://www.forbes.com/sites/michaeltnietzel/2026/10/07/the-2026-nobel-prize-in-chemistry-is-awarded-to-henri-kagan-and-kenso-soai/"), ("Nobel Ödülü, Ekim 2026", "https://www.nobelprize.org/all-nobel-prizes-2026/")],
       rel=("Canlandırmalı anlatımı aç", "nobel-2026.html")),
+ dict(il=IL_SOAI, g="gen", cat="Nobel 2026", date="Aralık 2026",
+      title="Eldivenler, kuvars tozu ve madalya: Kenso Soai Nobel'ini Stockholm'da aldı",
+      text="2026 Nobel Kimya Ödülü'nü Fransız kimyacı Henri Kagan'la paylaşan, Tokyo Bilim Üniversitesi'nden 76 yaşındaki Kenso Soai, madalyasını ve diplomasını, Alfred Nobel'in ölüm yıl dönümü olan 10 Aralık'ta Stockholm Konser Salonu'nda yapılan törende İsveç Kralı XVI. Carl Gustaf'ın elinden aldı. Soai'nin bulduğu tepkimede, birbirinin ayna görüntüsü olan iki molekül biçiminden birinin şans eseri oluşan küçücük fazlası bütün tepkimeyi ele geçiriyor; sonunda ürünün neredeyse tamamı o biçimden oluşabiliyor. Soai törenden sonra şöyle dedi: “Madalyayı bizzat almak beni derinden duygulandırdı. Çok anlamlı bir ödül; ağırlığını hissediyorum.” Ödül ziyafetine de katılan Soai, konuşmasında kimyanın daha önce görülmemiş yapı ve işlevlerde moleküller yaratma gücünü vurguladı.",
+      point="Ödülün konusu olan sağ ve sol ellilik, tören haftasının ayrıntılarına da yansıdı. Stockholm'a gitmeden önce, 20 Kasım'da Tokyo'daki kutlama resepsiyonunda İsveç'in Tokyo Büyükelçiliği ona, “sağ elli” ve “sol elli” moleküller üzerine araştırmasına gönderme olarak bir çift geleneksel İsveç eldiveni (Lovikka) hediye etti. Soai 6 Aralık'ta Stockholm'daki Nobel Ödülü Müzesi'ne, ödülü getiren tepkimenin sağ ve sol elli biçimlerini aynalarla gösteren bir molekül modelini ve 1999'da yayımladığı bir çalışmanın deneyinde kullanıp yıllarca sakladığı kuvars tozunu bağışladı; 8 Aralık'ta da Stockholm Üniversitesi'nde Nobel konferansını verdi. Ödülü paylaştığı Henri Kagan'ın konferansını ise kendisi yerine Stéphane Bellemin-Laponnaz sundu.",
+      src=[("Jiji Press (nippon.com), 11 Aralık 2026", "https://www.nippon.com/en/articles/-/58768"), ("NobelPrize.org, Ekim 2026", "https://www.nobelprize.org/prizes/chemistry/2026/popular-information/"), ("İsveç'in Tokyo Büyükelçiliği, Kasım 2026", "https://www.swedenabroad.se/en/embassies/japan-tokyo/embassy-of-sweden-hosts-nobel-prize-celebratory-reception/"), ("Jiji Press (nippon.com), 7 Aralık 2026", "https://www.nippon.com/en/articles/-/58483"), ("Jiji Press (nippon.com), 8 Aralık 2026", "https://www.nippon.com/en/articles/-/58590"), ("İsveç Kraliyet Bilimler Akademisi, Aralık 2026", "https://www.kva.se/en/event/the-nobel-lectures-2026-2/")],
+      rel=("Ödülün canlandırmalı anlatımı", "nobel-2026.html#kimya")),
  dict(il=IL_TREX, g="hareket", cat="Kas gücü", date="Kasım 2026",
       title="Zayıflama ilacı kullanırken güç egzersizi: daha az kas kaybı, daha fazla güç",
       text="Batı Avustralya Üniversitesi'nden araştırmacıların 9 Kasım 2026'da Nature Medicine'de yayımladığı T-REx çalışmasında, obezitesi olan ya da fazla kilolu olup kiloya bağlı bir sağlık sorunu bulunan, diyabeti olmayan ve hareketsiz 50–70 yaş arası 120 kişi (erkekler ve menopoz sonrası kadınlar, eşit sayıda) 40 hafta boyunca haftada bir tirzepatid iğnesi kullandı. Rastgele seçilen yarısı ayrıca haftada üç kez, egzersiz fizyologlarının gözetiminde bir saatlik, giderek ağırlaşan güç egzersizi yaptı. İki grup da yaklaşık 22 kilo verdi ve yağ kayıpları benzerdi. Ancak egzersiz yapanlar yağsız dokudan (kas dahil) yaklaşık dörtte bir daha az kaybetti: 3,6 kg'a karşı 4,7 kg. Egzersiz yapanlar üç güç testinin üçünde de güçlendi; yalnızca ilaç kullananların gücü ise üçünde de azaldı.",
@@ -2312,7 +2343,7 @@ NEWS_BODY = f'''<header class="page">
     <p class="eyebrow">Bilim gündemi</p>
     <h1>Geleceğin tıbbı, bugün</h1>
     <p class="lede">Tıbbın öncü alanlarındaki önemli gelişmelerin kısa ve anlaşılır özetleri. Her haberin altında kaynağı var.</p>
-    <p class="meta">Son güncelleme: 6 Aralık 2026</p>
+    <p class="meta">Son güncelleme: 11 Aralık 2026</p>
   </div>
 </header>
 <main>
