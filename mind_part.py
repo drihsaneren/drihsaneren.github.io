@@ -939,7 +939,7 @@ BA_FAQ = [
 
 BA_SRC = [
  "Ekers D, Webster L, Van Straten A, Cuijpers P, Richards D, Gilbody S. " + ext("https://durham-repository.worktribe.com/output/1427994/behavioural-activation-for-depression-an-update-of-meta-analysis-of-effectiveness-and-sub-group-analysis", "Behavioural activation for depression; an update of meta-analysis of effectiveness and sub group analysis") + ". PLoS One. 2014;9(6):e100100.",
- "Richards DA, Ekers D, McMillan D, et al. Cost and Outcome of Behavioural Activation versus Cognitive Behavioural Therapy for Depression (COBRA): a randomised, controlled, non-inferiority trial. Lancet. 2016;388(10047):871–880. Özet: " + ext("https://evidence.nihr.ac.uk/alert/simpler-cheaper-therapy-behavioural-activation-can-be-as-good-as-cbt-for-treating-depression/", "NIHR Evidence, Simpler, cheaper therapy – behavioural activation – can be as good as CBT for treating depression") + ", 5 October 2016.",
+ "Richards DA, Ekers D, McMillan D, et al. Cost and Outcome of Behavioural Activation versus Cognitive Behavioural Therapy for Depression (COBRA): a randomised, controlled, non-inferiority trial. Lancet. 2016;388(10047):871–880. Özet: " + ext("https://evidence.nihr.ac.uk/alert/simpler-cheaper-therapy-behavioural-activation-can-be-as-good-as-cbt-for-treating-depression/", "NIHR Evidence, Simpler, cheaper therapy (behavioural activation) can be as good as CBT for treating depression") + ", 5 October 2016.",
  "National Institute for Health and Care Excellence. " + ext("https://www.nice.org.uk/guidance/ng222/chapter/Recommendations", "Depression in adults: treatment and management (NG222)") + ". 2022.",
  "East London NHS Foundation Trust. " + ext("https://www.elft.nhs.uk/sites/default/files/2022-05/behavioural-activation.pdf", "Behavioural activation") + ".",
  "Healthy WA (Government of Western Australia). " + ext("https://www.health.wa.gov.au/sitecore/content/Healthy-WA/Articles/A_E/Behavioural-activation-fun-and-achievement", "Behavioural activation: fun and achievement") + ".",
@@ -951,7 +951,7 @@ BA_BODY = f'''<header class="page">
     <p class="eyebrow">Kendine iyi bak</p>
     <h1>Küçük adımlar planlayıcısı</h1>
     <p class="lede">Ruh hâli düştüğünde insan, keyif aldığı ve yapması gereken şeylerden yavaş yavaş uzaklaşır; bu da ruh hâlini daha da düşürür. Davranışsal aktivasyon bu döngüyü küçük ve planlı adımlarla kırar; depresyonda etkili bulunmuş bir terapi yöntemidir. Aşağıdaki planlayıcıyla haftanızı küçük adımlarla kurun ve her adımın size nasıl geldiğini görün.</p>
-    <p class="meta">Son güncelleme: 11 Ekim 2026</p>
+    <p class="meta">Son güncelleme: 12 Aralık 2026</p>
   </div>
 </header>
 
@@ -962,7 +962,7 @@ BA_BODY = f'''<header class="page">
         <div class="stat"><b>26 çalışma</b><span>Davranışsal aktivasyonu inceleyen meta-analiz; 1.524 kişi, depresyonda etkili</span></div>
         <div class="stat"><b>440 kişi</b><span>Bilişsel davranışçı terapiyle karşılaştıran çalışma; 12 ayda sonuçlar benzerdi</span></div>
         <div class="stat"><b>17,7 → 8,4</b><span>Aynı çalışmada davranışsal aktivasyon grubunun depresyon puanı (PHQ-9), 12 ayda</span></div>
-        <div class="stat"><b>5–10 dakika</b><span>Başlangıç için yeterli bir adım</span></div>
+        <div class="stat"><b>Küçük başlayın</b><span>Kaynaklardaki örnekler 5–10 dakikalık adımlar</span></div>
       </div>
     </div>
   </section>
@@ -999,7 +999,7 @@ BA_BODY = f'''<header class="page">
           </div>
           <div>
             <h3>2. Ne zaman?</h3>
-            <p class="hint">Bir ya da birkaç gün seçin. Başta haftaya 3–5 adım yeterli; planı fazla doldurmayın.</p>
+            <p class="hint">Bir ya da birkaç gün seçin. Başta birkaç adım yeterli; planı fazla doldurmayın.</p>
             <div class="seg days" role="group" aria-label="Günler" id="ba-days"></div>
             <div class="seg" role="group" aria-label="Saat" id="ba-time">
               <button type="button" data-v="m" aria-pressed="false">Sabah</button>
@@ -1056,8 +1056,8 @@ BA_BODY = f'''<header class="page">
     <div class="wrap">
       <h2>Nasıl kullanılır?</h2>
       <div class="kinds">
-        <div class="kind"><span class="n">1</span><h3>Üç tür adım</h3><p><b>Gündelik</b> işler hayatı kolaylaştırır (yıkanmak, yemek yapmak), <b>gerekli</b> işler ertelendikçe büyür (fatura ödemek), <b>keyif veren</b> etkinlikler bağ ve keyif getirir. Üçünden de seçin.</p></div>
-        <div class="kind"><span class="n">2</span><h3>Küçültün</h3><p>Bütün mutfağı değil beş tabağı yıkayın; bir bölüm değil beş sayfa okuyun. Miktar yerine süre hedefleyin: 10 dakika yeter.</p></div>
+        <div class="kind"><span class="n">1</span><h3>Üç tür adım</h3><p><b>Gündelik</b> işler (yıkanmak, yemek yapmak), <b>gerekli</b> işler (fatura ödemek) ve <b>keyif veren</b> etkinlikler. Kaynaklar üçü arasında denge kurmayı öneriyor; üçünden de seçin.</p></div>
+        <div class="kind"><span class="n">2</span><h3>Küçültün</h3><p>Bütün mutfağı değil beş tabağı yıkayın; bir bölüm değil beş sayfa okuyun. Miktar yerine süre hedefleyin: örneğin 10 dakika.</p></div>
         <div class="kind"><span class="n">3</span><h3>Ne, ne zaman, nerede, kiminle</h3><p>"Akşam 7'de mutfakta, tek başıma tezgâhı silmek" gibi somut yazın. Planı ilk haftalarda fazla doldurmayın.</p></div>
         <div class="kind"><span class="n">4</span><h3>Önce ve sonra puanlayın</h3><p>Her adımdan önce ve sonra ruh hâlinizi puanlamak, hangi etkinliğin size iyi geldiğini görmenizi sağlar. Haftada bir planınızı gözden geçirin.</p></div>
       </div>
@@ -1068,12 +1068,12 @@ BA_BODY = f'''<header class="page">
     <div class="wrap two">
       <div>
         <h2>Araştırma ne buldu?</h2>
-        <p class="soft">26 çalışmayı ve 1.524 kişiyi kapsayan meta-analizde davranışsal aktivasyon, depresyon belirtilerini karşılaştırma gruplarına göre belirgin biçimde azalttı. Çalışmaların çoğunun kalitesi düşüktü ve izlem süreleri kısaydı.</p>
+        <p class="soft">26 çalışmayı ve 1.524 kişiyi kapsayan meta-analizde davranışsal aktivasyon, karşılaştırma gruplarıyla yapılan analizde (25 çalışma, 1.088 kişi) depresyon belirtilerini belirgin biçimde azalttı. Çalışmaların çoğunun kalitesi düşüktü ve izlem süreleri kısaydı.</p>
       </div>
       <ul class="dots" style="align-self:center">
         <li>İngiltere'de depresyonu olan 440 yetişkinle yapılan COBRA çalışmasında, beş günlük eğitim almış ruh sağlığı çalışanlarının uyguladığı davranışsal aktivasyon, terapistlerin uyguladığı bilişsel davranışçı terapi kadar etkiliydi.</li>
         <li>12 ayda depresyon puanı davranışsal aktivasyon grubunda 17,7'den 8,4'e, bilişsel davranışçı terapi grubunda 17,4'ten 8,4'e indi.</li>
-        <li>Davranışsal aktivasyonun maliyeti yaklaşık %21 daha düşüktü.</li>
+        <li>Davranışsal aktivasyonu uygulamanın maliyeti yaklaşık %21 daha düşüktü.</li>
         <li>İngiltere'deki depresyon kılavuzu, bireysel davranışsal aktivasyonu tedavi seçenekleri arasında sayıyor.</li>
       </ul>
     </div>
@@ -1159,7 +1159,7 @@ BA_JS = '''<script>
       $('ba-ok').onclick = function(){ st.log.push({id: rating.id, n: rating.n, c: rating.c, d: iso(dayDate(rating.i)), b: +bi.value, a: +ai.value}); if (st.log.length > 200) st.log = st.log.slice(-200); rating = null; save(); render(); };
       $('ba-no').onclick = function(){ rating = null; render(); }; } }
   }
-  function rateBox(){ return '<div class="ba-rate"><p>' + esc(S.before) + '</p><div class="rr"><input type="range" min="0" max="10" step="1" value="4" id="ba-b" aria-label="' + esc(S.before) + '"><b id="ba-bv">4</b></div>' +
+  function rateBox(){ return '<div class="ba-rate"><p>' + esc(S.before) + '</p><div class="rr"><input type="range" min="0" max="10" step="1" value="5" id="ba-b" aria-label="' + esc(S.before) + '"><b id="ba-bv">5</b></div>' +
     '<p>' + esc(S.after) + '</p><div class="rr"><input type="range" min="0" max="10" step="1" value="5" id="ba-a" aria-label="' + esc(S.after) + '"><b id="ba-av">5</b></div>' +
     '<div class="controls"><button type="button" class="cta" id="ba-ok">' + esc(S.save) + '</button><button type="button" class="cta ghost" id="ba-no">' + esc(S.cancel) + '</button></div></div>'; }
   $('ba-week').addEventListener('click', function(e){
@@ -1176,7 +1176,7 @@ BA_JS = '''<script>
     function sg(v){ v = Math.round(v * 10) / 10; return (v > 0 ? '+' : v < 0 ? '−' : '±') + String(Math.abs(v)).replace('.', EN ? '.' : ','); }
     var fmt = function(s){ var p = s.split('-'), d = new Date(+p[0], +p[1] - 1, +p[2]); return DS[(d.getDay() + 6) % 7] + ' ' + d.getDate() + '.' + (d.getMonth() + 1); };
     box.innerHTML = '<div class="ba-sum"><div><b>' + thisWeek + '</b><span>' + esc(S.s_done) + '</span></div><div><b>' + sg(avg) + '</b><span>' + esc(S.s_avg) + '</span></div>' +
-      '<div><b style="font-size:19px;line-height:1.3;padding-top:6px">' + esc(best.n) + '</b><span>' + esc(S.s_best) + ' (' + sg(best.s / best.k) + ')</span></div></div>' +
+      (best.s / best.k > 0 ? '<div><b style="font-size:19px;line-height:1.3;padding-top:6px">' + esc(best.n) + '</b><span>' + esc(S.s_best) + ' (' + sg(best.s / best.k) + ')</span></div>' : '') + '</div>' +
       '<h3 style="font-size:16px;margin:10px 0 4px">' + esc(S.log_h) + '</h3><ul class="ba-log">' + L.slice(-8).reverse().map(function(l){ var c = l.a - l.b;
         return '<li><span><i class="cat ' + l.c + '"></i>' + esc(fmt(l.d)) + ' · ' + esc(l.n) + '</span><b class="' + (c > 0 ? 'up' : c < 0 ? 'dn' : '') + '">' + l.b + ' → ' + l.a + '</b></li>'; }).join('') + '</ul>' + clearBtn();
     bindClear();

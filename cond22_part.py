@@ -10,7 +10,7 @@ _ex2("cx_cat", "cat", "Kedi-deve", "Ellerinizin ve dizlerinizin üzerinde durun.
 _ex2("cx_walk", "walk", "Kısa yürüyüş molaları", "Uzun süre oturmak ağrıyı artırabileceği için her 30–45 dakikada bir kalkıp birkaç dakika yürüyebilirsiniz.", "Gün içinde sık sık")
 
 CX_FAQ = [
- ("Kuyruk sokumu ağrısı ne kadar sürer?", "Ağrı çoğu zaman birkaç haftada azalır, ancak bazen daha uzun sürebilir. Uzun süredir devam eden ağrısı olan hastaların izlendiği bir çalışmada, kişilerin yarısından fazlasında 3 yıl sonra da belirgin yakınma sürüyordu. Bu yüzden geçmeyen ağrıda erken değerlendirme yararlı olabilir. Fizyoterapi yöntemlerini inceleyen 9 çalışmalık bir derlemede şok dalga tedavisi ağrıyı azaltıp işlevi iyileştirdi; manuel tedavi en çok yeni başlayan ağrıda etkiliydi, ama etkisi zamanla azaldı. Çalışmalar küçük ve izlem süreleri kısa olduğu için kesin bir öneri yapılamıyor."),
+ ("Kuyruk sokumu ağrısı ne kadar sürer?", "Ağrı çoğu zaman birkaç haftada azalır, ancak bazen daha uzun sürebilir. Uzun süredir devam eden ağrısı olan hastaların izlendiği bir çalışmada, kişilerin yarısından fazlasında 3 yıl sonra da belirgin yakınma sürüyordu. Birkaç haftada geçmeyen ağrıda bir hekime başvurmanız önerilir. Fizyoterapi yöntemlerini inceleyen 9 çalışmalık bir derlemede şok dalga tedavisi ağrıyı azaltıp işlevi iyileştirdi; manuel tedavi en çok yeni başlayan ağrıda etkiliydi, ama etkisi zamanla azaldı. Çalışmalar küçük ve izlem süreleri kısa olduğu için kesin bir öneri yapılamıyor."),
  ("Nasıl bir minder kullanmalıyım?", "Kuyruk sokumu için özel tasarlanmış minderler otururken baskıyı azaltabilir. Kuyruk sokumunu boşta bırakan farklı biçimleri var; size en rahat geleni deneyerek seçebilirsiniz."),
  ("Kortizon iğnesi yaptırmalı mıyım?", "Ev önlemleri ve fizyoterapiye rağmen geçmeyen ağrıda, kuyruk sokumunun eklemine ya da çevresindeki sinir düğümüne (ganglion impar) yapılan enjeksiyonlar seçenekler arasında yer alır ve çalışmalarda ağrıyı azalttığı görülmüştür. Bu kararı, ağrınızın süresini ve şiddetini göz önüne alarak hekiminizle birlikte verebilirsiniz."),
  ("Ameliyat gerekir mi?", "Nadiren. Ameliyat (kuyruk sokumunun bir kısmının ya da tamamının alınması), diğer tedavilerin işe yaramadığı durumlarda gündeme gelir. Bir çalışmada ameliyat olanların yaklaşık %70'inde 2 yılda anlamlı düzelme görüldü; yara sorunları ise ameliyatın bilinen riskleri arasında."),
@@ -21,7 +21,7 @@ CX_SRC = [
  "Patel R, Appannagari A, Whang PG. " + ext("https://link.springer.com/article/10.1007/s12178-008-9028-1", "Coccydynia") + ". Curr Rev Musculoskelet Med. 2008;1(3–4):223–226.",
  "Mazzoleni MG, Maffulli N, Bardazzi T, Memminger M, Bertini FA, Migliorini F. " + ext("https://aoj.amegroups.org/article/view/9061/html", "Management of coccygodynia: talking points from a systematic review of recent clinical trials") + ". Ann Joint. 2025;10:9.",
  "Lirette LS, Chaiban G, Tolba R, Eissa H. " + ext("https://pmc.ncbi.nlm.nih.gov/articles/PMC3963058", "Coccydynia: an overview of the anatomy, etiology, and treatment of coccyx pain") + ". Ochsner J. 2014;14(1):84–87",
- "Blanco-Diaz M, Palacios LR, Martinez-Cerón MDR, Perez-Dominguez B, Diaz-Mohedo E. " + ext("https://riuma.uma.es/entities/publication/74b1eb03-af91-4c44-98cf-c4c99a3b016f", "Physiotherapy approaches for coccydynia: evaluating effectiveness and clinical outcomes") + ". BMC Musculoskelet Disord. 2025;26(1):514.",
+ "Blanco-Diaz M, Ruiz Palacios L, Martinez-Cerón MDR, Perez-Dominguez B, Diaz-Mohedo E. " + ext("https://riuma.uma.es/entities/publication/74b1eb03-af91-4c44-98cf-c4c99a3b016f", "Physiotherapy approaches for coccydynia: evaluating effectiveness and clinical outcomes") + ". BMC Musculoskelet Disord. 2025;26(1):514.",
 ]
 
 CX_BODY = f'''<header class="page">
@@ -30,7 +30,7 @@ CX_BODY = f'''<header class="page">
     <p class="eyebrow">Hastalık rehberi</p>
     <h1>Kuyruk sokumu ağrısı (koksidini)</h1>
     <p class="lede">Kuyruk sokumu ağrısı, omurganın en alt ucunda, kalçaların hemen üstünde hissedilen ağrıdır. Oturunca, otururken ayağa kalkınca ve öne eğilince artar. Çoğu zaman düşme, doğum ya da uzun süre oturmayla ilişkilidir ve büyük çoğunluğu ameliyatsız yöntemlerle düzelir.</p>
-    <p class="meta">Son güncelleme: 11 Ekim 2026</p>
+    <p class="meta">Son güncelleme: 12 Aralık 2026</p>
   </div>
 </header>
 
@@ -96,16 +96,16 @@ CX_BODY = f'''<header class="page">
   <section>
     <div class="wrap">
       <h2>Tedavi seçenekleri</h2>
-      <p class="soft">2025'te yayımlanan sistematik derleme, 16 çalışmada 858 hastayı inceledi. Önerilen yol, önce ameliyatsız yöntemleri denemek ve gerekirse adım adım ilerlemek. Yeni başlayan (2 aydan kısa süren) ağrıda ilk adım, en az 8 hafta boyunca kuyruk sokumunu yükten korumak, oturuşu düzenlemek, kabızlığı önlemek ve ağrı kesici kullanmaktır; 2 aydan uzun süren ağrıda dinamik röntgen ve MR ile ayrıntılı değerlendirme yapılabilir.</p>
+      <p class="soft">2025'te yayımlanan sistematik derleme, 16 çalışmada 858 hastayı inceledi. Derlemeye göre kuyruk sokumu ağrısının tedavisi için henüz standart bir kılavuz yok; yazarlar ilk adım olarak ameliyatsız yöntemleri ve farklı uzmanlıkların birlikte çalıştığı bir yaklaşımı öneriyor.</p>
       <ul class="tx">
-        <li><b>Fizyoterapi</b><span>Kuyruk sokumu çevresindeki kaslara yönelik elle tedavi, pelvik taban çalışmaları ve egzersiz. Elle yapılan uygulamanın etkisi çalışmalarda hafif düzeyde bulundu; bantlama ile egzersizin birlikte kullanıldığı bir çalışmada ağrı ve işlev 1 ayda düzeldi.</span></li>
+        <li><b>Fizyoterapi</b><span>Kuyruk sokumu çevresindeki kaslara yönelik elle tedavi, pelvik taban çalışmaları ve egzersiz. Elle tedavi en çok yeni başlayan ağrıda etkili bulundu, ama etkisi zamanla azaldı; makattan yapılan elle uygulamanın etkisi bir çalışmada hafif düzeyde kaldı; bantlama ile egzersizin birlikte kullanıldığı bir çalışmada ağrı ve işlev 1 ayda düzeldi.</span></li>
         <li><b>Şok dalga tedavisi (ESWT)</b><span>Birkaç küçük randomize çalışmada ağrıyı azalttı; bir çalışmada etkisi kortizon iğnesinden daha uzun sürdü. Umut verici, ancak daha büyük çalışmalara ihtiyaç var.</span></li>
         <li><b>Enjeksiyonlar</b><span>Kortizonlu iğne ya da kuyruk sokumunun önündeki sinir düğümüne (ganglion impar) yapılan blok, geçmeyen ağrıda seçenekler arasındadır. Eski bir çalışmada iğne tek başına hastaların %59'unda, kuyruk sokumuna elle yapılan uygulamayla birlikte %85'inde başarılı oldu.</span></li>
         <li><b>Radyofrekans</b><span>Sinirlerin ısıyla uyuşturulması; şimdilik az ve düşük kaliteli çalışma var.</span></li>
         <li><b>Ameliyat</b><span>Diğer yöntemler işe yaramadığında, kuyruk sokumunun bir kısmı ya da tamamı alınabilir. Yayımlanan başarı oranları %60 ile %91 arasında; en iyi sonuç, kuyruk sokumu aşırı hareketli ya da kaymış olanlarda alınıyor. En sık sorun yara enfeksiyonu (%22'ye kadar).</span></li>
       </ul>
       <div class="callout">
-        <p>Uzun süredir devam eden ağrısı olan hastaların izlendiği bir çalışmada, yarıdan fazlasında 3 yıl sonra da belirgin yakınma sürüyordu. Birkaç haftada düzelmeyen ağrıda bir hekime ya da fizyoterapiste başvurmak, doğru tedaviye erken başlamanıza yardımcı olabilir.</p>
+        <p>Uzun süredir devam eden ağrısı olan hastaların izlendiği bir çalışmada, yarıdan fazlasında 3 yıl sonra da belirgin yakınma sürüyordu. Birkaç haftada düzelmeyen ağrıda bir hekime ya da fizyoterapiste başvurabilirsiniz.</p>
       </div>
     </div>
   </section>

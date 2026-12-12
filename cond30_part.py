@@ -22,19 +22,19 @@ SV["ub_sbend"] = fig(GRD +
     "Duvarda yana eğilme")
 
 EXT["ub_trot"] = ("Oturarak gövde döndürme", "Sandalyeye dik oturun, ayaklarınız yere bassın, kollarınızı göğsünüzde çapraz yapın. Kalçanızı oynatmadan gövdenizi yavaşça sağa çevirin, rahat olan son noktada 2–3 saniye bekleyin, sonra aynı şekilde sola çevirin.", "Her yöne 10–20 tekrar, günde 2–3 kez")
-EXT["ub_sbend"] = ("Duvarda yana eğilme", "Sırtınızı duvara verin, ayaklarınız kalça genişliğinde açık olsun. Sırtınızı duvardan ayırmadan gövdenizi yavaşça yana eğin; eliniz bacağınızın yanından aşağı kaysın. Gövdenizin yanında hafif bir gerginlik hissedin, doğrulup öbür yana geçin.", "Her yana 10 tekrar, günde 2–3 kez")
+EXT["ub_sbend"] = ("Duvarda yana eğilme", "Sırtınızı duvara verin, ayaklarınız kalça genişliğinde açık olsun. Sırtınızı duvardan ayırmadan gövdenizi yavaşça yana eğin; eliniz bacağınızın yanından aşağı kaysın. Gövdenizin yanında hafif bir gerginlik hissedin, doğrulup öbür yana geçin.", "Her yana 10–20 tekrar, günde 2–3 kez")
 
 UB_FAQ = [
  ("Kürek kemiklerimin arasındaki ağrı kalpten olabilir mi?", "Nadiren olabilir. Kalp krizinde ağrı genellikle göğüste sıkışma ya da baskı şeklindedir; kola, boyuna ve çeneye yayılabilir, nefes darlığı, terleme ve bulantı eşlik edebilir. Aniden başlayan, yırtılır gibi çok şiddetli göğüs ya da sırt ağrısı ise ana atardamarın (aort) yırtılmasının belirtisi olabilir. Bu belirtilerde beklemeden 112’yi arayın. Hareketle ve pozisyonla değişen ağrı daha çok kas ve eklemlerden kaynaklanır, ama bu tek başına kalbi dışlamaz."),
  ("Ağrı boyundan gelebilir mi?", "Evet. Boyundaki bir sinir kökü sıkıştığında kürek kemiği bölgesinde ağrı sık görülür ve bazen kol ağrısından haftalar önce başlayabilir. Kola yayılan ağrı, uyuşma ya da güçsüzlük varsa boyun fıtığı rehberine bakabilir, bir hekime ya da fizyoterapiste başvurabilirsiniz."),
- ("Ne kadar sürer?", "Göğüs omurgası güçlü bir yapıdır ve çoğu kişi basit önlemlerle iyileşir. Şikâyetler birkaç hafta, bazen birkaç ay sürebilir. Hareketli kalmak ve egzersizleri düzenli yapmak iyileşmeyi destekler."),
- ("Çocuğumun sırtı ağrıyor, çantadan mı?", "Olabilir, ama tek neden olmayabilir. Araştırmalarda sırt ağrısı çocuk ve gençlerde, özellikle kızlarda, yetişkinlerden daha sık bildirilmiş; sırt çantası kullanımı ilişkili bulunan etkenlerden biri. Stres, uyku ve hareket alışkanlıkları gibi etkenlere de bakmak gerekir. Ağrı geçmiyorsa ya da uyarı işaretleri varsa çocuğunuzu bir hekime gösterebilirsiniz."),
+ ("Ne kadar sürer?", "Göğüs omurgası güçlü bir yapıdır ve çoğu kişi basit önlemlerle iyileşir. Şikâyetler birkaç hafta, bazen birkaç ay sürebilir. Süre; hareket düzeyi, stres, genel sağlık ve yaşam tarzına göre değişebilir."),
+ ("Çocuğumun sırtı ağrıyor, çantadan mı?", "Olabilir, ama tek neden olmayabilir. Araştırmalarda sırt ağrısı çocuk ve gençlerde, özellikle kızlarda, yetişkinlerden daha sık bildirilmiş; sırt çantası kullanımı ilişkili bulunan etkenlerden biri. Ruhsal sağlık ve bazı sporlar gibi başka etkenler de ilişkili bulunmuş. Ağrı geçmiyorsa ya da uyarı işaretleri varsa çocuğunuzu bir hekime gösterebilirsiniz."),
 ]
 
 UB_SRC = [
  "Berkshire Healthcare NHS Foundation Trust. " + ext("https://www.berkshirehealthcare.nhs.uk/advice/mid-back-pain", "Mid-back pain") + ". Self-care advice, version 1, February 2026.",
- "Briggs AM, Smith AJ, Straker LM, Bragge P. " + ext("https://doaj.org/article/e56a433d4c66476f902b286d1093b8d4", "Thoracic spine pain in the general population: prevalence, incidence and associated factors in children, adolescents and adults. A systematic review") + ". BMC Musculoskeletal Disorders. 2009;10:77.",
- "Carmichael J, Weber KA, Rubinstein S, Svoboda E, Bade M. " + ext("https://pure.amsterdamumc.nl/en/publications/scapular-pain-in-cervical-radiculopathy-a-scoping-review/", "Scapular pain in cervical radiculopathy: a scoping review") + ". North American Spine Society Journal. 2025;23:100619.",
+ "Briggs AM, Smith AJ, Straker LM, Bragge P. " + ext("https://doi.org/10.1186/1471-2474-10-77", "Thoracic spine pain in the general population: prevalence, incidence and associated factors in children, adolescents and adults. A systematic review") + ". BMC Musculoskeletal Disorders. 2009;10:77.",
+ "Carmichael J, Weber KA II, Rubinstein S, Svoboda E, Bade M. " + ext("https://doi.org/10.1016/j.xnsj.2025.100619", "Scapular pain in cervical radiculopathy: a scoping review") + ". North American Spine Society Journal. 2025;23:100619.",
  "NHS. " + ext("https://www.nhs.uk/conditions/heart-attack/symptoms/", "Symptoms of a heart attack") + ". Page last reviewed 31 March 2026.",
  "HSE. " + ext("https://www.hse.ie/conditions/aortic-dissection/symptoms-of-aortic-dissection", "Symptoms of aortic dissection") + ".",
 ]
@@ -44,8 +44,8 @@ UB_BODY = f'''<header class="page">
     <a class="back" href="bilgi.html">{BACK}Bilgi köşesi</a>
     <p class="eyebrow">Hastalık rehberi</p>
     <h1>Kürek kemiği arası ağrı (sırt ağrısı)</h1>
-    <p class="lede">Kürek kemiklerinin arasında ya da sırtın ortasında hissedilen sızı, yanma ya da batma çok sık görülür. Göğüs omurgası güçlü bir yapıdır ve çoğu kişi basit önlemler ve düzenli hareketle iyileşir. Yine de bu bölgeye boyundan ve nadiren kalp gibi iç organlardan ağrı yansıyabildiği için, hangi belirtilerde beklememek gerektiğini bilmek önemlidir.</p>
-    <p class="meta">Son güncelleme: 14 Ekim 2026</p>
+    <p class="lede">Kürek kemiklerinin arasında ya da sırtın ortasında hissedilen sızı ya da batma çok sık görülür. Göğüs omurgası güçlü bir yapıdır ve çoğu kişi basit önlemler ve düzenli hareketle iyileşir. Yine de bu bölgeye boyundan ve nadiren kalp gibi iç organlardan ağrı yansıyabildiği için, hangi belirtilerde beklememek gerektiğini bilmek önemlidir.</p>
+    <p class="meta">Son güncelleme: 12 Aralık 2026</p>
   </div>
 </header>
 
@@ -53,10 +53,10 @@ UB_BODY = f'''<header class="page">
   <section>
     <div class="wrap">
       <div class="stats">
-        <div class="stat"><b>%16–20</b><span>Araştırmalarda bildirilen yaşam boyu görülme oranı; çalışmalar arasında farklar büyük</span></div>
-        <div class="stat"><b>Gençlerde daha sık</b><span>Çocuk ve gençlerde, özellikle kızlarda, yetişkinlerden daha sık bildirilmiş</span></div>
+        <div class="stat"><b>%16–20</b><span>Ergenlerde yapılan araştırmalarda bildirilen yaşam boyu görülme oranı; çalışmalar arasında farklar büyük</span></div>
+        <div class="stat"><b>Gençlerde daha sık</b><span>Çoğu araştırmada çocuk ve gençlerde, özellikle kızlarda, yetişkinlerden daha sık bildirilmiş</span></div>
         <div class="stat"><b>Haftalar – aylar</b><span>Şikâyetlerin sürebileceği zaman; çoğu kişi basit önlemlerle iyileşir</span></div>
-        <div class="stat"><b>Günde 2–3 kez</b><span>Önerilen egzersiz sıklığı, her harekette 10–20 tekrar</span></div>
+        <div class="stat"><b>Günde 2–3 kez</b><span>Bir NHS broşürünün esneme hareketleri için önerdiği sıklık, her harekette 10–20 tekrar</span></div>
       </div>
     </div>
   </section>
@@ -76,7 +76,7 @@ UB_BODY = f'''<header class="page">
       <div>
         <h2>Neden olur?</h2>
         <ul class="dots">
-          <li><b>Kaslar ve eklemler:</b> En sık neden budur. Ağrı hareketle, dönmekle ve pozisyonla değişir.</li>
+          <li><b>Kaslar ve eklemler:</b> Ağrı hareketle, dönmekle ve pozisyonla değişir.</li>
           <li><b>Boyun:</b> Boyundaki bir sinir kökü sıkıştığında ağrı kürek kemiği bölgesine yansıyabilir.</li>
           <li><b>İlişkili etkenler:</b> Araştırmalarda başka kas ve eklem ağrıları, sırt çantası, duruş, stres ve yaşam tarzı ilişkili bulunmuş; ama bunların hepsi kesin neden değildir.</li>
           <li><b>Nadiren iç organlar:</b> Kalp ve ana atardamar (aort) gibi organlardan da bu bölgeye ağrı yansıyabilir.</li>
@@ -89,10 +89,10 @@ UB_BODY = f'''<header class="page">
     <div class="wrap">
       <h2>Neler iyi gelir?</h2>
       <div class="kinds">
-        <div class="kind"><span class="n">1</span><h3>Hareketli kalın</h3><p>Göğüs omurgası güçlüdür. Ağrının izin verdiği ölçüde günlük işlerinize devam etmek iyileşmeyi destekler.</p></div>
+        <div class="kind"><span class="n">1</span><h3>Hareketli kalın</h3><p>Göğüs omurgası güçlüdür. Çoğu kişi basit önlemlerle iyileşir; hafif egzersizleri az ve sık yapın.</p></div>
         <div class="kind"><span class="n">2</span><h3>Pozisyon değiştirin</h3><p>Uzun süre oturmak ağrıyı artırabilir. Masa başında sık sık kalkıp birkaç adım atabilir, omuzlarınızı gevşetebilirsiniz.</p></div>
-        <div class="kind"><span class="n">3</span><h3>Düzenli egzersiz</h3><p>Aşağıdaki hareketleri 10–20 tekrar, günde 2–3 kez yapabilirsiniz. Hafif bir gerginlik normaldir, ağrıyı zorlamayın.</p></div>
-        <div class="kind"><span class="n">4</span><h3>Nefes ve gevşeme</h3><p>Stres sırt kaslarını gerebilir. Yavaş nefes ve gevşeme için <a href="uc-kapi.html">Üç Kapı</a> ya da <a href="kas-gevsetme.html">kas gevşetme</a> sayfasını deneyebilirsiniz.</p></div>
+        <div class="kind"><span class="n">3</span><h3>Düzenli egzersiz</h3><p>Esneme hareketlerini 10–20 tekrar, günde 2–3 kez yapabilirsiniz; diğer hareketlerin dozu kartlarında yazıyor. Hafif bir gerginlik normaldir, ağrıyı zorlamayın.</p></div>
+        <div class="kind"><span class="n">4</span><h3>Nefes ve gevşeme</h3><p>Şikâyetlerin ne kadar süreceği stres, hareket düzeyi, genel sağlık ve yaşam tarzına göre değişebilir. Yavaş nefes ve gevşeme için <a href="uc-kapi.html">Üç Kapı</a> ya da <a href="kas-gevsetme.html">kas gevşetme</a> sayfasını deneyebilirsiniz.</p></div>
       </div>
       <p class="soft" style="margin-top:18px">Masa başında çalışıyorsanız <a href="masa-basi.html">masa başı rehberine</a>, duruşunuz öne doğruysa <a href="kambur-durus.html">kambur duruş rehberine</a> de bakabilirsiniz.</p>
     </div>
