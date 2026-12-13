@@ -14,7 +14,7 @@ EXT["bext"] = ("Ayakta arkaya esneme", "Ayağa kalkın, ayaklarınız omuz geni�
 DESK_FAQ = [
  ("Dik oturmak zorunda mıyım?", "Hayır. Tek bir ideal duruşun var olduğunu ya da 'yanlış' duruşlardan kaçınmanın bel ağrısını önlediğini gösteren güçlü bir kanıt yok. Omurga sağlam bir yapıdır; farklı pozisyonlarda rahatça oturabilirsiniz. Önemli olan uzun süre aynı pozisyonda kalmamak ve sık sık hareket etmektir."),
  ("Ayakta çalışma masası işe yarar mı?", "Oturma süresini azaltmaya yardım eder. İngiltere'de yapılan bir çalışmada ayarlanabilir masa ve destek programı, 12. ayda iş gününde oturma süresini yaklaşık 82 dakika azalttı; kas-iskelet şikâyetlerine etkisi ise tutarlı değildi. Uzun süre ayakta durmak da yorucudur; amaç oturma ve ayakta durma arasında dönüşümlü çalışmaktır."),
- ("Spor yapıyorum, uzun süre oturmak yine de zararlı mı?", "Günde 8 saatten fazla oturan ama günde 60–75 dakika orta yoğunlukta hareket eden kişilerde, uzun oturma ölüm riskinde belirgin bir artışla ilişkili bulunmadı. Bu bir gözlem çalışmasıdır; riskin tamamen ortadan kalktığını göstermez. Dünya Sağlık Örgütü de oturma süresini sınırlamayı ve bu süreyi her yoğunlukta hareketle değiştirmeyi öneriyor. 2026'da The Lancet'te yayımlanan ve hareketin cihazla ölçüldüğü 135 binden fazla kişiyi kapsayan analizde, günde 30 dakika daha az oturmanın ölümlerin tahminen %7'sini önleyebileceği hesaplandı."),
+ ("Spor yapıyorum, uzun süre oturmak yine de zararlı mı?", "Günde 8 saatten fazla oturan ama günde 60–75 dakika orta yoğunlukta hareket eden kişilerde, uzun oturma hayati riskte belirgin bir artışla ilişkili bulunmadı. Bu bir gözlem çalışmasıdır; riskin tamamen ortadan kalktığını göstermez. Dünya Sağlık Örgütü de oturma süresini sınırlamayı ve bu süreyi her yoğunlukta hareketle değiştirmeyi öneriyor. 2026'da The Lancet'te yayımlanan ve hareketin cihazla ölçüldüğü 135 binden fazla kişiyi kapsayan analizde, en hareketli yaklaşık %20'lik kesim dışındaki herkes günde 30 dakika daha az otursaydı ölümlerin yaklaşık %7'sinin önlenebileceği tahmin edildi; en az hareket eden %20'lik kesimde bu oran yaklaşık %3'tü. Bu, gözlem verilerine dayanan bir modelleme tahminidir."),
  ("Ne sıklıkla mola vermeliyim?", "Kesin bir süre için güçlü bir kanıt yok. Pratikte yarım saatte bir, en azından saatte bir kalkıp birkaç dakika hareket etmek iyi bir hedeftir. Telefonla konuşurken ayağa kalkmak, su almaya yürümek gibi küçük alışkanlıklar da sayılır."),
  ("Boynum ya da belim ağrıyorsa ne yapmalıyım?", "Çoğu boyun ve bel ağrısı ciddi bir nedene bağlı değildir ve hareketle azalır. <a href=\"boyun-agrisi.html\">Boyun ağrısı</a> ve <a href=\"bel-agrisi.html\">bel ağrısı</a> rehberlerindeki egzersizleri deneyebilirsiniz. Ağrı birkaç haftada düzelmiyorsa bir fizyoterapiste başvurun."),
 ]
@@ -23,7 +23,7 @@ DESK_SRC = [
  "Bull FC, Al-Ansari SS, Biddle S, et al. " + ext("https://pubmed.ncbi.nlm.nih.gov/33239350/", "World Health Organization 2020 guidelines on physical activity and sedentary behaviour") + ". Br J Sports Med. 2020;54(24):1451-1462.",
  "Ekelund U, Steene-Johannessen J, Brown WJ, et al. " + ext("https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(16)30370-1/abstract", "Does physical activity attenuate, or even eliminate, the detrimental association of sitting time with mortality? A harmonised meta-analysis of data from more than 1 million men and women") + ". Lancet. 2016;388(10051):1302-1310.",
  "NIHR Evidence. " + ext("https://evidence.nihr.ac.uk/alert/standing-desks-with-a-support-package-reduce-time-sitting-at-work", "Standing desks with a support package reduce time sitting at work") + ".",
- "Slater D, et al. " + ext("https://www.jospt.org/doi/10.2519/jospt.2019.0610", "\"Sit up straight\": time to re-evaluate") + ". J Orthop Sports Phys Ther. 2019.",
+ "Slater D, Korakakis V, O'Sullivan P, Nolan D, O'Sullivan K. " + ext("https://www.jospt.org/doi/10.2519/jospt.2019.0610", "\"Sit up straight\": time to re-evaluate") + ". J Orthop Sports Phys Ther. 2019;49(8):562-564.",
  "The Rotherham NHS Foundation Trust. " + ext("https://www.therotherhamft.nhs.uk/patients-and-visitors/patient-information/posture", "Posture") + ".",
  "Ekelund U, Tarp J, Ding D, et al. Deaths potentially averted by small changes in physical activity and sedentary time: an individual participant data meta-analysis of prospective cohort studies. Lancet. 2026;407(10526):339–349. Özet: " + ext("https://news.ki.se/five-extra-minutes-of-movement-a-day-can-save-lives-study-in-the-lancet-finds", "Karolinska Institutet, 14 January 2026") + ".",
 ]
@@ -34,7 +34,7 @@ DESK_BODY = f'''<header class="page">
     <p class="eyebrow">Kendine iyi bak</p>
     <h1>Masa başında çalışanlar için</h1>
     <p class="lede">Birçoğumuz günün büyük kısmını bilgisayar başında, oturarak geçiriyor. Boyun ve bel sağlığı için "mükemmel duruş"tan daha önemli olan şey sık sık hareket etmek, pozisyon değiştirmek ve gün içinde kısa hareket molaları vermek.</p>
-    <p class="meta">Son güncelleme: 24 Ekim 2026</p>
+    <p class="meta">Son güncelleme: 13 Aralık 2026</p>
   </div>
 </header>
 
@@ -44,8 +44,8 @@ DESK_BODY = f'''<header class="page">
       <div class="stats">
         <div class="stat"><b>150–300 dk</b><span>Dünya Sağlık Örgütü'nün yetişkinler için önerdiği haftalık orta yoğunlukta hareket</span></div>
         <div class="stat"><b>2 gün</b><span>Haftada en az kas güçlendirme egzersizi yapılması önerilen gün sayısı</span></div>
-        <div class="stat"><b>60–75 dk</b><span>Bu kadar hareket edenlerde günde 8 saatten fazla oturmak, ölüm riskinde belirgin bir artışla ilişkili değildi</span></div>
-        <div class="stat"><b>82 dk</b><span>Ayarlanabilir masa ve destek programıyla iş gününde azalan oturma süresi</span></div>
+        <div class="stat"><b>60–75 dk</b><span>Günde bu kadar orta yoğunlukta hareket edenlerde günde 8 saatten fazla oturmak, hayati riskte belirgin bir artışla ilişkili değildi</span></div>
+        <div class="stat"><b>82 dk</b><span>Ayarlanabilir masa ve destek programıyla 12. ayda, kontrol grubuna göre iş gününde azalan oturma süresi</span></div>
       </div>
     </div>
   </section>
@@ -83,7 +83,7 @@ DESK_BODY = f'''<header class="page">
         <p class="soft">Dünya Sağlık Örgütü oturma süresini sınırlamayı ve bu süreyi her yoğunlukta hareketle değiştirmeyi öneriyor. Küçük alışkanlıklar gün sonunda büyük fark yaratır.</p>
       </div>
       <ul class="dots" style="align-self:center">
-        <li>Yarım saatte bir, en azından saatte bir kalkıp birkaç dakika hareket edin.</li>
+        <li>Pratik bir hedef olarak yarım saatte bir, en azından saatte bir kalkıp birkaç dakika hareket edin.</li>
         <li>Telefonla konuşurken ayağa kalkın ya da yürüyün.</li>
         <li>Su şişenizi küçük seçin; doldurmak için sık sık kalkın.</li>
         <li>Asansör yerine merdiveni, kısa mesafelerde yürümeyi tercih edin.</li>

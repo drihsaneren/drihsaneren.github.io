@@ -38,6 +38,10 @@ _ex2("ly_breath", "plb", "Derin karın nefesi", "Omuzlarınızı ve göğsünüz
 _ex2("ly_fist", "tglide", "Yumruk yapıp parmakları açma", "Elinizi yumruk yapın, sonra parmaklarınızı olabildiğince açın. Ardından başparmağınızı sırayla her parmağınızın ucuna değdirin.", "5–10 tekrar")
 _ex2("ly_ball", "grip", "Top sıkma", "Yumuşak bir topu avucunuzda ya da iki elinizin arasında yavaşça sıkın ve bırakın. Kas kasılmaları lenf sıvısının damarlarda ilerlemesine yardım eder.", "5–10 tekrar")
 _ex2("ly_walk", "walk", "Yürüyüş", "Uzun süredir hareketsizseniz başlamanın en iyi yolu yürüyüştür. Kısa mesafeyle başlayıp yavaş yavaş artırın. Bası giysiniz varsa egzersiz sırasında giyin; egzersiz sırasında ve sonrasında şiş bölgeyi kontrol edin.", "Her gün, azar azar artırarak")
+# denetim 13 Aralık 2026: çizim başlıkları CRUK tarifine uyduruldu (büzük dudak değil derin nefes; tendon kaydırma değil yumruk-parmak açma; tempolu değil yavaş başlanan yürüyüş)
+SV["ly_breath"] = SV["plb"].replace("<figcaption>Büzük dudak nefesi</figcaption>", "<figcaption>Derin nefes</figcaption>")
+SV["ly_fist"] = SV["tglide"].replace("<figcaption>Tendon kaydırma</figcaption>", "<figcaption>Yumruk ve parmak açma</figcaption>")
+SV["ly_walk"] = SV["walk"].replace("<figcaption>Tempolu yürüyüş</figcaption>", "<figcaption>Yürüyüş</figcaption>")
 EXT["ly_shrug"] = ("Omuz kaldırma ve çevirme", "Dik oturun. Omuzlarınızı kulaklarınıza doğru kaldırın, sonra bırakın. Ardından omuzlarınızı önce öne, sonra arkaya doğru çevirin.", "5–10 tekrar")
 EXT["ly_arm"] = ("Elleri dizlerden omuzlara", "Dik oturun, elleriniz dizlerinizde olsun. Ellerinizi omuzlarınıza götürün, sonra kollarınızı rahat ettiğiniz kadar yukarı kaldırıp yeniden dizlerinize indirin. Ağrı olmamalı; hafif bir gerilme hissi normaldir.", "5–10 tekrar")
 
@@ -229,8 +233,8 @@ page("kalca-yan-agrisi.html", "Kalça Yan Ağrısı (Trokanterik Bursit)",
 # ============================================================== LENFÖDEM
 LY_FAQ = [
  ("Lenfödem tamamen geçer mi?", "Lenfödemin kesin bir tedavisi yoktur; ancak bası giysileri, cilt bakımı, düzenli hareket ve özel masajla belirtiler çoğunlukla kontrol altına alınabilir. Erken başlanan bakım şişliğin ilerlemesini önlemeye yardım eder."),
- ("Egzersiz lenfödemi kötüleştirir mi?", "Araştırmalar bunu göstermiyor. Cochrane derlemesindeki iki çalışmada (358 kişi), belirtiler izlendiği sürece kademeli dirençli egzersiz lenfödem riskini artırmadı. Kas kasılmaları lenf sıvısının ilerlemesine yardım eder. Yavaş başlayın, bası giysiniz varsa egzersizde giyin ve şiş bölgeyi kontrol edin."),
- ("Lenfödemli kolumdan tansiyon ölçtürebilir ya da kan aldırabilir miyim?", "İngiltere Ulusal Sağlık Hizmeti (NHS), mümkün olduğunda etkilenen bölgeden enjeksiyon yapılmamasını ve tansiyon ölçülmemesini öneriyor. Sağlık çalışanına lenfödeminiz olduğunu söyleyin ve diğer kolunuzun kullanılmasını isteyin."),
+ ("Egzersiz lenfödemi kötüleştirir mi?", "Meme kanseri sonrasında yapılan araştırmalar bunu göstermiyor. Cochrane derlemesindeki iki çalışmada (358 kişi), meme kanseri tedavisi görmüş ve risk altındaki kişilerde, belirtiler izlendiği sürece kademeli dirençli egzersiz lenfödem riskini artırmadı. Kas kasılmaları lenf sıvısının ilerlemesine yardım eder. Yavaş başlayın, bası giysiniz varsa egzersizde giyin ve şiş bölgeyi kontrol edin."),
+ ("Lenfödemli kolumdan tansiyon ölçtürebilir ya da kan aldırabilir miyim?", "İngiltere Ulusal Sağlık Hizmeti (NHS), mümkün olduğunda etkilenen bölgeden enjeksiyon yapılmamasını ve tansiyon ölçülmemesini öneriyor. Sağlık çalışanına lenfödeminiz olduğunu söyleyin ve mümkünse etkilenmemiş bir kolun kullanılmasını isteyin."),
  ("Şişlik birden artar ve cilt kızarırsa ne yapmalıyım?", "Kızarıklık, sıcaklık, ağrı, şişlikte artış, ateş ya da titreme deri enfeksiyonunun (selülit) belirtileri olabilir. Lenfödemli bölgede enfeksiyon daha kolay gelişir ve lenf sistemine daha fazla zarar verebilir; beklemeden, aynı gün hekime başvurun. Tedavisi çoğunlukla ağızdan antibiyotiktir."),
 ]
 
@@ -248,8 +252,8 @@ LY_BODY = f'''<header class="page">
     <a class="back" href="bilgi.html">{BACK}Bilgi köşesi</a>
     <p class="eyebrow">Rehabilitasyon rehberi</p>
     <h1>Lenfödem</h1>
-    <p class="lede">Lenfödem, lenf sıvısının yeterince boşalamaması sonucu çoğunlukla kolda ya da bacakta gelişen kalıcı şişliktir; en sık kanser tedavisinden sonra görülür. Tamamen geçmez ama bası giysisi, cilt bakımı, hareket ve özel masajla kontrol altına alınabilir. Araştırmalar, doğru yapılan egzersizin lenfödemi tetiklemediğini ve kötüleştirmediğini gösteriyor.</p>
-    <p class="meta">Son güncelleme: 7 Ekim 2026</p>
+    <p class="lede">Lenfödem, lenf sıvısının yeterince boşalamaması sonucu çoğunlukla kolda ya da bacakta gelişen kalıcı şişliktir; en sık kanser tedavisinden sonra görülür. Tamamen geçmez ama bası giysisi, cilt bakımı, hareket ve özel masajla kontrol altına alınabilir. Çoğunlukla meme kanseri sonrasında yapılan araştırmalar, kademeli ve dikkatle yapılan egzersizin lenfödemi tetiklemediğini ya da kötüleştirmediğini düşündürüyor.</p>
+    <p class="meta">Son güncelleme: 13 Aralık 2026</p>
   </div>
 </header>
 
@@ -257,9 +261,9 @@ LY_BODY = f'''<header class="page">
   <section>
     <div class="wrap">
       <div class="stats">
-        <div class="stat"><b>%20 / %6</b><span>Koltuk altı lenf bezleri alındığında ve yalnızca nöbetçi bez örneklendiğinde lenfödem sıklığı</span></div>
+        <div class="stat"><b>%20 / %6</b><span>Meme kanseri ameliyatında koltuk altı lenf bezleri alındığında ve yalnızca nöbetçi bez örneklendiğinde lenfödem sıklığı</span></div>
         <div class="stat"><b>4 bileşen</b><span>Önerilen tedavi: bası, cilt bakımı, egzersiz ve lenf drenaj masajı</span></div>
-        <div class="stat"><b>358 kişi</b><span>Kademeli dirençli egzersizin lenfödem riskini artırmadığı iki çalışma (Cochrane)</span></div>
+        <div class="stat"><b>358 kişi</b><span>Meme kanseri tedavisinden sonra kademeli dirençli egzersizin lenfödem riskini artırmadığı iki çalışma (Cochrane)</span></div>
         <div class="stat"><b>Her gün</b><span>Egzersiz için önerilen sıklık; yavaş başlayıp azar azar artırarak</span></div>
       </div>
     </div>
@@ -289,8 +293,8 @@ LY_BODY = f'''<header class="page">
   <section>
     <div class="wrap">
       <h2>Egzersiz şişliği artırır mı?</h2>
-      <p class="soft">Uzun yıllar boyunca, meme kanseri tedavisi görenlere kollarını yormamaları söylendi. Araştırmalar bu korkuyu doğrulamadı. Cochrane derlemesine göre, belirtiler yakından izlendiği sürece kademeli dirençli egzersiz lenfödem riskini artırmıyor (iki çalışma, 358 kişi); ameliyattan sonra omuz hareketlerine erken başlamak da riski artırıyor görünmüyor ve omuz hareketini ilk aylarda iyileştiriyor. Yazarlar, kanıtın genel kalitesi düşük olduğu için sonuçların dikkatle yorumlanmasını istiyor.</p>
-      <p class="soft">Amerikan Spor Hekimliği Koleji, gözetim altında yapılan kademeli dirençli egzersizi lenfödemi olan ya da risk altındaki kişiler için güvenli kabul ediyor. Kasılan kaslar lenf sıvısını damarlarda ileri iter; bu yüzden hareket tedavinin dört ana bileşeninden biridir.</p>
+      <p class="soft">Uzun yıllar boyunca, meme kanseri tedavisi görenlere kollarını yormamaları söylendi. Araştırmalar bu korkuyu doğrulamadı. Cochrane derlemesine göre, meme kanseri tedavisi görmüş ve lenfödem riski taşıyan kişilerde, belirtiler yakından izlendiği sürece kademeli dirençli egzersiz lenfödem riskini artırmıyor (iki çalışma, 358 kişi). Ameliyattan sonra omuz hareketlerine erken başlamanın riski artırdığı gösterilemedi, ancak bu sonuç kesin değil; erken başlayanlarda omuzu öne kaldırma 1. ve 6. ayda daha iyiydi. Yazarlar, direnç egzersizi dışındaki kanıtın kalitesi düşük olduğu için sonuçların dikkatle yorumlanmasını istiyor.</p>
+      <p class="soft">ABD Ulusal Kanser Enstitüsü’nün aktardığına göre Amerikan Spor Hekimliği Koleji, gözetim altında yapılan kademeli dirençli egzersizi meme kanserine bağlı lenfödemi olan ya da risk altındaki kişiler için güvenli kabul ediyor; gözetimsiz egzersizin güvenliği konusunda ise yeterli veri yok. Kasılan kaslar lenf sıvısını damarlarda ileri iter; bu yüzden hareket tedavinin dört ana bileşeninden biridir.</p>
       <div class="callout">
         <p>Üç kural: Yavaş başlayıp azar azar artırın. Bası giysiniz varsa egzersiz sırasında giyin. Egzersiz sırasında ve sonrasında şiş bölgeyi kontrol edin; bir değişiklik olursa durun ve lenfödem ekibinize haber verin.</p>
       </div>
