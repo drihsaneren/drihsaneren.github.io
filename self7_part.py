@@ -27,9 +27,9 @@ SELF7_CSS = SELF6_CSS + """
 NB_FAQ = [
  ("Ne zaman ölçmeliyim?", "Amerikan Kalp Derneği, dinlenme nabzını sabah iyi bir uykudan sonra, yataktan kalkmadan ve kahve içmeden ölçmeyi öneriyor. İngiltere Kalp Vakfı da doğru bir sonuç için her gün aynı saatte ölçmenizi öneriyor. Ölçümden önce 5 dakika oturun ya da uzanın; öncesinde sigara ve kafeinden uzak durun."),
  ("Egzersize yeni başlıyorum, hangi aralıkta çalışmalıyım?", "Hedef aralığın alt ucuyla, en yüksek nabzınızın yaklaşık %50’siyle başlayıp yavaş yavaş artırabilirsiniz. Zamanla en yüksek nabzınızın %85’ine kadar rahatça çalışabilirsiniz."),
- ("220 eksi yaş formülü herkes için doğru mu?", "Hayır, kaba bir tahmindir. Bazı ilaçlar nabzı düşürür; bu durumda en yüksek nabzınız ve hedef aralığınız da daha düşük olabilir. Kalp hastalığınız varsa ya da düzenli ilaç kullanıyorsanız hedef nabzınızı hekiminize sorun. 18.712 kişiyi kapsayan bir meta-analize göre bu formül 40 yaş altında en yüksek nabzı biraz fazla, 40 yaşından sonra giderek daha az tahmin ediyor; aynı çalışmada önerilen formül 208 − 0,7 × yaş. 70 yaşında iki formül arasındaki fark dakikada yaklaşık 10 vuru."),
+ ("220 eksi yaş formülü herkes için doğru mu?", "Hayır, kaba bir tahmindir. Bazı ilaçlar nabzı düşürür; bu durumda en yüksek nabzınız ve hedef aralığınız da daha düşük olabilir. Kalp hastalığınız varsa ya da düzenli ilaç kullanıyorsanız hedef nabzınızı hekiminize sorun. 18.712 kişiyi kapsayan bir meta-analize göre bu formül 40 yaş altında en yüksek nabzı biraz fazla, 40 yaşından sonra giderek daha az tahmin ediyor; aynı çalışmada önerilen formül 208 − 0,7 × yaş. 70 yaşında iki formül arasındaki fark dakikada yaklaşık 10 atım."),
  ("Nabzım düzensizse ne yapmalıyım?", "İngiltere’nin ulusal sağlık kılavuzu NICE, nefes darlığı, çarpıntı, baş dönmesi ya da bayılma, göğüste rahatsızlık gibi yakınmaları olanlarda nabzın elle kontrol edilmesini, nabız düzensizse atriyal fibrilasyon için 12 derivasyonlu EKG çekilmesini öneriyor. Nabzınız düzensizse hekiminize başvurabilirsiniz; göğüs ağrısı, ciddi nefes darlığı ya da bayılma varsa 112’yi arayın."),
- ("Akıllı saatimle ölçebilir miyim?", "Egzersiz sırasında nabzınızı izlemek için giyilebilir bir cihaz da kullanabilirsiniz. Elle saymak, cihazınızın gösterdiği değeri ara sıra kontrol etmenin basit bir yoludur."),
+ ("Akıllı saatimle ölçebilir miyim?", "Egzersiz sırasında nabzınızı izlemek için giyilebilir bir cihaz da kullanabilirsiniz. Giyilebilir cihaz kullanmıyorsanız nabzınızı elle de sayabilirsiniz."),
 ]
 
 NB_BODY = f'''<header class="page">
@@ -38,7 +38,7 @@ NB_BODY = f'''<header class="page">
     <p class="eyebrow">Kendine iyi bak</p>
     <h1>Nabız ölçer ve hedef nabız</h1>
     <p class="lede">Nabzınızı elle saymayı biliyor musunuz? Dinlenme nabzınız ve ritminin düzenli olup olmadığı, kalbinizle ilgili basit ama değerli bilgiler verir. Egzersiz sırasında saydığınız nabız da ne kadar yoğun çalıştığınızı gösterir. Aşağıdaki süreölçerle sayın, sonucunuzu yaşınıza göre hedef aralıkla karşılaştırın.</p>
-    <p class="meta">Son güncelleme: 16 Ekim 2026</p>
+    <p class="meta">Son güncelleme: 14 Aralık 2026</p>
   </div>
 </header>
 
@@ -86,7 +86,7 @@ NB_BODY = f'''<header class="page">
           <div class="bt-out">
             <p class="lbl"><label for="nb-beats">Kaç atım saydınız?</label></p>
             <div class="nb-row">
-              <input class="cs-age" id="nb-beats" type="number" inputmode="numeric" min="5" max="150" placeholder="ör. 36">
+              <input class="cs-age" id="nb-beats" type="number" inputmode="numeric" min="5" max="250" placeholder="ör. 36">
               <button type="button" class="cta" id="nb-calc">Hesapla</button>
             </div>
             <p class="lbl">Ritim nasıldı?</p>
@@ -133,7 +133,8 @@ NB_BODY = f'''<header class="page">
           <span data-k="rhigh">Dinlenirken nabzınız 100’ün üzerinde. 5 dakika oturup dinlendikten sonra, kafein ve sigaradan uzakken yeniden ölçün. Belirgin bir neden yokken dinlenme nabzınız hızlıysa hekiminize görünün.</span>
           <span data-k="irr">Ritminiz düzensiz geldi. Düzensiz nabız, atriyal fibrilasyon gibi bir ritim bozukluğunun işareti olabilir; 65 yaş üstünde bu daha olasıdır. Arada bir atlayan atım genellikle sorun değildir. Düzensizlik sürüyorsa ya da emin değilseniz hekiminize görünün.</span>
           <span data-k="irr30">Düzensiz ritimde tam 60 saniye saymak daha doğru sonuç verir.</span>
-          <span data-k="noage">Egzersiz yoğunluğunu karşılaştırmak için yaşınızı girin.</span>
+          <span data-k="noage">Egzersiz yoğunluğunu karşılaştırmak için yaşınızı (15–100) girin.</span>
+          <span data-k="chk">Bu değer olağan dışı görünüyor; saymada bir hata olmuş olabilir. Yeniden sayın.</span>
           <span data-k="e0">Hafif yoğunluk: en yüksek nabzınızın %{{p}}’i. Orta yoğunluğa çıkmak için temponuzu biraz artırabilirsiniz.</span>
           <span data-k="e1">Orta yoğunluk: en yüksek nabzınızın %{{p}}’i.</span>
           <span data-k="e2">Yüksek yoğunluk: en yüksek nabzınızın %{{p}}’i.</span>
@@ -175,7 +176,7 @@ NB_BODY = f'''<header class="page">
           <li>Nefes darlığı varsa</li>
           <li>Baygınlık hissi ya da bayılma varsa</li>
         </ul>
-        <p class="soft">Bu durumlarda 112’yi arayın; kendiniz araç kullanmayın. Bu belirtiler olup geçtiyse de aynı gün bir hekime başvurun. Çarpıntılar tekrarlıyor, sıklaşıyor ya da birkaç dakikadan uzun sürüyorsa hekiminize görünün.</p>
+        <p class="soft">Bu durumlarda 112’yi arayın; kendiniz araç kullanmayın. Bu belirtiler olup geçtiyse de vakit kaybetmeden bir hekime başvurun. Çarpıntılar tekrarlıyor, sıklaşıyor ya da birkaç dakikadan uzun sürüyorsa hekiminize görünün.</p>
       </div>
     </div>
   </section>
@@ -238,8 +239,9 @@ NB_JS = '''<script>
   var last = null;
   function result(store1){
     var n = parseInt($('nb-beats').value, 10);
-    if (isNaN(n) || n < 5 || n > 150){ $('nb-res').hidden = true; last = null; paintZones(null); return; }
+    if (isNaN(n) || n < 5 || n > 250){ $('nb-res').hidden = true; last = null; paintZones(null); return; }
     var v = Math.round(n * 60 / dur), a = age(), txt = '', badge = $('nb-badge'), ok = true, lab = '';
+    if (v < 30 || v > 250){ last = null; $('nb-res').hidden = false; $('nb-lab').textContent = fill(S.lab, {v: v}); $('nb-txt').textContent = S.chk; badge.hidden = true; paintZones(null); return; }
     last = v; $('nb-res').hidden = false;
     $('nb-lab').textContent = fill(S.lab, {v: v});
     if (ctxv === 'rest'){
