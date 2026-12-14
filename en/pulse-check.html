@@ -809,7 +809,7 @@
       "name": "Can I use my smartwatch?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You can also use a wearable device to track your heart rate during exercise. Counting by hand is a simple way to check the reading on your device now and then."
+        "text": "You can also use a wearable device to track your heart rate during exercise. If you do not use one, you can also count your pulse by hand."
       }
     }
   ]
@@ -837,7 +837,7 @@
     <p class="eyebrow">Look after yourself</p>
     <h1>Pulse check and target heart rate</h1>
     <p class="lede">Do you know how to count your pulse by hand? Your resting heart rate, and whether its rhythm is regular, give simple but valuable information about your heart. The pulse you count during exercise also shows how hard you are working. Count with the timer below and compare your result with the target range for your age.</p>
-    <p class="meta">Last updated: 16 October 2026</p>
+    <p class="meta">Last updated: 14 December 2026</p>
   </div>
 </header>
 
@@ -885,7 +885,7 @@
           <div class="bt-out">
             <p class="lbl"><label for="nb-beats">How many beats did you count?</label></p>
             <div class="nb-row">
-              <input class="cs-age" id="nb-beats" type="number" inputmode="numeric" min="5" max="150" placeholder="e.g. 36">
+              <input class="cs-age" id="nb-beats" type="number" inputmode="numeric" min="5" max="250" placeholder="e.g. 36">
               <button type="button" class="cta" id="nb-calc">Calculate</button>
             </div>
             <p class="lbl">How was the rhythm?</p>
@@ -932,7 +932,8 @@
           <span data-k="rhigh">Your heart rate at rest is above 100. Measure again after sitting quietly for 5 minutes, away from caffeine and smoking. If your heart rate is fast at rest for no obvious reason, see your doctor.</span>
           <span data-k="irr">Your rhythm felt irregular. An irregular pulse can be a sign of a heart rhythm problem such as atrial fibrillation; this is more likely if you are over 65. An occasional missed beat is usually nothing to worry about. If the irregularity continues or you are unsure, see your doctor.</span>
           <span data-k="irr30">With an irregular rhythm, counting for a full 60 seconds gives a more accurate result.</span>
-          <span data-k="noage">Enter your age to compare your exercise intensity.</span>
+          <span data-k="noage">Enter your age (15–100) to compare your exercise intensity.</span>
+          <span data-k="chk">This value looks unusual; there may have been a counting error. Please count again.</span>
           <span data-k="e0">Light intensity: {p}% of your maximum heart rate. You can pick up the pace a little to reach moderate intensity.</span>
           <span data-k="e1">Moderate intensity: {p}% of your maximum heart rate.</span>
           <span data-k="e2">Vigorous intensity: {p}% of your maximum heart rate.</span>
@@ -974,7 +975,7 @@
           <li>If you are short of breath</li>
           <li>If you feel faint or have fainted</li>
         </ul>
-        <p class="soft">In these situations, call 112; do not drive yourself. If these symptoms happened but have now stopped, see a doctor the same day. If palpitations keep coming back, become more frequent or last longer than a few minutes, see your doctor.</p>
+        <p class="soft">In these situations, call 112; do not drive yourself. If these symptoms happened but have now stopped, see a doctor without delay. If palpitations keep coming back, become more frequent or last longer than a few minutes, see your doctor.</p>
       </div>
     </div>
   </section>
@@ -987,7 +988,7 @@
 <details><summary>I’m new to exercise; which range should I aim for?</summary><p>You can start at the lower end of the target range, at about 50% of your maximum heart rate, and build up gradually. Over time you can work comfortably at up to 85% of your maximum heart rate.</p></details>
 <details><summary>Is the 220 minus age formula right for everyone?</summary><p>No, it is a rough estimate. Some medicines lower the heart rate; in that case your maximum heart rate and target range may also be lower. If you have a heart condition or take regular medication, ask your doctor what your target heart rate should be. According to a meta-analysis of 18,712 people, this formula slightly overestimates the maximum heart rate under the age of 40 and increasingly underestimates it after 40; the formula proposed in the same study is 208 − 0.7 × age. At the age of 70, the two formulas differ by about 10 beats per minute.</p></details>
 <details><summary>What should I do if my pulse is irregular?</summary><p>The UK national health guideline from NICE recommends checking the pulse by hand in people with breathlessness, palpitations, dizziness or fainting, or chest discomfort, and doing a 12-lead ECG to check for atrial fibrillation if the pulse is irregular. If your pulse is irregular, you can see your doctor; if you have chest pain, severe breathlessness or fainting, call 112.</p></details>
-<details><summary>Can I use my smartwatch?</summary><p>You can also use a wearable device to track your heart rate during exercise. Counting by hand is a simple way to check the reading on your device now and then.</p></details>
+<details><summary>Can I use my smartwatch?</summary><p>You can also use a wearable device to track your heart rate during exercise. If you do not use one, you can also count your pulse by hand.</p></details>
       </div>
       <p class="soft" style="margin-top:18px">You can work out how much activity you need each week on the <a href="how-much-exercise.html">How much activity is enough?</a> page.</p>
       <aside class="ctacard" aria-label="Quick contact">
@@ -1103,8 +1104,9 @@
   var last = null;
   function result(store1){
     var n = parseInt($('nb-beats').value, 10);
-    if (isNaN(n) || n < 5 || n > 150){ $('nb-res').hidden = true; last = null; paintZones(null); return; }
+    if (isNaN(n) || n < 5 || n > 250){ $('nb-res').hidden = true; last = null; paintZones(null); return; }
     var v = Math.round(n * 60 / dur), a = age(), txt = '', badge = $('nb-badge'), ok = true, lab = '';
+    if (v < 30 || v > 250){ last = null; $('nb-res').hidden = false; $('nb-lab').textContent = fill(S.lab, {v: v}); $('nb-txt').textContent = S.chk; badge.hidden = true; paintZones(null); return; }
     last = v; $('nb-res').hidden = false;
     $('nb-lab').textContent = fill(S.lab, {v: v});
     if (ctxv === 'rest'){
