@@ -211,7 +211,7 @@ def _dby(d, b, y):
       </ul>'''
 
 NOBEL_FAQ = [
- ("Optogenetik nedir?", "Sinir hücrelerine ışığa duyarlı bir protein yerleştirip onları ışıkla açıp kapatma yöntemidir. Böylece araştırmacılar beyindeki belirli bir hücre grubunun ne işe yaradığını doğrudan sınayabilir."),
+ ("Optogenetik nedir?", "Sinir hücrelerine ışığa duyarlı proteinler yerleştirip onları ışıkla çalıştırma ya da susturma yöntemidir. Böylece araştırmacılar beyindeki belirli bir hücre grubunun ne işe yaradığını doğrudan sınayabilir."),
  ("Optogenetik insanlarda tedavi olarak kullanılıyor mu?", "Henüz rutin bir tedavi değildir. 2021'de, retinitis pigmentosa nedeniyle görmesini yitirmiş bir hastada kısmi görme kazanımı bildirildi; klinik çalışmalar sürüyor. Yöntem bugün ağırlıklı olarak araştırma laboratuvarlarında kullanılıyor."),
  ("Moleküllerin “sağ elli” ya da “sol elli” olması ne demek?", "Bazı moleküller, tıpkı sağ ve sol el gibi, ayna görüntüsüyle üst üste oturmaz; buna kiralite denir. İki biçim aynı atomlardan oluşur ama bedende farklı davranabilir. Bu yüzden ilaç üretiminde doğru biçimi elde etmek önemlidir."),
  ("Nötrino nedir, zararlı mıdır?", "Nötrino, elektrik yükü olmayan ve kütlesi çok küçük bir temel parçacıktır. Her saniye vücudumuzdan trilyonlarcası geçer; maddeyle neredeyse hiç etkileşmedikleri için bize bir zararları yoktur."),
@@ -223,7 +223,7 @@ NOBEL_BODY = f'''<header class="page">
     <p class="eyebrow">Nobel 2026</p>
     <h1>Işık, ayna ve buz</h1>
     <p class="lede">Bu yılın Nobel ödülleri üç soruya verildi: Beyindeki tek bir hücreyle konuşabilir miyiz? Hayat neden hep tek elini kullanıyor? Evrenin öbür ucundan haber alabilir miyiz? Üçünü de bir çay molasında okunacak sadelikte anlatmaya çalıştım.</p>
-    <p class="meta">7 Ekim 2026 · Yaklaşık 6 dakikalık okuma</p>
+    <p class="meta">7 Ekim 2026 · Son güncelleme: 15 Aralık 2026 · Yaklaşık 6 dakikalık okuma</p>
     <nav class="nb-jump" aria-label="Ödüller">
       <a href="#tip">{IC_LIGHT}<span class="k">Tıp</span><span class="t">Işıkla açılan kapı</span></a>
       <a href="#kimya">{IC_MIRROR}<span class="k">Kimya</span><span class="t">Aynadaki el</span></a>
@@ -238,7 +238,7 @@ NOBEL_BODY = f'''<header class="page">
       <h2>Işıkla açılan kapı</h2>
       <p class="nb-who">Karl Deisseroth · Peter Hegemann · Georg Nagel</p>
       <p class="nb-cite">“Işıkla açılan iyon kanalları ve optogenetiğe ilişkin keşifleri için”</p>
-      <p class="nb-one"><b>Tek cümleyle:</b> Bir su yosununun ışığı görmesini sağlayan protein, beyin hücrelerine yerleştirildi; artık seçtiğimiz hücreleri ışıkla, saniyenin binde biri hassasiyetle çalıştırıp durdurabiliyoruz.</p>
+      <p class="nb-one"><b>Tek cümleyle:</b> Bir su yosununun ışığı görmesini sağlayan protein, beyin hücrelerine yerleştirildi; artık seçtiğimiz hücreleri ışıkla, saniyenin binde biri hassasiyetle çalıştırabiliyor, ışığa duyarlı başka proteinlerle de susturabiliyoruz.</p>
       <div class="nb-two">
         <div class="tx">
           <p>Beyin hücreleri birbirleriyle küçük elektrik sinyalleriyle konuşur. Hücrenin zarında kapı gibi çalışan proteinler vardır; kapı açılınca yüklü tanecikler içeri dolar ve hücre “ateşler”.</p>
@@ -279,19 +279,19 @@ NOBEL_BODY = f'''<header class="page">
       <div class="nb-duo">
         <div class="nb-box rv" id="kg">
           <h3>Kagan: Uyuyan çiftler</h3>
-          <p>Henri Kagan 1986'da şaşırtıcı bir şey gösterdi: Tepkimeyi yönlendiren yardımcı molekül (katalizör) tam saf olmasa bile ürün neredeyse saf çıkabiliyordu. Çünkü yardımcılar çift çift dolaşır; bir sağ ile bir sol eşleşirse o çift uykuya dalar.</p>
+          <p>Henri Kagan 1986'da şaşırtıcı bir şey gösterdi: Tepkimeyi yönlendiren yardımcı molekül (katalizör) tam saf olmasa bile ürün neredeyse saf çıkabiliyordu. Çünkü yardımcılar çift çift dolaşır; bir sağ ile bir sol eşleşirse o çift neredeyse uykuya dalar, yani çok yavaş çalışır.</p>
           <p>Yardımcıların dörtte üçü sağ, dörtte biri sol elliyse çiftler şöyle dağılır:</p>
           <div class="kb" aria-hidden="true"><i class="rr" style="--w:56"></i><i class="ll" style="--w:6"></i><i class="rl" style="--w:38"></i></div>
           <ul class="kb-l">
             <li class="rr"><b>%56</b><span>sağ + sağ: iş başında</span></li>
             <li class="ll"><b>%6</b><span>sol + sol: iş başında</span></li>
-            <li class="rl"><b>%38</b><span>sağ + sol: uykuda</span></li>
+            <li class="rl"><b>%38</b><span>sağ + sol: neredeyse uykuda</span></li>
           </ul>
-          <p class="sum">Karışımın dörtte üçü sağ elliydi; iş başındaki çiftlerin onda dokuzu sağ elli oldu.</p>
+          <p class="sum">Karışımın dörtte üçü sağ elliydi; iyi çalışan çiftlerin onda dokuzu sağ elli oldu.</p>
         </div>
         <div class="nb-box rv" id="so">
           <h3>Soai: Kendini çoğaltan fark</h3>
-          <p>Kenso Soai 1995'te daha da ileri gitti: Öyle bir tepkime buldu ki ortaya çıkan ürün, kendi kopyasının üretilmesine yardım ediyor. Başta bir elden gözle görülmeyecek kadar küçük bir fazlalık varsa, her turda bu fark büyüyor.</p>
+          <p>Kenso Soai 1995'te daha da ileri gitti: Öyle bir tepkime buldu ki ortaya çıkan ürün, kendi kopyasının üretilmesine yardım ediyor. Başta bir elden gözle görülmeyecek kadar küçük bir fazlalık varsa, her turda bu fark büyüyor. Aşağıdaki sayılar, ekibinin 2003'te yayımladığı çalışmadan:</p>
           <div class="so-tabs" role="group" aria-label="Tepkime turu"><button type="button" aria-pressed="true">Başlangıç</button><button type="button" aria-pressed="false">1. tur</button><button type="button" aria-pressed="false">2. tur</button></div>
           <div class="so-grid" aria-hidden="true"></div>
           <p class="so-lab">İki el neredeyse eşit. Bir elin fazlalığı yalnızca %0,00005.</p>
@@ -299,10 +299,10 @@ NOBEL_BODY = f'''<header class="page">
           <p class="so-lab" hidden>Fazlalık %99: Moleküllerin neredeyse hepsi aynı elli.</p>
         </div>
       </div>
-      {_dby("1848: Louis Pasteur, kristalleri cımbızla tek tek ayırırken moleküllerin iki “elli” olabildiğini fark etti. 1986: Kagan doğrusal olmayan etkiyi, 1995: Soai kendini çoğaltan tepkimeyi gösterdi.",
+      {_dby("1848: Louis Pasteur, kristalleri cımbızla tek tek ayırırken moleküllerin iki “elli” olabildiğini fark etti. 1986: Kagan doğrusal olmayan etkiyi, 1995: Soai kendini çoğaltan tepkimeyi gösterdi; 2003'te ekibi, neredeyse eşit bir karışımdan neredeyse tek elli ürüne ulaştı.",
             "İlaç, koku ve tat moleküllerinde yalnızca doğru eli üretmek artık kimya sanayisinin gündelik işi. Kagan'ın bulgusu, tam saf olmayan bir yardımcıyla bile saf ürün alınabileceğini gösterdi.",
             "Hayatın neden tek eli seçtiği sorusu artık deneyle çalışılabiliyor: Küçücük bir tesadüf, kendini çoğaltan bir tepkimeyle bütün bir dünyanın tercihine dönüşebilir. Bu, hayatın başlangıcına dair önemli bir ipucu; kesin yanıt değil.")}
-      <p class="nb-val rv"><strong>İnsanlık için değeri:</strong> Aldığınız ilacın doğru “elden” olması bu kimyanın eseri. Ödül komitesi başkanı Heiner Linke'ye göre iki bilim insanı, yüz yılı aşkın bir kimya bilmecesine çözüm getirdi: Tek ellilik kendiliğinden nasıl ortaya çıkabilir? Henri Kagan ödülü 95 yaşında aldı.</p>
+      <p class="nb-val rv"><strong>İnsanlık için değeri:</strong> Kagan'ın bulgusu, kimyacıların ilaç, tat ve koku moleküllerini olabildiğince tek elli üretmek için kullandığı araçlardan biri. Ödül komitesi başkanı Heiner Linke'ye göre iki bilim insanı, yüz yılı aşkın bir kimya bilmecesine çözüm getirdi: Tek ellilik kendiliğinden nasıl ortaya çıkabilir? Henri Kagan ödülü 95 yaşında aldı.</p>
     </div>
   </section>
 
@@ -338,7 +338,7 @@ NOBEL_BODY = f'''<header class="page">
       <h2>“İşe yaramaz” görünen bir merak</h2>
       <p>Bir gölet yosunu ışığı nasıl görüyor? Bu tepkime neden hesaba uymuyor? Buzun dibinde bir şey parlar mı? Üç soru da sorulduğu gün kimsenin derdine derman olacak gibi görünmüyordu. Kimse “körlüğü tedavi edeceğim” diye yosun incelemeye başlamadı.</p>
       <p>Aradaki süre de düşündürücü: Yosundaki kapının bulunmasından ödüle yirmi yılı aşkın, Kagan'ın bulgusundan ödüle kırk yıl geçti. Bilim çoğu zaman bir maraton; ödül ise bitiş çizgisinde çekilen fotoğraf.</p>
-      <p>Fizyoterapist gözüyle bana en yakın geleni ışıkla açılan kapı: İnme ya da Parkinson sonrasında hareketi yeniden kurarken yaslandığımız bilgilerin bir kısmı, beyin devrelerinin bu yöntemle çıkarılan haritalarından geliyor.</p>
+      <p>Fizyoterapist gözüyle bana en yakın geleni ışıkla açılan kapı: İnme sonrasında ya da Parkinson hastalığında hareketi yeniden kurarken yaslandığımız bilgilerin bir kısmı, beyin devrelerinin bu yöntemle çıkarılan haritalarından geliyor.</p>
       <p class="big rv">Sabırla sorulan küçük bir soru, bir gün hiç tanımadığımız birinin hayatına dokunabilir.</p>
     </div>
   </section>
@@ -358,6 +358,7 @@ NOBEL_BODY = f'''<header class="page">
         <li><a href="https://www.statnews.com/2026/10/05/nobel-prize-medicine-2026-winner-deisseroth-hegemann-nagel/" target="_blank" rel="noopener">STAT, 5 Ekim 2026: Deisseroth, Hegemann, Nagel awarded 2026 Nobel Prize in Medicine</a></li>
         <li><a href="https://icecube.wisc.edu/news/awards/2026/10/francis-halzen-icecube-principal-investigator-wins-2026-physics-nobel-prize/" target="_blank" rel="noopener">IceCube, 6 Ekim 2026: Francis Halzen wins 2026 Physics Nobel Prize</a></li>
         <li><a href="https://www.forbes.com/sites/michaeltnietzel/2026/10/07/the-2026-nobel-prize-in-chemistry-is-awarded-to-henri-kagan-and-kenso-soai/" target="_blank" rel="noopener">Forbes, 7 Ekim 2026: The 2026 Nobel Prize in Chemistry is awarded to Henri Kagan and Kenso Soai</a></li>
+        <li>Sato I, Urabe H, Ishiguro S, Shibata T, Soai K. Amplification of chirality from extremely low to greater than 99.5% ee by asymmetric autocatalysis. <a href="https://doi.org/10.1002/anie.200390105" target="_blank" rel="noopener">Angew. Chem. Int. Ed. 2003;42:315–317</a></li>
         <li>Sahel J-A, et al. Partial recovery of visual function in a blind patient after optogenetic therapy. <a href="https://www.nature.com/articles/s41591-021-01351-4" target="_blank" rel="noopener">Nature Medicine 2021;27:1223–1229</a></li>
       </ol>
       <div class="note" style="margin-top:22px">Bu sayfa bilgilendirme amaçlıdır. Optogenetik bugün ağırlıklı olarak bir araştırma yöntemidir; insanlardaki uygulamaları klinik çalışma aşamasındadır. Canlandırmalar temsilidir, ölçekli değildir.</div>

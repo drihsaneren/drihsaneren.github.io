@@ -51,11 +51,11 @@ EXT["ff_short"] = ("Ayak kavsini kaldırma", "Oturun, ayağınız yere düz bass
 EXT["ff_press"] = ("Başparmakları birbirine bastırma", "Bir sandalyeye ya da yere oturun. İki ayak başparmağınızın iç kenarlarını birbirine bastırın ve öylece tutun.", "5 saniye tutun, 10 tekrar")
 
 _ex2("sc_lean", "fwdlean", "Öne eğilerek basınç azaltma", "Ön tekerlekleri öne çevirin ve frenleri kilitleyin. Göğsünüzü dizlerinize doğru getirerek öne eğilin ve bekleyin. Doğrulurken dizlerinizden ya da kolçağın ön kısmından itin. İlk denemeleri sabit bir masanın önünde yapın.", "30–90 saniye, 15–30 dakikada bir")
-_ex2("sc_reach", "reach", "Oturarak öne uzanma", "Gövde kontrolünüz izin veriyorsa: Önünüze, kol boyunuzdan biraz uzağa hafif bir nesne koyun. Gövdenizi kalçanızdan öne eğerek nesneye uzanın, sonra doğrulun. Oturma dengesini ve yer değiştirme becerisini geliştirir.", "10 tekrar")
-EXT["sc_row"] = ("Lastik bantla kürek çekme", "Lastik bandı göğüs hizasında sağlam bir yere bağlayın, frenleri kilitleyin. Dirseklerinizi gövdenize yakın tutarak bandı geriye çekin, kürek kemiklerinizi birbirine yaklaştırın. Sandalyeyi iterken hep öne çalışan omuzları dengeler.", "3 set, haftada 2 gün")
+_ex2("sc_reach", "reach", "Oturarak öne uzanma", "Gövde kontrolünüz izin veriyorsa: Önünüze, kol boyunuzdan biraz uzağa hafif bir nesne koyun. Gövdenizi kalçanızdan öne eğerek nesneye uzanın, sonra doğrulun. Oturma dengesini çalıştırmak içindir.", "10 tekrar")
+EXT["sc_row"] = ("Lastik bantla kürek çekme", "Lastik bandı göğüs hizasında sağlam bir yere bağlayın, frenleri kilitleyin. Dirseklerinizi gövdenize yakın tutarak bandı geriye çekin, kürek kemiklerinizi birbirine yaklaştırın.", "3 set, haftada 2 gün")
 EXT["sc_scap"] = ("Kürek kemiği sıkıştırma", "Dik oturun. Omuzlarınızı kulaklarınıza kaldırmadan kürek kemiklerinizi geriye ve birbirine doğru sıkıştırın, birkaç saniye tutup gevşetin.", "10 tekrar")
-_ex2("sc_breath", "plb", "Derin nefes", "Rahatça oturun. Burnunuzdan yavaş ve derin bir nefes alın, kısa bir an tutun, dudaklarınızı büzerek uzun bir sürede verin. Göğüs ve karın kasları etkilendiğinde akciğerleri havalandırmaya yardım eder.", "5–10 nefes, günde birkaç kez")
-EXT["sc_sidelean"] = ("Yana eğilerek basınç azaltma", "Frenleri kilitleyin, bir kolçağı açın. Diğer kolçağı tutarak karşı yana doğru eğilin; bir kalçanızın altındaki yük tamamen kalksın. Bekleyin, doğrulun ve öbür yana tekrarlayın.", "Her yana 30–90 saniye, 15–30 dakikada bir")
+_ex2("sc_breath", "plb", "Derin nefes", "Rahatça oturun. Burnunuzdan yavaş ve derin bir nefes alın, kısa bir an tutun, dudaklarınızı büzerek uzun bir sürede verin.", "5–10 nefes, günde birkaç kez")
+EXT["sc_sidelean"] = ("Yana eğilerek basınç azaltma", "Frenleri kilitleyin, bir kolçağı açın. Diğer kolçağı tutarak açtığınız kolçağın olduğu yana doğru eğilin; bir kalçanızın altındaki yük tamamen kalksın. Bekleyin, doğrulun ve öbür yana tekrarlayın.", "Her yana 30–90 saniye, 15–30 dakikada bir")
 
 # ============================================================== DÜZTABANLIK
 FF_FAQ = [
@@ -217,7 +217,7 @@ page("duztabanlik.html", "Düztabanlık",
 SC_FAQ = [
  ("Omurilik yaralanmasından sonra iyileşme olur mu?", "Yaralanmanın tam mı yoksa kısmi mi olduğuna bağlıdır. Kısmi yaralanmada omurilik hâlâ bazı sinyalleri iletebildiği için yaralanma düzeyinin altında bir miktar his ve hareket kalır; sinir hücresi kaybı azsa belirgin toparlanma mümkündür. Tam yaralanmada sinyal geçişi yoktur. Her iki durumda da rehabilitasyonun amacı kalan işlevi en iyi biçimde kullanmak, bağımsızlığı artırmak ve komplikasyonları önlemektir."),
  ("Bası yarası nasıl önlenir?", "Üç alışkanlıkla: Cildinizi günde iki kez, sabah ve yatmadan önce kontrol edin. Tekerlekli sandalyede her 15–30 dakikada bir, 30–90 saniye süreyle basıncı kaldırın. Yatakta, cildinizin dayanıklılığına göre her 2–6 saatte bir dönün. Rengi değişen bir bölge görürseniz rengi normale dönene kadar üzerine yük vermeyin."),
- ("Tekerlekli sandalye kullanırken egzersiz yapabilir miyim?", "Evet, önerilir de. 211 çalışmaya dayanan uluslararası kılavuz, kondisyon ve kas gücü için haftada iki gün en az 20 dakika orta-yüksek şiddette aerobik egzersiz ve haftada iki gün, çalışan her büyük kas grubu için üçer set güçlendirme öneriyor. Yaralanmanız yeniyse ya da 65 yaşın üzerindeyseniz başlamadan önce hekiminize danışın."),
+ ("Tekerlekli sandalye kullanırken egzersiz yapabilir miyim?", "Evet, önerilir de. 211 çalışmaya dayanan uluslararası kılavuz, kondisyon ve kas gücü için haftada iki gün en az 20 dakika orta-yüksek şiddette aerobik egzersiz ve haftada iki gün, çalışan her büyük kas grubu için orta-yüksek şiddette üçer set güçlendirme öneriyor. Yaralanmanızın üzerinden bir yıl geçmediyse, 65 yaş ve üzerindeyseniz ya da ek hastalığınız varsa başlamadan önce hekiminize danışın."),
  ("Otonom disrefleksi nedir?", "Göğüs omurgasının altıncı düzeyinde (T6) ya da daha yukarıda yaralanması olan kişilerde görülebilen, tansiyonun aniden tehlikeli biçimde yükseldiği acil bir durumdur. En sık dolu mesane ya da bağırsak tetikler. Şiddetli, zonklayıcı baş ağrısı, yaralanma düzeyinin üstünde terleme ve kızarma olur. Kişiyi oturtun, dar giysileri gevşetin, sondayı ve mesaneyi kontrol edin; ölçebiliyorsanız tansiyonu birkaç dakikada bir ölçün. Nedeni hemen bulup gideremezseniz ya da baş ağrısı ve yüksek tansiyon sürerse beklemeden 112'yi arayın; tansiyon, neden ortadan kalkana kadar yüksek kalır."),
 ]
 
@@ -237,7 +237,7 @@ SC_BODY = f'''<header class="page">
     <p class="eyebrow">Rehabilitasyon rehberi</p>
     <h1>Omurilik yaralanması sonrası rehabilitasyon</h1>
     <p class="lede">Omurilik yaralanması, beyinle beden arasındaki sinyal yolunun zarar görmesidir; yaralanmanın düzeyine göre bacakları ya da dört uzvu birden etkiler. Rehabilitasyon yalnızca hareketi değil, cildi, solunumu, mesaneyi ve bağımsız yaşamı da kapsar. Düzenli egzersiz kondisyonu ve kas gücünü artırır; cilt kontrolü ve basınç azaltma ise bası yaralarını önlemenin temelidir.</p>
-    <p class="meta">Son güncelleme: 8 Ekim 2026</p>
+    <p class="meta">Son güncelleme: 15 Aralık 2026</p>
   </div>
 </header>
 
@@ -245,7 +245,7 @@ SC_BODY = f'''<header class="page">
   <section>
     <div class="wrap">
       <div class="stats">
-        <div class="stat"><b>15 milyon</b><span>Dünyada omurilik yaralanmasıyla yaşayan kişi sayısı (DSÖ, 2021)</span></div>
+        <div class="stat"><b>15,4 milyon</b><span>Dünyada omurilik yaralanmasıyla yaşadığı tahmin edilen kişi sayısı (DSÖ, 2021)</span></div>
         <div class="stat"><b>15–30 dk</b><span>Tekerlekli sandalyede basınç azaltma aralığı; her seferinde 30–90 saniye</span></div>
         <div class="stat"><b>Günde 2 kez</b><span>Cilt kontrolü: sabah ve yatmadan önce</span></div>
         <div class="stat"><b>20 dk × 2</b><span>Haftada iki gün aerobik egzersiz, ayrıca iki gün güçlendirme (uluslararası kılavuz)</span></div>
@@ -308,8 +308,8 @@ SC_BODY = f'''<header class="page">
   <section>
     <div class="wrap">
       <h2>Egzersiz: ne kadar?</h2>
-      <p class="soft">211 çalışmanın incelenmesine dayanan uluslararası kılavuz, omurilik yaralanması olan yetişkinler için iki düzey tanımlıyor. Kondisyon ve kas gücü için: haftada iki gün en az 20 dakika orta-yüksek şiddette aerobik egzersiz ve haftada iki gün, çalışan her büyük kas grubu için üçer set güçlendirme. Kalp ve metabolizma sağlığı için: haftada üç gün en az 30 dakika orta-yüksek şiddette aerobik egzersiz.</p>
-      <p class="soft">Kol ergometresi, tekerlekli sandalyeyle tempolu sürüş, yüzme ve lastik bantla güçlendirme en erişilebilir seçeneklerdir. Kılavuz, yaralanmasının üzerinden bir yıldan fazla geçmiş 18–64 yaş arası yetişkinlere dayanıyor; yaralanması yeni olanların, 65 yaşın üzerindekilerin ve ek hastalığı olanların başlamadan önce hekimlerine danışması öneriliyor.</p>
+      <p class="soft">211 çalışmanın incelenmesine dayanan uluslararası kılavuz, omurilik yaralanması olan yetişkinler için iki düzey tanımlıyor. Kondisyon ve kas gücü için: haftada iki gün en az 20 dakika orta-yüksek şiddette aerobik egzersiz ve haftada iki gün, çalışan her büyük kas grubu için orta-yüksek şiddette üçer set güçlendirme. Kalp ve metabolizma sağlığı için, daha temkinli bir öneri olarak: haftada üç gün en az 30 dakika orta-yüksek şiddette aerobik egzersiz.</p>
+      <p class="soft">Kol ergometresi, tekerlekli sandalyeyle tempolu sürüş, yüzme ve lastik bantla güçlendirme gibi seçenekleri fizyoterapistinizle konuşabilirsiniz. Kılavuz, yaralanmasının üzerinden bir yıldan fazla geçmiş 18–64 yaş arası yetişkinlere dayanıyor; yaralanmasının üzerinden bir yıl geçmemiş olanların, 65 yaş ve üzerindekilerin ve ek hastalığı olanların başlamadan önce hekimlerine danışması öneriliyor.</p>
     </div>
   </section>
 
@@ -320,7 +320,7 @@ SC_BODY = f'''<header class="page">
       <p class="soft">İlk ikisi cildi korumak içindir ve gün boyu yapılır. Diğerleri denge, omuz sağlığı ve solunum içindir. Hangi hareketin size uygun olduğu yaralanmanızın düzeyine bağlıdır; programınızı rehabilitasyon ekibinizle belirleyin.</p>
       {ex_grid(["sc_lean", "sc_sidelean", "sc_reach", "sc_row", "sc_scap", "sc_breath"])}
       <div class="callout">
-        <p>Omuzlar tekerlekli sandalye kullanan kişinin “bacaklarıdır”; omuz ağrısını hafife almayın. Yer değiştirirken ve sandalyeyi iterken ağrınız oluyorsa fizyoterapistinize tekniğinizi ve sandalye ayarlarınızı değerlendirtin.</p>
+        <p>Egzersiz kılavuzu, aşırı kullanıma bağlı omuz yaralanmalarını omurilik yaralanmasına özgü riskler arasında sayıyor; omuz ağrısını hafife almayın. Yer değiştirirken ve sandalyeyi iterken ağrınız oluyorsa fizyoterapistinize tekniğinizi ve sandalye ayarlarınızı değerlendirtin.</p>
       </div>
     </div>
   </section>

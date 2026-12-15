@@ -9,15 +9,19 @@ _ex2("vf_scap", "scap", "Kürek kemiklerini sıkıştırma", "Dik oturun ya da d
 _ex2("vf_hinge", "hinge", "Kalçadan eğilme", "Yere ya da alçağa uzanmanız gerektiğinde belinizi yuvarlamak yerine dizlerinizi bükün ve kalçanızdan öne eğilin; sırtınız düz kalsın. Bir şey alırken yükü bedeninize yakın tutun.", "Günlük hayatta her eğilişte")
 _ex2("vf_sts", "sts", "Sandalyeden kalkıp oturma", "Sağlam bir sandalyenin önüne oturun. Sırtınızı düz tutarak öne eğilin, ayağa kalkın ve yavaşça oturun. Gerekirse ellerinizden destek alın.", "8–10 tekrar, 1–2 set")
 _ex2("vf_tandem", "tandem", "Tandem duruş", "Bir tezgâhın yanında, bir ayağınızı diğerinin tam önüne koyarak durun. Gerekirse tezgâha tutunun; kolaylaştıkça tutunmayı azaltın.", "10 saniye, her ayak önde 2–3 kez")
-_ex2("vf_walk", "walk", "Yürüyüş", "Düz bir yolda, rahat bir tempoyla başlayın; ağrınız azaldıkça süreyi ve tempoyu kademeli artırın. Omurga kırığı geçirdiyseniz zıplama ve koşu yerine tempolu yürüyüş düzeyinde kalın.", "Birkaç dakikayla başlayın; hedef günde 30 dakika")
+# denetim 15 Aralık 2026: metin durarak yapılan egzersizi anlatıyor; ortak çizim yürüyüştü
+SV["vf_tandem"] = fig(
+    '<path d="M60 116 V4" stroke="#B9CBC6" stroke-width="2" stroke-dasharray="3 4" fill="none"/>'
+    + "".join(f'<rect x="54.5" y="{y-9}" width="11" height="22" rx="5.5" fill="#2A6F6B"/><circle cx="60" cy="{y-13}" r="3" fill="#C8963E"/>' for y in (84, 55)), "Tandem duruş")
+_ex2("vf_walk", "walk", "Yürüyüş", "Düz bir yolda, rahat bir tempoyla başlayın; ağrınız azaldıkça süreyi ve tempoyu kademeli artırın. Omurga kırığı geçirdiyseniz zıplama ve koşu yerine tempolu yürüyüş düzeyinde kalın.", "Birkaç dakikayla başlayın; hedef günde yaklaşık 20 dakika (haftada 150 dakika)")
 
 VF_FAQ = [
- ("Korse takmam gerekir mi?", "Genellikle gerekmez. Kraliyet Osteoporoz Derneği’nin danışmanı, kemik erimesine bağlı omurga kırıklarının omuriliği etkilemeyen “sağlam” kırıklar olduğunu ve korse takmaya gerek olmadığını belirtiyor. Hareketsiz kalmak da gerekmez; düzenli hareket ve uygun egzersizler önerilir. Hekiminiz sizin durumunuza özel bir öneride bulunduysa ona uyun."),
+ ("Korse takmam gerekir mi?", "Genellikle gerekmez. Kraliyet Osteoporoz Derneği’nin danışmanı, kemik erimesine bağlı omurga kırıklarının stabil (kaymayan) kırıklar olduğunu ve korse takmaya gerek olmadığını belirtiyor. Hareketsiz kalmak da gerekmez; düzenli hareket ve uygun egzersizler önerilir. Hekiminiz sizin durumunuza özel bir öneride bulunduysa ona uyun."),
  ("Ağrı ne kadar sürer?", "Kırıkların çoğu 6–12 haftada kendiliğinden iyileşir ve ağrı genellikle bu sürede azalır. İlk günlerde güçlü ağrı kesiciler gerekebilir, ağrı azaldıkça doz düşürülür. Bazı kişilerde, özellikle birden fazla kırık omurganın şeklini değiştirdiğinde, ağrı uzun süre devam edebilir; bu durumda ağrı kliniği ve fizyoterapi gibi destekler yardımcı olur."),
- ("Egzersiz güvenli mi?", "Evet; İngiltere’deki uzman uzlaşısına göre fiziksel aktivitenin ciddi zarar verdiğine dair kanıt az ve yararları genellikle risklerinden fazla. Omurga kırığı geçirenler için öneriler: darbeyi tempolu yürüyüş düzeyinde tutmak, egzersizde ve günlük hayatta belin ileri derecede öne bükülmesinden kaçınmak, düşme riski varsa önce güç ve denge çalışmalarıyla başlamak. Cochrane derlemesinde egzersizle ilgili yan etkiler nadirdi; üç çalışmada toplam dört olay, aralarında kaburga kırığı da, bildirildi."),
- ("Kaç seans fizyoterapi gerekir?", "İngiltere’de 615 kişiyle yapılan PROVE çalışmasında 7 seanslık egzersiz programı, 4. ayda fiziksel performans testlerinde tek seferlik 1 saatlik fizyoterapi danışmanlığından daha iyi sonuç verdi. 12. ayda ise yaşam kalitesi ve kas dayanıklılığında gruplar arasında fark kalmadı. İyi anlatılmış tek bir danışma seansı bile önemli; programın yoğunluğu ve süresi kişiye göre ayarlanabilir."),
- ("Yeni bir kırığı nasıl önlerim?", "Kemik güçlendirici ilaç tedavisi, uygun kişilerde yeni kırık riskini %30–50 azaltır; bu konuyu hekiminizle konuşabilirsiniz. Düşme riskinizi değerlendirmek, güç ve denge egzersizleri yapmak ve eğilip kaldırırken belinizi korumak da önemlidir."),
- ("Neden fark edilmemiş olabilir?", "Omurga kırıklarının yaklaşık üçte ikisi teşhis edilmeden kalıyor. Ağrı sıradan bir kas ağrısı sanılabilir, bazı kırıklar ise hiç ağrı yapmaz. Kırıkların yalnızca yaklaşık %20’si bir düşmeden sonra olur; çoğu öksürmek, eğilmek ya da bir şey kaldırmak gibi günlük işler sırasında oluşur."),
+ ("Egzersiz güvenli mi?", "Evet; İngiltere’deki uzman uzlaşısına göre fiziksel aktivitenin ciddi zarar verdiğine dair kanıt az ve yararları genellikle risklerinden fazla. Omurga kırığı geçirenler için öneriler: darbeyi tempolu yürüyüş düzeyinde tutmak, egzersizde ve günlük hayatta belin ileri derecede öne bükülmesinden kaçınmak, düşme riski varsa önce güç ve denge çalışmalarıyla başlamak. Cochrane derlemesinde üç çalışmada egzersizle ilgili toplam dört olay bildirildi (kaburga kırığı, kaburga kıkırdağı kırığı, diz ağrısı, bant tahrişi); yan etkiler konusunda kesin bir sonuca varmaya yetecek kanıt yok."),
+ ("Kaç seans fizyoterapi gerekir?", "İngiltere’de 615 kişiyle yapılan PROVE çalışmasında 7 seanslık egzersiz programı, 4. ayda fiziksel performans testlerinde tek seferlik 1 saatlik fizyoterapi danışmanlığından daha iyi sonuç verdi. 12. ayda ise yaşam kalitesi ve kas dayanıklılığında gruplar arasında fark kalmadı. Araştırmacılar, egzersizin yoğunluğu ve süresi üzerine yeni çalışmalar gerektiğini belirtiyor."),
+ ("Yeni bir kırığı nasıl önlerim?", "Kemik güçlendirici ilaç tedavisi, uygun kişilerde yeni kırık riskini %30–50 azaltabilir; bu konuyu hekiminizle konuşabilirsiniz. Düşme riskinizi değerlendirmek, güç ve denge egzersizleri yapmak ve eğilip kaldırırken belinizi korumak da önemlidir."),
+ ("Neden fark edilmemiş olabilir?", "Omurga kırığı olan kişilerin üçte ikisinden fazlası tanı almıyor. Ağrı sıradan bir kas ağrısı sanılabilir, bazı kırıklar ise hiç ağrı yapmaz. Kırıkların yalnızca yaklaşık %20’si bir düşmeden sonra olur; çoğu öksürmek, eğilmek ya da bir şey kaldırmak gibi günlük işler sırasında oluşur."),
 ]
 
 VF_SRC = [
@@ -29,6 +33,7 @@ VF_SRC = [
  "Leeds Community Healthcare NHS Trust. " + ext("https://leedscommunityhealthcare.nhs.uk/our-services-a-z/musculoskeletal-msk/back-problems/known-and-diagnosed-back-problems/spinal-fractures", "Spinal fractures advice and exercises") + ". Updated 12 March 2026.",
  "Health Service Executive (HSE). " + ext("https://www.hse.ie/conditions/back-pain/", "Back pain") + ". Last reviewed 14 July 2026.",
  "Henschke N, Maher CG, Ostelo RWJG, et al. " + ext("https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD008686.pub2", "Red flags to screen for malignancy in patients with low-back pain") + ". Cochrane Database Syst Rev. 2013;(2):CD008686.",
+ "Yeung YK, Ho ST. " + ext("https://pmc.ncbi.nlm.nih.gov/articles/PMC5738321", "Delayed neurological deficits after osteoporotic vertebral fractures: clinical outcomes after surgery") + ". Asian Spine J. 2017;11(6):981–988.",
  "Royal Osteoporosis Society. " + ext("https://theros.org.uk/information-and-support/osteoporosis/living-with-osteoporosis/exercise-and-physical-activity-for-osteoporosis/caring-for-your-back/exercises-for-back-pain-after-spinal-fractures/", "Exercises for back pain after spinal fractures") + ". Reviewed February 2019.",
 ]
 
@@ -37,8 +42,8 @@ VF_BODY = f'''<header class="page">
     <a class="back" href="bilgi.html">{BACK}Bilgi köşesi</a>
     <p class="eyebrow">Hastalık rehberi</p>
     <h1>Kemik erimesine bağlı omurga kırığı</h1>
-    <p class="lede">Kemik erimesi olan birinde bir omur, düşme olmadan da çökebilir: öksürürken, eğilirken ya da bir şey kaldırırken. Ani sırt ağrısı, boy kısalması ya da kamburlaşma bunun işareti olabilir; bazen hiçbir belirti olmaz. Kırıkların çoğu 6–12 haftada iyileşir. Hareketsiz yatmak gerekmez: güvenli hareket ve egzersiz ağrıyı ve hareket kabiliyetini destekler, kemik tedavisi ise yeni kırıkları önlemeye yardım eder.</p>
-    <p class="meta">Son güncelleme: 23 Ekim 2026</p>
+    <p class="lede">Kemik erimesi olan birinde bir omur, düşme olmadan da çökebilir: öksürürken, eğilirken ya da bir şey kaldırırken. Ani sırt ağrısı, boy kısalması ya da kamburlaşma bunun işareti olabilir; bazen hiçbir belirti olmaz. Kırıkların çoğu 6–12 haftada iyileşir. Hareketsiz yatmak gerekmez: güvenli hareket ve egzersiz ağrıyı azaltmaya ve hareket kabiliyetini korumaya yardım edebilir, kemik tedavisi ise yeni kırıkları önlemeye yardım eder.</p>
+    <p class="meta">Son güncelleme: 15 Aralık 2026</p>
   </div>
 </header>
 
@@ -46,8 +51,8 @@ VF_BODY = f'''<header class="page">
   <section>
     <div class="wrap">
       <div class="stats">
-        <div class="stat"><b>%12</b><span>Avrupa’da omurga kırığıyla yaşadığı tahmin edilen yaşlıların oranı</span></div>
-        <div class="stat"><b>3’te 2</b><span>Teşhis edilmeden kalan omurga kırıkları</span></div>
+        <div class="stat"><b>%12</b><span>Avrupa’da kemik erimesine bağlı omurga kırığıyla yaşayan yaşlıların yaklaşık oranı</span></div>
+        <div class="stat"><b>2/3’ten fazla</b><span>Omurga kırığı olup tanı almamış kişilerin oranı</span></div>
         <div class="stat"><b>%20</b><span>Bir düşmeden sonra oluşan omurga kırıklarının yaklaşık oranı; çoğu günlük işler sırasında olur</span></div>
         <div class="stat"><b>6–12 hafta</b><span>Kırıkların çoğunun kendiliğinden iyileştiği süre</span></div>
       </div>
@@ -64,7 +69,7 @@ VF_BODY = f'''<header class="page">
           <li>Sırtta giderek artan kamburlaşma.</li>
           <li>Birden fazla kırıkta uzun süren sırt ağrısı, sinir tahrişi, nefes almada ve hareket etmede güçlük.</li>
         </ul>
-        <p class="soft">Kemik erimesinin kendisi, bir kemik kırılmadıkça ağrı yapmaz. Bazı omurga kırıkları ise hiç ağrı yapmadan oluşur. Kemik erimesine bağlı omurga kırıkları “sağlam” kırıklardır; omuriliği etkilemez ve felce yol açmaz.</p>
+        <p class="soft">Kemik erimesinin kendisi, bir kemik kırılmadıkça ağrı yapmaz. Bazı omurga kırıkları ise hiç ağrı yapmadan oluşur. Kemik erimesine bağlı omurga kırıkları genellikle stabildir (kaymaz) ve omuriliği etkilemez. Seyrek olarak kırık omuriliğe ya da sinirlere bası yapabilir; bu, kırıktan haftalar sonra da ortaya çıkabilir.</p>
       </div>
       <div>
         <h2>Kimlerde daha sık?</h2>
@@ -83,7 +88,7 @@ VF_BODY = f'''<header class="page">
   <section>
     <div class="wrap">
       <h2>Tanı nasıl konur?</h2>
-      <p class="soft">Bir İngiltere birinci basamak rehberi, özellikle yaşlılarda ve risk etkenleri olanlarda sırt ağrısı varsa omurga kırığından şüphelenilmesini öneriyor. Tanı, sırt ve bel bölgesinin ayrı ayrı çekilen röntgenleriyle konur. Kırık bulunursa kırık riski hesaplanır, gerekirse kemik yoğunluğu ölçülür (DEXA) ve kemiği zayıflatan başka nedenler için kan tahlilleri yapılır. Uygun kişilerde kemik güçlendirici ilaç tedavisi yeni kırık riskini %30–50 azaltır.</p>
+      <p class="soft">Bir İngiltere birinci basamak rehberi, özellikle yaşlılarda ve risk etkenleri olanlarda sırt ağrısı varsa omurga kırığından şüphelenilmesini öneriyor. Tanı, sırt ve bel bölgesinin ayrı ayrı çekilen röntgenleriyle konur. Kırık bulunursa kırık riski hesaplanır, gerekirse kemik yoğunluğu ölçülür (DEXA) ve kemiği zayıflatan başka nedenler için kan tahlilleri yapılır. Uygun kişilerde kemik güçlendirici ilaç tedavisi (bifosfonatlar) yeni kırık riskini %30–50 azaltabilir.</p>
     </div>
   </section>
 
@@ -114,7 +119,7 @@ VF_BODY = f'''<header class="page">
     <div class="wrap">
       <p class="eyebrow">Evde egzersiz</p>
       <h2>Omurga kırığından sonra altı egzersiz</h2>
-      <p class="soft">Kraliyet Osteoporoz Derneği, sırt ağrısı egzersizlerinde her pozisyonu 3–5 saniye tutup nefes almayı sürdürmeyi ve egzersizleri günde en az bir kez yapmayı öneriyor. Ağrınızın izin verdiği kadar, yavaş ve doğru teknikle çalışın; diğer tekrar sayıları genel önerilerdir. Birden fazla kırığınız varsa önce bir fizyoterapistle görüşün.</p>
+      <p class="soft">Kraliyet Osteoporoz Derneği, sırt ağrısı egzersizlerinde her pozisyonu 3–5 saniye tutup nefes almayı sürdürmeyi ve egzersizleri günde en az bir kez yapmayı öneriyor. Ağrınızın izin verdiği kadar, yavaş ve doğru teknikle çalışın; diğer tekrar sayıları genel önerilerdir. Yeni bir kırığınız varsa ya da birden fazla kırık geçirdiyseniz başlamadan önce hekiminizle ya da fizyoterapistinizle görüşün.</p>
       {ex_grid(["vf_post", "vf_scap", "vf_hinge", "vf_sts", "vf_tandem", "vf_walk"])}
     </div>
   </section>
@@ -133,7 +138,7 @@ VF_BODY = f'''<header class="page">
       <ul class="dots redflags">
         <li>Kemik erimesi ya da risk etkenleriniz varken yeni başlayan ani sırt ağrısı: yeni bir kırığı değerlendirmek için</li>
         <li>Boyunuzun kısaldığını ya da sırtınızın kamburlaştığını fark ettiyseniz</li>
-        <li>Genital bölge ya da makat çevresinde uyuşma veya karıncalanma, idrar ya da dışkıyı kontrol etmede sorun, bacaklarda yeni güçsüzlük: hemen acile başvurun (kemik erimesine bağlı kırıklar omuriliği etkilemediği için bu belirtiler başka bir nedeni düşündürür)</li>
+        <li>Genital bölge ya da makat çevresinde uyuşma veya karıncalanma, idrar ya da dışkıyı kontrol etmede sorun, bacaklarda yeni güçsüzlük: hemen acile başvurun (omurilik ya da sinir basısının belirtisi olabilir; kırığınız olduğu bilinse bile beklemeyin)</li>
         <li>38 °C ve üzeri ateş, titreme ya da açıklanamayan kilo kaybıyla birlikte sırt ağrısı; daha önce kanser geçirdiyseniz yeni başlayan sırt ağrısı (omurgada kanser yayılımını düşündüren işaretler arasında en anlamlısı budur)</li>
       </ul>
       {CTA_CARD("Omurga kırığı sonrası rehabilitasyonunuz", "kemik erimesine bağlı omurga kırığı sonrası rehabilitasyon")}
