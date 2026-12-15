@@ -1,0 +1,2932 @@
+[
+ {
+  "id": "tur102-0",
+  "kind": "text",
+  "tr": "Torasik Çıkış Sendromu: Belirtiler, Tanı ve Egzersizler | İhsan Eren"
+ },
+ {
+  "id": "tur102-1",
+  "kind": "attr",
+  "tr": "Torasik çıkış sendromu nedir, boyun fıtığı ve karpal tünelden nasıl ayrılır? Sinir ve damar tipleri, tanı, tedavi, evde beş egzersiz ve acil belirtiler."
+ },
+ {
+  "id": "tur102-2",
+  "kind": "text",
+  "tr": "Torasik çıkış sendromu"
+ },
+ {
+  "id": "tur102-3",
+  "kind": "text",
+  "tr": "Boyundan kola giden sinirler ve damarlar, köprücük kemiği ile ilk kaburga arasındaki dar bir geçitten geçer. Bu geçitte sıkıştıklarında boyunda, omuzda ve kolda ağrı, parmaklarda uyuşma ya da kolda şişme görülebilir. Seyrek bir durumdur, boyun fıtığı ve karpal tünelle kolayca karışır ve çoğu kişide ameliyat gerekmez. Bu rehber türlerini, tanının neden zor olduğunu, neyin işe yaradığını, evde beş egzersizi ve hiç beklenmemesi gereken belirtileri anlatıyor."
+ },
+ {
+  "id": "tur102-4",
+  "kind": "text",
+  "tr": "3 tür"
+ },
+ {
+  "id": "tur102-5",
+  "kind": "text",
+  "tr": "Sinir, toplardamar ve atardamar sıkışması; büyük çoğunluğu sinir tipidir"
+ },
+ {
+  "id": "tur102-6",
+  "kind": "text",
+  "tr": "Sinir tipinde yılda yeni tanı alan kişi sayısı; seyrek görülür"
+ },
+ {
+  "id": "tur102-7",
+  "kind": "text",
+  "tr": "Tek test yok"
+ },
+ {
+  "id": "tur102-8",
+  "kind": "text",
+  "tr": "Tanı muayeneyle ve benzer hastalıklar dışlanarak konur"
+ },
+ {
+  "id": "tur102-9",
+  "kind": "text",
+  "tr": "Ani şişlik = acil"
+ },
+ {
+  "id": "tur102-10",
+  "kind": "text",
+  "tr": "Kolda birden şişme ve morarma damarda pıhtı belirtisi olabilir"
+ },
+ {
+  "id": "tur102-11",
+  "kind": "text",
+  "tr": "Üç türü"
+ },
+ {
+  "id": "tur102-12",
+  "kind": "text",
+  "tr": "Benzer hastalıklar"
+ },
+ {
+  "id": "tur102-13",
+  "kind": "text",
+  "tr": "Kısa tarihi"
+ },
+ {
+  "id": "tur102-14",
+  "kind": "text",
+  "tr": "Sorular"
+ },
+ {
+  "id": "tur102-15",
+  "kind": "text",
+  "tr": "Üst kaburgaların yakınındaki sinirlerin ya da damarların sıkışmasıdır. Üç yapı etkilenebilir: kola giden sinir ağı (brakiyal pleksus), köprücük altı toplardamarı ve köprücük altı atardamarı. Belirtiler hangi yapının sıkıştığına göre değişir."
+ },
+ {
+  "id": "tur102-16",
+  "kind": "text",
+  "tr": "Kadınlarda erkeklere göre üç kattan fazla sık tanı konur."
+ },
+ {
+  "id": "tur102-17",
+  "kind": "text",
+  "tr": "Doğuştan fazladan bir boyun kaburgası ya da farklı biçimde gelişmiş ilk kaburga"
+ },
+ {
+  "id": "tur102-18",
+  "kind": "text",
+  "tr": "Boyun ya da omuz yaralanması, örneğin bir kaza"
+ },
+ {
+  "id": "tur102-19",
+  "kind": "text",
+  "tr": "Kolu tekrarlı ve zorlayıcı biçimde kullanmak; beyzbolcu ve yüzücü gibi sporcularda daha sık görülebilir"
+ },
+ {
+  "id": "tur102-20",
+  "kind": "text",
+  "tr": "Üç türü, üç farklı tablo"
+ },
+ {
+  "id": "tur102-21",
+  "kind": "text",
+  "tr": "Sinir tipi (nörojenik)"
+ },
+ {
+  "id": "tur102-22",
+  "kind": "text",
+  "tr": "Ne hissedilir?"
+ },
+ {
+  "id": "tur102-23",
+  "kind": "text",
+  "tr": "Boyunda, omuzda, kolda ya da elde belirsiz, sızlayan ağrı; kolda ya da parmaklarda, sıklıkla yüzük ve serçe parmakta uyuşma ve karıncalanma; kolda çabuk yorulma ya da güçsüzlük."
+ },
+ {
+  "id": "tur102-24",
+  "kind": "text",
+  "tr": "Ne sıklıkta?"
+ },
+ {
+  "id": "tur102-25",
+  "kind": "text",
+  "tr": "En sık görülen türdür; hasta kaynaklarında yaklaşık %95 denir, bir derlemede oran çalışmalara göre %39 ile %95 arasında değişiyor."
+ },
+ {
+  "id": "tur102-26",
+  "kind": "text",
+  "tr": "Toplardamar tipi (venöz)"
+ },
+ {
+  "id": "tur102-27",
+  "kind": "text",
+  "tr": "Kolda şişme, ağırlık ve ağrı; kol, el ya da omuz derisinde mavi, gri ya da mor renk."
+ },
+ {
+  "id": "tur102-28",
+  "kind": "text",
+  "tr": "Toplardamarda pıhtı oluşabilir; bu yüzden acil değerlendirme gerekir."
+ },
+ {
+  "id": "tur102-29",
+  "kind": "text",
+  "tr": "Atardamar tipi (arteriyel)"
+ },
+ {
+  "id": "tur102-30",
+  "kind": "text",
+  "tr": "Soğuk, soluk parmaklar ya da el; elde ağrı, zayıf nabız; köprücük kemiğinin yakınında nabız gibi atan bir şişlik."
+ },
+ {
+  "id": "tur102-31",
+  "kind": "text",
+  "tr": "En seyrek türdür, ama elin kan dolaşımını bozabilir; acil değerlendirme gerekir."
+ },
+ {
+  "id": "tur102-32",
+  "kind": "text",
+  "tr": "Torasik çıkış sendromunu tek başına gösteren bir test yoktur. Damar Cerrahisi Derneği (SVS) 2016'da sinir tipi için dört ölçüt tanımladı; tanı için üçünün karşılanması beklenir: geçidin çevresinde ağrı ve hassasiyet, sinir basısına uyan bulgular, başka bir hastalığın belirtileri daha iyi açıklamaması ve boyundaki skalen kasa yapılan deneme iğnesine yanıt."
+ },
+ {
+  "id": "tur102-33",
+  "kind": "text",
+  "tr": "Kol pozisyonu testleri"
+ },
+ {
+  "id": "tur102-34",
+  "kind": "text",
+  "tr": "Sınırı"
+ },
+ {
+  "id": "tur102-35",
+  "kind": "text",
+  "tr": "Kolu kaldırarak ya da başı çevirerek yapılan testler yanıltabilir: bir derlemede duyarlılıkları %72, özgüllükleri %53 bulundu. Yani hastalığı olmayan birçok kişide de pozitif çıkabilir."
+ },
+ {
+  "id": "tur102-36",
+  "kind": "text",
+  "tr": "EMG ve sinir iletimi"
+ },
+ {
+  "id": "tur102-37",
+  "kind": "text",
+  "tr": "Normal çıkabilir; normal sonuç hastalığı dışlamaz. Asıl yararı karpal tünel ve kübital tünel gibi benzer sorunları ayırmaktır."
+ },
+ {
+  "id": "tur102-38",
+  "kind": "text",
+  "tr": "Ne aranır?"
+ },
+ {
+  "id": "tur102-39",
+  "kind": "text",
+  "tr": "Röntgen fazladan kaburga gibi kemik farklılıklarını, boyun MR'ı boyun fıtığını, ultrason ise damar sıkışmasını ve pıhtıyı araştırmak için istenir."
+ },
+ {
+  "id": "tur102-40",
+  "kind": "text",
+  "tr": "Hangi hastalıklarla karışır?"
+ },
+ {
+  "id": "tur102-41",
+  "kind": "text",
+  "tr": "Belirtiler çoğunlukla tek bir sinir kökünün bölgesini izler. <a href=\"boyun-fitigi.html\">Boyun fıtığı</a> rehberine bakabilirsiniz."
+ },
+ {
+  "id": "tur102-42",
+  "kind": "text",
+  "tr": "Uyuşma daha çok başparmak, işaret ve orta parmaktadır, geceleri artar. <a href=\"karpal-tunel-sendromu.html\">Karpal tünel</a> rehberi."
+ },
+ {
+  "id": "tur102-43",
+  "kind": "text",
+  "tr": "Yüzük ve serçe parmak burada da uyuşur; ama sıkışma dirseğin iç yanındadır. <a href=\"kubital-tunel-sendromu.html\">Kübital tünel</a> rehberi."
+ },
+ {
+  "id": "tur102-44",
+  "kind": "text",
+  "tr": "Omuz kirişi sorunları"
+ },
+ {
+  "id": "tur102-45",
+  "kind": "text",
+  "tr": "Ağrı daha çok kolu kaldırınca omzun dış yüzündedir. <a href=\"rotator-manset-yirtigi.html\">Rotator manşet yırtığı</a> rehberi."
+ },
+ {
+  "id": "tur102-46",
+  "kind": "text",
+  "tr": "Torasik çıkış sendromunun kısa tarihi"
+ },
+ {
+  "id": "tur102-47",
+  "kind": "text",
+  "tr": "Cooper, köprücük altı atardamarı üzerindeki basıyı anlattı."
+ },
+ {
+  "id": "tur102-48",
+  "kind": "text",
+  "tr": "Coote, fazladan bir boyun kaburgasını ameliyatla çıkardı."
+ },
+ {
+  "id": "tur102-49",
+  "kind": "text",
+  "tr": "Peet “torasik çıkış sendromu” adını kullandı."
+ },
+ {
+  "id": "tur102-50",
+  "kind": "text",
+  "tr": "Roos, ilk kaburganın koltuk altından çıkarıldığı yöntemi bildirdi."
+ },
+ {
+  "id": "tur102-51",
+  "kind": "text",
+  "tr": "Damar Cerrahisi Derneği tanı ve raporlama ölçütlerini yayımladı."
+ },
+ {
+  "id": "tur102-52",
+  "kind": "text",
+  "tr": "Sinir tipinde ameliyatı ameliyatsız tedaviyle karşılaştıran STOPNTOS çalışması yayımlandı."
+ },
+ {
+  "id": "tur102-53",
+  "kind": "text",
+  "tr": "Neler yapılabilir?"
+ },
+ {
+  "id": "tur102-54",
+  "kind": "text",
+  "tr": "Sinir tipinde ilk adım"
+ },
+ {
+  "id": "tur102-55",
+  "kind": "text",
+  "tr": "Programlarda en sık boyun yanı ve göğüs kaslarını germe, kürek kemiği çevresini güçlendirme, duruş ve günlük etkinlikleri düzenleme yer alır. En iyi egzersiz ve doz belli değildir: 2026 tarihli bir derlemeye göre bu bileşenlerin çoğu tek tek sınanmamıştır."
+ },
+ {
+  "id": "tur102-56",
+  "kind": "text",
+  "tr": "Bazı uzmanlar sinir kaydırma ve ağır dirençli egzersizlerin belirtileri artırabileceği konusunda uyarıyor; bunları fizyoterapistinizle birlikte deneyebilirsiniz."
+ },
+ {
+  "id": "tur102-57",
+  "kind": "text",
+  "tr": "İğneler"
+ },
+ {
+  "id": "tur102-58",
+  "kind": "text",
+  "tr": "Cochrane derlemesinde (2014) orta düzeyde kanıta göre ağrı ve işlevde plasebodan belirgin üstün bulunmadı."
+ },
+ {
+  "id": "tur102-59",
+  "kind": "text",
+  "tr": "Deneme iğnesi"
+ },
+ {
+  "id": "tur102-60",
+  "kind": "text",
+  "tr": "Skalen kasa yapılan lokal anestezik, tanıya ve ameliyattan yarar görme olasılığını tahmin etmeye yardım edebilir."
+ },
+ {
+  "id": "tur102-61",
+  "kind": "text",
+  "tr": "Ne zaman?"
+ },
+ {
+  "id": "tur102-62",
+  "kind": "text",
+  "tr": "Sinir tipinde, ameliyatsız tedaviden yarar görmeyen ve günlük yaşamı belirgin etkilenen kişilerde düşünülür. Elde güçsüzlük ya da kas erimesi varsa fizyoterapinin sonucu beklenmez; hızla değerlendirilmesi gerekir."
+ },
+ {
+  "id": "tur102-63",
+  "kind": "text",
+  "tr": "Cochrane (2014) ameliyatın hiç tedavi olmamaktan iyi olduğunu gösteren randomize çalışma bulamadı. 50 kişilik STOPNTOS çalışmasında (2022) 3. ayda işlev puanı ameliyat grubunda daha iyiydi; sonrasında ameliyatsız gruptakiler de ameliyat olduğu için uzun vadeli karşılaştırma yok."
+ },
+ {
+  "id": "tur102-64",
+  "kind": "text",
+  "tr": "Riskler"
+ },
+ {
+  "id": "tur102-65",
+  "kind": "text",
+  "tr": "Sinir yaralanması ve akciğer zarına hava kaçması (pnömotoraks) görülebilir."
+ },
+ {
+  "id": "tur102-66",
+  "kind": "text",
+  "tr": "Damar tipleri"
+ },
+ {
+  "id": "tur102-67",
+  "kind": "text",
+  "tr": "Farklı bir yol"
+ },
+ {
+  "id": "tur102-68",
+  "kind": "text",
+  "tr": "Pıhtı varsa tedavi hastanede başlar; kan sulandırıcı ya da pıhtı eritici tedaviye ve gerekirse ameliyata hekimler karar verir."
+ },
+ {
+  "id": "tur102-69",
+  "kind": "text",
+  "tr": "Günlük yaşamda ağır çantayı omzunuzda taşımaktan, kolları baş üstünde uzun süre çalıştırmaktan ve belirtilerinizi artıran tekrarlı hareketlerden kaçınabilirsiniz."
+ },
+ {
+  "id": "tur102-70",
+  "kind": "text",
+  "tr": "Sinir tipi için beş egzersiz"
+ },
+ {
+  "id": "tur102-71",
+  "kind": "text",
+  "tr": "Bu hareketler ve süreleri Amerikan Ortopedi Cerrahları Akademisi (AAOS) ile Kaiser Permanente'nin hasta broşürlerinden alındı; süreler uzman önerisidir, araştırmayla kesinleşmiş değildir. Önce tanının konmuş ve damar tipinin dışlanmış olması gerekir. Ağrı ya da uyuşma artarsa hareketi bırakın ve fizyoterapistinize danışın."
+ },
+ {
+  "id": "tur102-72",
+  "kind": "text",
+  "tr": "Köşede göğüs germe"
+ },
+ {
+  "id": "tur102-73",
+  "kind": "text",
+  "tr": "Bir oda köşesine dönük, köşeden yaklaşık 30 cm geride durun. Ellerinizi omuz hizasında iki duvara koyun. Göğsünüzde hafif bir gerilme hissedene kadar köşeye doğru eğilin."
+ },
+ {
+  "id": "tur102-74",
+  "kind": "text",
+  "tr": "5 saniye tutun, 10 tekrar, günde 2 kez"
+ },
+ {
+  "id": "tur102-75",
+  "kind": "text",
+  "tr": "Boynu yana eğme"
+ },
+ {
+  "id": "tur102-76",
+  "kind": "text",
+  "tr": "Dik oturun. Sol elinizi başınızın üzerine koyun, sağ elinizi arkanıza alın. Başınızı sol omzunuza doğru yavaşça eğin; boynunuzun sağ yanında hafif bir gerilme hissedin. Sonra diğer yana geçin. Başınızı elinizle kuvvetle çekmeyin."
+ },
+ {
+  "id": "tur102-77",
+  "kind": "text",
+  "tr": "5 saniye tutun, her yana 10 tekrar, günde 2 kez"
+ },
+ {
+  "id": "tur102-78",
+  "kind": "text",
+  "tr": "Omuz yuvarlama"
+ },
+ {
+  "id": "tur102-79",
+  "kind": "text",
+  "tr": "Ayakta ya da oturarak omuzlarınızı yukarı kaldırın, geriye alın ve aşağı indirin; yavaş bir daire çizin."
+ },
+ {
+  "id": "tur102-80",
+  "kind": "text",
+  "tr": "Başınızı eğmeden, gözleriniz karşıdayken başınızı düz bir çizgide geriye çekin. Çeneniz yere paralel kalsın."
+ },
+ {
+  "id": "tur102-81",
+  "kind": "text",
+  "tr": "Dik oturun ya da durun. Omuzlarınızı kaldırmadan kürek kemiklerinizi aşağıya ve birbirine doğru sıkıştırın."
+ },
+ {
+  "id": "tur102-82",
+  "kind": "text",
+  "tr": "6 saniye tutun, 8–12 tekrar"
+ },
+ {
+  "id": "tur102-83",
+  "kind": "text",
+  "tr": "Torasik çıkış sendromu boyun fıtığından nasıl ayrılır?"
+ },
+ {
+  "id": "tur102-84",
+  "kind": "text",
+  "tr": "İkisi de boyunda ağrı, kolda uyuşma ve güçsüzlük yapabilir ve birbiriyle karışabilir. Boyun fıtığında belirtiler çoğunlukla sıkışan sinir kökünün bölgesini izler; torasik çıkış sendromunda ise sıklıkla yüzük parmağı ile serçe parmak etkilenir ve yakınmalar kol yukarıdayken artabilir. Ayrım için muayene, gerektiğinde boyun MR'ı ve sinir iletim testleri kullanılır."
+ },
+ {
+  "id": "tur102-85",
+  "kind": "text",
+  "tr": "Tanı için tek bir test var mı?"
+ },
+ {
+  "id": "tur102-86",
+  "kind": "text",
+  "tr": "Hayır. Tanı öykü, muayene ve benzer hastalıkların dışlanmasıyla konur. Kolu belirli pozisyonlarda tutarak yapılan muayene testleri sağlıklı kişilerde de pozitif çıkabilir; EMG ise normal çıkabilir. Bu yüzden tek bir teste dayanarak tanı konmaz."
+ },
+ {
+  "id": "tur102-87",
+  "kind": "text",
+  "tr": "Çoğu kişide gerekmez; sinir tipinde ilk adım genellikle fizyoterapidir. 2022'de yayımlanan, 50 kişilik bir çalışmada ameliyatsız tedaviden yarar görmemiş kişilerde ameliyat, 3. ayda işlevi ameliyatsız tedaviyi sürdürmekten daha çok düzeltti. Üç aydan sonra ameliyatsız gruptakilerin tümü de ameliyat istedi; bu yüzden çalışma iki yolun uzun vadeli sonucunu karşılaştıramıyor. Çalışma küçüktü, tek merkezde yapıldı ve katılımcılar hangi tedaviyi aldığını biliyordu. Damar tiplerinde tedavi farklıdır ve damar cerrahisi değerlendirmesi gerekir."
+ },
+ {
+  "id": "tur102-88",
+  "kind": "text",
+  "tr": "Kesin bir süre vermek zor. Derleme yazılarında en sık önerilen fizyoterapi süresi 6 aydır; bazı uzmanlar 8–12 haftada yarar görülmezse seçeneklerin yeniden değerlendirilmesini önerir. Bir uzmanlık merkezinde, 6 haftalık fizyoterapi sonunda 150 hastanın 40'ı yalnızca fizyoterapiyle yeterince düzeldi. Bu tek merkezin sonucudur; sizin seyriniz farklı olabilir."
+ },
+ {
+  "id": "tur102-89",
+  "kind": "text",
+  "tr": "Kolum birden şişti ve morardı; bekleyebilir miyim?"
+ },
+ {
+  "id": "tur102-90",
+  "kind": "text",
+  "tr": "Hayır. Kolda ani şişme ve renk değişikliği, koltuk altındaki toplardamarda pıhtı olduğunu gösterebilir. Hemen acil servise gidin. Buna nefes darlığı ya da göğüs ağrısı eklenirse 112'yi arayın."
+ },
+ {
+  "id": "tur102-91",
+  "kind": "text",
+  "tr": "Kolda birden başlayan şişme ve renk değişikliği (mavi, gri ya da mor)"
+ },
+ {
+  "id": "tur102-92",
+  "kind": "text",
+  "tr": "Elde ya da kolda ani, şiddetli ağrı; soğuk, soluk ya da rengi değişen el veya parmaklar; parmak uçlarında kararma ya da yara"
+ },
+ {
+  "id": "tur102-93",
+  "kind": "text",
+  "tr": "Nefes darlığı ya da göğüs ağrısı (kol ağrısına eşlik ediyorsa kalp krizi, kolda şişlikle birlikteyse akciğere pıhtı atması olabilir; 112)"
+ },
+ {
+  "id": "tur102-94",
+  "kind": "text",
+  "tr": "Yüzde kayma, konuşma bozukluğu ya da bir kolda aniden başlayan güçsüzlük (112)"
+ },
+ {
+  "id": "tur102-95",
+  "kind": "text",
+  "tr": "Elde ya da kolda güçsüzlük veya kasların gözle görülür biçimde incelmesi"
+ },
+ {
+  "id": "tur102-96",
+  "kind": "text",
+  "tr": "Geçmeyen ya da giderek artan uyuşma, karıncalanma veya ağrı"
+ },
+ {
+  "id": "tur102-97",
+  "kind": "text",
+  "tr": "Ellerde beceriksizlik, yürürken dengesizlik ya da idrar kontrolünde değişiklik: boyundaki omuriliğin etkilendiğini gösterebilir, aynı gün değerlendirilmelidir"
+ },
+ {
+  "id": "tur102-98",
+  "kind": "text",
+  "tr": "Boyun, omuz ve kol ağrınız için ev ortamında kapsamlı fonksiyonel değerlendirme ve kişiye özel rehabilitasyon seansı planlamak isterseniz WhatsApp'tan iletişime geçebilirsiniz."
+ },
+ {
+  "id": "tur102-99",
+  "kind": "wa",
+  "tr": "Merhaba, torasik çıkış sendromu için evde değerlendirme ve seans planlamak istiyorum."
+ },
+ {
+  "id": "tur102-100",
+  "kind": "text",
+  "tr": "NHS. <a href=\"https://www.nhs.uk/conditions/thoracic-outlet-syndrome/\" target=\"_blank\" rel=\"noopener\">Thoracic outlet syndrome</a>. Son gözden geçirme: 11 Kasım 2026."
+ },
+ {
+  "id": "tur102-101",
+  "kind": "text",
+  "tr": "Mayo Clinic. <a href=\"https://www.mayoclinic.org/health/thoracic-outlet-syndrome/DS00800\" target=\"_blank\" rel=\"noopener\">Thoracic outlet syndrome</a>. 20 Mayıs 2026."
+ },
+ {
+  "id": "tur102-102",
+  "kind": "text",
+  "tr": "American Academy of Orthopaedic Surgeons (OrthoInfo). <a href=\"https://www.orthoinfo.org/diseases--conditions/thoracic-outlet-syndrome/\" target=\"_blank\" rel=\"noopener\">Thoracic outlet syndrome</a>."
+ },
+ {
+  "id": "tur102-103",
+  "kind": "text",
+  "tr": "Cleveland Clinic. <a href=\"https://my.clevelandclinic.org/health/diseases/17553-thoracic-outlet-syndrome-tos\" target=\"_blank\" rel=\"noopener\">Thoracic outlet syndrome (TOS)</a>. 18 Ağustos 2026."
+ },
+ {
+  "id": "tur102-104",
+  "kind": "text",
+  "tr": "Society for Vascular Surgery. <a href=\"https://vascular.org/news-advocacy/jvs-publishes-first-ever-tos-reporting-standards\" target=\"_blank\" rel=\"noopener\">JVS publishes first-ever TOS reporting standards</a>. 2016."
+ },
+ {
+  "id": "tur102-105",
+  "kind": "text",
+  "tr": "Povlsen B, Hansson T, Povlsen SD. <a href=\"https://www.cochrane.org/evidence/CD007218_treatment-thoracic-outlet-syndrome\" target=\"_blank\" rel=\"noopener\">Treatment for thoracic outlet syndrome</a>. Cochrane Database Syst Rev. 2014;(11):CD007218."
+ },
+ {
+  "id": "tur102-106",
+  "kind": "text",
+  "tr": "Nord KM, et al. <a href=\"https://pure.psu.edu/en/publications/false-positive-rate-of-thoracic-outlet-syndrome-diagnostic-maneuv/\" target=\"_blank\" rel=\"noopener\">False positive rate of thoracic outlet syndrome diagnostic maneuvers</a>."
+ },
+ {
+  "id": "tur102-107",
+  "kind": "text",
+  "tr": "Kaiser Permanente. <a href=\"https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.thoracic-outlet-syndrome-exercises.zp4453\" target=\"_blank\" rel=\"noopener\">Thoracic outlet syndrome: exercises</a>. 24 Eylül 2026."
+ },
+ {
+  "id": "tur102-108",
+  "kind": "text",
+  "tr": "Tarsal Tünel Sendromu: Ayak Tabanında Yanma ve Uyuşma | İhsan Eren"
+ },
+ {
+  "id": "tur102-109",
+  "kind": "attr",
+  "tr": "Ayak tabanında yanma ve uyuşma: tarsal tünel sendromu nedir, topuk dikeni ve diyabetik nöropatiden nasıl ayrılır? Tanı, tedavi, beş egzersiz ve uyarı işaretleri."
+ },
+ {
+  "id": "tur102-110",
+  "kind": "text",
+  "tr": "Tarsal tünel sendromu"
+ },
+ {
+  "id": "tur102-111",
+  "kind": "text",
+  "tr": "Ayak bileğinizin iç yanından, ayak tabanının hissini taşıyan bir sinir geçer. Bu sinir dar bir kanalda sıkışınca ayak tabanında yanma, karıncalanma ve uyuşma başlayabilir; el bileğindeki karpal tünelin ayaktaki benzeridir. Topuk dikeni ve diyabetik nöropatiyle karışabilir. Bu rehber nasıl ayırt edildiğini, tedavi seçeneklerini ve evde beş egzersizi anlatıyor."
+ },
+ {
+  "id": "tur102-112",
+  "kind": "text",
+  "tr": "Yanma, uyuşma"
+ },
+ {
+  "id": "tur102-113",
+  "kind": "text",
+  "tr": "Ayak tabanında; uzun yürüyünce, ayakta durunca ya da geceleri artabilir"
+ },
+ {
+  "id": "tur102-114",
+  "kind": "text",
+  "tr": "Sinire neyin bastığının bulunabildiği olguların yaklaşık oranı"
+ },
+ {
+  "id": "tur102-115",
+  "kind": "text",
+  "tr": "Kesin test yok"
+ },
+ {
+  "id": "tur102-116",
+  "kind": "text",
+  "tr": "Sinir testi normal çıksa bile tanı dışlanmaz"
+ },
+ {
+  "id": "tur102-117",
+  "kind": "text",
+  "tr": "Ameliyatta bildirilen başarı oranı; çalışmalar arasında çok değişiyor"
+ },
+ {
+  "id": "tur102-118",
+  "kind": "text",
+  "tr": "Nedir, ne hissedilir?"
+ },
+ {
+  "id": "tur102-119",
+  "kind": "text",
+  "tr": "Tibial sinir, ayak bileğinin iç yanındaki çıkıntının arkasında, kemik ile bir bağ bandı arasındaki tarsal tünelden geçer. Bu tünelde sıkışmasına tarsal tünel sendromu denir."
+ },
+ {
+  "id": "tur102-120",
+  "kind": "text",
+  "tr": "Ayak tabanında ağrı, yanma ve karıncalanma, bazen uyuşma"
+ },
+ {
+  "id": "tur102-121",
+  "kind": "text",
+  "tr": "Elektrik çarpması gibi bir his"
+ },
+ {
+  "id": "tur102-122",
+  "kind": "text",
+  "tr": "Uzun yürüyünce, ayakta durunca, etkinlikten sonra ya da geceleri artma"
+ },
+ {
+  "id": "tur102-123",
+  "kind": "text",
+  "tr": "İlerlediğinde ayak kaslarında zayıflama ve parmaklarda pençeleşme"
+ },
+ {
+  "id": "tur102-124",
+  "kind": "text",
+  "tr": "Ayak bileği burkulması ya da kırığı gibi yaralanmalar"
+ },
+ {
+  "id": "tur102-125",
+  "kind": "text",
+  "tr": "Tünelin içinde yer kaplayan ganglion kisti ya da genişlemiş damarlar"
+ },
+ {
+  "id": "tur102-126",
+  "kind": "text",
+  "tr": "Kireçlenme, kiriş kılıfı iltihabı, romatoid artrit"
+ },
+ {
+  "id": "tur102-127",
+  "kind": "text",
+  "tr": "Diyabet, tiroidin az çalışması ve gut gibi hastalıklar"
+ },
+ {
+  "id": "tur102-128",
+  "kind": "text",
+  "tr": "Yaklaşık beş kişiden birinde neden bulunamaz. Ne sıklıkta görüldüğü tam olarak bilinmiyor; kadınlarda yaklaşık üç kat daha sıktır."
+ },
+ {
+  "id": "tur102-129",
+  "kind": "text",
+  "tr": "Ayak tabanı ağrısında ipuçları"
+ },
+ {
+  "id": "tur102-130",
+  "kind": "text",
+  "tr": "Tarsal tünel"
+ },
+ {
+  "id": "tur102-131",
+  "kind": "text",
+  "tr": "İpucu"
+ },
+ {
+  "id": "tur102-132",
+  "kind": "text",
+  "tr": "Tabanda yanma ve uyuşma, genellikle tek ayakta; bileğin iç yanına hafifçe vurunca ayağa yayılan karıncalanma olabilir."
+ },
+ {
+  "id": "tur102-133",
+  "kind": "text",
+  "tr": "Topukta, sabah ilk adımlarda saplanan ağrı. <a href=\"topuk-dikeni.html\">Topuk dikeni</a> rehberi."
+ },
+ {
+  "id": "tur102-134",
+  "kind": "text",
+  "tr": "Üçüncü ve dördüncü parmak arasında batma, yanma; ayakkabının içinde çakıl varmış hissi. <a href=\"morton-noromasi.html\">Morton nöroması</a> rehberi."
+ },
+ {
+  "id": "tur102-135",
+  "kind": "text",
+  "tr": "Genellikle iki ayakta birden başlayan uyuşma ve yanma; o da geceleri artabilir. <a href=\"diyabetik-noropati.html\">Diyabetik nöropati</a> rehberi."
+ },
+ {
+  "id": "tur102-136",
+  "kind": "text",
+  "tr": "Belden gelen sinir ağrısı"
+ },
+ {
+  "id": "tur102-137",
+  "kind": "text",
+  "tr": "Belden ya da kalçadan bacağa inen ağrı eşlik edebilir. <a href=\"bel-fitigi.html\">Bel fıtığı ve siyatik</a> rehberi."
+ },
+ {
+  "id": "tur102-138",
+  "kind": "text",
+  "tr": "Tarsal tüneli güvenle gösteren tek bir test yoktur. Hekim, bileğin iç yanında sinirin üzerine hafifçe vurur (Tinel testi); karıncalanma ayağa yayılırsa test pozitiftir. Testin hastalığı yakalama oranı çalışmalara göre %25 ile %75 arasında değişir. Sinir iletim testi tanıyı destekleyebilir, ama normal çıkması dışlamaz. MR, tünelde kist gibi yer kaplayan bir oluşum olup olmadığını göstermede yararlıdır."
+ },
+ {
+  "id": "tur102-139",
+  "kind": "text",
+  "tr": "Tarsal tünel sendromunun kısa tarihi"
+ },
+ {
+  "id": "tur102-140",
+  "kind": "text",
+  "tr": "Kopell ve Thompson hastalığın belirtilerini tanımladı."
+ },
+ {
+  "id": "tur102-141",
+  "kind": "text",
+  "tr": "Keck, yayımladığı olguda “tarsal tünel sendromu” adını kullandı; aynı yıl Lam da kendi olgusunu bildirdi."
+ },
+ {
+  "id": "tur102-142",
+  "kind": "text",
+  "tr": "28 kişilik bir çalışmada, tedaviye eklenen sinir kaydırma egzersizleri dokunma duyusunu iyileştirdi; ağrıda ek fark görülmedi."
+ },
+ {
+  "id": "tur102-143",
+  "kind": "text",
+  "tr": "40 kişilik bir çalışmada ev egzersizine eklenen sinir kaydırma, ağrıyı ve işlevi tek başına ev egzersizinden daha çok iyileştirdi."
+ },
+ {
+  "id": "tur102-144",
+  "kind": "text",
+  "tr": "Bir derleme, ameliyat sonuçlarının çoğunlukla karşılaştırma grubu olmayan hasta serilerine dayandığını gösterdi."
+ },
+ {
+  "id": "tur102-145",
+  "kind": "text",
+  "tr": "Yükü azaltmak"
+ },
+ {
+  "id": "tur102-146",
+  "kind": "text",
+  "tr": "Dinlenme"
+ },
+ {
+  "id": "tur102-147",
+  "kind": "text",
+  "tr": "Belirtileri artıran etkinlikleri bir süre azaltabilirsiniz."
+ },
+ {
+  "id": "tur102-148",
+  "kind": "text",
+  "tr": "Bir beze sarılı buz paketi 10–20 dakika uygulanabilir. Ayağınızda his kaybı ya da dolaşım sorunu varsa önce hekiminize danışın; deri farkında olmadan zarar görebilir."
+ },
+ {
+  "id": "tur102-149",
+  "kind": "text",
+  "tr": "Ayakkabı ve tabanlık"
+ },
+ {
+  "id": "tur102-150",
+  "kind": "text",
+  "tr": "Destek"
+ },
+ {
+  "id": "tur102-151",
+  "kind": "text",
+  "tr": "Kavsi destekleyen ayakkabı ve tabanlık belirtileri azaltabilir; bazı kişilerde ise tabanlık belirtileri artırabilir, artarsa kullanmayı bırakıp fizyoterapistinize danışın. Bir NHS broşürü dümdüz ayakkabı yerine alçak (yaklaşık 2 cm) topuklu ayakkabı öneriyor."
+ },
+ {
+  "id": "tur102-152",
+  "kind": "text",
+  "tr": "İçerik"
+ },
+ {
+  "id": "tur102-153",
+  "kind": "text",
+  "tr": "Baldır germe, ayak kaslarını güçlendirme, denge ve sinir kaydırma egzersizleri. Sinir kaydırmanın kanıtı iki küçük çalışmaya dayanıyor; umut verici ama zayıf."
+ },
+ {
+  "id": "tur102-154",
+  "kind": "text",
+  "tr": "Şişliği azaltmak için seçenekler arasında sayılır; ancak riskleri ve sınırlı başarısı nedeniyle tekrarlanması önerilmez. Karar hekiminizindir."
+ },
+ {
+  "id": "tur102-155",
+  "kind": "text",
+  "tr": "Ameliyatsız tedavi yeterli olmadığında ya da sinire basan belirgin bir neden olduğunda düşünülür. Ağrının öne çıktığı durumlarda ameliyatsız tedavi altı aya kadar denenebilir."
+ },
+ {
+  "id": "tur102-156",
+  "kind": "text",
+  "tr": "2024 derlemesinde, çoğu ameliyat edilen olguların yaklaşık dörtte üçünde sonuç iyi ya da çok iyiydi; komplikasyonu bildiren çalışmalarda oran yaklaşık %11'di. Çalışmaların çoğu karşılaştırma grubu içermiyordu."
+ },
+ {
+  "id": "tur102-157",
+  "kind": "text",
+  "tr": "Ayak ve ayak bileği için beş egzersiz"
+ },
+ {
+  "id": "tur102-158",
+  "kind": "text",
+  "tr": "Tarsal tünele özgü, araştırmayla kesinleşmiş bir egzersiz dozu yok; buradaki süreler genel sağlık kaynaklarından alındı. Hareketler ağrı yapmamalı. Yanma ya da uyuşma artarsa hareketi bırakın ve fizyoterapistinize danışın."
+ },
+ {
+  "id": "tur102-159",
+  "kind": "text",
+  "tr": "Ellerinizi duvara dayayın. Etkilenen bacağınız arkada, dizi düz ve topuğu yerde olsun. Baldırınızda hafif bir gerilme hissedene kadar öne doğru ilerleyin."
+ },
+ {
+  "id": "tur102-160",
+  "kind": "text",
+  "tr": "20 saniye tutun, günde 3–5 kez"
+ },
+ {
+  "id": "tur102-161",
+  "kind": "text",
+  "tr": "Havluyla ayak tabanı germe"
+ },
+ {
+  "id": "tur102-162",
+  "kind": "text",
+  "tr": "Oturun, bacağınızı öne uzatın. Ayağınızın ön kısmına bir havlu geçirip uçlarından tutun ve ayağınızı yavaşça kendinize doğru çekin. Uyuşma ya da yanma artarsa gerilimi azaltın."
+ },
+ {
+  "id": "tur102-163",
+  "kind": "text",
+  "tr": "Oturarak ayağınızı yerden kaldırın. Ayak bileğinizle yavaş daireler çizin, sonra yönü değiştirin."
+ },
+ {
+  "id": "tur102-164",
+  "kind": "text",
+  "tr": "Her yöne 5 daire, günde 2–3 kez"
+ },
+ {
+  "id": "tur102-165",
+  "kind": "text",
+  "tr": "Bir tezgâha ya da sağlam bir sandalyeye tutunun. Topuklarınızı yavaşça kaldırın, kısa süre bekleyin ve yavaşça indirin."
+ },
+ {
+  "id": "tur102-166",
+  "kind": "text",
+  "tr": "5 saniye tutun, 15 tekrar, günde 2 set"
+ },
+ {
+  "id": "tur102-167",
+  "kind": "text",
+  "tr": "Tezgâhın yanında, gerektiğinde tutunabileceğiniz biçimde tek ayağınızın üzerinde durun. Ayağınızda his kaybı varsa bu hareketi yanınızda biri varken yapın."
+ },
+ {
+  "id": "tur102-168",
+  "kind": "text",
+  "tr": "10–15 saniye ile başlayın, 2–3 tekrar"
+ },
+ {
+  "id": "tur102-169",
+  "kind": "text",
+  "tr": "Topuk dikeninden (plantar fasiit) farkı ne?"
+ },
+ {
+  "id": "tur102-170",
+  "kind": "text",
+  "tr": "Plantar fasiitte ağrı genellikle topuktadır, sabah ilk adımlarda en şiddetlidir ve hareket ettikçe hafifler. Tarsal tünelde ise ayak tabanında yanma, karıncalanma ve uyuşma öne çıkar; uzun yürümekle, ayakta durmakla ya da geceleri artabilir. İkisi birbirine benzeyebileceği için muayene gerekir."
+ },
+ {
+  "id": "tur102-171",
+  "kind": "text",
+  "tr": "EMG normal çıktı; yine de tarsal tünel olabilir mi?"
+ },
+ {
+  "id": "tur102-172",
+  "kind": "text",
+  "tr": "Olabilir. Sinir iletim testlerinde yanlış negatif sonuç sık görülür; normal sonuç tanıyı dışlamaz. Tanı öykü, muayene ve testlerin birlikte değerlendirilmesiyle konur."
+ },
+ {
+  "id": "tur102-173",
+  "kind": "text",
+  "tr": "İki ayağım da yanıyor; tarsal tünel mi?"
+ },
+ {
+  "id": "tur102-174",
+  "kind": "text",
+  "tr": "Tarsal tünel genellikle tek ayakta görülür. İki ayakta birden başlayan, çorap giymiş gibi yayılan yanma ve uyuşma daha çok diyabetik nöropati gibi yaygın sinir hastalıklarını düşündürür. Bu durumda hekiminize başvurun; kan şekeri gibi tetkikler istenebilir."
+ },
+ {
+  "id": "tur102-175",
+  "kind": "text",
+  "tr": "Ameliyatın başarısı ne kadar?"
+ },
+ {
+  "id": "tur102-176",
+  "kind": "text",
+  "tr": "Araştırmalarda iyi sonuç oranı %44 ile %96 arasında çok değişiyor ve bu çalışmaların çoğu karşılaştırma grubu olmayan hasta serileri. Nedeni belli olan, erken tanı konan ve belirtileri kısa süredir devam eden kişilerde sonuç daha iyi olabilir. Komplikasyonu bildiren çalışmalarda oran yaklaşık onda birdir."
+ },
+ {
+  "id": "tur102-177",
+  "kind": "text",
+  "tr": "Egzersizle geçer mi?"
+ },
+ {
+  "id": "tur102-178",
+  "kind": "text",
+  "tr": "Bazı kişilerde ameliyatsız tedaviyle belirtiler geçer, ama ne kadar sürede geçeceğine dair güvenilir bir rakam yok. İki küçük çalışmada sinir kaydırma egzersizleri bazı belirtileri iyileştirdi: 28 kişilik çalışmada dokunma duyusu, 40 kişilik çalışmada ağrı ve işlev. Bu hareketleri önce bir fizyoterapistten öğrenmek daha güvenlidir."
+ },
+ {
+  "id": "tur102-179",
+  "kind": "text",
+  "tr": "Erken tanı önemlidir; tedavi edilmeyen sıkışma sinirde kalıcı hasar bırakabilir."
+ },
+ {
+  "id": "tur102-180",
+  "kind": "text",
+  "tr": "Ayakta aniden başlayan soğukluk, solukluk ya da renk değişikliği"
+ },
+ {
+  "id": "tur102-181",
+  "kind": "text",
+  "tr": "Bir yaralanmadan sonra ayağınızın üzerine basamıyorsanız ya da ayağın şekli değiştiyse"
+ },
+ {
+  "id": "tur102-182",
+  "kind": "text",
+  "tr": "Bel ya da bacak ağrısıyla birlikte idrar ya da dışkı kontrolünde değişiklik veya kasık ve makat çevresinde uyuşma"
+ },
+ {
+  "id": "tur102-183",
+  "kind": "text",
+  "tr": "Baldırda şişlik, ağrı ve kızarıklıkla birlikte nefes darlığı ya da göğüs ağrısı (112)"
+ },
+ {
+  "id": "tur102-184",
+  "kind": "text",
+  "tr": "Tek baldırda yeni başlayan şişlik, ağrı, sıcaklık ya da renk değişikliği: damarda pıhtı olabilir (aynı gün)"
+ },
+ {
+  "id": "tur102-185",
+  "kind": "text",
+  "tr": "Ayakta yeni başlayan ya da artan güçsüzlük veya his kaybı"
+ },
+ {
+  "id": "tur102-186",
+  "kind": "text",
+  "tr": "Birkaç haftadır süren yanma, karıncalanma ya da uyuşma"
+ },
+ {
+  "id": "tur102-187",
+  "kind": "text",
+  "tr": "Diyabetiniz varsa ayakta yeni bir yara, kızarıklık, sıcaklık ya da şişlik (aynı gün)"
+ },
+ {
+  "id": "tur102-188",
+  "kind": "wa",
+  "tr": "Merhaba, tarsal tünel sendromu için evde değerlendirme ve seans planlamak istiyorum."
+ },
+ {
+  "id": "tur102-189",
+  "kind": "text",
+  "tr": "StatPearls. <a href=\"https://www.statpearls.com/point-of-care/29876\" target=\"_blank\" rel=\"noopener\">Tarsal tunnel syndrome</a>. Güncelleme: 24 Mayıs 2026."
+ },
+ {
+  "id": "tur102-190",
+  "kind": "text",
+  "tr": "American College of Foot and Ankle Surgeons (FootHealthFacts). <a href=\"https://www.foothealthfacts.org/conditions/tarsal-tunnel-syndrome\" target=\"_blank\" rel=\"noopener\">Tarsal tunnel syndrome</a>."
+ },
+ {
+  "id": "tur102-191",
+  "kind": "text",
+  "tr": "Leblebicier M, Yaman F, Saraçoğlu İ, Ozkaya D. <a href=\"https://avesis.ksbu.edu.tr/yayin/b37764af-97a0-4f55-b958-936a8a46cae7/the-effects-of-tibial-nerve-mobilization-in-patients-with-tarsal-tunnel-syndrome-a-randomized-controlled-trial\" target=\"_blank\" rel=\"noopener\">The effects of tibial nerve mobilization in patients with tarsal tunnel syndrome: a randomized controlled trial</a>. Eur J Integr Med. 2022;56:102201."
+ },
+ {
+  "id": "tur102-192",
+  "kind": "text",
+  "tr": "American Association of Neuromuscular and Electrodiagnostic Medicine. <a href=\"https://www.aanem.org/clinical-practice-resources/guidelines/guideline/usefulness-of-edx-techniques-in-the-evaluation-of-suspected-tarsal-tunnel-syndrome\" target=\"_blank\" rel=\"noopener\">Usefulness of electrodiagnostic techniques in the evaluation of suspected tarsal tunnel syndrome</a>. Yeniden onay: Ekim 2025."
+ },
+ {
+  "id": "tur102-193",
+  "kind": "text",
+  "tr": "NHS. <a href=\"https://www.nhs.uk/symptoms/foot-pain/pain-in-the-bottom-of-the-foot/\" target=\"_blank\" rel=\"noopener\">Pain in the bottom of the foot</a>. 11 Eylül 2025."
+ },
+ {
+  "id": "tur102-194",
+  "kind": "text",
+  "tr": "APTA ChoosePT. <a href=\"https://www.choosept.com/guide/physical-therapy-guide-tarsal-tunnel-syndrome\" target=\"_blank\" rel=\"noopener\">Physical therapy guide to tarsal tunnel syndrome</a>. 8 Mayıs 2023."
+ },
+ {
+  "id": "tur102-195",
+  "kind": "text",
+  "tr": "Kaiser Permanente. <a href=\"https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.tarsal-tunnel-syndrome-care-instructions.acg5889\" target=\"_blank\" rel=\"noopener\">Tarsal tunnel syndrome: care instructions</a>. 9 Haziran 2026. Patient.info. <a href=\"https://patient.info/doctor/orthopaedics/tarsal-tunnel-syndrome\" target=\"_blank\" rel=\"noopener\">Tarsal tunnel syndrome</a>. 30 Aralık 2024."
+ },
+ {
+  "id": "tur102-196",
+  "kind": "text",
+  "tr": "WebMD. <a href=\"https://webmd.com/pain-management/carpal-tunnel/exercises-tarsal-tunnel-syndrome\" target=\"_blank\" rel=\"noopener\">Exercises for tarsal tunnel syndrome</a>. 1 Ekim 2025. GoodRx. <a href=\"https://www.goodrx.com/well-being/movement-exercise/tarsal-tunnel-syndrome-exercises\" target=\"_blank\" rel=\"noopener\">Tarsal tunnel syndrome exercises</a>."
+ },
+ {
+  "id": "tur102-197",
+  "kind": "text",
+  "tr": "Dirsek Bursiti: Dirsek Ucunda Şişlik ve Evde Bakım | İhsan Eren"
+ },
+ {
+  "id": "tur102-198",
+  "kind": "attr",
+  "tr": "Dirsek ucunda şişlik (olekranon bursiti): neden olur, mikroplu olan nasıl fark edilir, evde bakım, tedavi, dört nazik hareket ve ne zaman hekime başvurmalı?"
+ },
+ {
+  "id": "tur102-199",
+  "kind": "text",
+  "tr": "Dirsek bursiti"
+ },
+ {
+  "id": "tur102-200",
+  "kind": "text",
+  "tr": "Dirseğinizin ucunda küçük bir yumurtayı andıran, yumuşak bir şişlik mi belirdi? Dirsek ucundaki kemikle deri arasında, sürtünmeyi azaltan ince bir kese (bursa) vardır. Uzun süre yaslanınca ya da bir darbeden sonra içi sıvı dolup şişebilir. Çoğu haftalar içinde yatışır; önemli olan mikroplu olanı zamanında fark etmektir. Bu rehber farkı, evde bakımı ve dört nazik hareketi anlatıyor."
+ },
+ {
+  "id": "tur102-201",
+  "kind": "text",
+  "tr": "Mikroplu olmayan dirsek bursitlerinin yaklaşık oranı"
+ },
+ {
+  "id": "tur102-202",
+  "kind": "text",
+  "tr": "Evde bakıma karşın düzelmiyorsa ya da artıyorsa hekime başvurun"
+ },
+ {
+  "id": "tur102-203",
+  "kind": "text",
+  "tr": "Yaslanmayın"
+ },
+ {
+  "id": "tur102-204",
+  "kind": "text",
+  "tr": "En sık neden, dirsek ucuna tekrarlanan bası ve küçük darbeler"
+ },
+ {
+  "id": "tur102-205",
+  "kind": "text",
+  "tr": "Aynı gün"
+ },
+ {
+  "id": "tur102-206",
+  "kind": "text",
+  "tr": "Artan kızarıklık, sıcaklık ya da ateş varsa hekime başvurun"
+ },
+ {
+  "id": "tur102-207",
+  "kind": "text",
+  "tr": "Tıptaki adı olekranon bursitidir. Çoğu zaman ilk belirti şişliktir. Şişlik ağrısız olabilir; ağrı varsa dirseğin ucuna basınca ya da dirseği bükünce artar. Dirseğin hareketi genellikle korunur."
+ },
+ {
+  "id": "tur102-208",
+  "kind": "text",
+  "tr": "Masaya, koltuk koluna ya da sert zemine uzun süre yaslanmak"
+ },
+ {
+  "id": "tur102-209",
+  "kind": "text",
+  "tr": "Dirsek ucuna sert bir darbe ya da düşme"
+ },
+ {
+  "id": "tur102-210",
+  "kind": "text",
+  "tr": "Deriden giren bakteriler; çoğunlukla bir kesik, sıyrık ya da yaralanma sonrasında"
+ },
+ {
+  "id": "tur102-211",
+  "kind": "text",
+  "tr": "Gut ve romatoid artrit gibi hastalıklar"
+ },
+ {
+  "id": "tur102-212",
+  "kind": "text",
+  "tr": "Mikroplu mu, değil mi?"
+ },
+ {
+  "id": "tur102-213",
+  "kind": "text",
+  "tr": "Mikroplu olmayan (aseptik)"
+ },
+ {
+  "id": "tur102-214",
+  "kind": "text",
+  "tr": "Daha olası bulgular"
+ },
+ {
+  "id": "tur102-215",
+  "kind": "text",
+  "tr": "Ağrısız ya da hafif ağrılı, yumuşak şişlik. Hafif kızarıklık ve sıcaklık bunda da olabilir."
+ },
+ {
+  "id": "tur102-216",
+  "kind": "text",
+  "tr": "Mikroplu (septik)"
+ },
+ {
+  "id": "tur102-217",
+  "kind": "text",
+  "tr": "Belirgin hassasiyet, artan ya da yayılan kızarıklık, sıcaklık, yakında bir kesik ya da sıyrık, ateş veya titreme."
+ },
+ {
+  "id": "tur102-218",
+  "kind": "text",
+  "tr": "Ateşin olmaması enfeksiyonu dışlamaz; mikroplu bursitte ateş her zaman görülmez. Hekimler bile yalnızca muayeneyle her zaman ayırt edemeyebilir. Kuşkuda kalırsanız aynı gün hekime başvurun."
+ },
+ {
+  "id": "tur102-219",
+  "kind": "text",
+  "tr": "Evde neler yapabilirsiniz?"
+ },
+ {
+  "id": "tur102-220",
+  "kind": "text",
+  "tr": "Enfeksiyon belirtisi yoksa:"
+ },
+ {
+  "id": "tur102-221",
+  "kind": "text",
+  "tr": "Dirseğinizin ucunu masaya, koltuk koluna ve araç kapısına yaslamaktan kaçının; gerekirse yumuşak bir dirseklik kullanabilirsiniz."
+ },
+ {
+  "id": "tur102-222",
+  "kind": "text",
+  "tr": "Soğuk uygulayın"
+ },
+ {
+  "id": "tur102-223",
+  "kind": "text",
+  "tr": "İnce bir havluya sarılı buz paketini yaklaşık 10 dakika, gün içinde birkaç saatte bir uygulayabilirsiniz; 20 dakikayı geçmeyin."
+ },
+ {
+  "id": "tur102-224",
+  "kind": "text",
+  "tr": "Nazikçe hareket edin"
+ },
+ {
+  "id": "tur102-225",
+  "kind": "text",
+  "tr": "Dirseğinizi ağrısız aralıkta bükmeyi sürdürün; amaç eklemin sertleşmesini önlemektir."
+ },
+ {
+  "id": "tur102-226",
+  "kind": "text",
+  "tr": "Cildi koruyun"
+ },
+ {
+  "id": "tur102-227",
+  "kind": "text",
+  "tr": "Dirsekteki kesik ve sıyrıkları temizleyip kapatın; şişliği delmeyin."
+ },
+ {
+  "id": "tur102-228",
+  "kind": "text",
+  "tr": "Kullanmanız gerekiyorsa hangisinin size uygun olduğunu hekiminize sorun."
+ },
+ {
+  "id": "tur102-229",
+  "kind": "text",
+  "tr": "Hekim neler önerebilir?"
+ },
+ {
+  "id": "tur102-230",
+  "kind": "text",
+  "tr": "Sıvı almak"
+ },
+ {
+  "id": "tur102-231",
+  "kind": "text",
+  "tr": "Enfeksiyonu araştırmak ya da belirgin rahatsızlığı azaltmak için; herkese rutin olarak yapılmaz."
+ },
+ {
+  "id": "tur102-232",
+  "kind": "text",
+  "tr": "Belirtileri kısaltabilir, ama deride incelme gibi riskleri vardır; bu yüzden ilk seçenek değildir ve enfeksiyonda yapılmaz."
+ },
+ {
+  "id": "tur102-233",
+  "kind": "text",
+  "tr": "Enfeksiyonda"
+ },
+ {
+  "id": "tur102-234",
+  "kind": "text",
+  "tr": "Antibiyotik"
+ },
+ {
+  "id": "tur102-235",
+  "kind": "text",
+  "tr": "Hangi ilacın, ne kadar süre kullanılacağına hekim karar verir."
+ },
+ {
+  "id": "tur102-236",
+  "kind": "text",
+  "tr": "Son seçenek"
+ },
+ {
+  "id": "tur102-237",
+  "kind": "text",
+  "tr": "2014 derlemesinde ameliyatsız tedavi ameliyata göre daha etkili ve güvenli bulundu. Ameliyat, diğer yöntemlerle düzelmeyen olgularda düşünülür."
+ },
+ {
+  "id": "tur102-238",
+  "kind": "text",
+  "tr": "Bu alandaki çalışmaların çoğu küçük ve kanıt düzeyi düşüktür."
+ },
+ {
+  "id": "tur102-239",
+  "kind": "text",
+  "tr": "Sertliği önlemek için dört nazik hareket"
+ },
+ {
+  "id": "tur102-240",
+  "kind": "text",
+  "tr": "Egzersiz bursiti “geçirmez”; amaç dirseğin hareketini korumaktır. Süreler hasta broşürlerinden alındı, ilk hareketin tekrar sayısı genel öneridir. Enfeksiyon kuşkusu varsa egzersiz yapmadan önce hekiminize başvurun. Ağrı artarsa hareketi küçültün ya da bırakın."
+ },
+ {
+  "id": "tur102-241",
+  "kind": "text",
+  "tr": "Dirseği nazikçe bükme ve açma"
+ },
+ {
+  "id": "tur102-242",
+  "kind": "text",
+  "tr": "Kolunuzu rahat bırakın. Dirseğinizi ağrısız aralıkta yavaşça bükün, sonra yavaşça açın. Dirseğinizin ucunu masaya ya da koltuk koluna yaslamayın."
+ },
+ {
+  "id": "tur102-243",
+  "kind": "text",
+  "tr": "10 tekrar, gün içinde birkaç kez"
+ },
+ {
+  "id": "tur102-244",
+  "kind": "text",
+  "tr": "Dirseğiniz yanınızda ve 90 derece bükülü olsun, elinizde bir kalem tutun. Avucunuzu yavaşça yukarı çevirip bekleyin, sonra aşağı çevirip bekleyin."
+ },
+ {
+  "id": "tur102-245",
+  "kind": "text",
+  "tr": "Her yönde 15–30 saniye, 2–4 tekrar"
+ },
+ {
+  "id": "tur102-246",
+  "kind": "text",
+  "tr": "Bilek germe"
+ },
+ {
+  "id": "tur102-247",
+  "kind": "text",
+  "tr": "Kolunuzu avucunuz aşağı bakacak biçimde öne uzatın. Diğer elinizle parmaklarınızı yukarı ve kendinize doğru nazikçe çekin; ön kolunuzda hafif bir gerilme hissedin."
+ },
+ {
+  "id": "tur102-248",
+  "kind": "text",
+  "tr": "15–30 saniye, 2–4 tekrar"
+ },
+ {
+  "id": "tur102-249",
+  "kind": "text",
+  "tr": "Yumuşak bir topu avucunuzda sıkın ve bırakın. Ağrı belirgin artarsa daha hafif sıkın."
+ },
+ {
+  "id": "tur102-250",
+  "kind": "text",
+  "tr": "5 saniye tutun, en çok 15 tekrar, günde en az 1 kez"
+ },
+ {
+  "id": "tur102-251",
+  "kind": "text",
+  "tr": "Yeniden şişmemesi için"
+ },
+ {
+  "id": "tur102-252",
+  "kind": "text",
+  "tr": "Uzun süre yaslanmanız gereken işlerde dirseğinizin altına yumuşak bir ped koyun."
+ },
+ {
+  "id": "tur102-253",
+  "kind": "text",
+  "tr": "Basınç yapan işlerde düzenli mola verin."
+ },
+ {
+  "id": "tur102-254",
+  "kind": "text",
+  "tr": "Masada ön kolunuzu destekleyin, dirseğinizin ucuna yüklenmeyin; <a href=\"masa-basi.html\">masa başı</a> rehberinde çalışma düzeni için öneriler bulabilirsiniz."
+ },
+ {
+  "id": "tur102-255",
+  "kind": "text",
+  "tr": "Dirseğin dış yanındaki ağrı için <a href=\"tenisci-dirsegi.html\">tenisçi dirseği</a>, iç yanındaki ağrı için <a href=\"golfcu-dirsegi.html\">golfçü dirseği</a>, serçe parmakta uyuşma için <a href=\"kubital-tunel-sendromu.html\">kübital tünel</a> rehberine bakabilirsiniz."
+ },
+ {
+  "id": "tur102-256",
+  "kind": "text",
+  "tr": "Dirseğimdeki şişlik kendiliğinden geçer mi?"
+ },
+ {
+  "id": "tur102-257",
+  "kind": "text",
+  "tr": "Mikroplu olmayan bursitlerin çoğu dirseği korumayla haftalar içinde yatışır. 2016'da yayımlanan bir çalışmada, bandaj ya da sıvı alma gibi yöntemlerle tedavi edilen 83 kişinin %65–85'i 4 haftada düzeldi; şikâyeti uzun süredir devam edenlerde düzelme daha zordu. Bazı kişilerde ağrısız bir şişlik aylarca, hatta bir iki yıl kalabilir."
+ },
+ {
+  "id": "tur102-258",
+  "kind": "text",
+  "tr": "Mikroplu bursiti nasıl anlarım?"
+ },
+ {
+  "id": "tur102-259",
+  "kind": "text",
+  "tr": "Kesin ayrımı evde yapamazsınız. Artan kızarıklık, sıcaklık, belirgin hassasiyet, ateş, titreme ve ciltte kesik ya da akıntı enfeksiyonu düşündürür. Ateşin olmaması enfeksiyonu dışlamaz. Bu belirtilerden biri varsa aynı gün hekime başvurun; gerekirse keseden sıvı alınarak incelenir."
+ },
+ {
+  "id": "tur102-260",
+  "kind": "text",
+  "tr": "Şişliği iğneyle boşalttırmalı mıyım?"
+ },
+ {
+  "id": "tur102-261",
+  "kind": "text",
+  "tr": "Rutin olarak gerekmez. Enfeksiyon kuşkusunda tanı için ya da belirgin rahatsızlık varsa hekiminiz sıvıyı alabilir. Şişliği kendiniz delmeyin; enfeksiyona yol açabilirsiniz."
+ },
+ {
+  "id": "tur102-262",
+  "kind": "text",
+  "tr": "Araştırmalar çelişkili. 2014'teki bir derleme sonucu iyileştirmediğini ve deride incelme gibi riskleri olduğunu, 2023'teki bir derleme ise belirtilerin süresini kısalttığını bildirdi; ikisi de komplikasyonların arttığı konusunda birleşiyor. Enfeksiyon varsa yapılmaz. Karar hekiminizindir."
+ },
+ {
+  "id": "tur102-263",
+  "kind": "text",
+  "tr": "Dirseğimi tamamen hareketsiz mi tutmalıyım?"
+ },
+ {
+  "id": "tur102-264",
+  "kind": "text",
+  "tr": "Hayır. Altta yatan eklem genellikle sağlamdır. Dirseğinizin ucuna yaslanmaktan kaçınarak eklemi nazikçe hareket ettirmek sertliği önlemeye yardım eder."
+ },
+ {
+  "id": "tur102-265",
+  "kind": "text",
+  "tr": "Aynı gün hekime, gerekirse acil servise başvurun:"
+ },
+ {
+  "id": "tur102-266",
+  "kind": "text",
+  "tr": "Dirsekte artan ya da kola yayılan kızarıklık ve sıcaklık"
+ },
+ {
+  "id": "tur102-267",
+  "kind": "text",
+  "tr": "Ateş, titreme ya da kendinizi hasta hissetmek"
+ },
+ {
+  "id": "tur102-268",
+  "kind": "text",
+  "tr": "Şişlikten sıvı ya da irin akması"
+ },
+ {
+  "id": "tur102-269",
+  "kind": "text",
+  "tr": "Düşme ya da darbeden sonra şiddetli ağrı, şekil bozukluğu ya da dirseği hareket ettirememek"
+ },
+ {
+  "id": "tur102-270",
+  "kind": "text",
+  "tr": "Çok şiddetli, keskin ağrı"
+ },
+ {
+  "id": "tur102-271",
+  "kind": "text",
+  "tr": "Diyabetiniz varsa ya da bağışıklığınızı baskılayan bir tedavi görüyorsanız, dirsekte yeni başlayan kızarık ve ağrılı şişlik"
+ },
+ {
+  "id": "tur102-272",
+  "kind": "text",
+  "tr": "Evde bakıma karşın şişlik 1–2 haftada azalmıyor ya da artıyorsa hekiminize başvurun."
+ },
+ {
+  "id": "tur102-273",
+  "kind": "wa",
+  "tr": "Merhaba, dirsek bursiti için evde değerlendirme ve seans planlamak istiyorum."
+ },
+ {
+  "id": "tur102-274",
+  "kind": "text",
+  "tr": "StatPearls. <a href=\"https://www.ncbi.nlm.nih.gov/books/NBK470291/\" target=\"_blank\" rel=\"noopener\">Olecranon bursitis</a>. Güncelleme: 13 Aralık 2025."
+ },
+ {
+  "id": "tur102-275",
+  "kind": "text",
+  "tr": "American Academy of Orthopaedic Surgeons (OrthoInfo). <a href=\"https://www.orthoinfo.org/bodypart/elbow/elbow-olecranon-bursitis\" target=\"_blank\" rel=\"noopener\">Elbow (olecranon) bursitis</a>."
+ },
+ {
+  "id": "tur102-276",
+  "kind": "text",
+  "tr": "Cleveland Clinic. <a href=\"https://my.clevelandclinic.org/health/diseases/22553-elbow-olecranon-bursitis\" target=\"_blank\" rel=\"noopener\">Elbow (olecranon) bursitis</a>. 16 Mart 2022."
+ },
+ {
+  "id": "tur102-277",
+  "kind": "text",
+  "tr": "Aneurin Bevan University Health Board. <a href=\"https://abuhb.nhs.wales/files/patient-information-leaflets1/accidents-and-minor-injuries/bursitis-advice-piu1733-1-pdf/\" target=\"_blank\" rel=\"noopener\">Bursitis advice</a>. Şubat 2025."
+ },
+ {
+  "id": "tur102-278",
+  "kind": "text",
+  "tr": "NHS Lothian. <a href=\"https://policyonline.nhslothian.scot/wp-content/uploads/2024/12/Olecranon-Bursitis.pdf\" target=\"_blank\" rel=\"noopener\">Olecranon bursitis</a>. Şubat 2024."
+ },
+ {
+  "id": "tur102-279",
+  "kind": "text",
+  "tr": "Sayegh ET, Strauch RJ. <a href=\"https://www.springermedizin.de/treatment-of-olecranon-bursitis-a-systematic-review/8412424\" target=\"_blank\" rel=\"noopener\">Treatment of olecranon bursitis: a systematic review</a>. Arch Orthop Trauma Surg. 2014."
+ },
+ {
+  "id": "tur102-280",
+  "kind": "text",
+  "tr": "<a href=\"https://www.qxmd.com/r/26463567\" target=\"_blank\" rel=\"noopener\">A randomized trial among compression plus nonsteroidal antiinflammatory drugs, aspiration, and aspiration with steroid injection for nonseptic olecranon bursitis</a>. Clin Orthop Relat Res. 2016."
+ },
+ {
+  "id": "tur102-281",
+  "kind": "text",
+  "tr": "Kaiser Permanente. <a href=\"https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.elbow-bursitis-exercises.av2579\" target=\"_blank\" rel=\"noopener\">Elbow bursitis: exercises</a>. 24 Temmuz 2026."
+ },
+ {
+  "id": "tur102-282",
+  "kind": "text",
+  "tr": "Pure Physiotherapy. <a href=\"https://purephysiotherapy.co.uk/exercise-plans/early-olecranon-bursitis-exercise-programme\" target=\"_blank\" rel=\"noopener\">Early olecranon bursitis exercise programme</a>. 11 Temmuz 2025."
+ },
+ {
+  "id": "tur102-283",
+  "kind": "ld",
+  "tr": "Olekranon bursiti"
+ },
+ {
+  "id": "tur102-284",
+  "kind": "text",
+  "tr": "Astımda Egzersiz ve Nefes Egzersizleri: Güvenli Başlangıç | İhsan Eren"
+ },
+ {
+  "id": "tur102-285",
+  "kind": "attr",
+  "tr": "Astımı olanlar için güvenli egzersiz: ısınma, soğuk hava, nefes egzersizlerinin gerçek yararı, evde altı uygulama ve atakta ne yapılacağı."
+ },
+ {
+  "id": "tur102-286",
+  "kind": "text",
+  "tr": "Astımda egzersiz ve nefes"
+ },
+ {
+  "id": "tur102-287",
+  "kind": "text",
+  "tr": "Nefesi daralan birinin hareketten çekinmesi çok doğal. Oysa astım kontrol altındayken egzersiz hem mümkündür hem de önerilir. Bu rehber nasıl güvenle başlayabileceğinizi, ısınmanın neden önemli olduğunu, nefes egzersizlerinin neyi iyileştirip neyi iyileştirmediğini ve atakta ne yapılacağını anlatıyor. Egzersiz, ilaç tedavinizin yanında yer alır; onun yerine geçmez."
+ },
+ {
+  "id": "tur102-288",
+  "kind": "text",
+  "tr": "10–15 dk"
+ },
+ {
+  "id": "tur102-289",
+  "kind": "text",
+  "tr": "Egzersizden önce ısınma; hava yollarının daralmasını azaltabilir"
+ },
+ {
+  "id": "tur102-290",
+  "kind": "text",
+  "tr": "Haftalık orta tempolu hareket hedefi; genel nüfus için önerilen miktar astımda da kullanılıyor"
+ },
+ {
+  "id": "tur102-291",
+  "kind": "text",
+  "tr": "Öksürük, hırıltı ya da göğüste sıkışma başlarsa eylem planınızı uygulayın"
+ },
+ {
+  "id": "tur102-292",
+  "kind": "text",
+  "tr": "Konuşmakta zorlanma, dudakta morarma ya da ilaçla geçmeyen darlıkta hemen arayın"
+ },
+ {
+  "id": "tur102-293",
+  "kind": "text",
+  "tr": "<strong>Astım atağında egzersiz ya da nefes tekniği denemeyin.</strong> Dik oturun, sakin kalmaya çalışın ve kurtarıcı ilacınızı eylem planınızda yazdığı gibi kullanın. Yazılı planınız yoksa ve ilacınızla hızla rahatlamıyorsanız beklemeyin. İlacınız yanınızda değilse, kötüleşiyorsanız, plandaki en yüksek miktara karşın düzelmiyorsanız ya da konuşmakta zorlanıyorsanız 112'yi arayın."
+ },
+ {
+  "id": "tur102-294",
+  "kind": "text",
+  "tr": "Egzersiz neden nefesi daraltabilir?"
+ },
+ {
+  "id": "tur102-295",
+  "kind": "text",
+  "tr": "Hızlı solurken içeri daha çok soğuk ve kuru hava girer; hassas hava yolları geçici olarak daralabilir. Öksürük, hırıltı ve göğüste sıkışma çoğunlukla egzersiz bittikten sonra artar ve genellikle 30–90 dakikada düzelir. Ama geçmesini beklemeyin: durun, eylem planınızı uygulayın; düzelmiyor ya da kötüleşiyorsanız 112'yi arayın. Egzersizde kondisyon eksikliğine bağlı nefeslenme ise durunca hafifler."
+ },
+ {
+  "id": "tur102-296",
+  "kind": "text",
+  "tr": "Belirtiler sık geliyorsa bu, astımın yeterince kontrol altında olmadığını gösterebilir. Çözüm hareketi bırakmak değil, tedaviyi hekiminizle gözden geçirmektir."
+ },
+ {
+  "id": "tur102-297",
+  "kind": "text",
+  "tr": "Egzersiz ne kazandırır?"
+ },
+ {
+  "id": "tur102-298",
+  "kind": "text",
+  "tr": "<b>Kondisyon artar:</b> 21 çalışmalık Cochrane derlemesinde (2013) egzersiz dayanıklılığı artırdı; çalışmalarda astım belirtilerinin kötüleştiği bildirilmedi."
+ },
+ {
+  "id": "tur102-299",
+  "kind": "text",
+  "tr": "<b>Astım kontrolü biraz düzelebilir:</b> 543 yetişkinle yapılmış 11 çalışmanın derlemesinde (2020) aerobik egzersiz kontrolü ölçülü biçimde iyileştirdi, hava yolu iltihabını değiştirmedi."
+ },
+ {
+  "id": "tur102-300",
+  "kind": "text",
+  "tr": "<b>Akciğer işlevi pek değişmez:</b> 2020 derlemesinde küçük ve kesin olmayan bir düzelme görüldü. GINA 2026, hareketi akciğeri “açmak” için değil, genel sağlık yararı için öneriyor."
+ },
+ {
+  "id": "tur102-301",
+  "kind": "text",
+  "tr": "Güvenle başlamak için"
+ },
+ {
+  "id": "tur102-302",
+  "kind": "text",
+  "tr": "Önce kontrol"
+ },
+ {
+  "id": "tur102-303",
+  "kind": "text",
+  "tr": "Belirtileriniz varken başlamayın. Egzersiz belirtilerinizi tetikliyorsa güvenli planı hekiminizle konuşun."
+ },
+ {
+  "id": "tur102-304",
+  "kind": "text",
+  "tr": "İlacınız yanınızda"
+ },
+ {
+  "id": "tur102-305",
+  "kind": "text",
+  "tr": "Kurtarıcı ilacınızı her zaman yanınızda taşıyın. Egzersizden önce ilaç gerekip gerekmediğine hekiminiz karar verir."
+ },
+ {
+  "id": "tur102-306",
+  "kind": "text",
+  "tr": "Uzun ısınma"
+ },
+ {
+  "id": "tur102-307",
+  "kind": "text",
+  "tr": "10–15 dakika, kolaydan ortaya doğru; sonunda yavaşlayarak bitirin. ABD göğüs hastalıkları kılavuzu egzersizden önce ısınmayı güçlü biçimde öneriyor."
+ },
+ {
+  "id": "tur102-308",
+  "kind": "text",
+  "tr": "Orta tempoda, arada bir iki kez nefes alarak konuşabilirsiniz. Cümle kuramıyorsanız yavaşlayın."
+ },
+ {
+  "id": "tur102-309",
+  "kind": "text",
+  "tr": "Hava koşulları"
+ },
+ {
+  "id": "tur102-310",
+  "kind": "text",
+  "tr": "Çok soğuk, kuru ya da kirli havada yorucu egzersizi içeriye alabilirsiniz. Soğukta ağzınızı ve burnunuzu atkıyla gevşekçe örtmek yardımcı olabilir."
+ },
+ {
+  "id": "tur102-311",
+  "kind": "text",
+  "tr": "Durma işareti"
+ },
+ {
+  "id": "tur102-312",
+  "kind": "text",
+  "tr": "Öksürük, hırıltı ya da göğüste sıkışma başlarsa durun ve eylem planınızı uygulayın."
+ },
+ {
+  "id": "tur102-313",
+  "kind": "text",
+  "tr": "Bilim ne diyor?"
+ },
+ {
+  "id": "tur102-314",
+  "kind": "text",
+  "tr": "Nefes egzersizleri neyi iyileştirir?"
+ },
+ {
+  "id": "tur102-315",
+  "kind": "text",
+  "tr": "Yaşam kalitesi"
+ },
+ {
+  "id": "tur102-316",
+  "kind": "text",
+  "tr": "Biraz artabilir"
+ },
+ {
+  "id": "tur102-317",
+  "kind": "text",
+  "tr": "22 çalışma ve 2.880 yetişkini kapsayan Cochrane derlemesinde (2020) üç ayda yaşam kalitesi arttı; fark küçüktü. 655 kişilik bir İngiltere çalışmasında fizyoterapistin öğrettiği nefes eğitimi, videolu ev programıyla benzer bir iyileşme sağladı."
+ },
+ {
+  "id": "tur102-318",
+  "kind": "text",
+  "tr": "Yarar gösterilemedi"
+ },
+ {
+  "id": "tur102-319",
+  "kind": "text",
+  "tr": "Aynı derlemede astım belirtilerinde belirgin bir yarar gösterilemedi; bu konudaki kanıt sınırlı."
+ },
+ {
+  "id": "tur102-320",
+  "kind": "text",
+  "tr": "Akciğer ve ataklar"
+ },
+ {
+  "id": "tur102-321",
+  "kind": "text",
+  "tr": "Değişmez"
+ },
+ {
+  "id": "tur102-322",
+  "kind": "text",
+  "tr": "GINA 2026'ya göre akciğer işlevini düzeltmez ve atak riskini azaltmaz. Yararın bir bölümü gevşemeden ve kişinin kendi bakımına katılmasından gelebilir."
+ },
+ {
+  "id": "tur102-323",
+  "kind": "text",
+  "tr": "Evde program"
+ },
+ {
+  "id": "tur102-324",
+  "kind": "text",
+  "tr": "İki nefes, bir ısınma, üç güç hareketi"
+ },
+ {
+  "id": "tur102-325",
+  "kind": "text",
+  "tr": "Nefes hareketlerini rahatken çalışın; atağı durdurmak için kullanmayın. Güç hareketlerinin tekrar sayıları genel önerilerdir. Aerobik hareketi haftada 3–5 güne yayıp 150 dakikaya yavaş yavaş ulaşabilirsiniz; yeni başlıyorsanız birkaç dakikalık yürüyüşlerle başlayabilirsiniz."
+ },
+ {
+  "id": "tur102-326",
+  "kind": "text",
+  "tr": "Burnunuzdan nefes alın. Mum üfler gibi büzdüğünüz dudaklarınızdan, aldığınız sürenin en az iki katı kadar sürede yavaşça verin. Akciğerlerinizi zorla boşaltmaya çalışmayın. İlk denemeleri nefesiniz rahatken yapın."
+ },
+ {
+  "id": "tur102-327",
+  "kind": "text",
+  "tr": "Günde 5–10 dakika"
+ },
+ {
+  "id": "tur102-328",
+  "kind": "text",
+  "tr": "Burundan, yavaş ve sakin nefes"
+ },
+ {
+  "id": "tur102-329",
+  "kind": "text",
+  "tr": "Rahat oturun, omuzlarınızı gevşetin. Burnunuzdan sakin bir nefes alın; göğsünüz değil, daha çok karnınız yükselsin. Acele etmeden verin. Başınız dönerse normal nefesinize dönün."
+ },
+ {
+  "id": "tur102-330",
+  "kind": "text",
+  "tr": "Günde birkaç kez, birkaç dakika"
+ },
+ {
+  "id": "tur102-331",
+  "kind": "text",
+  "tr": "Isınma yürüyüşü"
+ },
+ {
+  "id": "tur102-332",
+  "kind": "text",
+  "tr": "Egzersize kolay tempoda başlayın, hızınızı yavaş yavaş artırın. Aralara kısa süreli daha hızlı bölümler koyabilirsiniz."
+ },
+ {
+  "id": "tur102-333",
+  "kind": "text",
+  "tr": "Egzersizden önce 10–15 dakika"
+ },
+ {
+  "id": "tur102-334",
+  "kind": "text",
+  "tr": "Sağlam bir sandalyenin önüne oturun. Nefes verirken ayağa kalkın, yavaşça oturun. Gerekirse ellerinizden destek alın."
+ },
+ {
+  "id": "tur102-335",
+  "kind": "text",
+  "tr": "8–12 tekrar, 1–2 set, haftada 2–3 gün"
+ },
+ {
+  "id": "tur102-336",
+  "kind": "text",
+  "tr": "Ellerinizi omuz hizasında duvara koyun. Dirseklerinizi bükerek duvara yaklaşın, nefes verirken itin. Nefesinizi tutmayın."
+ },
+ {
+  "id": "tur102-337",
+  "kind": "text",
+  "tr": "Bandı göğüs hizasında sağlam bir yere bağlayın. Dirseklerinizi geriye çekip kürek kemiklerinizi birbirine yaklaştırın, yavaşça bırakın."
+ },
+ {
+  "id": "tur102-338",
+  "kind": "text",
+  "tr": "Astımım var, spor yapabilir miyim?"
+ },
+ {
+  "id": "tur102-339",
+  "kind": "text",
+  "tr": "Evet. Uluslararası astım kılavuzu GINA, genel sağlık yararı için düzenli hareketi öneriyor ve egzersizin kaçınılması gereken bir tetikleyici olmadığını belirtiyor. Egzersiz belirtilerinizi artırıyorsa bırakmak yerine hekiminizle görüşün; bu, astımınızın yeterince kontrol altında olmadığını gösterebilir."
+ },
+ {
+  "id": "tur102-340",
+  "kind": "text",
+  "tr": "Egzersizden önce ilacımı kullanmalı mıyım?"
+ },
+ {
+  "id": "tur102-341",
+  "kind": "text",
+  "tr": "Bu kişiye göre değişir ve hekiminizin kararıdır. Yazılı bir astım eylem planınız varsa egzersiz için ne yapacağınız orada yazmalıdır. Kurtarıcı ilacınızı egzersiz sırasında yanınızda bulundurun."
+ },
+ {
+  "id": "tur102-342",
+  "kind": "text",
+  "tr": "Nefes egzersizleri astımı iyileştirir mi?"
+ },
+ {
+  "id": "tur102-343",
+  "kind": "text",
+  "tr": "Hayır, ilaç tedavisinin yerini tutmaz. 2020 tarihli Cochrane derlemesinde nefes egzersizleri üç ay sonra yaşam kalitesini artırdı; ancak ortalama fark, hastanın belirgin olarak hissedeceği kabul edilen eşiğin biraz altındaydı ve astım belirtilerinde belirgin bir yarar gösterilemedi. GINA'ya göre akciğer işlevini düzeltmez ve atak riskini azaltmaz."
+ },
+ {
+  "id": "tur102-344",
+  "kind": "text",
+  "tr": "Buteyko ya da Papworth yöntemi diğerlerinden üstün mü?"
+ },
+ {
+  "id": "tur102-345",
+  "kind": "text",
+  "tr": "Bunu gösteren yeterli kanıt yok; Cochrane derlemesindeki 22 çalışmadan yalnızca ikisi Buteyko'yu (biri pranayamayla birlikte), biri Papworth yöntemini incelemişti. Size iyi gelen, sakin ve rahat bir yöntemi seçebilirsiniz."
+ },
+ {
+  "id": "tur102-346",
+  "kind": "text",
+  "tr": "Soğukta koşunca öksürüyorum; ne yapabilirim?"
+ },
+ {
+  "id": "tur102-347",
+  "kind": "text",
+  "tr": "Soğuk ve kuru hava hava yollarını daraltabilir. Isınmayı uzatabilir, ağzınızı ve burnunuzu atkı ya da maskeyle örtebilir, çok soğuk günlerde içeride çalışabilirsiniz. Yakınmalar sürüyorsa hekiminize başvurun."
+ },
+ {
+  "id": "tur102-348",
+  "kind": "text",
+  "tr": "Yüzme astım için daha mı iyi?"
+ },
+ {
+  "id": "tur102-349",
+  "kind": "text",
+  "tr": "GINA 2026'ya göre yüzme iyi tolere edilir ve gençlerde akciğer işlevini artırabilir. Ancak kapalı havuzdaki klor bazı kişilerde belirtileri artırabilir. Size iyi gelen ve sürdürebileceğiniz hareket en iyi seçimdir."
+ },
+ {
+  "id": "tur102-350",
+  "kind": "text",
+  "tr": "KOAH'ınız varsa <a href=\"koah.html\">KOAH ve nefes darlığı</a>, soğukta hareket için <a href=\"kisin-hareket.html\">kışın güvenle hareket</a>, haftalık hedef için <a href=\"hareket.html\">ne kadar hareket yeterli</a> rehberine bakabilirsiniz."
+ },
+ {
+  "id": "tur102-351",
+  "kind": "text",
+  "tr": "Ne zaman hemen yardım istemeli?"
+ },
+ {
+  "id": "tur102-352",
+  "kind": "text",
+  "tr": "Nefes darlığı yüzünden cümle kuramamak ya da konuşamamak"
+ },
+ {
+  "id": "tur102-353",
+  "kind": "text",
+  "tr": "Dudaklarda, kulak memelerinde ya da tırnaklarda gri-mavi renk"
+ },
+ {
+  "id": "tur102-354",
+  "kind": "text",
+  "tr": "Kurtarıcı ilaca karşın düzelmemek, kötüleşmek ya da ilacın yanınızda olmaması"
+ },
+ {
+  "id": "tur102-355",
+  "kind": "text",
+  "tr": "Uykuya eğilim, bilinç bulanıklığı ya da tükenme"
+ },
+ {
+  "id": "tur102-356",
+  "kind": "text",
+  "tr": "Göğüs ağrısı ya da bayılma"
+ },
+ {
+  "id": "tur102-357",
+  "kind": "text",
+  "tr": "İlk kez astım atağına benzer bir nefes darlığı yaşamak"
+ },
+ {
+  "id": "tur102-358",
+  "kind": "text",
+  "tr": "Hastaneye kendiniz araç kullanarak gitmeyin."
+ },
+ {
+  "id": "tur102-359",
+  "kind": "text",
+  "tr": "Beklemeden hekiminize başvurun:"
+ },
+ {
+  "id": "tur102-360",
+  "kind": "text",
+  "tr": "Hastaneye gitmeden geçen bir ataktan sonra, 2 gün içinde"
+ },
+ {
+  "id": "tur102-361",
+  "kind": "text",
+  "tr": "Kurtarıcı ilaca daha sık gerek duyuyorsanız ya da geceleri belirtilerle uyanıyorsanız"
+ },
+ {
+  "id": "tur102-362",
+  "kind": "text",
+  "tr": "Egzersizde belirtiler yeni başladıysa ya da giderek artıyorsa"
+ },
+ {
+  "id": "tur102-363",
+  "kind": "text",
+  "tr": "Astımda egzersiz ve nefes eğitimi için ev ortamında kapsamlı fonksiyonel değerlendirme ve kişiye özel rehabilitasyon seansı planlamak isterseniz WhatsApp'tan iletişime geçebilirsiniz."
+ },
+ {
+  "id": "tur102-364",
+  "kind": "wa",
+  "tr": "Merhaba, astımda egzersiz ve nefes eğitimi için evde değerlendirme ve seans planlamak istiyorum."
+ },
+ {
+  "id": "tur102-365",
+  "kind": "text",
+  "tr": "Global Initiative for Asthma (GINA). <a href=\"https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf\" target=\"_blank\" rel=\"noopener\">Global strategy for asthma management and prevention</a>. 2026."
+ },
+ {
+  "id": "tur102-366",
+  "kind": "text",
+  "tr": "Global Initiative for Asthma (GINA). <a href=\"https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf\" target=\"_blank\" rel=\"noopener\">Summary guide for asthma management and prevention</a>. 2026."
+ },
+ {
+  "id": "tur102-367",
+  "kind": "text",
+  "tr": "Santino TA, Chaves GSS, Freitas DA, Fregonezi GAF, Mendonça KMPP. <a href=\"https://www.cochrane.org/CD001277/AIRWAYS_breathing-exercises-adults-asthma\" target=\"_blank\" rel=\"noopener\">Breathing exercises for adults with asthma</a>. Cochrane Database Syst Rev. 2020;(3):CD001277."
+ },
+ {
+  "id": "tur102-368",
+  "kind": "text",
+  "tr": "Exercise is Medicine / American College of Sports Medicine. <a href=\"https://acsm.org/wp-content/uploads/EIM_Being-Active-When-You-Have-Asthma_Flyer_English.pdf\" target=\"_blank\" rel=\"noopener\">Being active when you have asthma</a>. 2024."
+ },
+ {
+  "id": "tur102-369",
+  "kind": "text",
+  "tr": "Asthma + Lung UK. <a href=\"https://asthmaandlung.org.uk/conditions/asthma/asthma-triggers/when-exercise-triggers-your-asthma\" target=\"_blank\" rel=\"noopener\">When exercise triggers your asthma</a>. 30 Eylül 2024. <a href=\"https://asthmaandlung.org.uk/living-with/cold-weather\" target=\"_blank\" rel=\"noopener\">Cold weather</a>. 19 Kasım 2024."
+ },
+ {
+  "id": "tur102-370",
+  "kind": "text",
+  "tr": "American Lung Association. <a href=\"https://www.lung.org/lung-health-diseases/lung-health-wellness/breathing-exercises\" target=\"_blank\" rel=\"noopener\">Breathing exercises</a>. 22 Haziran 2026."
+ },
+ {
+  "id": "tur102-371",
+  "kind": "text",
+  "tr": "East Sussex Healthcare NHS Trust / Asthma + Lung UK. <a href=\"https://www.esht.nhs.uk/wp-content/uploads/2026/04/My-keep-active-handbook.pdf\" target=\"_blank\" rel=\"noopener\">Keep active handbook</a>."
+ },
+ {
+  "id": "tur102-372",
+  "kind": "text",
+  "tr": "MedlinePlus. <a href=\"https://medlineplus.gov/ency/patientinstructions/000053.htm\" target=\"_blank\" rel=\"noopener\">How to breathe when you are short of breath</a>."
+ },
+ {
+  "id": "tur102-373",
+  "kind": "text",
+  "tr": "St John Ambulance. <a href=\"https://www.sja.org.uk/first-aid-advice/asthma-attack/\" target=\"_blank\" rel=\"noopener\">Asthma attack</a>. 28 Nisan 2025."
+ },
+ {
+  "id": "tur102-374",
+  "kind": "ld",
+  "tr": "Astım"
+ },
+ {
+  "id": "tur102-375",
+  "kind": "text",
+  "tr": "Uzun Yolculukta Hareket: Uçak, Otobüs ve Araba İçin Plan | İhsan Eren"
+ },
+ {
+  "id": "tur102-376",
+  "kind": "attr",
+  "tr": "Uçak, otobüs ve arabada uzun yolculuk planı: ne zaman hareket etmeli, ne zaman mola vermeli; koltukta beş hareket, pıhtı riski ve uyarı işaretleri."
+ },
+ {
+  "id": "tur102-377",
+  "kind": "text",
+  "tr": "Uzun yolculukta hareket"
+ },
+ {
+  "id": "tur102-378",
+  "kind": "text",
+  "tr": "Uçakta, otobüste ya da direksiyonda saatlerce oturmak boynu ve beli yorar, bacakları şişirir; seyrek de olsa bacak damarlarında pıhtıya zemin hazırlayabilir. Yolculuğunuzu seçin, size ne zaman kıpırdanıp ne zaman kalkacağınızı gösteren bir plan çıkaralım. Aşağıda koltuktan kalkmadan yapabileceğiniz beş hareketi ve bilmeniz gereken pıhtı belirtilerini de bulabilirsiniz."
+ },
+ {
+  "id": "tur102-379",
+  "kind": "text",
+  "tr": "4 saat"
+ },
+ {
+  "id": "tur102-380",
+  "kind": "text",
+  "tr": "Bundan uzun süre hareketsiz oturmak, hangi araçta olursa olsun pıhtı riskini artırabilir"
+ },
+ {
+  "id": "tur102-381",
+  "kind": "text",
+  "tr": "~6.000'de 1"
+ },
+ {
+  "id": "tur102-382",
+  "kind": "text",
+  "tr": "4 saatten uzun uçuşlarda pıhtı riski (DSÖ); yani düşük"
+ },
+ {
+  "id": "tur102-383",
+  "kind": "text",
+  "tr": "1–2 saatte bir"
+ },
+ {
+  "id": "tur102-384",
+  "kind": "text",
+  "tr": "Yolcular için kalkıp yürüme önerisi (CDC)"
+ },
+ {
+  "id": "tur102-385",
+  "kind": "text",
+  "tr": "2 saatte 15 dk"
+ },
+ {
+  "id": "tur102-386",
+  "kind": "text",
+  "tr": "Sürücüler için en az mola önerisi (Birleşik Krallık karayolu kuralları)"
+ },
+ {
+  "id": "tur102-387",
+  "kind": "text",
+  "tr": "Yolculuk planınız"
+ },
+ {
+  "id": "tur102-388",
+  "kind": "text",
+  "tr": "Ne zaman kıpırdanmalı, ne zaman kalkmalı?"
+ },
+ {
+  "id": "tur102-389",
+  "kind": "text",
+  "tr": "Nasıl yolculuk ediyorsunuz?"
+ },
+ {
+  "id": "tur102-390",
+  "kind": "text",
+  "tr": "Uçak, otobüs ya da tren"
+ },
+ {
+  "id": "tur102-391",
+  "kind": "text",
+  "tr": "Araba kullanıyorum"
+ },
+ {
+  "id": "tur102-392",
+  "kind": "text",
+  "tr": "Yolculuk kaç saat sürecek?"
+ },
+ {
+  "id": "tur102-393",
+  "kind": "text",
+  "tr": "<i></i>Koltukta hareket"
+ },
+ {
+  "id": "tur102-394",
+  "kind": "text",
+  "tr": "<i class=\"b\"></i>Kalkıp birkaç dakika yürüme"
+ },
+ {
+  "id": "tur102-395",
+  "kind": "text",
+  "tr": "Bu yolculukta <b class=\"o-s\">3</b> kez koltukta hareket edin ve <b class=\"o-b\">2</b> kez kalkıp yürüyün. Kalkamıyorsanız o sırada da koltuk hareketlerini yapın. Uçakta kemer ikaz ışığı yanarken kalkmayın."
+ },
+ {
+  "id": "tur102-396",
+  "kind": "text",
+  "tr": "<i class=\"b\"></i>En az 15 dakika mola"
+ },
+ {
+  "id": "tur102-397",
+  "kind": "text",
+  "tr": "Bu yolculukta en az <b class=\"o-b\">2</b> mola planlayın. Her molada araçtan inip yürüyün ve gerinin. Aşağıdaki hareketleri yalnızca araç park hâlindeyken yapın. Yola yorgun çıkmayın, gece yarısı ile sabah 6 arasında uzun yol yapmaktan kaçının; uykunuz gelirse güvenli bir yerde durun. Çok uzun yolu sürücü değiştirerek ya da geceleyerek bölebilirsiniz."
+ },
+ {
+  "id": "tur102-398",
+  "kind": "text",
+  "tr": "Bunlardan biri sizde var mı?"
+ },
+ {
+  "id": "tur102-399",
+  "kind": "text",
+  "tr": "Daha önce bacağımda ya da akciğerimde pıhtı oldu veya ailemde pıhtı öyküsü ya da bilinen bir pıhtılaşma bozukluğum var"
+ },
+ {
+  "id": "tur102-400",
+  "kind": "text",
+  "tr": "Son 3 ayda ameliyat ya da ciddi bir yaralanma geçirdim veya hastanede yattım"
+ },
+ {
+  "id": "tur102-401",
+  "kind": "text",
+  "tr": "Kanserim var ya da yakın zamanda kanser tedavisi gördüm"
+ },
+ {
+  "id": "tur102-402",
+  "kind": "text",
+  "tr": "Gebeyim ya da son 3 ayda doğum yaptım"
+ },
+ {
+  "id": "tur102-403",
+  "kind": "text",
+  "tr": "Östrojen içeren bir ilaç kullanıyorum (doğum kontrol hapı ya da hormon tedavisi)"
+ },
+ {
+  "id": "tur102-404",
+  "kind": "text",
+  "tr": "Hareketim çok kısıtlı ya da beden kitle indeksim 30 veya üzerinde"
+ },
+ {
+  "id": "tur102-405",
+  "kind": "text",
+  "tr": "Bu durumlar pıhtı riskini artırabilir. 4 saatten uzun bir yolculuktan önce hekiminizle görüşün; varis çorabı ya da başka bir önlem gerekip gerekmediğine birlikte karar verebilirsiniz."
+ },
+ {
+  "id": "tur102-406",
+  "kind": "text",
+  "tr": "Koltukta"
+ },
+ {
+  "id": "tur102-407",
+  "kind": "text",
+  "tr": "Yerinizden kalkmadan beş hareket"
+ },
+ {
+  "id": "tur102-408",
+  "kind": "text",
+  "tr": "Sayılar hasta broşürlerinden uyarlandı ve uzman önerisidir. Uyanıkken yaklaşık saatte bir yapabilirsiniz. Araba kullanırken yapmayın."
+ },
+ {
+  "id": "tur102-409",
+  "kind": "text",
+  "tr": "Ayak pompası"
+ },
+ {
+  "id": "tur102-410",
+  "kind": "text",
+  "tr": "Topuklarınız yerdeyken ayak uçlarınızı yukarı kaldırıp bekleyin. Sonra parmak uçlarınız yerdeyken topuklarınızı kaldırıp bekleyin."
+ },
+ {
+  "id": "tur102-411",
+  "kind": "text",
+  "tr": "Her konumda 10 saniye, 5 tekrar"
+ },
+ {
+  "id": "tur102-412",
+  "kind": "text",
+  "tr": "Ayaklarınızı yerden hafifçe kaldırın ve ayak bileklerinizle yavaş daireler çizin. Sonra yönü değiştirin."
+ },
+ {
+  "id": "tur102-413",
+  "kind": "text",
+  "tr": "Her yöne 5 daire"
+ },
+ {
+  "id": "tur102-414",
+  "kind": "text",
+  "tr": "Diz kaldırma"
+ },
+ {
+  "id": "tur102-415",
+  "kind": "text",
+  "tr": "Sırtınız dik otururken bir dizinizi kaldırın, yavaşça indirin ve diğer bacağa geçin."
+ },
+ {
+  "id": "tur102-416",
+  "kind": "text",
+  "tr": "Her bacakla 20 tekrar"
+ },
+ {
+  "id": "tur102-417",
+  "kind": "text",
+  "tr": "Omuzlarınızı yukarı, geriye ve aşağı doğru yavaşça yuvarlayın, sonra yönü değiştirin."
+ },
+ {
+  "id": "tur102-418",
+  "kind": "text",
+  "tr": "Her yöne 5 tekrar"
+ },
+ {
+  "id": "tur102-419",
+  "kind": "text",
+  "tr": "Kulağınızı omzunuza doğru yavaşça yaklaştırın, bekleyin ve diğer yana geçin. Araç hareket ederken elinizle çekmeyin."
+ },
+ {
+  "id": "tur102-420",
+  "kind": "text",
+  "tr": "Her yana 5 saniye, 5 tekrar"
+ },
+ {
+  "id": "tur102-421",
+  "kind": "text",
+  "tr": "Boyun ve bel için"
+ },
+ {
+  "id": "tur102-422",
+  "kind": "text",
+  "tr": "Bel boşluğunuzu küçük bir yastık ya da katlanmış giysiyle desteklemeyi deneyebilirsiniz."
+ },
+ {
+  "id": "tur102-423",
+  "kind": "text",
+  "tr": "Aynı duruşta kalmayın; oturuşunuzu sık sık değiştirin."
+ },
+ {
+  "id": "tur102-424",
+  "kind": "text",
+  "tr": "Direksiyondaysanız koltuğu ve aynaları kamburlaşmadan oturabileceğiniz biçimde ayarlayın. Koltuk başlığını doğru yükseklikte tutun; çarpışmada boyun yaralanması riskini azaltır."
+ },
+ {
+  "id": "tur102-425",
+  "kind": "text",
+  "tr": "Bacaklar için"
+ },
+ {
+  "id": "tur102-426",
+  "kind": "text",
+  "tr": "Mümkünse koridor tarafını seçin; kalkmak kolaylaşır."
+ },
+ {
+  "id": "tur102-427",
+  "kind": "text",
+  "tr": "Koltuğun altına çanta koyup ayak alanınızı daraltmayın."
+ },
+ {
+  "id": "tur102-428",
+  "kind": "text",
+  "tr": "Bol ve rahat giysiler giyin."
+ },
+ {
+  "id": "tur102-429",
+  "kind": "text",
+  "tr": "Su için, alkolü sınırlayın."
+ },
+ {
+  "id": "tur102-430",
+  "kind": "text",
+  "tr": "Uluslararası kuruluşlarda çalışan 8.755 kişinin izlendiği bir araştırmada, 4 saatten uzun yaklaşık 4.650 uçuşta bir pıhtı görüldü; uçuş süresi ve art arda uçuş sayısı arttıkça risk yükseldi. Başka bir büyük çalışmada uzun yolculuk yapanlarda risk, yapmayanlara göre yaklaşık iki kattı ve araba, otobüs ya da tren yolculuklarında da benzer bir ilişki görüldü. Yolculukla ilişkili pıhtıların çoğu ilk iki hafta içinde ortaya çıkıyor ve bu kişilerin büyük çoğunluğunda önceden bir risk etkeni bulunuyor."
+ },
+ {
+  "id": "tur102-431",
+  "kind": "text",
+  "tr": "Hareket etmenin pıhtıyı önlediği bir klinik çalışmayla gösterilmedi. Kurumlar yine de makul buluyor, çünkü kanın bacak toplardamarlarında göllenmesi pıhtı oluşumunda rol oynar."
+ },
+ {
+  "id": "tur102-432",
+  "kind": "text",
+  "tr": "Uzun yolculukta pıhtı riski ne kadar?"
+ },
+ {
+  "id": "tur102-433",
+  "kind": "text",
+  "tr": "Düşüktür. Dünya Sağlık Örgütü'nün araştırmasında 4 saatten uzun süren uçuşlarda mutlak risk yaklaşık 6.000'de 1 bulundu. Risk yolculuk uzadıkça ve kısa sürede birden çok uzun yolculuk yapıldıkça artar; otobüs, araba ve trende de uzun süre hareketsiz oturmak riski artırabilir."
+ },
+ {
+  "id": "tur102-434",
+  "kind": "text",
+  "tr": "Koltukta egzersiz yapmak pıhtıyı önler mi?"
+ },
+ {
+  "id": "tur102-435",
+  "kind": "text",
+  "tr": "Bunu doğrudan sınayan bir çalışma yok. Sağlık kurumları yine de öneriyor, çünkü uzun süre oturunca kanın bacak toplardamarlarında göllenmesi pıhtı oluşumunda rol oynar. Yani iyi bir alışkanlık, ama kesin bir koruma sayılmaz."
+ },
+ {
+  "id": "tur102-436",
+  "kind": "text",
+  "tr": "Varis çorabı giymeli miyim?"
+ },
+ {
+  "id": "tur102-437",
+  "kind": "text",
+  "tr": "Cochrane derlemesinde (2021) varis çorabı uçak yolcularında belirti vermeyen bacak pıhtılarını azalttı; belirti veren pıhtılar üzerindeki etkisi değerlendirilemedi. Kılavuzlar risk etkeni olmayan yolculara rutin olarak önermiyor. Riskiniz yüksekse çorabı, basıncını ve ölçüsünü hekiminizle kararlaştırın; bacak atardamarlarında ciddi daralma olanlarda sakıncalıdır."
+ },
+ {
+  "id": "tur102-438",
+  "kind": "text",
+  "tr": "Pıhtıyı önlemek için aspirin içmeli miyim?"
+ },
+ {
+  "id": "tur102-439",
+  "kind": "text",
+  "tr": "Kendi kendinize başlamayın. Kılavuzlar uzun yolculukta pıhtıdan korunmak için rutin aspirin önermiyor. İlaç gerekip gerekmediğine hekiminiz karar verir."
+ },
+ {
+  "id": "tur102-440",
+  "kind": "text",
+  "tr": "Çok su içmek pıhtıyı önler mi?"
+ },
+ {
+  "id": "tur102-441",
+  "kind": "text",
+  "tr": "Araştırmalar yolculukta susuz kalmakla pıhtı arasında kesin bir bağ göstermedi. Yine de yeterince su içmek makuldür ve zararı beklenmez. Alkol idrarı artırabilir ve daha hareketsiz kalmanıza yol açabilir."
+ },
+ {
+  "id": "tur102-442",
+  "kind": "text",
+  "tr": "Boyun yastığı işe yarar mı?"
+ },
+ {
+  "id": "tur102-443",
+  "kind": "text",
+  "tr": "Bunu gösteren güvenilir bir çalışma bulamadık. Rahat ediyorsanız kullanabilirsiniz; başınızın öne düşmesini önleyen biçimde yerleştirin ve ara ara boynunuzu hareket ettirin."
+ },
+ {
+  "id": "tur102-444",
+  "kind": "text",
+  "tr": "Masa başında uzun süre oturuyorsanız <a href=\"mola-zamanlayicisi.html\">mola zamanlayıcısı</a>, günlük oturma süreniz için <a href=\"oturma-suresi.html\">oturma süresi hesaplayıcısı</a> işinize yarayabilir."
+ },
+ {
+  "id": "tur102-445",
+  "kind": "text",
+  "tr": "Pıhtı belirtileri"
+ },
+ {
+  "id": "tur102-446",
+  "kind": "text",
+  "tr": "Belirtiler yolculuk sırasında ya da sonraki haftalarda başlayabilir."
+ },
+ {
+  "id": "tur102-447",
+  "kind": "text",
+  "tr": "Hemen 112'yi arayın (uçaktaysanız kabin ekibine haber verin):"
+ },
+ {
+  "id": "tur102-448",
+  "kind": "text",
+  "tr": "Açıklanamayan nefes darlığı"
+ },
+ {
+  "id": "tur102-449",
+  "kind": "text",
+  "tr": "Göğüs ağrısı (özellikle nefes alınca ya da öksürünce artan)"
+ },
+ {
+  "id": "tur102-450",
+  "kind": "text",
+  "tr": "Çok hızlı ya da düzensiz kalp atışı"
+ },
+ {
+  "id": "tur102-451",
+  "kind": "text",
+  "tr": "Kan tükürme, sersemlik ya da bayılma"
+ },
+ {
+  "id": "tur102-452",
+  "kind": "text",
+  "tr": "Aynı gün hekime başvurun:"
+ },
+ {
+  "id": "tur102-453",
+  "kind": "text",
+  "tr": "Tek bacakta, çoğunlukla baldırda ya da uylukta zonklayan ağrı"
+ },
+ {
+  "id": "tur102-454",
+  "kind": "text",
+  "tr": "Tek bacakta şişlik, sıcaklık, kızarıklık ya da koyulaşma"
+ },
+ {
+  "id": "tur102-455",
+  "kind": "text",
+  "tr": "İki ayakta birden görülen hafif şişlik uzun oturmaktan sonra sıktır ve genellikle yürüyünce azalır; geçmiyorsa hekiminize danışın. Pıhtı seyrek olarak iki bacakta birden de olabilir. Nefes darlığı ya da göğüs ağrısı varsa hastaneye kendiniz araç kullanarak gitmeyin."
+ },
+ {
+  "id": "tur102-456",
+  "kind": "text",
+  "tr": "Centers for Disease Control and Prevention. <a href=\"https://cdc.gov/blood-clots/risk-factors/travel.html\" target=\"_blank\" rel=\"noopener\">Understanding your risk for blood clots with travel</a>. 15 Mayıs 2024."
+ },
+ {
+  "id": "tur102-457",
+  "kind": "text",
+  "tr": "Reyes NL, Abe K. <a href=\"https://www.cdc.gov/yellow-book/hcp/travel-air-sea/deep-vein-thrombosis-and-pulmonary-embolism.html\" target=\"_blank\" rel=\"noopener\">Deep vein thrombosis and pulmonary embolism</a>. CDC Yellow Book 2026. 23 Nisan 2025."
+ },
+ {
+  "id": "tur102-458",
+  "kind": "text",
+  "tr": "World Health Organization. <a href=\"https://www.who.int/news/item/29-06-2007-study-results-released-on-travel-and-blood-clots\" target=\"_blank\" rel=\"noopener\">Study results released on travel and blood clots</a>. 29 Haziran 2007."
+ },
+ {
+  "id": "tur102-459",
+  "kind": "text",
+  "tr": "Kuipers S, Cannegieter SC, Middeldorp S, Robyn L, Büller HR, Rosendaal FR. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC1989755\" target=\"_blank\" rel=\"noopener\">The absolute risk of venous thrombosis after air travel: a cohort study of 8,755 employees of international organisations</a>. PLoS Med. 2007;4(9):e290."
+ },
+ {
+  "id": "tur102-460",
+  "kind": "text",
+  "tr": "Schünemann HJ, Cushman M, Burnett AE, et al. <a href=\"https://pubmed.ncbi.nlm.nih.gov/30482763/\" target=\"_blank\" rel=\"noopener\">American Society of Hematology 2018 guidelines for management of venous thromboembolism: prophylaxis for hospitalized and nonhospitalized medical patients</a>. Blood Adv. 2018;2(22):3198–3225."
+ },
+ {
+  "id": "tur102-461",
+  "kind": "text",
+  "tr": "TravelHealthPro (NaTHNaC). <a href=\"https://travelhealthpro.org.uk/factsheet/54/venous-thromboembolism\" target=\"_blank\" rel=\"noopener\">Venous thromboembolism</a>. 26 Kasım 2018."
+ },
+ {
+  "id": "tur102-462",
+  "kind": "text",
+  "tr": "National Blood Clot Alliance. <a href=\"https://www.stoptheclot.org/documents/InFlightFitness.pdf\" target=\"_blank\" rel=\"noopener\">In-flight fitness</a>."
+ },
+ {
+  "id": "tur102-463",
+  "kind": "text",
+  "tr": "GOV.UK. <a href=\"https://www.gov.uk/highway-code/rules-for-drivers-and-motorcyclists-89-to-102\" target=\"_blank\" rel=\"noopener\">The Highway Code: rules for drivers and motorcyclists (89 to 102)</a>."
+ },
+ {
+  "id": "tur102-464",
+  "kind": "ld",
+  "tr": "Yolculukla ilişkili toplardamar pıhtısı"
+ },
+ {
+  "id": "tur102-465",
+  "kind": "text",
+  "tr": "Robotik Rehabilitasyon: Türkiye ve Dünyadaki Son Gelişmeler | İhsan Eren"
+ },
+ {
+  "id": "tur102-466",
+  "kind": "attr",
+  "tr": "Robotik rehabilitasyon işe yarıyor mu? Türkiye, ABD, Avrupa, Çin ve Güney Kore'deki son gelişmeler, araştırmaların gösterdikleri, SGK koşulları ve güvenlik."
+ },
+ {
+  "id": "tur102-467",
+  "kind": "text",
+  "tr": "Robotik rehabilitasyon: dünya turu"
+ },
+ {
+  "id": "tur102-468",
+  "kind": "text",
+  "tr": "Yürüten robotlar, kolu çalıştıran cihazlar, giyilen dış iskeletler, beyin sinyaliyle kapanan eldivenler… Robotik rehabilitasyon Türkiye'de ve dünyada hızla yayılıyor. Peki gerçekten işe yarıyor mu, sınırları neler? Türkiye'den Güney Kore'ye kısa bir tur attım; haberleri kanıttan ayırarak anlatıyorum."
+ },
+ {
+  "id": "tur102-469",
+  "kind": "text",
+  "tr": "Son güncelleme: 15 Aralık 2026 · Yaklaşık 7 dakikalık okuma"
+ },
+ {
+  "id": "tur102-470",
+  "kind": "text",
+  "tr": "101 çalışma"
+ },
+ {
+  "id": "tur102-471",
+  "kind": "text",
+  "tr": "İnmede robot destekli yürüme eğitimini inceleyen 2025 Cochrane derlemesi; 4.224 kişi"
+ },
+ {
+  "id": "tur102-472",
+  "kind": "text",
+  "tr": "Küçük fark"
+ },
+ {
+  "id": "tur102-473",
+  "kind": "text",
+  "tr": "Yürüme hızında saniyede 5 santimetre, 6 dakikada 11 metre"
+ },
+ {
+  "id": "tur102-474",
+  "kind": "text",
+  "tr": "770 kişi"
+ },
+ {
+  "id": "tur102-475",
+  "kind": "text",
+  "tr": "Kol robotunun olağan bakıma üstün çıkmadığı İngiltere çalışması (2019)"
+ },
+ {
+  "id": "tur102-476",
+  "kind": "text",
+  "tr": "30 seans"
+ },
+ {
+  "id": "tur102-477",
+  "kind": "text",
+  "tr": "SGK'nın bir hasta için yılda karşıladığı üst sınır; rapor ve tanı koşuluyla"
+ },
+ {
+  "id": "tur102-478",
+  "kind": "text",
+  "tr": "Robot rehabilitasyonda ne yapar?"
+ },
+ {
+  "id": "tur102-479",
+  "kind": "text",
+  "tr": "Robot, hareketi sizin yerinize yapmaktan çok, çok sayıda ve düzenli tekrar yapabilmenize yardım eder. Ağırlığınızın bir bölümünü taşır, eksik kalan hareketi tamamlar ve yaptığınızı ölçer."
+ },
+ {
+  "id": "tur102-480",
+  "kind": "text",
+  "tr": "<b>Yürüme robotları:</b> Koşu bandı üzerinde, askıyla desteklenen kişinin bacaklarını yürüme düzeninde hareket ettirir."
+ },
+ {
+  "id": "tur102-481",
+  "kind": "text",
+  "tr": "<b>Giyilebilir dış iskeletler:</b> Kalça ve dizdeki motorlarla zeminde yürümeye yardım eder."
+ },
+ {
+  "id": "tur102-482",
+  "kind": "text",
+  "tr": "<b>Kol ve el robotları:</b> Uzanma ve kavrama hareketlerini tekrar ettirir."
+ },
+ {
+  "id": "tur102-483",
+  "kind": "text",
+  "tr": "<b>Beyin-bilgisayar arayüzleri:</b> Hareket etme niyetini beyin sinyalinden okuyup bir cihazı çalıştırır."
+ },
+ {
+  "id": "tur102-484",
+  "kind": "text",
+  "tr": "İnmede yürüme"
+ },
+ {
+  "id": "tur102-485",
+  "kind": "text",
+  "tr": "Umut veren kısım"
+ },
+ {
+  "id": "tur102-486",
+  "kind": "text",
+  "tr": "Fizyoterapiye eklenen robot eğitimi, tedavi sonunda bağımsız yürüyebilme olasılığını muhtemelen artırıyor."
+ },
+ {
+  "id": "tur102-487",
+  "kind": "text",
+  "tr": "Hız ve mesafedeki fark çok küçük ve tedavi bittikten sonra muhtemelen kalmıyor; bağımsız yürümedeki yararın sürüp sürmediği belirsiz."
+ },
+ {
+  "id": "tur102-488",
+  "kind": "text",
+  "tr": "İnmede kol"
+ },
+ {
+  "id": "tur102-489",
+  "kind": "text",
+  "tr": "2018 Cochrane derlemesi kol işlevinde ve güçte küçük-orta bir iyileşme buldu. Bir yıl sonra yayımlanan 770 kişilik RATULS çalışmasında ise robot olağan bakıma üstün çıkmadı."
+ },
+ {
+  "id": "tur102-490",
+  "kind": "text",
+  "tr": "15 çalışma ve 579 kişiyi kapsayan 2025 derlemesinde dış iskelet, yürüme hızı ve mesafesinde klasik eğitimden üstün değildi; denge ve bacak kuvvetinde ek kazanç görüldü."
+ },
+ {
+  "id": "tur102-491",
+  "kind": "text",
+  "tr": "Serebral palsi"
+ },
+ {
+  "id": "tur102-492",
+  "kind": "text",
+  "tr": "Küçük kazanç"
+ },
+ {
+  "id": "tur102-493",
+  "kind": "text",
+  "tr": "90 çocuklu bir çalışmada robotla yürüme eğitimi alanlar, aynı süre klasik fizyoterapi alanlara göre kaba motor işlevde biraz daha fazla ilerledi."
+ },
+ {
+  "id": "tur102-494",
+  "kind": "text",
+  "tr": "<b>Özetle:</b> Robot sihirli değil; bazı durumlarda fizyoterapinin yanında işe yarayabilen bir araç. “Robot var mı?” sorusundan önce “Benim hedefim ne ve bu cihaz ona nasıl yardım edecek?” sorusu geliyor."
+ },
+ {
+  "id": "tur102-495",
+  "kind": "text",
+  "tr": "Dünya turu"
+ },
+ {
+  "id": "tur102-496",
+  "kind": "text",
+  "tr": "Hangi ülkede neler oluyor?"
+ },
+ {
+  "id": "tur102-497",
+  "kind": "attr",
+  "tr": "Ülke seçin"
+ },
+ {
+  "id": "tur102-498",
+  "kind": "text",
+  "tr": "ABD"
+ },
+ {
+  "id": "tur102-499",
+  "kind": "text",
+  "tr": "Avrupa"
+ },
+ {
+  "id": "tur102-500",
+  "kind": "text",
+  "tr": "Çin"
+ },
+ {
+  "id": "tur102-501",
+  "kind": "text",
+  "tr": "Güney Kore"
+ },
+ {
+  "id": "tur102-502",
+  "kind": "text",
+  "tr": "Türkiye: SGK koşullu ödüyor, yerli robotlar yolda"
+ },
+ {
+  "id": "tur102-503",
+  "kind": "text",
+  "tr": "Kamuda da var: İstanbul Başakşehir Çam ve Sakura Şehir Hastanesi'nde yürüme ve el robotları, Konya Beyhekim Eğitim ve Araştırma Hastanesi'nde yürüme robotu kullanılıyor."
+ },
+ {
+  "id": "tur102-504",
+  "kind": "text",
+  "tr": "<b>SGK:</b> Sağlık Uygulama Tebliği'nde belirlenen tanılarda, sağlık kurulu raporuyla karşılıyor. Bir hasta için yılda en fazla 30 seans uygulanabiliyor; Ekim 2025'te Resmî Gazete'de yayımlanan karar bu sınırı korudu."
+ },
+ {
+  "id": "tur102-505",
+  "kind": "text",
+  "tr": "<b>Yerli geliştirme:</b> Samsun'daki Ondokuz Mayıs Üniversitesi teknoparkında bir ekip, çocuklar için hareketli bir yürüme robotu geliştiriyor. Aralık 2025'teki habere göre belgelendirme tamamlanmamış, hastalarla klinik çalışmalar da henüz başlamamıştı."
+ },
+ {
+  "id": "tur102-506",
+  "kind": "text",
+  "tr": "Bir merkeze başvurmadan önce tanınızın kapsamda olup olmadığını, kaç seans planlandığını ve robotun yanında ne kadar birebir fizyoterapi alacağınızı sorabilirsiniz."
+ },
+ {
+  "id": "tur102-507",
+  "kind": "text",
+  "tr": "ABD: yeni izinler, tartışmalı ödemeler"
+ },
+ {
+  "id": "tur102-508",
+  "kind": "text",
+  "tr": "<b>Ağustos 2026:</b> ABD Gıda ve İlaç Dairesi (FDA), omurilik yaralanması olan ve tekerlekli sandalye kullanan uygun kişiler için kendi kendine dengede duran ilk kişisel dış iskelete izin verdi. Düz zeminde ve özel eğitimli bir yardımcının gözetiminde kullanılıyor."
+ },
+ {
+  "id": "tur102-509",
+  "kind": "text",
+  "tr": "<b>Ödeme:</b> Kamu sigortası Medicare, 2024'ten beri güçlendirilmiş bacak dış iskeletlerini ortez sınıfında değerlendiriyor. Bu, her hastada ödeme yapılacağı anlamına gelmiyor: federal çalışanlara yönelik büyük sigorta planlarından biri (FEP Blue) Temmuz 2026 politikasında aynı cihazları hâlâ “araştırma aşamasında” sayıyor."
+ },
+ {
+  "id": "tur102-510",
+  "kind": "text",
+  "tr": "<b>Büyük bir gerçeklik sınaması:</b> 15 merkezde, felçli 161 gazinin katıldığı çalışmada tekerlekli sandalyeye ek olarak dış iskelet kullanmak, ruhsal ve bedensel sağlık puanlarında iyileşme gösterenlerin oranını artırmadı. Cihaz haftada ortalama 86 dakika kullanıldı; en sık engel yardımcı bulunamamasıydı."
+ },
+ {
+  "id": "tur102-511",
+  "kind": "text",
+  "tr": "İzin almış olmak, herkeste işe yaradığı anlamına gelmiyor."
+ },
+ {
+  "id": "tur102-512",
+  "kind": "text",
+  "tr": "Avrupa: 770 kişilik kol robotu çalışması ve bir mahkeme kararı"
+ },
+ {
+  "id": "tur102-513",
+  "kind": "text",
+  "tr": "<b>İngiltere:</b> İnme sonrası kol robotunu sınayan 770 kişilik RATULS çalışmasında robot eğitimi, kol işlevini olağan bakımdan daha çok düzeltmedi. İngiltere'nin sağlık kılavuzu kurumu NICE da 2023'te kol robotlarının kol gücünü artırabildiğini, ama kol işlevini ve günlük etkinlikleri düzeltmediğini, maliyet açısından da uygun olmadığını belirtti."
+ },
+ {
+  "id": "tur102-514",
+  "kind": "text",
+  "tr": "<b>Almanya:</b> Frankfurt'ta bir mahkeme Kasım 2026'da, felçli bir kişinin yaklaşık 125.000 avroluk dış iskeletinin sigorta tarafından karşılanmasına karar verdi. Karar henüz kesinleşmedi."
+ },
+ {
+  "id": "tur102-515",
+  "kind": "text",
+  "tr": "RATULS ekibi, kol robotunun bu çalışmada uygulandığı biçimiyle rutin kullanımını desteklemediği sonucuna vardı."
+ },
+ {
+  "id": "tur102-516",
+  "kind": "text",
+  "tr": "Çin: beyin sinyaliyle çalışan eldiven"
+ },
+ {
+  "id": "tur102-517",
+  "kind": "text",
+  "tr": "<b>Mart 2026:</b> Çin'in ilaç ve cihaz kurumu, boyun omurilik yaralanması olan belirli yetişkinler için beyin zarının üzerine yerleştirilen (beyin dokusuna girmeyen) bir beyin-bilgisayar arayüzünü onayladı. Çinli yetkililer bunu ticari kullanım için onaylanan ilk örnek olarak tanıtıyor. Beyin sinyali, eli açıp kapatan hava basınçlı bir eldiveni çalıştırıyor; yani hareketi kas değil, eldiven yapıyor."
+ },
+ {
+  "id": "tur102-518",
+  "kind": "text",
+  "tr": "<b>Ameliyatsız yöntem:</b> Çin'de 17 merkezde, inme geçirmiş 296 kişiyle yapılan çalışmada rehabilitasyona eklenen beyin-bilgisayar arayüzü, bir ay sonra kol hareketi puanını yaklaşık 3 puan daha fazla artırdı. Fark ölçülebilir ama küçük; uzun dönem sonucu bilinmiyor."
+ },
+ {
+  "id": "tur102-519",
+  "kind": "text",
+  "tr": "Onaylanan implantın kontrollü bir çalışmasının yayımlandığını göremedik; sonuçları temkinle okumak gerekir."
+ },
+ {
+  "id": "tur102-520",
+  "kind": "text",
+  "tr": "Güney Kore: sigorta genişliyor, kanıt karışık"
+ },
+ {
+  "id": "tur102-521",
+  "kind": "text",
+  "tr": "<b>31 Temmuz 2026:</b> Giyilebilir bir yürüme robotunun sigorta kapsamı, inmenin ilk 6 ayındaki hastalardan sonra, serebral palsi gibi bir merkezi sinir sistemi hastalığı olan ve hareket düzeyi belirli ölçütlere uyan 18 yaş ve altındakilere genişledi (şirket duyurusuna dayanan haber). Hasta ücretin yarısını ödüyor."
+ },
+ {
+  "id": "tur102-522",
+  "kind": "text",
+  "tr": "<b>Aynı robot sınandı:</b> Kore ve Malezya'da inmenin erken dönemindeki 151 kişiyle yapılan çalışmada robotla eğitim, ana ölçütte klasik rehabilitasyondan üstün çıkmadı (bacak gücünde küçük bir üstünlük görüldü); 3. ayda iki grupta da yaklaşık dört kişiden üçü bağımsız yürüyordu."
+ },
+ {
+  "id": "tur102-523",
+  "kind": "text",
+  "tr": "<b>Çocuklarda:</b> Serebral palsili 90 çocukla yapılan bir Kore çalışmasında giyilebilir robotla yürüme eğitimi alanlar, aynı süre klasik fizyoterapi alanlara göre kaba motor işlevde küçük ama ölçülebilir ölçüde daha fazla ilerledi."
+ },
+ {
+  "id": "tur102-524",
+  "kind": "text",
+  "tr": "<b>Yeni cihazlar:</b> Hyundai'nin giyilebilir rehabilitasyon robotu Kasım 2025'te Kore'de tıbbi cihaz onayı aldı (şirket duyurusu)."
+ },
+ {
+  "id": "tur102-525",
+  "kind": "text",
+  "tr": "Geri ödeme kararı ile bilimsel üstünlük aynı şey değil."
+ },
+ {
+  "id": "tur102-526",
+  "kind": "text",
+  "tr": "Güvenli mi?"
+ },
+ {
+  "id": "tur102-527",
+  "kind": "text",
+  "tr": "Sabit yürüme robotlarını inceleyen 50 çalışmanın derlemesinde en sık yan etki ciltte ve yumuşak dokuda görülen sorunlardı; bir kemik kırığı bildirildi. Omurilik yaralanmasında dış iskeletleri inceleyen 41 çalışmalık derlemede de en sık cilt sorunları, daha seyrek olarak düşme ve kırık bildirildi; ancak 17 çalışma yan etki olup olmadığını hiç belirtmemişti. Bu yüzden gerçek sıklık tam bilinmiyor."
+ },
+ {
+  "id": "tur102-528",
+  "kind": "text",
+  "tr": "Merkeze sorabileceğiniz sorular"
+ },
+ {
+  "id": "tur102-529",
+  "kind": "text",
+  "tr": "Bu cihaz benim hangi hedefime yardım edecek; ilerlemeyi neyle ölçeceğiz?"
+ },
+ {
+  "id": "tur102-530",
+  "kind": "text",
+  "tr": "Robotun dışında birebir fizyoterapi ne kadar olacak?"
+ },
+ {
+  "id": "tur102-531",
+  "kind": "text",
+  "tr": "Kemik yoğunluğum, cildim, tansiyonum ve eklem hareketlerim uygun mu?"
+ },
+ {
+  "id": "tur102-532",
+  "kind": "text",
+  "tr": "Kaç seans planlıyorsunuz, yarar görmezsem ne zaman değiştireceğiz?"
+ },
+ {
+  "id": "tur102-533",
+  "kind": "text",
+  "tr": "SGK kapsamında mıyım, ek ücret var mı?"
+ },
+ {
+  "id": "tur102-534",
+  "kind": "text",
+  "tr": "Robotik rehabilitasyon fizyoterapistin yerini alır mı?"
+ },
+ {
+  "id": "tur102-535",
+  "kind": "text",
+  "tr": "Hayır. İncelenen araştırmalarda robotlar çoğunlukla fizyoterapiye ek olarak ya da onun bir bölümü olarak kullanılıyor. Kimin, hangi hedefle, ne kadar kullanacağına rehabilitasyon ekibi karar verir."
+ },
+ {
+  "id": "tur102-536",
+  "kind": "text",
+  "tr": "İnme geçirdim; robotla daha hızlı yürür müyüm?"
+ },
+ {
+  "id": "tur102-537",
+  "kind": "text",
+  "tr": "Robot desteği, fizyoterapiye eklendiğinde bağımsız yürüyebilme olasılığını muhtemelen artırıyor. Yürüme hızı ve mesafesindeki fark ise çok küçük. Sonuç inmenin üzerinden geçen süreye, yürüme düzeyinize ve programın tamamına göre değişebilir; beklentinizi ekibinizle konuşabilirsiniz."
+ },
+ {
+  "id": "tur102-538",
+  "kind": "text",
+  "tr": "SGK robotik rehabilitasyonu karşılıyor mu?"
+ },
+ {
+  "id": "tur102-539",
+  "kind": "text",
+  "tr": "Belirli tanılarda ve sağlık kurulu raporuyla karşılıyor; bir hasta için yılda en fazla 30 seans uygulanabiliyor. Kurallar değişebilir ve her merkezde uygulanmayabilir; güncel durumu hekiminize ve merkeze sorabilirsiniz."
+ },
+ {
+  "id": "tur102-540",
+  "kind": "text",
+  "tr": "Evde kullanılan robot giysiler var mı?"
+ },
+ {
+  "id": "tur102-541",
+  "kind": "text",
+  "tr": "Var, ama herkese uygun değil. ABD'de kişisel kullanım izni alan modellerde özel eğitimli bir yardımcının gözetimi isteniyor. 161 gazinin katıldığı bir çalışmada evde ve dışarıda dış iskelet kullanmak, ruhsal ve bedensel sağlık puanlarında iyileşme gösterenlerin oranını yalnızca tekerlekli sandalyeye göre artırmadı."
+ },
+ {
+  "id": "tur102-542",
+  "kind": "text",
+  "tr": "Riskleri neler?"
+ },
+ {
+  "id": "tur102-543",
+  "kind": "text",
+  "tr": "En sık cilt kızarıklığı ve yarası görülüyor; daha seyrek olarak düşme ve kırık bildirildi. İleri kemik erimesi, açık yara, ciddi eklem kısıtlılığı ya da ağır kalp-damar veya solunum hastalığı olanlar için uygun olmayabilir; bunlar önceden değerlendirilmelidir."
+ },
+ {
+  "id": "tur102-544",
+  "kind": "text",
+  "tr": "Evde yapabilecekleriniz için <a href=\"inme-rehabilitasyonu.html\">inme rehabilitasyonu</a>, <a href=\"omurilik-yaralanmasi.html\">omurilik yaralanması</a> ve <a href=\"multipl-skleroz.html\">MS'te egzersiz</a> rehberlerine bakabilirsiniz."
+ },
+ {
+  "id": "tur102-545",
+  "kind": "text",
+  "tr": "Mehrholz J, Pohl M, Platz T, Kugler J, Elsner B. <a href=\"https://www.cochrane.org/evidence/CD006876_electromechanical-assisted-training-improving-arm-function-and-disability-after-stroke\" target=\"_blank\" rel=\"noopener\">Electromechanical and robot-assisted arm training for improving activities of daily living, arm function, and arm muscle strength after stroke</a>. Cochrane Database Syst Rev. 2018;(9):CD006876."
+ },
+ {
+  "id": "tur102-546",
+  "kind": "text",
+  "tr": "Chang WH, Kim TW, Kim HS, et al. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC12928783/\" target=\"_blank\" rel=\"noopener\">Efficacy of wearable exoskeleton for gait recovery in patients with stroke: a multicenter randomized controlled trial</a>. Stroke. 2026;57(3):577–586 (çevrimiçi: 22 Aralık 2025)."
+ },
+ {
+  "id": "tur102-547",
+  "kind": "text",
+  "tr": "Resmî Gazete 17 Ekim 2025, 33050. <a href=\"https://www.lexpera.com.tr/resmi-gazete/metin/saglik-hizmetleri-fiyatlandirma-komisyonu-karari-13\" target=\"_blank\" rel=\"noopener\">Sağlık Hizmetleri Fiyatlandırma Komisyonu Kararı</a> (Lexpera kopyası)."
+ },
+ {
+  "id": "tur102-548",
+  "kind": "text",
+  "tr": "Sosyal Güvenlik Kurumu. <a href=\"https://www.sgk.gov.tr/Download/DownloadFile?f=22e91f19-972d-49d7-8d48-4edc5e156798.pdf&amp;d=edd7d180-9e59-46e7-88f0-00b3ec0c068d\" target=\"_blank\" rel=\"noopener\">Sağlık Uygulama Tebliği değişikliği</a>. 25 Ağustos 2022."
+ },
+ {
+  "id": "tur102-549",
+  "kind": "text",
+  "tr": "Başakşehir Çam ve Sakura Şehir Hastanesi. <a href=\"https://camsakurasehir.saglik.gov.tr/EN-1330095/block-h-physical-therapy-and-rehabilitation-hospital.html\" target=\"_blank\" rel=\"noopener\">Fizik tedavi ve rehabilitasyon hastanesi</a>. Eylül 2025. Konya Beyhekim Eğitim ve Araştırma Hastanesi. <a href=\"https://konyabeyhekimeah.saglik.gov.tr/EN-1381958/robotic-rehabilitation-unit.html\" target=\"_blank\" rel=\"noopener\">Robotik rehabilitasyon ünitesi</a>. Kasım 2025."
+ },
+ {
+  "id": "tur102-550",
+  "kind": "text",
+  "tr": "Ondokuz Mayıs Üniversitesi. <a href=\"https://www.omu.edu.tr/en/icerik/news/omu-affiliated-rd-firm-pioneers-mobile-robotic-rehabilitation-children\" target=\"_blank\" rel=\"noopener\">OMU-affiliated R&amp;D firm pioneers mobile robotic rehabilitation for children</a>. 25 Aralık 2025."
+ },
+ {
+  "id": "tur102-551",
+  "kind": "text",
+  "tr": "EurekAlert. <a href=\"https://www.eurekalert.org/news-releases/1139637\" target=\"_blank\" rel=\"noopener\">US Food and Drug Administration clears first self-balancing personal exoskeleton for people with spinal cord injury</a>. 11 Ağustos 2026."
+ },
+ {
+  "id": "tur102-552",
+  "kind": "text",
+  "tr": "Noridian Medicare. <a href=\"https://med.noridianmedicare.com/web/jadme/policies/dmd-articles/2026/powered-lower-extremity-exoskeleton-correct-coding-revised\" target=\"_blank\" rel=\"noopener\">Powered lower extremity exoskeleton: correct coding, revised</a>. 19 Kasım 2026."
+ },
+ {
+  "id": "tur102-553",
+  "kind": "text",
+  "tr": "FEP Blue. <a href=\"https://www.fepblue.org/-/media/PDFs/Medical-Policies/2026/July-2026/Medical-Policies/Remove-and-Replace/10304-Powered-Exoskeleton-for-Ambulation.pdf\" target=\"_blank\" rel=\"noopener\">Powered exoskeleton for ambulation in patients with lower-limb disabilities</a>. Temmuz 2026."
+ },
+ {
+  "id": "tur102-554",
+  "kind": "text",
+  "tr": "beck-aktuell. <a href=\"https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/sg-frankfurt-s14kr141823-querschnittsgelaehmt-krankenkasse-exoskelett-rollstuhl-behinderungsausgleich-2026-12-01\" target=\"_blank\" rel=\"noopener\">Krankenkasse muss Kosten für Exoskelett übernehmen</a> (SG Frankfurt, S 14 KR 1418/23). 1 Aralık 2026."
+ },
+ {
+  "id": "tur102-555",
+  "kind": "text",
+  "tr": "Xinhua / People's Daily. <a href=\"https://en.people.cn/n3/2026/0314/c90000-20436044.html\" target=\"_blank\" rel=\"noopener\">China grants world's first market approval for invasive BCI product</a>. 14 Mart 2026. Sixth Tone. <a href=\"https://www.sixthtone.com/news/1018307/china-clears-first-brain-computer-implant-for-commercial-use\" target=\"_blank\" rel=\"noopener\">China clears first brain-computer implant for commercial use</a>. Mart 2026."
+ },
+ {
+  "id": "tur102-556",
+  "kind": "text",
+  "tr": "Edaily. <a href=\"https://en.edaily.co.kr/news/eda202608035075/\" target=\"_blank\" rel=\"noopener\">National health insurance coverage for pediatric cerebral palsy patients (wearable gait robot)</a>. 3 Ağustos 2026 (şirket duyurusuna dayalı)."
+ },
+ {
+  "id": "tur102-557",
+  "kind": "text",
+  "tr": "Hyundai Motor Group. <a href=\"https://www.hyundai.com/worldwide/en/brand-journal/mobility-solution/launch\" target=\"_blank\" rel=\"noopener\">X-ble MEX</a> (şirket kaynağı). Mobility Management. <a href=\"https://mobilitymgmt.com/hyundai-exoskeleton-receives-south-korean-clearance-seeks-us-certification/\" target=\"_blank\" rel=\"noopener\">Hyundai exoskeleton receives South Korean clearance</a>. 29 Aralık 2025."
+ },
+ {
+  "id": "tur102-558",
+  "kind": "text",
+  "tr": "Bu sayfa bilgilendirme amaçlıdır; herhangi bir cihazı, merkezi ya da markayı önermez. Çizim temsilidir."
+ },
+ {
+  "id": "tur102-559",
+  "kind": "text",
+  "tr": "<strong>Otonom disrefleksi acil bir durumdur.</strong> Yaralanması göğüs omurgasının altıncı düzeyinde (T6) ya da daha yukarıda olan kişilerde aniden şiddetli, zonklayıcı baş ağrısı, yüzde kızarma ve terleme başlarsa: kişiyi dik oturtun, dar giysileri ve kemerleri gevşetin, sonda torbasını ve hortumu kontrol edin; mesanenin ya da bağırsağın dolu olup olmadığına, ciltte yara ya da baskı olup olmadığına bakın; ölçebiliyorsanız tansiyonu birkaç dakikada bir ölçün. Nedeni hemen bulup gideremezseniz ya da belirtiler sürerse beklemeden 112'yi arayın."
+ },
+ {
+  "id": "tur102-560",
+  "kind": "text",
+  "tr": "Göğüs omurgasının altıncı düzeyinde (T6) ya da daha yukarıda yaralanması olan kişilerde görülebilen, tansiyonun aniden tehlikeli biçimde yükseldiği acil bir durumdur. En sık dolu mesane ya da bağırsak tetikler. Şiddetli, zonklayıcı baş ağrısı, yaralanma düzeyinin üstünde terleme ve kızarma olur. Kişiyi oturtun, dar giysileri gevşetin, sondayı, mesaneyi, bağırsağı ve cildi kontrol edin; ölçebiliyorsanız tansiyonu birkaç dakikada bir ölçün. Nedeni hemen bulup gideremezseniz ya da baş ağrısı ve yüksek tansiyon sürerse beklemeden 112'yi arayın; tansiyon, neden ortadan kalkana kadar yüksek kalır."
+ },
+ {
+  "id": "tur102-561",
+  "kind": "text",
+  "tr": "Robotik rehabilitasyon"
+ },
+ {
+  "id": "tur102-562",
+  "kind": "text",
+  "tr": "Robotik rehabilitasyonda dünya turu: Türkiye'den Güney Kore'ye neler oluyor?"
+ },
+ {
+  "id": "tur102-563",
+  "kind": "text",
+  "tr": "İnmeden yıllar sonra kol gücü: omuriliğe verilen hafif uyarım umut verdi"
+ },
+ {
+  "id": "tur102-564",
+  "kind": "text",
+  "tr": "Yürüme robotları ve giyilebilir dış iskeletler Türkiye'de ve dünyada yayılıyor. Türkiye'de SGK belirli tanılarda ve sağlık kurulu raporuyla yılda en fazla 30 seansı karşılıyor. ABD'de Ağustos 2026'da kendi kendine dengede duran ilk kişisel dış iskelete izin verildi; Çin'de Mart 2026'da beyin sinyaliyle eldiven çalıştıran bir implant onaylandı; Güney Kore'de giyilebilir yürüme robotunun sigorta kapsamı çocuklara genişledi."
+ },
+ {
+  "id": "tur102-565",
+  "kind": "text",
+  "tr": "Kanıt ise daha ölçülü. 101 çalışmalık 2025 Cochrane derlemesine göre inmede fizyoterapiye eklenen robot, bağımsız yürüme olasılığını muhtemelen artırıyor, ama hız ve mesafedeki fark çok küçük. Kore ve Malezya'da yapılan 151 kişilik çalışmada ve 770 kişilik İngiltere kol robotu çalışmasında robot, diğer tedavilere üstün çıkmadı."
+ },
+ {
+  "id": "tur102-566",
+  "kind": "text",
+  "tr": "Kaynaklar: <a href=\"https://pubmed.ncbi.nlm.nih.gov/40365867/\" target=\"_blank\" rel=\"noopener\">Cochrane, 2025</a> · <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC12928783/\" target=\"_blank\" rel=\"noopener\">Stroke, 2026</a> · <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC6620612\" target=\"_blank\" rel=\"noopener\">Lancet (RATULS), 2019</a> · <a href=\"https://www.sgk.gov.tr/Download/DownloadFile?f=22e91f19-972d-49d7-8d48-4edc5e156798.pdf&amp;d=edd7d180-9e59-46e7-88f0-00b3ec0c068d\" target=\"_blank\" rel=\"noopener\">SGK, 25 Ağustos 2022</a> · <a href=\"https://www.lexpera.com.tr/resmi-gazete/metin/saglik-hizmetleri-fiyatlandirma-komisyonu-karari-13\" target=\"_blank\" rel=\"noopener\">Resmî Gazete kararı, 17 Ekim 2025</a> · <a href=\"https://www.eurekalert.org/news-releases/1139637\" target=\"_blank\" rel=\"noopener\">EurekAlert, 11 Ağustos 2026</a>"
+ },
+ {
+  "id": "tur102-567",
+  "kind": "text",
+  "tr": "Ülke ülke gelişmeler ve kanıtlar →"
+ },
+ {
+  "id": "tur102-568",
+  "kind": "text",
+  "tr": "Pittsburgh Üniversitesi'nden araştırmacılar, inme sonrası kolunda belirgin güçsüzlük kalan yedi kişinin boyun bölgesindeki omurilik üzerine dört haftalığına ince elektrotlar yerleştirdi. 4 Haziran 2026'da Nature Medicine'de yayımlanan çalışmada, uyarım açıkken kol gücü ortalama %32 daha yüksekti ve kas sertliği yedi kişinin hepsinde azaldı. Uyarım kapatılınca hareket becerisi geriledi; çalışmanın ön baskısına göre dördüncü haftada yine de başlangıç düzeyinin biraz üzerindeydi."
+ },
+ {
+  "id": "tur102-569",
+  "kind": "text",
+  "tr": "Bu, yöntemin uygulanabilir olup olmadığını sınayan küçük bir ilk çalışma: karşılaştırma grubu yoktu, tedavi katılımcılardan gizlenmedi ve elektrotlar dört hafta sonra çıkarıldı. Bazı araştırmacıların bu teknolojiyi geliştiren şirkette mali çıkarı var. Yöntem henüz inme tedavisi olarak sunulmuyor; ekip daha uzun süreli yeni bir çalışmaya katılımcı almaya başladı."
+ },
+ {
+  "id": "tur102-570",
+  "kind": "text",
+  "tr": "Kaynaklar: <a href=\"https://www.eurekalert.org/news-releases/1130391\" target=\"_blank\" rel=\"noopener\">EurekAlert, 4 Haziran 2026</a> · <a href=\"https://www.upmc.com/media/news/060426-pitt-spinal-cord-stimulation-stroke-arm-recovery\" target=\"_blank\" rel=\"noopener\">UPMC, 4 Haziran 2026</a> · <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC12393459\" target=\"_blank\" rel=\"noopener\">Ön baskı, Ağustos 2025</a> · <a href=\"https://cdn.clinicaltrials.gov/large-docs/90/NCT04512690/ICF_000.pdf\" target=\"_blank\" rel=\"noopener\">Onam formu, ClinicalTrials.gov</a>"
+ },
+ {
+  "id": "tur102-571",
+  "kind": "text",
+  "tr": "İnme rehabilitasyonu rehberi →"
+ },
+ {
+  "id": "tur102-572",
+  "kind": "text",
+  "tr": "<b>21</b> rehber"
+ },
+ {
+  "id": "tur102-573",
+  "kind": "text",
+  "tr": "<b>14</b> rehber"
+ },
+ {
+  "id": "tur102-574",
+  "kind": "text",
+  "tr": "<b>21</b> hastalık rehberi"
+ },
+ {
+  "id": "tur102-575",
+  "kind": "text",
+  "tr": "Dirseğin dış yüzünde, kavramakla ve bileği kaldırmakla artan ağrı tenisçi dirseğini; iç yanındaki kemik çıkıntısında, eliyle tekrarlı ve kuvvetli iş yapanlarda görülen ağrı golfçü dirseğini düşündürür. Adlarına rağmen bu kişilerin çoğu tenis ya da golf oynamaz. Serçe parmakta ve yüzük parmağının yarısında uyuşma ya da karıncalanma, dirseğin iç yanından geçen sinirin etkilendiğini gösterebilir. Dirseğin ucunda yumuşak bir şişlik dirsek bursitini düşündürür; kızarıklık ve sıcaklık artıyorsa aynı gün hekime başvurun."
+ },
+ {
+  "id": "tur102-576",
+  "kind": "text",
+  "tr": "Boyundan kola ve ele inen ağrı, uyuşma, karıncalanma ya da güçsüzlük omuzdan değil, boyundaki sinir kökünün sıkışmasından kaynaklanıyor olabilir. Daha seyrek olarak sinirler ya da damarlar köprücük kemiğinin altındaki dar geçitte sıkışır (torasik çıkış sendromu); kolda birden şişme ve morarma olursa acil servise gidin. Boyun ağacına da bakın."
+ },
+ {
+  "id": "tur102-577",
+  "kind": "text",
+  "tr": "<b>14</b> hastalık rehberi"
+ },
+ {
+  "id": "tur102-578",
+  "kind": "text",
+  "tr": "Düztabanlık çoğu kişide soruna yol açmaz; ağrı varsa, kavis sonradan düştüyse ya da yalnızca tek ayak etkilendiyse değerlendirme gerekir. Diyabeti olan birinde ayaklarda yanma, karıncalanma ve uyuşma diyabetik nöropatiyi düşündürür; her gün yapılan ayak kontrolü yaraları erken yakalamaya yardım eder. Yanma ve uyuşma yalnızca tek ayağın tabanındaysa tarsal tünel sendromu da akla gelir."
+ },
+ {
+  "id": "tur102-579",
+  "kind": "text",
+  "tr": "Boyunla omuz arasındaki dar geçitte sinir ya da damar sıkışması: boyun fıtığından farkı, tanı, beş egzersiz ve acil belirtiler."
+ },
+ {
+  "id": "tur102-580",
+  "kind": "text",
+  "tr": "Dirsek ucunda yumuşak bir şişlik: neden olur, mikroplu olanı nasıl fark edersiniz, evde bakım ve dört nazik hareket."
+ },
+ {
+  "id": "tur102-581",
+  "kind": "text",
+  "tr": "Ayak tabanında yanma ve uyuşma: topuk dikeni ve diyabetik nöropatiden farkı, tedavi ve evde beş egzersiz."
+ },
+ {
+  "id": "tur102-582",
+  "kind": "text",
+  "tr": "Astımla güvenle hareket etmek: uzun ısınma, soğuk hava, nefes egzersizlerinin gerçek yararı ve atakta ne yapılacağı."
+ },
+ {
+  "id": "tur102-583",
+  "kind": "text",
+  "tr": "Uçak, otobüs ya da araba: sürenizi seçin, ne zaman kıpırdanıp ne zaman mola vereceğinizi görün; koltukta beş hareket ve pıhtı belirtileri."
+ },
+ {
+  "id": "tur102-584",
+  "kind": "text",
+  "tr": "Torasik çıkış"
+ },
+ {
+  "id": "tur102-585",
+  "kind": "text",
+  "tr": "Uzun yolculuk"
+ }
+]
