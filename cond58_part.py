@@ -18,7 +18,7 @@ _ex2("ac_lift", "ac_assist", "Destekli kol kaldırma", "3. haftadan itibaren ba�
 _ex2("ac_rot", "cf_stickf", "Sopayla dışa döndürme", "3. haftadan itibaren başlayın. Dirseğinizi gövdenizin yanında bükülü tutun, bir sopa ya da şemsiyeyle ön kolunuzu dışa doğru itin. Sopa yoksa sağlam elinizle bileğinizi dışa doğru yönlendirin.", "10 tekrar, günde 5 kez")
 
 ACJ_FAQ = [
- ("Ameliyat gerekir mi?", "Çoğu zaman gerekmez; omuz ucu yaralanmalarının çoğu askı, egzersiz ve fizyoterapiyle iyileşir. Bağların ciddi yırtıldığı ve eklemin belirgin şekilde ayrıldığı bazı durumlarda ameliyat düşünülebilir. Ameliyattan sonra askı genellikle 6 hafta takılır ve temas sporlarına dönüş 12 haftayı bulur. Altı çalışmayı inceleyen 2019 tarihli bir Cochrane derlemesi, yetişkinlerde ameliyatın ameliyatsız tedaviden daha iyi sonuç verdiğini göstermedi; yan etkilerin çoğu ameliyat grubunda görüldü. Kanada’da tam omuz ucu çıkığı olan 83 hastayla yapılan çok merkezli bir çalışmada ameliyatsız tedavi edilenlerin erken dönem sonuçları daha iyiydi, 2. yılda ise iki grup arasında fark kalmadı."),
+ ("Ameliyat gerekir mi?", "Çoğu zaman gerekmez; omuz ucu yaralanmalarının çoğu askı, egzersiz ve fizyoterapiyle iyileşir. Bağların ciddi yırtıldığı ve eklemin belirgin şekilde ayrıldığı bazı durumlarda ameliyat düşünülebilir. Ameliyattan sonra askı genellikle 6 hafta takılır ve temas sporlarına dönüş 12 haftayı bulur. Altı çalışmayı inceleyen 2019 tarihli bir Cochrane derlemesi, yetişkinlerde ameliyatın ameliyatsız tedaviden daha iyi sonuç verdiğini göstermedi (kanıtların kesinliği düşük ya da çok düşüktü); yan etkilerin çoğu ameliyat grubunda görüldü. Kanada’da tam omuz ucu çıkığı olan 83 hastayla yapılan çok merkezli bir çalışmada ameliyatsız tedavi edilenlerin erken dönem sonuçları daha iyiydi, 6. aydan 2. yıla kadar ise omuz işlevi açısından iki grup arasında anlamlı fark görülmedi."),
  ("Omzumdaki tümsek geçer mi?", "Hafif yaralanmalarda iyileşmeden sonra köprücük kemiğinin ucunda küçük ve ağrısız bir tümsek kalması normaldir; günlük işlerinizi etkilemez. Belirtiler 3–6 ay sürebilir."),
  ("Ne zaman işe dönebilirim?", "İşinize göre değişir. Bir NHS broşürüne göre kaldırma gerektirmeyen hafif işlere 1–3 hafta, omuz hizasının altında hafif kaldırma gerektiren işlere 3–6 hafta, omuz hizasının üstünde çalışılan ağır işlere 6–12 hafta sonra dönülebilir."),
  ("Ne zaman araba kullanabilirim?", "Askıyı bıraktığınızda, direksiyonu ağrısız çevirebildiğinizde ve ani fren gibi acil durumlarda ağrı ya da tereddüt olmadan tepki verebildiğinizde. Askıyla araç kullanmayın, önce güvenli bir yerde deneyin ve sigortanızın sizi kapsadığından emin olun."),
@@ -30,7 +30,8 @@ ACJ_SRC = [
  "Sherwood Forest Hospitals NHS Foundation Trust. " + ext("https://sfh-tr.nhs.uk/media/s0rej40i/pil202511-01-acji-acromioclavicular-joint-injury.pdf", "Acromioclavicular (AC) joint injury") + ". PIL202511-01-ACJI, November 2025.",
  "King’s College Hospital NHS Foundation Trust. " + ext("https://kch.nhs.uk/wp-content/uploads/2025/01/4132-Acromioclavicular-joint-patient-leaflet-v5_FINAL.pdf", "Acromioclavicular joint stabilisation") + ". PL1217.1, January 2025.",
  "Tamaoki MJS, Lenza M, Matsunaga FT, et al. " + ext("https://doi.org/10.1002/14651858.CD007429.pub3", "Surgical versus conservative interventions for treating acromioclavicular dislocation of the shoulder in adults") + ". Cochrane Database Syst Rev. 2019;(10):CD007429",
- "Canadian Orthopaedic Trauma Society. " + ext("https://myorthoevidence.com/AceReport/Report/4140", "Multicenter randomized clinical trial of nonoperative versus operative treatment of acute acromio-clavicular joint dislocation") + ". J Orthop Trauma. 2015;29(11):479–487.",
+ "Canadian Orthopaedic Trauma Society. " + ext("https://doi.org/10.1097/BOT.0000000000000437", "Multicenter randomized clinical trial of nonoperative versus operative treatment of acute acromio-clavicular joint dislocation") + ". J Orthop Trauma. 2015;29(11):479–487.",
+ "HCA Healthcare UK. " + ext("https://www.hcahealthcare.co.uk/conditions/ac-joint-injury", "Acromioclavicular (AC) joint injury") + ".",
 ]
 
 ACJ_BODY = f'''<header class="page">
@@ -39,7 +40,7 @@ ACJ_BODY = f'''<header class="page">
     <p class="eyebrow">Hastalık rehberi</p>
     <h1>Omuz ucu (AC eklem) yaralanması</h1>
     <p class="lede">Bisikletten ya da sporda omzunuzun üzerine düştünüz ve omzunuzun en üst ucunda ağrı, şişlik ya da bir tümsek mi var? Köprücük kemiğinin kürek kemiğiyle birleştiği bu küçük eklemin bağları burkulmuş ya da yırtılmış olabilir. Hafif yaralanmalar genellikle 3–6 haftada iyileşir; çoğu yaralanma ameliyat gerektirmez, askı ve egzersizlerle düzelir.</p>
-    <p class="meta">Son güncelleme: 27 Ekim 2026</p>
+    <p class="meta">Son güncelleme: 16 Aralık 2026</p>
   </div>
 </header>
 
@@ -48,9 +49,9 @@ ACJ_BODY = f'''<header class="page">
     <div class="wrap">
       <div class="stats">
         <div class="stat"><b>3–6 hafta</b><span>Hafif yaralanmaların genellikle iyileştiği süre</span></div>
-        <div class="stat"><b>En fazla 3 hafta</b><span>Askının kullanıldığı süre; gece takmak gerekmez</span></div>
-        <div class="stat"><b>2 hafta</b><span>Kolu omuz hizasının üzerine kaldırmama süresi</span></div>
-        <div class="stat"><b>6 hafta</b><span>Ağır yük kaldırmaktan kaçınma süresi</span></div>
+        <div class="stat"><b>En fazla 3 hafta</b><span>Hafif yaralanmalarda askının kullanıldığı süre; gece takmak gerekmez</span></div>
+        <div class="stat"><b>2 hafta</b><span>Hafif yaralanmalarda kolu omuz hizasının üzerine kaldırmama süresi</span></div>
+        <div class="stat"><b>6 hafta</b><span>Hafif yaralanmalarda ağır yük kaldırmaktan kaçınma süresi</span></div>
       </div>
     </div>
   </section>
@@ -82,7 +83,7 @@ ACJ_BODY = f'''<header class="page">
     <div class="wrap">
       <p class="eyebrow">Evde egzersiz</p>
       <h2>Omzu hareketli tutan altı egzersiz</h2>
-      <p class="soft">İlk dört egzersize hemen başlayın, günde 5 kez yapmayı hedefleyin; ağrı artarsa sayıyı azaltın. Son ikisini 3. haftadan itibaren ekleyin. 6. haftadan sonra kolunuzu öne ve yana rahat ettiğiniz kadar yükseğe kaldırmaya başlayabilir, ağrıya göre günlük işlerinize dönebilirsiniz.</p>
+      <p class="soft">Bu program hafif yaralanmalar içindir; ekibiniz size farklı bir plan verdiyse ona uyun. İlk dört egzersize hemen başlayın, günde 5 kez yapmayı hedefleyin; ağrı artarsa sayıyı azaltın. Son ikisini 3. haftadan itibaren ekleyin. 6. haftadan sonra kolunuzu öne ve yana rahat ettiğiniz kadar yükseğe kaldırmaya başlayabilir, ağrıya göre günlük işlerinize dönebilirsiniz.</p>
       {ex_grid(["ac_hand", "ac_elbow", "ac_post", "ac_pend", "ac_lift", "ac_rot"])}
     </div>
   </section>

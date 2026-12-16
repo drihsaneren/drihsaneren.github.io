@@ -229,7 +229,7 @@ SRT_ROWS = "\n".join(
 
 SRT_FAQ = [
  ("Puanım düşük çıktı, endişelenmeli miyim?", "Düşük puan tek başına bir teşhis değildir; kas gücü, esneklik, denge ve vücut ağırlığı gibi pek çok özelliği birlikte yansıtır. Araştırmalardaki ilişki gözleme dayanır. Puanınızı, bu özellikler üzerinde çalışmak için bir başlangıç noktası olarak görün. Kalp-damar hastalığı için risk etkenleriniz varsa ya da yakın zamanda zorlanmaya başladıysanız hekiminizle de konuşun."),
- ("Puanımı yükseltebilir miyim?", "Evet. Bacak kuvveti, kalça esnekliği ve denge düzenli egzersizle her yaşta gelişir; aşağıdaki altı egzersiz iyi bir başlangıçtır. Puanı yükseltmenin ömrü uzatıp uzatmadığı ise henüz ayrıca araştırılmadı; ama yerden kalkabilmek günlük hayatta, özellikle düştükten sonra kalkarken çok değerlidir. Dünya Sağlık Örgütü yetişkinlere haftada en az 2 gün kas güçlendirme, 65 yaş üstüne ise haftada en az 3 gün denge ve kuvvet içeren çok bileşenli etkinlik öneriyor. İngiltere’nin 2025 düşme kılavuzu (NICE) da düşme riski olan kişilere yerden nasıl kalkılacağının anlatılmasını öneriyor."),
+ ("Puanımı yükseltebilir miyim?", "Evet. Bacak kuvveti, kalça esnekliği ve denge düzenli egzersizle her yaşta gelişir; bu sayfadaki altı egzersiz iyi bir başlangıçtır. Puanı yükseltmenin ömrü uzatıp uzatmadığı ise henüz ayrıca araştırılmadı; ama yerden kalkabilmek günlük hayatta, özellikle düştükten sonra kalkarken çok değerlidir. Dünya Sağlık Örgütü yetişkinlere haftada en az 2 gün kas güçlendirme, 65 yaş ve üzerine ise haftada en az 3 gün denge ve kuvvet içeren çok bileşenli etkinlik öneriyor. İngiltere’nin 2025 düşme kılavuzu (NICE) da düşme riski olan kişilere yerden nasıl kalkılacağının anlatılmasını öneriyor."),
  ("Kimler bu testi yapmamalı?", "Kalça ya da diz protezi ameliyatınız yeni olduysa, kalçada ya da dizde şiddetli ağrınız varsa, baş dönmesi ya da sık düşme öykünüz varsa testi tek başınıza yapmayın; önce fizyoterapistinize ya da hekiminize danışın. Kalça protezi olanlar cerrahları izin vermeden bacak çaprazlamamalıdır."),
  ("Test neden bu kadar çok şey anlatıyor?", "Yere desteksiz oturup kalkmak için vücut ağırlığınıza göre yeterli kas gücü, kalça ve dizlerde esneklik, iyi bir denge ve koordinasyon gerekir. Bunların hepsi yaşla birlikte azalabilir ve bağımsız yaşamla, düşme riskiyle yakından ilişkilidir."),
 ]
@@ -239,8 +239,8 @@ SRT_BODY = f'''<header class="page">
     <a class="back" href="bilgi.html">{BACK}Bilgi köşesi</a>
     <p class="eyebrow">Kendine iyi bak</p>
     <h1>Yere oturup kalkabiliyor musunuz?</h1>
-    <p class="lede">Ellerinizi kullanmadan yere oturup yeniden kalkabilmek; kas gücü, esneklik, denge ve koordinasyonu tek bir harekette ölçer. 4.282 yetişkinin yaklaşık 12 yıl izlendiği bir araştırmada bu basit testin puanı, sonraki yıllardaki sağlık hakkında çarpıcı ipuçları verdi. Testi deneyin, puanınızı aşağıda hesaplayın.</p>
-    <p class="meta">Son güncelleme: 30 Eylül 2026</p>
+    <p class="lede">Ellerinizi kullanmadan yere oturup yeniden kalkabilmek; kas gücü, esneklik, denge ve koordinasyonu tek bir harekette ölçer. 4.282 yetişkinin yaklaşık 12 yıl izlendiği bir araştırmada bu basit testin puanı, sonraki yıllardaki hayati riskle ilişkili bulundu. Testi deneyin, puanınızı aşağıda hesaplayın.</p>
+    <p class="meta">Son güncelleme: 16 Aralık 2026</p>
   </div>
 </header>
 
@@ -250,8 +250,8 @@ SRT_BODY = f'''<header class="page">
       <div class="stats">
         <div class="stat"><b>10 puan</b><span>Testin en yüksek puanı: oturma için 5, kalkma için 5</span></div>
         <div class="stat"><b>4.282 kişi</b><span>46–75 yaş arası yetişkinlerin yaklaşık 12 yıl izlendiği 2026 tarihli araştırma</span></div>
-        <div class="stat"><b>6 kat</b><span>Bu gözlem çalışmasında 0–4 puan alanlarda, tam puan alanlara göre daha yüksek kalp-damar kaynaklı ölüm riski</span></div>
-        <div class="stat"><b>%21</b><span>İlk araştırmada (2.002 kişi) her 1 puanlık artışla ilişkili daha düşük ölüm riski</span></div>
+        <div class="stat"><b>6 kat</b><span>Bu gözlem çalışmasında 0–4 puan alanlarda, tam puan alanlara göre daha yüksek kalp-damar kaynaklı hayati risk</span></div>
+        <div class="stat"><b>%21</b><span>İlk araştırmada (2.002 kişi) her 1 puanlık artışla ilişkili daha düşük hayati risk</span></div>
       </div>
     </div>
   </section>
@@ -302,7 +302,7 @@ SRT_BODY = f'''<header class="page">
           <span data-k="g9l">Çok iyi</span>
           <span data-k="g9">Küçük bir destek ya da sallanma puanınızı biraz düşürdü. Aşağıdaki egzersizlerle tam puanı hedefleyebilirsiniz.</span>
           <span data-k="g8l">İyi</span>
-          <span data-k="g8">Araştırmada izlem süresindeki ölüm oranı 8 puan alanlarda %11,1, tam puan alanlarda %3,7'ydi. Kuvvet, esneklik ve denge egzersizleriyle puanınızı artırabilirsiniz.</span>
+          <span data-k="g8">Araştırmada izlem süresinde doğal nedenlere bağlı ölüm oranı 8 puan alanlarda %11,1, tam puan alanlarda %3,7'ydi. Kuvvet, esneklik ve denge egzersizleriyle puanınızı artırabilirsiniz.</span>
           <span data-k="g6l">Geliştirilebilir</span>
           <span data-k="g6">Bu aralıktaki puanlar, araştırmada belirgin şekilde daha yüksek riskle ilişkiliydi. Bacak kuvveti, kalça esnekliği ve denge üzerine çalışmak iyi bir başlangıç olur.</span>
           <span data-k="g4l">Güçlenmeye öncelik verin</span>
@@ -316,12 +316,12 @@ SRT_BODY = f'''<header class="page">
   <section id="oran">
     <div class="wrap">
       <p class="eyebrow">Araştırma ne buldu?</p>
-      <h2>Puana göre 12 yıllık izlemdeki ölüm oranı</h2>
-      <p class="soft">Brezilya'da 46–75 yaş arası 4.282 yetişkin test edildi ve yaklaşık 12 yıl izlendi. Puan düştükçe izlem süresindeki ölüm oranı belirgin şekilde arttı:</p>
+      <h2>Puana göre 12 yıllık izlemde doğal nedenlere bağlı ölüm oranı</h2>
+      <p class="soft">Brezilya'da 46–75 yaş arası 4.282 yetişkin test edildi ve yaklaşık 12 yıl izlendi. Puan düştükçe izlem süresinde doğal nedenlere (en sık kalp-damar hastalığı, kanser ve solunum hastalıkları) bağlı ölüm oranı belirgin şekilde arttı:</p>
       <div class="cmp">
 {SRT_ROWS}
       </div>
-      <p class="soft" style="margin-top:16px">Hiç kalkamayanlarda (kalkma puanı 0) ölüm oranı %49,5, kalkma puanı tam olanlarda %4,4'tü. 2012'de çevrim içi yayımlanan ilk araştırmada da 51–80 yaş arası 2.002 kişide her 1 puanlık artış, %21 daha düşük ölüm riskiyle ilişkiliydi.</p>
+      <p class="soft" style="margin-top:16px">Kalkma puanı 0 olanlarda bu oran %49,5, kalkma puanı tam (5) olanlarda %4,4'tü. 2012'de çevrim içi yayımlanan ilk araştırmada da 51–80 yaş arası 2.002 kişide her 1 puanlık artış, tüm nedenler birlikte ele alındığında %21 daha düşük hayati riskle ilişkiliydi.</p>
       <div class="callout"><p><strong>Önemli:</strong> Bunlar gözlem çalışmalarıdır. Düşük puan ölüme yol açmaz; sağlığı etkileyen pek çok özelliği bir arada yansıtır. Puanı yükseltmenin ömrü uzattığı henüz ayrıca test edilmedi. Ama kas gücü, esneklik ve denge; bağımsız yaşamak ve düşmeleri önlemek için her yaşta çalışmaya değer.</p></div>
     </div>
   </section>
@@ -403,7 +403,7 @@ SRT_JS = '''<script>
 '''
 
 page("otur-kalk-testi.html", "Yere Oturup Kalkma Testi",
-     "Ellerinizi kullanmadan yere oturup kalkabiliyor musunuz? 12 yıllık araştırmada sağlığın güçlü göstergesi çıkan testi deneyin, puanınızı hesaplayın, geliştirin.",
+     "Ellerinizi kullanmadan yere oturup kalkabiliyor musunuz? 12 yıllık araştırmada hayati riskle ilişkili bulunan testi deneyin, puanınızı hesaplayın, geliştirin.",
      "otur-kalk-testi.html", SELF2_CSS, SRT_BODY, SRT_JS,
      seo_title="Yere Oturup Kalkma Testi: Puanınızı Hesaplayın | İhsan Eren",
      about={"@type": "MedicalTest", "name": "Yere oturup kalkma testi"},

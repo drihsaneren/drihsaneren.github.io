@@ -8,13 +8,13 @@ _ex2("so_pend", "cf_pendf", "Sarkaç", "Sağlam elinizle bir masaya dayanıp ön
 _ex2("so_stick", "cf_stickf", "Sopa ile dışa döndürme", "Oturun, ağrılı kolunuzun dirseği gövdenize yapışık ve 90 derece bükülü olsun. Bir sopayı iki elinizle tutun ve sağlam kolunuzla iterek ağrılı elinizi rahat ettiğiniz kadar dışa doğru götürün, sonra geri getirin.", "5–10 tekrar")
 SV["so_stick"] = fig(STICK_ER_SEATED, "Dışa döndürme")
 _ex2("so_table", "towel", "Masada kaydırma", "Masaya oturun ya da önünde durun, ellerinizi masadaki bir havlunun üzerine koyun. Omuzlarınızı kaldırmadan, ellerinizi rahat ettiğiniz kadar öne doğru kaydırın, sonra geri çekin.", "5 tekrarla başlayın, her gün 1–2 artırın; günde en az 3 kez")
-_ex2("so_back", "so_backf", "Havluyla eli sırta kaydırma", "Bir havluyu sırtınızın arkasında tutun: sağlam kolunuz yukarıda, ağrılı kolunuz aşağıda olsun. Sağlam kolunuzla havluyu yavaşça yukarı çekin; ağrılı eliniz sırtınız boyunca yukarı kaysın. Zorlamayın.", "5–10 tekrar")
+_ex2("so_back", "so_backf", "Havluyla eli sırta kaydırma", "Bir havluyu sırtınızın arkasında tutun: sağlam kolunuz yukarıda, ağrılı kolunuz aşağıda olsun. Sağlam kolunuzla havluyu yavaşça yukarı çekin; ağrılı eliniz sırtınız boyunca yukarı kaysın. Zorlamayın.", "5 tekrarla başlayın, ağrınız izin verdikçe artırın")
 
 SO_FAQ = [
  ("Kortizon iğnesi yapılabilir mi?", "Eklem içine yapılan kortizon iğnesi bazı kişilerde ağrıyı bir süre azaltabilir, ama etkisi kişiden kişiye değişir ve herkes için uygun değildir. Uzun süre tekrar tekrar yapılamaz, çünkü zamanla omuz kirişlerine zarar verir."),
  ("Kapalı (artroskopik) ameliyat işe yarar mı?", "Bir NHS broşürüne göre kapalı ameliyat omuz kireçlenmesinde yararlı değildir. Çoğu kişi fizyoterapi, ağrı kesiciler, kendi kendine bakım ve gerekirse iğnelerle ameliyatsız tedavi edilir."),
  ("Protez ne zaman gerekir?", "Ağrı belirginse ve ameliyatsız tedaviler yeterince yardımcı olmadıysa omuz protezi düşünülebilir. Hangi protezin uygun olduğuna cerrahınız karar verir. 20 randomize çalışmayı (1.083 kişi) inceleyen 2020 tarihli bir Cochrane derlemesinde, omuz protezini fizyoterapi ya da başka tedavilerle karşılaştıran bir çalışma bulunmadı. Kireçlenmede tam omuz protezi yarım proteze göre ağrı ve işlevde küçük bir yarar sağlıyor olabilir, ancak kanıtın kesinliği düşük."),
- ("Donuk omuzdan farkı ne?", "İkisinde de omuz ağrılı ve tutuktur. Ayırt etmek için hekiminiz sizi muayene eder ve kireçlenmeyi görmek için röntgen ister."),
+ ("Donuk omuzdan farkı ne?", "İkisinde de omuz ağrılı ve tutuktur. Ayırt etmek için hekiminiz şikâyetlerinizi dinler ve omzunuzu muayene eder. Röntgen her zaman gerekmez; hekiminiz tanıdan emin değilse isteyebilir."),
  ("Hangi sporları yapabilirim?", "Yürüyüş, bisiklet, yüzme ve düşük tempolu aerobik, tai chi, yoga, pilates gibi eklemi zorlamayan etkinlikler uygundur. Egzersiz ağrıyı ve tutukluğu azaltır, kasları güçlendirir ve genel kondisyonu artırır."),
 ]
 
@@ -33,7 +33,7 @@ SO_BODY = f'''<header class="page">
     <p class="eyebrow">Hastalık rehberi</p>
     <h1>Omuz kireçlenmesi</h1>
     <p class="lede">Omzunuz hareket ettikçe ağrıyor, uzanmak zorlaşıyor ya da hareket ederken eklemden takılma ve sürtünme sesleri mi geliyor? Omuz kireçlenmesi, eklemi kaplayan kıkırdağın zamanla incelmesiyle ortaya çıkar. Kalça, diz ve ellere göre daha seyrek görülür ve genellikle 50 yaşından sonra başlar. Çoğu kişi ameliyatsız; hareket, egzersiz ve doğru günlük alışkanlıklarla durumunu yönetir.</p>
-    <p class="meta">Son güncelleme: 10 Kasım 2026</p>
+    <p class="meta">Son güncelleme: 16 Aralık 2026</p>
   </div>
 </header>
 
@@ -43,7 +43,7 @@ SO_BODY = f'''<header class="page">
       <div class="stats">
         <div class="stat"><b>50 yaş</b><span>Kireçlenme genellikle bu yaştan sonra görülür</span></div>
         <div class="stat"><b>30 dakika</b><span>Sabah tutukluğu ve egzersiz sonrası hafif sızı genellikle bu sürede geçer</span></div>
-        <div class="stat"><b>Günde 1–2 kez</b><span>Egzersizler için önerilen sıklık; tercihen ılık bir duştan sonra</span></div>
+        <div class="stat"><b>Günde 1–2 kez</b><span>Çoğu egzersiz için önerilen sıklık (masada kaydırma için günde en az 3 kez); tercihen ılık bir duştan sonra</span></div>
         <div class="stat"><b>10 dakika</b><span>Buz uygulaması için en uzun süre, günde 2–3 kez</span></div>
       </div>
     </div>
@@ -99,7 +99,7 @@ SO_BODY = f'''<header class="page">
     <div class="wrap">
       <h2>Sık sorulan sorular</h2>
       {faq(SO_FAQ)}
-      <p class="soft" style="margin-top:18px">Omuzda ani başlayan tutukluk için <a href="donuk-omuz.html">donuk omuz</a>, kolu kaldırınca artan ağrı için <a href="omuz-sikismasi.html">omuz sıkışması</a> rehberine bakabilirsiniz.</p>
+      <p class="soft" style="margin-top:18px">Önce ağrıyan, sonra giderek tutulan omuz için <a href="donuk-omuz.html">donuk omuz</a>, kolu kaldırınca artan ağrı için <a href="omuz-sikismasi.html">omuz sıkışması</a> rehberine bakabilirsiniz.</p>
     </div>
   </section>
 
