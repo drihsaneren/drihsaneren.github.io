@@ -1142,6 +1142,27 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drihsaneren.com/torasik-cikis-sendromu.html"/>
   </url>
   <url>
+    <loc>https://drihsaneren.com/konusma-testi.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://drihsaneren.com/konusma-testi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drihsaneren.com/en/talk-test.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drihsaneren.com/konusma-testi.html"/>
+  </url>
+  <url>
+    <loc>https://drihsaneren.com/kompleks-bolgesel-agri-sendromu.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://drihsaneren.com/kompleks-bolgesel-agri-sendromu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drihsaneren.com/en/complex-regional-pain-syndrome.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drihsaneren.com/kompleks-bolgesel-agri-sendromu.html"/>
+  </url>
+  <url>
+    <loc>https://drihsaneren.com/uylukta-uyusma.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://drihsaneren.com/uylukta-uyusma.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drihsaneren.com/en/meralgia-paraesthetica.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drihsaneren.com/uylukta-uyusma.html"/>
+  </url>
+  <url>
     <loc>https://drihsaneren.com/en/</loc>
     <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://drihsaneren.com/"/>
@@ -2281,5 +2302,26 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://drihsaneren.com/torasik-cikis-sendromu.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://drihsaneren.com/en/thoracic-outlet-syndrome.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drihsaneren.com/torasik-cikis-sendromu.html"/>
+  </url>
+  <url>
+    <loc>https://drihsaneren.com/en/talk-test.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://drihsaneren.com/konusma-testi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drihsaneren.com/en/talk-test.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drihsaneren.com/konusma-testi.html"/>
+  </url>
+  <url>
+    <loc>https://drihsaneren.com/en/complex-regional-pain-syndrome.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://drihsaneren.com/kompleks-bolgesel-agri-sendromu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drihsaneren.com/en/complex-regional-pain-syndrome.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drihsaneren.com/kompleks-bolgesel-agri-sendromu.html"/>
+  </url>
+  <url>
+    <loc>https://drihsaneren.com/en/meralgia-paraesthetica.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://drihsaneren.com/uylukta-uyusma.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drihsaneren.com/en/meralgia-paraesthetica.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drihsaneren.com/uylukta-uyusma.html"/>
   </url>
 </urlset>
