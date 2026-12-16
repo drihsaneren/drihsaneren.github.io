@@ -149,7 +149,7 @@ def make(fname, s, mem, js_pairs, extra):
     s = re.sub(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{en_url(fname)}">', s, 1)
     s = re.sub(r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{en_url(fname)}">', s, 1)
     # 7) bağlantı ve dosya yolları
-    s = re.sub(r'(\s(?:href|src|poster)=")([^"]*)(")', lambda m: m.group(1) + rewrite_url(m.group(2)) + m.group(3), s)
+    s = re.sub(r'(\s(?:data-href|href|src|poster)=")([^"]*)(")', lambda m: m.group(1) + rewrite_url(m.group(2)) + m.group(3), s)
     s = re.sub(r'url\((["\']?)([^)"\']+)\1\)', lambda m: "url(" + m.group(1) + rewrite_url(m.group(2)) + m.group(1) + ")", s)
     return s, miss
 

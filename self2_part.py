@@ -250,7 +250,7 @@ SRT_BODY = f'''<header class="page">
       <div class="stats">
         <div class="stat"><b>10 puan</b><span>Testin en yüksek puanı: oturma için 5, kalkma için 5</span></div>
         <div class="stat"><b>4.282 kişi</b><span>46–75 yaş arası yetişkinlerin yaklaşık 12 yıl izlendiği 2026 tarihli araştırma</span></div>
-        <div class="stat"><b>6 kat</b><span>Bu gözlem çalışmasında 0–4 puan alanlarda, tam puan alanlara göre daha yüksek kalp-damar kaynaklı hayati risk</span></div>
+        <div class="stat"><b>~6 kat</b><span>Bu gözlem çalışmasında 0–4 puan alanlarda, tam puan alanlara göre daha yüksek kalp-damar kaynaklı hayati risk</span></div>
         <div class="stat"><b>%21</b><span>İlk araştırmada (2.002 kişi) her 1 puanlık artışla ilişkili daha düşük hayati risk</span></div>
       </div>
     </div>
@@ -266,7 +266,7 @@ SRT_BODY = f'''<header class="page">
           <li><span><strong>Hazırlanın.</strong> Rahat kıyafetler giyin, ayakkabı ve çoraplarınızı çıkarın. Kaymayan, boş bir alanda durun; yanınızda sağlam bir sandalye ya da duvar olsun.</span></li>
           <li><span><strong>Oturun.</strong> Ellerinizi, kollarınızı ya da dizlerinizi yere koymadan yavaşça yere oturun. Bacaklarınızı çaprazlayabilir, istediğiniz oturuş şeklini seçebilirsiniz.</span></li>
           <li><span><strong>Kalkın.</strong> Yine mümkün olduğunca destek almadan ayağa kalkın. Hız önemli değil; gerekirse destek alın, puanlayıcıya işlersiniz.</span></li>
-          <li><span><strong>Puanlayın.</strong> Oturma ve kalkma 5'er puanla başlar. Kullandığınız her destek (el, ön kol, diz, bacağın yan tarafı, eli dize ya da uyluğa dayama) için 1 puan, sallanma ya da kısmi denge kaybı için 0,5 puan düşülür.</span></li>
+          <li><span><strong>Puanlayın.</strong> Oturma ve kalkma 5'er puanla başlar. Kullandığınız her destek (el, ön kol, diz, bacağın yan tarafı, eli dize ya da uyluğa dayama) için 1 puan, sallanma ya da kısmi denge kaybı için 0,5 puan düşülür. Birkaç kez deneyebilirsiniz; oturma ve kalkma için en iyi puanınız sayılır. Ayağınızın yan kenarına basarak destek almayın.</span></li>
         </ol>
       </div>
       <div class="note warn" style="margin-top:22px"><strong>Güvenlik:</strong> Kalça ya da diz protezi ameliyatınız yeni olduysa, eklemlerinizde şiddetli ağrı, baş dönmesi ya da sık düşme öykünüz varsa testi tek başınıza yapmayın. Yaşlı bir yakınınız deneyecekse yanında durun. Kalça protezi olanlar cerrahları izin vermeden bacak çaprazlamamalıdır.</div>
@@ -321,7 +321,7 @@ SRT_BODY = f'''<header class="page">
       <div class="cmp">
 {SRT_ROWS}
       </div>
-      <p class="soft" style="margin-top:16px">Kalkma puanı 0 olanlarda bu oran %49,5, kalkma puanı tam (5) olanlarda %4,4'tü. 2012'de çevrim içi yayımlanan ilk araştırmada da 51–80 yaş arası 2.002 kişide her 1 puanlık artış, tüm nedenler birlikte ele alındığında %21 daha düşük hayati riskle ilişkiliydi.</p>
+      <p class="soft" style="margin-top:16px">Kalkma puanı 0 olanlarda bu oran %49,5, kalkma puanı tam (5) olanlarda %4,4'tü. 2012'de çevrim içi yayımlanan ilk araştırmada da 51–80 yaş arası 2.002 kişide her 1 puanlık artış, tüm nedenler birlikte ele alındığında %21 daha düşük hayati riskle ilişkiliydi; bu araştırmaya testi etkileyecek kas-iskelet kısıtlılığı olanlar alınmadı.</p>
       <div class="callout"><p><strong>Önemli:</strong> Bunlar gözlem çalışmalarıdır. Düşük puan ölüme yol açmaz; sağlığı etkileyen pek çok özelliği bir arada yansıtır. Puanı yükseltmenin ömrü uzattığı henüz ayrıca test edilmedi. Ama kas gücü, esneklik ve denge; bağımsız yaşamak ve düşmeleri önlemek için her yaşta çalışmaya değer.</p></div>
     </div>
   </section>

@@ -78,11 +78,17 @@ def ld(obj):
     return ('<script type="application/ld+json">\n'
             + _json.dumps(obj, ensure_ascii=False, indent=2).replace("</", "<\\/")
             + '\n</script>\n')
-def schema(fname, full_title, desc, about, faq_items):
+_AYLAR = {a: i + 1 for i, a in enumerate("Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık".split())}
+def _reviewed(body):
+    """Şemadaki lastReviewed, sayfada görünen 'Son güncelleme' tarihinden alınır (16 Aralık 2026)."""
+    import re
+    m = re.search(r"Son güncelleme: (\d{1,2}) (\w+) (\d{4})", body or "")
+    return f"{m.group(3)}-{_AYLAR[m.group(2)]:02d}-{int(m.group(1)):02d}" if m else "2026-09-28"
+def schema(fname, full_title, desc, about, faq_items, reviewed="2026-09-28"):
     url = HOME + fname
     out = ld({"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": url + "#sayfa",
               "name": full_title, "description": desc, "url": url, "inLanguage": "tr",
-              "about": about, "lastReviewed": "2026-09-28",
+              "about": about, "lastReviewed": reviewed,
               "author": AUTHOR, "reviewedBy": {"@id": AUTHOR_ID}})
     if faq_items:
         out += ld({"@context": "https://schema.org", "@type": "FAQPage", "@id": url + "#sss",
@@ -214,9 +220,9 @@ CSS = """
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto} *{animation:none!important;transition:none!important}}
 """
 
-KOSE_PAGES = {"astim-egzersiz.html", "dirsek-bursiti.html", "tarsal-tunel-sendromu.html", "torasik-cikis-sendromu.html", "miyofasiyal-agri.html", "stres-boyun-bel.html", "dis-sikma.html", "zayiflama-ilaci-ve-kas.html", "uzun-covid.html", "kosucu-dizi.html", "yuksek-tansiyon.html", "yogun-bakim-sonrasi.html", "diyabette-egzersiz.html", "omurga-kirigi.html", "dupuytren-kontrakturu.html", "kalp-yetmezligi.html", "pelvik-organ-sarkmasi.html", "beyin-sarsintisi.html", "periferik-arter-hastaligi.html", "bilgi.html", "bebeklerde-tortikolis.html", "besinci-metatars-kirigi.html", "omuz-ucu-yaralanmasi.html", "cekic-parmak.html", "kasik-zorlanmasi.html", "kaburga-kirigi.html", "bel-fitigi-ameliyati-sonrasi.html", "buyume-agrilari.html", "koprucuk-kemigi-kirigi.html", "ayak-bilegi-kirigi.html", "baldir-kasi-zorlanmasi.html", "omuz-kireclenmesi.html", "asil-tendonu-kopmasi.html", "kubital-tunel-sendromu.html", "diz-kapagi-cikigi.html", "sever-hastaligi.html", "karin-kasi-ayrilmasi.html", "omuzda-kirec-birikmesi.html", "boyun-incinmesi.html", "el-kireclenmesi.html", "eklem-hipermobilitesi.html", "el-bilegi-kirigi.html", "morton-noromasi.html", "osgood-schlatter.html", "sakroiliak-eklem-agrisi.html", "arka-uyluk-zorlanmasi.html", "kaval-kemigi-agrisi.html", "boyun-tutulmasi.html", "ganglion-kisti.html", "gece-bacak-kramplari.html", "kurek-kemigi-arasi-agri.html", "baker-kisti.html", "kambur-durus.html", "piriformis-sendromu.html", "omuz-cikigi.html", "atlet-dizi.html", "kalca-sikismasi.html", "boyun-duzlesmesi.html", "kuyruk-sokumu-agrisi.html", "huzursuz-bacak.html", "bel-kaymasi.html", "sarkopeni.html", "demans-egzersiz.html", "golfcu-dirsegi.html", "guillain-barre.html", "halluks-valgus.html", "tetik-parmak.html", "duztabanlik.html", "omurilik-yaralanmasi.html", "de-quervain.html", "diyabetik-noropati.html", "kalca-yan-agrisi.html", "lenfodem.html", "yuz-felci.html", "titreme.html", "surekli-usume.html", "romatoid-artrit.html", "kalp-rehabilitasyonu.html", "koah.html", "on-capraz-bag.html", "dost-molasi.html", "stres.html", "donuk-omuz.html", "boyun-agrisi.html", "boyun-fitigi.html", "bel-agrisi.html", "bel-fitigi.html", "diz-kireclenmesi.html", "inme-rehabilitasyonu.html", "topuk-dikeni.html", "omuz-sikismasi.html", "karpal-tunel-sendromu.html", "dusme-onleme.html", "protez-sonrasi.html", "masa-basi.html", "kalca-kireclenmesi.html", "tenisci-dirsegi.html", "kemik-erimesi.html", "ayak-bilegi-burkulmasi.html", "sabah-rutini.html", "hareket.html", "uyku.html", "parkinson.html", "kalca-kirigi.html", "kanser-egzersiz.html", "menisku-yirtigi.html", "fibromiyalji.html", "bas-donmesi.html", "ankilozan-spondilit.html", "diz-onu-agrisi.html", "asil-tendinopatisi.html", "bas-agrisi.html", "skolyoz.html", "rotator-manset-yirtigi.html", "cene-eklemi.html", "idrar-kacirma.html", "gebelikte-bel-agrisi.html", "dar-kanal.html", "multipl-skleroz.html", "otur-kalk-testi.html", "duvar-oturusu.html", "ic-cekis.html", "doga-recetesi.html", "bag-kurmak.html"}
+KOSE_PAGES = {"kompleks-bolgesel-agri-sendromu.html", "uylukta-uyusma.html", "astim-egzersiz.html", "dirsek-bursiti.html", "tarsal-tunel-sendromu.html", "torasik-cikis-sendromu.html", "miyofasiyal-agri.html", "stres-boyun-bel.html", "dis-sikma.html", "zayiflama-ilaci-ve-kas.html", "uzun-covid.html", "kosucu-dizi.html", "yuksek-tansiyon.html", "yogun-bakim-sonrasi.html", "diyabette-egzersiz.html", "omurga-kirigi.html", "dupuytren-kontrakturu.html", "kalp-yetmezligi.html", "pelvik-organ-sarkmasi.html", "beyin-sarsintisi.html", "periferik-arter-hastaligi.html", "bilgi.html", "bebeklerde-tortikolis.html", "besinci-metatars-kirigi.html", "omuz-ucu-yaralanmasi.html", "cekic-parmak.html", "kasik-zorlanmasi.html", "kaburga-kirigi.html", "bel-fitigi-ameliyati-sonrasi.html", "buyume-agrilari.html", "koprucuk-kemigi-kirigi.html", "ayak-bilegi-kirigi.html", "baldir-kasi-zorlanmasi.html", "omuz-kireclenmesi.html", "asil-tendonu-kopmasi.html", "kubital-tunel-sendromu.html", "diz-kapagi-cikigi.html", "sever-hastaligi.html", "karin-kasi-ayrilmasi.html", "omuzda-kirec-birikmesi.html", "boyun-incinmesi.html", "el-kireclenmesi.html", "eklem-hipermobilitesi.html", "el-bilegi-kirigi.html", "morton-noromasi.html", "osgood-schlatter.html", "sakroiliak-eklem-agrisi.html", "arka-uyluk-zorlanmasi.html", "kaval-kemigi-agrisi.html", "boyun-tutulmasi.html", "ganglion-kisti.html", "gece-bacak-kramplari.html", "kurek-kemigi-arasi-agri.html", "baker-kisti.html", "kambur-durus.html", "piriformis-sendromu.html", "omuz-cikigi.html", "atlet-dizi.html", "kalca-sikismasi.html", "boyun-duzlesmesi.html", "kuyruk-sokumu-agrisi.html", "huzursuz-bacak.html", "bel-kaymasi.html", "sarkopeni.html", "demans-egzersiz.html", "golfcu-dirsegi.html", "guillain-barre.html", "halluks-valgus.html", "tetik-parmak.html", "duztabanlik.html", "omurilik-yaralanmasi.html", "de-quervain.html", "diyabetik-noropati.html", "kalca-yan-agrisi.html", "lenfodem.html", "yuz-felci.html", "titreme.html", "surekli-usume.html", "romatoid-artrit.html", "kalp-rehabilitasyonu.html", "koah.html", "on-capraz-bag.html", "dost-molasi.html", "stres.html", "donuk-omuz.html", "boyun-agrisi.html", "boyun-fitigi.html", "bel-agrisi.html", "bel-fitigi.html", "diz-kireclenmesi.html", "inme-rehabilitasyonu.html", "topuk-dikeni.html", "omuz-sikismasi.html", "karpal-tunel-sendromu.html", "dusme-onleme.html", "protez-sonrasi.html", "masa-basi.html", "kalca-kireclenmesi.html", "tenisci-dirsegi.html", "kemik-erimesi.html", "ayak-bilegi-burkulmasi.html", "sabah-rutini.html", "hareket.html", "uyku.html", "parkinson.html", "kalca-kirigi.html", "kanser-egzersiz.html", "menisku-yirtigi.html", "fibromiyalji.html", "bas-donmesi.html", "ankilozan-spondilit.html", "diz-onu-agrisi.html", "asil-tendinopatisi.html", "bas-agrisi.html", "skolyoz.html", "rotator-manset-yirtigi.html", "cene-eklemi.html", "idrar-kacirma.html", "gebelikte-bel-agrisi.html", "dar-kanal.html", "multipl-skleroz.html", "otur-kalk-testi.html", "duvar-oturusu.html", "ic-cekis.html", "doga-recetesi.html", "bag-kurmak.html"}
 NEWS_PAGES = {"robotik-rehabilitasyon.html", "nobel-2026.html"}   # Bilim gündemi'nin özel sayfaları
-SELF_PAGES = {"uzun-yolculuk.html", "kisin-hareket.html", "gorunmez-canta.html", "adim-hedefi.html", "sakatlanmayi-onleyen-isinma.html", "alti-dakika-yurume-testi.html", "tansiyon-gunlugu.html", "denge-antrenmani.html", "yemek-sonrasi-yuruyus.html", "iki-dakika-adim-testi.html", "guc-devresi.html", "dizin-12-sirri.html", "oturma-suresi.html", "dustukten-sonra-kalkma.html", "tempolu-yuruyus.html", "pelvik-taban-zamanlayicisi.html", "dusme-riski-testi.html", "dort-asamali-denge-testi.html", "mola-zamanlayicisi.html", "kalk-yuru-testi.html", "bel-boy-orani.html", "nabiz-olcer.html", "agri-gunlugu.html", "yurume-hizi-testi.html", "sandalye-testi.html", "egzersizde-agri.html", "agriyi-anlamak.html", "hareket-atistirmaliklari.html", "denge-testi.html", "uc-kapi.html", "kucuk-adimlar.html", "kas-gevsetme.html", "ruh-hali-olcumu.html", "ruh-sagligi-egzersiz.html", "dost-molasi.html", "stres.html", "masa-basi.html", "sabah-rutini.html", "hareket.html", "uyku.html", "otur-kalk-testi.html", "duvar-oturusu.html", "ic-cekis.html", "doga-recetesi.html", "bag-kurmak.html"}
+SELF_PAGES = {"konusma-testi.html", "uzun-yolculuk.html", "kisin-hareket.html", "gorunmez-canta.html", "adim-hedefi.html", "sakatlanmayi-onleyen-isinma.html", "alti-dakika-yurume-testi.html", "tansiyon-gunlugu.html", "denge-antrenmani.html", "yemek-sonrasi-yuruyus.html", "iki-dakika-adim-testi.html", "guc-devresi.html", "dizin-12-sirri.html", "oturma-suresi.html", "dustukten-sonra-kalkma.html", "tempolu-yuruyus.html", "pelvik-taban-zamanlayicisi.html", "dusme-riski-testi.html", "dort-asamali-denge-testi.html", "mola-zamanlayicisi.html", "kalk-yuru-testi.html", "bel-boy-orani.html", "nabiz-olcer.html", "agri-gunlugu.html", "yurume-hizi-testi.html", "sandalye-testi.html", "egzersizde-agri.html", "agriyi-anlamak.html", "hareket-atistirmaliklari.html", "denge-testi.html", "uc-kapi.html", "kucuk-adimlar.html", "kas-gevsetme.html", "ruh-hali-olcumu.html", "ruh-sagligi-egzersiz.html", "dost-molasi.html", "stres.html", "masa-basi.html", "sabah-rutini.html", "hareket.html", "uyku.html", "otur-kalk-testi.html", "duvar-oturusu.html", "ic-cekis.html", "doga-recetesi.html", "bag-kurmak.html"}
 def bar(current):
     items = [("bilgi.html", "Bilgi köşesi"), ("bilgi.html#kendine-iyi-bak", "Kendine iyi bak"), ("yenilikler.html", "Bilim gündemi")]
     def attr(h):
@@ -240,6 +246,9 @@ def bar(current):
 </header>'''
 
 TOPICS = {
+    "konusma-testi.html": ("Kendine iyi bak", "Konuşma testi: temponuz yeterli mi?"),
+    "kompleks-bolgesel-agri-sendromu.html": ("Hastalık rehberi", "Kompleks bölgesel ağrı sendromu"),
+    "uylukta-uyusma.html": ("Hastalık rehberi", "Uylukta uyuşma ve yanma (meralgia parestetika)"),
     "robotik-rehabilitasyon.html": ("Bilim gündemi", "Robotik rehabilitasyon: dünya turu"),
     "uzun-yolculuk.html": ("Kendine iyi bak", "Uzun yolculukta hareket"),
     "astim-egzersiz.html": ("Rehabilitasyon rehberi", "Astımda egzersiz ve nefes"),
@@ -402,6 +411,9 @@ TOPICS = {
     "nobel-2026.html": ("Bilim gündemi", "2026 Nobel ödülleri"),
 }
 RELATED = {
+    "konusma-testi.html": ["tempolu-yuruyus.html", "nabiz-olcer.html", "hareket.html"],
+    "kompleks-bolgesel-agri-sendromu.html": ["el-bilegi-kirigi.html", "agriyi-anlamak.html", "ayak-bilegi-kirigi.html"],
+    "uylukta-uyusma.html": ["bel-fitigi.html", "kalca-yan-agrisi.html", "kalca-kireclenmesi.html", "gebelikte-bel-agrisi.html"],
     "robotik-rehabilitasyon.html": ["yenilikler.html", "inme-rehabilitasyonu.html", "omurilik-yaralanmasi.html"],
     "uzun-yolculuk.html": ["mola-zamanlayicisi.html", "masa-basi.html", "oturma-suresi.html"],
     "astim-egzersiz.html": ["koah.html", "kisin-hareket.html", "hareket.html"],
@@ -434,7 +446,7 @@ RELATED = {
     "beyin-sarsintisi.html": ["boyun-incinmesi.html", "bas-agrisi.html", "bas-donmesi.html"],
     "periferik-arter-hastaligi.html": ["kalp-rehabilitasyonu.html", "dar-kanal.html", "tempolu-yuruyus.html"],
     "bel-agrisi.html": ["kuyruk-sokumu-agrisi.html", "bel-fitigi.html", "ankilozan-spondilit.html", "stres-boyun-bel.html"],
-    "bel-fitigi.html": ["bel-fitigi-ameliyati-sonrasi.html", "piriformis-sendromu.html", "bel-agrisi.html", "dar-kanal.html"],
+    "bel-fitigi.html": ["bel-fitigi-ameliyati-sonrasi.html", "piriformis-sendromu.html", "bel-agrisi.html", "dar-kanal.html", "uylukta-uyusma.html"],
     "diz-kireclenmesi.html": ["menisku-yirtigi.html", "kalca-kireclenmesi.html", "dizin-12-sirri.html"],
     "boyun-agrisi.html": ["boyun-tutulmasi.html", "boyun-duzlesmesi.html", "boyun-fitigi.html", "dis-sikma.html", "bas-agrisi.html", "stres-boyun-bel.html", "miyofasiyal-agri.html"],
     "boyun-fitigi.html": ["boyun-agrisi.html", "bel-fitigi.html", "torasik-cikis-sendromu.html"],
@@ -468,7 +480,7 @@ RELATED = {
     "surekli-usume.html": ["titreme.html", "uyku.html", "kisin-hareket.html"],
     "titreme.html": ["parkinson.html", "surekli-usume.html"],
     "yuz-felci.html": ["inme-rehabilitasyonu.html", "cene-eklemi.html"],
-    "kalca-yan-agrisi.html": ["kalca-kireclenmesi.html", "bel-agrisi.html", "kosucu-dizi.html"],
+    "kalca-yan-agrisi.html": ["kalca-kireclenmesi.html", "bel-agrisi.html", "kosucu-dizi.html", "uylukta-uyusma.html"],
     "lenfodem.html": ["kanser-egzersiz.html", "hareket.html"],
     "de-quervain.html": ["el-kireclenmesi.html", "tetik-parmak.html", "karpal-tunel-sendromu.html"],
     "diyabetik-noropati.html": ["dusme-onleme.html", "surekli-usume.html", "diyabette-egzersiz.html", "tarsal-tunel-sendromu.html"],
@@ -511,7 +523,7 @@ RELATED = {
     "sakroiliak-eklem-agrisi.html": ["bel-agrisi.html", "piriformis-sendromu.html"],
     "osgood-schlatter.html": ["buyume-agrilari.html", "sever-hastaligi.html", "diz-onu-agrisi.html", "atlet-dizi.html"],
     "morton-noromasi.html": ["halluks-valgus.html", "duztabanlik.html"],
-    "el-bilegi-kirigi.html": ["kemik-erimesi.html", "dusme-onleme.html"],
+    "el-bilegi-kirigi.html": ["kemik-erimesi.html", "dusme-onleme.html", "kompleks-bolgesel-agri-sendromu.html"],
     "eklem-hipermobilitesi.html": ["omuz-cikigi.html", "fibromiyalji.html"],
     "el-kireclenmesi.html": ["de-quervain.html", "romatoid-artrit.html"],
     "boyun-incinmesi.html": ["boyun-tutulmasi.html", "boyun-agrisi.html", "beyin-sarsintisi.html"],
@@ -544,14 +556,14 @@ RELATED = {
     "uc-kapi.html": ["kas-gevsetme.html", "ic-cekis.html", "ruh-sagligi-egzersiz.html", "gorunmez-canta.html"],
     "oturma-suresi.html": ["hareket.html", "mola-zamanlayicisi.html", "tempolu-yuruyus.html"],
     "dustukten-sonra-kalkma.html": ["dusme-onleme.html", "dusme-riski-testi.html", "otur-kalk-testi.html"],
-    "tempolu-yuruyus.html": ["yurume-hizi-testi.html", "hareket.html", "hareket-atistirmaliklari.html", "yemek-sonrasi-yuruyus.html", "adim-hedefi.html"],
+    "tempolu-yuruyus.html": ["yurume-hizi-testi.html", "hareket.html", "hareket-atistirmaliklari.html", "yemek-sonrasi-yuruyus.html", "adim-hedefi.html", "konusma-testi.html"],
     "pelvik-taban-zamanlayicisi.html": ["idrar-kacirma.html", "karin-kasi-ayrilmasi.html", "pelvik-organ-sarkmasi.html"],
     "dusme-riski-testi.html": ["dusme-onleme.html", "dort-asamali-denge-testi.html", "kalk-yuru-testi.html"],
     "dort-asamali-denge-testi.html": ["denge-testi.html", "dusme-riski-testi.html", "dusme-onleme.html", "denge-antrenmani.html"],
     "mola-zamanlayicisi.html": ["masa-basi.html", "hareket-atistirmaliklari.html", "uzun-yolculuk.html"],
     "kalk-yuru-testi.html": ["dusme-onleme.html", "yurume-hizi-testi.html", "sandalye-testi.html"],
     "bel-boy-orani.html": ["hareket.html", "hareket-atistirmaliklari.html"],
-    "nabiz-olcer.html": ["hareket.html", "yurume-hizi-testi.html", "tansiyon-gunlugu.html"],
+    "nabiz-olcer.html": ["hareket.html", "yurume-hizi-testi.html", "tansiyon-gunlugu.html", "konusma-testi.html"],
     "agri-gunlugu.html": ["agriyi-anlamak.html", "egzersizde-agri.html"],
     "yurume-hizi-testi.html": ["sandalye-testi.html", "denge-testi.html", "dusme-onleme.html", "tempolu-yuruyus.html", "iki-dakika-adim-testi.html"],
     "sandalye-testi.html": ["denge-testi.html", "otur-kalk-testi.html", "dusme-onleme.html", "yurume-hizi-testi.html", "guc-devresi.html"],
@@ -587,7 +599,7 @@ def page(fname, title, desc, current, head_extra_css, body, script="", seo_title
     full_title = seo_title or f"{title} | İhsan Eren"
     ldj = ""
     if MODE == "github" and (condition or about):
-        ldj = schema(fname, full_title, desc, about if about is not None else cond(condition), faq_items)
+        ldj = schema(fname, full_title, desc, about if about is not None else cond(condition), faq_items, _reviewed(body))
     faq_css = FAQ_CSS if '<div class="faq">' in body else ""
     if 'class="g-toc"' in body or 'class="g-tl"' in body:
         faq_css += G_CSS
@@ -1284,7 +1296,7 @@ page("donuk-omuz.html", "Donuk Omuz", "Donuk omuz (adeziv kapsülit) nedir, kiml
      faq_items=OMUZ_FAQ)
 
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "neck_part.py"), encoding="utf-8").read())
-for _p in ("lowback_part.py", "knee_part.py", "stroke_part.py", "heel_part.py", "shoulder_part.py", "cts_part.py", "falls_part.py", "protez_part.py", "desk_part.py", "hip_part.py", "elbow_part.py", "osteo_part.py", "ankle_part.py", "self_part.py", "rehab_part.py", "cond2_part.py", "cond3_part.py", "cond4_part.py", "cond5_part.py", "cond6_part.py", "cond7_part.py", "cond8_part.py", "cond9_part.py", "cond10_part.py", "cond11_part.py", "cond12_part.py", "cond13_part.py", "cond14_part.py", "cond15_part.py", "cond16_part.py", "cond17_part.py", "cond18_part.py", "cond19_part.py", "cond20_part.py", "cond21_part.py", "cond22_part.py", "cond23_part.py", "cond24_part.py", "cond25_part.py", "cond26_part.py", "cond27_part.py", "cond28_part.py", "cond29_part.py", "cond30_part.py", "cond31_part.py", "cond32_part.py", "cond33_part.py", "cond34_part.py", "cond35_part.py", "cond36_part.py", "cond37_part.py", "cond38_part.py", "cond39_part.py", "cond40_part.py", "cond41_part.py", "cond42_part.py", "cond43_part.py", "cond44_part.py", "cond45_part.py", "cond46_part.py", "cond47_part.py", "cond48_part.py", "cond49_part.py", "cond50_part.py", "cond51_part.py", "cond52_part.py", "cond53_part.py", "cond54_part.py", "cond55_part.py", "cond56_part.py", "cond57_part.py", "cond58_part.py", "cond59_part.py", "cond60_part.py", "self2_part.py", "self3_part.py", "knee12_part.py", "mind_part.py", "kapi_part.py", "self4_part.py", "self5_part.py", "self6_part.py", "self7_part.py", "self8_part.py", "self9_part.py", "self10_part.py", "self11_part.py", "self12_part.py", "cond61_part.py", "cond62_part.py", "cond63_part.py", "self13_part.py", "cond64_part.py", "cond65_part.py", "cond66_part.py", "cond67_part.py", "cond68_part.py", "cond69_part.py", "self14_part.py", "cond70_part.py", "cond71_part.py", "cond72_part.py", "self15_part.py", "cond73_part.py", "canta_part.py", "cond74_part.py", "agac_part.py", "cond75_part.py", "self16_part.py", "cond76_part.py", "cond77_part.py", "cond78_part.py", "cond79_part.py", "self17_part.py", "robot_part.py", "nobel_part.py"):
+for _p in ("lowback_part.py", "knee_part.py", "stroke_part.py", "heel_part.py", "shoulder_part.py", "cts_part.py", "falls_part.py", "protez_part.py", "desk_part.py", "hip_part.py", "elbow_part.py", "osteo_part.py", "ankle_part.py", "self_part.py", "rehab_part.py", "cond2_part.py", "cond3_part.py", "cond4_part.py", "cond5_part.py", "cond6_part.py", "cond7_part.py", "cond8_part.py", "cond9_part.py", "cond10_part.py", "cond11_part.py", "cond12_part.py", "cond13_part.py", "cond14_part.py", "cond15_part.py", "cond16_part.py", "cond17_part.py", "cond18_part.py", "cond19_part.py", "cond20_part.py", "cond21_part.py", "cond22_part.py", "cond23_part.py", "cond24_part.py", "cond25_part.py", "cond26_part.py", "cond27_part.py", "cond28_part.py", "cond29_part.py", "cond30_part.py", "cond31_part.py", "cond32_part.py", "cond33_part.py", "cond34_part.py", "cond35_part.py", "cond36_part.py", "cond37_part.py", "cond38_part.py", "cond39_part.py", "cond40_part.py", "cond41_part.py", "cond42_part.py", "cond43_part.py", "cond44_part.py", "cond45_part.py", "cond46_part.py", "cond47_part.py", "cond48_part.py", "cond49_part.py", "cond50_part.py", "cond51_part.py", "cond52_part.py", "cond53_part.py", "cond54_part.py", "cond55_part.py", "cond56_part.py", "cond57_part.py", "cond58_part.py", "cond59_part.py", "cond60_part.py", "self2_part.py", "self3_part.py", "knee12_part.py", "mind_part.py", "kapi_part.py", "self4_part.py", "self5_part.py", "self6_part.py", "self7_part.py", "self8_part.py", "self9_part.py", "self10_part.py", "self11_part.py", "self12_part.py", "cond61_part.py", "cond62_part.py", "cond63_part.py", "self13_part.py", "cond64_part.py", "cond65_part.py", "cond66_part.py", "cond67_part.py", "cond68_part.py", "cond69_part.py", "self14_part.py", "cond70_part.py", "cond71_part.py", "cond72_part.py", "self15_part.py", "cond73_part.py", "canta_part.py", "cond74_part.py", "agac_part.py", "cond75_part.py", "self16_part.py", "cond76_part.py", "cond77_part.py", "cond78_part.py", "cond79_part.py", "self17_part.py", "cond80_part.py", "cond81_part.py", "self18_part.py", "robot_part.py", "nobel_part.py"):
     exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), _p), encoding="utf-8").read())
 
 # ------------------------------------------------------------------ YENİLİKLER
@@ -1858,6 +1870,23 @@ IL_SCSARM = '''<svg viewBox="0 0 320 180" aria-hidden="true"><rect width="320" h
 <path d="M146 40 V104 C146 130 160 152 188 156" fill="none" stroke="#d8b25e" stroke-width="3"/><g fill="#e2ab47"><rect x="142" y="42" width="8" height="10" rx="2"/><rect x="142" y="60" width="8" height="10" rx="2"/><rect x="142" y="78" width="8" height="10" rx="2"/></g>
 <path d="M160 46 C172 52 172 66 160 72 M168 38 C186 48 186 72 168 82" fill="none" stroke="#e2ab47" stroke-width="3" stroke-linecap="round"/>
 <path d="M204 58 L244 92 L284 62" fill="none" stroke="#ece5cf" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><circle cx="290" cy="56" r="10" fill="#ece5cf"/></svg>'''
+IL_FRAIL = '''<svg viewBox="0 0 320 180" aria-hidden="true"><rect width="320" height="180" fill="#223020"/>
+<path d="M40 156 H280" stroke="rgba(236,229,207,.3)" stroke-width="4" stroke-linecap="round"/>
+<path d="M92 98 H148 M98 98 V156 M142 98 V156 M92 98 V56" fill="none" stroke="rgba(236,229,207,.5)" stroke-width="6" stroke-linecap="round"/>
+<circle cx="122" cy="38" r="13" fill="#8fa476"/><path d="M120 54 L114 94 H156 L160 154" fill="none" stroke="#8fa476" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M120 64 L146 78 L166 58" fill="none" stroke="#8fa476" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M152 56 H182 M152 48 V64 M182 48 V64" stroke="#e2ab47" stroke-width="7" stroke-linecap="round"/>
+<g fill="#d8b25e"><rect x="214" y="116" width="14" height="40" rx="4"/><rect x="236" y="98" width="14" height="58" rx="4"/><rect x="258" y="84" width="14" height="72" rx="4"/></g></svg>'''
+IL_EDAR = '''<svg viewBox="0 0 320 180" aria-hidden="true"><rect width="320" height="180" fill="#223020"/>
+<path d="M66 108 C44 104 40 74 60 64 C60 40 92 28 108 42 C126 26 158 36 160 58 C180 66 180 98 160 104 C154 126 126 132 112 118 C98 130 72 126 66 108 Z" fill="none" stroke="#8fa476" stroke-width="6" stroke-linejoin="round"/>
+<path d="M110 44 V116 M78 72 C88 66 96 74 94 84 M142 66 C130 64 126 76 130 86" fill="none" stroke="#8fa476" stroke-width="4" stroke-linecap="round"/>
+<circle cx="142" cy="96" r="15" fill="rgba(201,107,90,.35)" stroke="#c96b5a" stroke-width="3"/>
+<g transform="rotate(-28 236 92)"><rect x="196" y="74" width="80" height="36" rx="18" fill="#ece5cf"/><path d="M236 74 H258 A18 18 0 0 1 258 110 H236 Z" fill="#e2ab47"/></g></svg>'''
+IL_PONS = '''<svg viewBox="0 0 320 180" aria-hidden="true"><rect width="320" height="180" fill="#223020"/>
+<path d="M112 160 V134 C86 126 72 104 74 78 C76 44 104 24 134 26 C162 28 180 48 180 72 L192 92 L180 98 V112 C180 124 170 128 156 126" fill="none" stroke="#8fa476" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150 108 H186" stroke="#c98a7a" stroke-width="9" stroke-linecap="round"/><path d="M162 102 H214 C232 102 232 124 250 124" fill="none" stroke="#e2ab47" stroke-width="5" stroke-linecap="round"/>
+<rect x="246" y="112" width="34" height="26" rx="7" fill="#d8b25e"/>
+<path d="M150 98 C136 90 130 78 132 64 M140 106 C120 98 112 80 114 60" fill="none" stroke="#e2ab47" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/></svg>'''
 NEWS = [
  dict(il=IL_NOBEL, g="beyin", cat="Nobel 2026", feat=True, date="Ekim 2026",
       title="Işık, ayna ve buz: 2026 Nobel ödülleri",
@@ -1871,6 +1900,12 @@ NEWS = [
       point="Soai'nin bulduğu tepkimede, iki biçimden birinin küçücük bir fazlası, şans eseri oluşmuş olsa bile, bütün tepkimeyi ele geçiriyor; sonunda ürünün neredeyse tamamı o biçimden oluşabiliyor. Bu buluşun hatıraları artık Stockholm'da: Soai 6 Aralık'ta Nobel Ödülü Müzesi'ne, sağ ve sol biçimleri aynalarla gösteren bir molekül modelini ve 1999'da yayımladığı bir çalışmanın deneyinde kullandığı ve bulduğunu gösterebilmek için yıllarca sakladığı kuvars tozunu bağışladı. 8 Aralık'ta Stockholm Üniversitesi'nde Nobel konferansını verdi; aynı gün Henri Kagan'ın konferansını da onun adına Stéphane Bellemin-Laponnaz sundu. Ödül ziyafetine de katılan Soai, konuşmasında kimyanın daha önce görülmemiş yapı ve işlevlerde moleküller yaratma gücünü vurguladı.",
       src=[("Jiji Press (nippon.com), 11 Aralık 2026", "https://www.nippon.com/en/articles/-/58768"), ("NobelPrize.org, Ekim 2026", "https://www.nobelprize.org/prizes/chemistry/2026/popular-information/"), ("İsveç'in Tokyo Büyükelçiliği, Kasım 2026", "https://www.swedenabroad.se/en/embassies/japan-tokyo/embassy-of-sweden-hosts-nobel-prize-celebratory-reception/"), ("Jiji Press (nippon.com), 7 Aralık 2026", "https://www.nippon.com/en/articles/-/58483"), ("Jiji Press (nippon.com), 8 Aralık 2026", "https://www.nippon.com/en/articles/-/58590"), ("İsveç Kraliyet Bilimler Akademisi, Aralık 2026", "https://www.kva.se/en/event/the-nobel-lectures-2026-2/")],
       rel=("Ödülün canlandırmalı anlatımı", "nobel-2026.html#kimya")),
+ dict(il=IL_FRAIL, g="hareket", cat="Kas gücü", date="Aralık 2026",
+      title="Kırılgan yaşlılarda 97 çalışma: egzersiz işe yarayabilir, en iyi türü ise belli değil",
+      text="14 Aralık 2026'da Frontiers in Public Health'te yayımlanan derleme, kırılgan ya da kırılganlık sınırındaki yaşlılarla kas kaybı (sarkopeni) olanlarda egzersiz türlerini karşılaştırdı: 97 randomize çalışma, 9.665 kişi, yaş ortalaması yaklaşık 76. Güç egzersizi, güç, denge, dayanıklılık ve esneklikten en az ikisini birleştiren karma programlar ve tai chi gibi zihin-beden egzersizleri, egzersiz yapmayan ya da olağan bakım alan gruplara göre el kavrama gücünü yaklaşık 2,4–3,5 kg artırmış görünüyor. Karma programlar ve güç egzersizi sandalyeden kalkma ve kalk-yürü testlerinde de daha iyi sonuçlarla ilişkiliydi; yürüme hızı için kanıt belirsiz.",
+      point="Araştırmacılara göre sonuçların çoğuna güven düşük ya da çok düşük ve türler arasındaki fark belirsiz. Kavrama gücündeki artış, belirgin sayılan 5 kg sınırının altında kaldı; denge testinde anlamlı fark bulunmadı. Programların çoğu kısaydı (ortanca 12 hafta); düşme, hastaneye yatış ve yan etkiler değerlendirilmedi. Yani “tek doğru egzersiz” yok; güvenle sürdürebileceğiniz programı hekiminiz ve fizyoterapistinizle seçebilirsiniz.",
+      src=[("Frontiers in Public Health, 14 Aralık 2026", "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2026676/full"), ("Bioengineer.org, 14 Aralık 2026", "https://bioengineer.org/exercise-may-improve-strength-for-older-adults-with-frailty-or-sarcopenia/")],
+      rel=("Sarkopeni rehberi", "sarkopeni.html")),
  dict(il=IL_ROBO, g="tani", cat="Robotik rehabilitasyon", date="Aralık 2026",
       title="Robotik rehabilitasyonda dünya turu: Türkiye'den Güney Kore'ye neler oluyor?",
       text="Yürüme robotları ve giyilebilir dış iskeletler Türkiye'de ve dünyada yayılıyor. Türkiye'de SGK belirli tanılarda ve sağlık kurulu raporuyla yılda en fazla 30 seansı karşılıyor. ABD'de Ağustos 2026'da kendi kendine dengede duran ilk kişisel dış iskelete izin verildi; Çin'de Mart 2026'da beyin sinyaliyle eldiven çalıştıran bir implant onaylandı; Güney Kore'de giyilebilir yürüme robotunun sigorta kapsamı çocuklara genişledi.",
@@ -1882,6 +1917,18 @@ NEWS = [
       text="Pittsburgh Üniversitesi'nden araştırmacılar, inme sonrası kolunda belirgin güçsüzlük kalan yedi kişinin boyun bölgesindeki omurilik üzerine dört haftalığına ince elektrotlar yerleştirdi. 4 Haziran 2026'da Nature Medicine'de yayımlanan çalışmada, uyarım açıkken kol gücü ortalama %32 daha yüksekti ve kas sertliği yedi kişinin hepsinde azaldı. Uyarım kapatılınca hareket becerisi geriledi; çalışmanın ön baskısına göre dördüncü haftada yine de başlangıç düzeyinin biraz üzerindeydi.",
       point="Bu, yöntemin uygulanabilir olup olmadığını sınayan küçük bir ilk çalışma: karşılaştırma grubu yoktu, tedavi katılımcılardan gizlenmedi ve elektrotlar dört hafta sonra çıkarıldı. Bazı araştırmacıların bu teknolojiyi geliştiren şirkette mali çıkarı var. Yöntem henüz inme tedavisi olarak sunulmuyor; ekip daha uzun süreli yeni bir çalışmaya katılımcı almaya başladı.",
       src=[("EurekAlert, 4 Haziran 2026", "https://www.eurekalert.org/news-releases/1130391"), ("UPMC, 4 Haziran 2026", "https://www.upmc.com/media/news/060426-pitt-spinal-cord-stimulation-stroke-arm-recovery"), ("Ön baskı, Ağustos 2025", "https://pmc.ncbi.nlm.nih.gov/articles/PMC12393459"), ("Onam formu, ClinicalTrials.gov", "https://cdn.clinicaltrials.gov/large-docs/90/NCT04512690/ICF_000.pdf")],
+      rel=("İnme rehabilitasyonu rehberi", "inme-rehabilitasyonu.html")),
+ dict(il=IL_EDAR, g="beyin", cat="İnme", date="Eylül 2026",
+      title="İnmeden sonraki ilk 24 saatte başlanan bir hap, Çin'deki çalışmada iyileşmeyi artırdı",
+      text="Çin'de 40 merkezde yürütülen ERASE-STROKE çalışmasında, damar tıkanmasına bağlı, beynin ön dolaşımında engellilik yaratan bir inme geçiren 614 kişiye ilk 24 saat içinde edaravon hapı ya da plasebo başlandı ve tedavi 28 gün sürdü. 90. günde hiç belirtisi kalmayan ya da günlük yaşamını belirgin biçimde etkilemeyen belirtileri olanların oranı edaravon grubunda %65,4, plasebo grubunda %47,1'di. Beyin kanaması, yeniden inme ve ciddi yan etkilerde anlamlı fark görülmedi. Sonuçlar Science Bulletin dergisinde yayımlandı.",
+      point="Çalışmaya pıhtı eritici ilaç ya da damardan pıhtı çıkarma tedavisi almamış ve inmesi kalpten atan pıhtıya bağlı olmayan kişiler alındı. Protokole göre çalışmayı bir ilaç firması (Suzhou Auzone Biotechnology) destekledi. Sonucun öteki hastalarda ve bu tedavilerle birlikte de geçerli olup olmadığı bilinmiyor; yeni çalışmalar gerekiyor. Bu, evde alınacak bir ilk yardım ilacı değil. Yüzde kayma, kolda güçsüzlük ya da konuşma bozukluğu başlarsa beklemeden 112'yi arayın; damar açıcı tedavilerde zaman çok önemlidir.",
+      src=[("EurekAlert, 7 Eylül 2026", "https://www.eurekalert.org/news-releases/1143129"), ("ScienceDaily, Aralık 2026", "https://www.sciencedaily.com/releases/2026/12/261209060232.htm"), ("Çalışma protokolü, ClinicalTrials.gov", "https://cdn.clinicaltrials.gov/large-docs/04/NCT06648304/Prot_001.pdf")],
+      rel=("İnme rehabilitasyonu rehberi", "inme-rehabilitasyonu.html")),
+ dict(il=IL_PONS, g="beyin", cat="İnme", date="Haziran 2026",
+      title="Dile hafif elektrik uyarımı: ABD'de inme sonrası yürüme bozukluğunda kullanım izni",
+      text="Ağza yerleştirilen bir parçayla dili hafifçe uyaran PoNS cihazı, ABD'de inme sonrası süregelen yürüme bozukluğunda fizyoterapiye ek olarak kullanılmak üzere izin aldı; üretici bunu 29 Haziran 2026'da duyurdu. Cihaz reçeteyle, 22 yaş ve üzerindekilerde kullanılıyor. Birleştirilmiş analizde 12 hafta sonra yürüme puanı, fizyoterapiyle birlikte cihazı kullananlarda ortalama 5,4, sahte cihaz kullananlarda 3,3 puan arttı (en yüksek 30 puan).",
+      point="Aradaki fark yaklaşık 2 puandı ve belirsizlik payı genişti (0,3–3,8); hesaba karşılaştırma grubu olmayan bir çalışmanın verileri de katıldı. Üç çalışmanın toplamı yaklaşık 150 kişiydi. Denge ölçeğinde ve düşme riskinde anlamlı fark gösterilemedi. Verilerin büyük bölümü cihazın geliştiricisinin yürüttüğü çalışmalardan geliyor. Her iki grup da fizyoterapi aldı ve ikisi de ilerledi; cihaz tek başına değil, gözetimli egzersiz programına ek olarak kullanılıyor.",
+      src=[("FDA özeti (K253061)", "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253061.pdf"), ("NeurologyLive, 3 Temmuz 2026", "https://www.neurologylive.com/view/fda-clears-pons-device-stroke-rehabilitation-expanding-neurostimulation-beyond-ms-indication"), ("Practical Neurology, 2026", "https://practicalneurology.com/news/translingual-neuromodulation-device-receives-fda-510k-clearance-for-stroke-related-gait-deficit/2487643/")],
       rel=("İnme rehabilitasyonu rehberi", "inme-rehabilitasyonu.html")),
  dict(il=IL_TREX, g="hareket", cat="Kas gücü", date="Kasım 2026",
       title="Zayıflama ilacı kullanırken güç egzersizi: daha az kas kaybı, daha fazla güç",
@@ -2381,7 +2428,7 @@ NEWS_BODY = f'''<header class="page">
     <p class="eyebrow">Bilim gündemi</p>
     <h1>Geleceğin tıbbı, bugün</h1>
     <p class="lede">Tıbbın öncü alanlarındaki önemli gelişmelerin kısa ve anlaşılır özetleri. Her haberin altında kaynağı var.</p>
-    <p class="meta">Son güncelleme: 15 Aralık 2026</p>
+    <p class="meta">Son güncelleme: 16 Aralık 2026</p>
   </div>
 </header>
 <main>
@@ -2716,6 +2763,10 @@ TH_TOR = """<svg viewBox="0 0 320 150" aria-hidden="true"><rect x="140" y="64" w
 C_TOR = KC("bebeklerde-tortikolis.html", TH_TOR, "Hastalık rehberi", "Bebeklerde tortikolis", "Bebeğinizin başı hep bir yana mı eğik? Doğumsal kas tortikolisi, günlük taşıma ve oyun önerileri, fizyoterapistin gösterdiği germeler.")
 TH_SNB = '''<svg viewBox="0 0 320 150" aria-hidden="true"><path d="M60 140 H260" stroke="rgba(236,229,207,.3)" stroke-width="3" stroke-linecap="round"/><circle cx="160" cy="28" r="12" fill="#8fa476"/><path d="M160 42 C156 62 156 86 160 104 M160 104 L150 138 M160 104 L172 138 M159 56 L146 82 M159 56 L174 80" fill="none" stroke="#8fa476" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="160" cy="48" r="11" fill="none" stroke="#e2ab47" stroke-width="3"/><circle cx="159" cy="94" r="12" fill="none" stroke="#e2ab47" stroke-width="3"/><path d="M90 70 q8 -10 16 0 t16 0 t16 0" fill="none" stroke="#8fb3c4" stroke-width="3" stroke-linecap="round"/><path d="M198 70 q8 -10 16 0 t16 0 t16 0" fill="none" stroke="#8fb3c4" stroke-width="3" stroke-linecap="round"/></svg>'''
 C_SNB = KC("stres-boyun-bel.html", TH_SNB, "Hastalık rehberi", "Stres, boyun ve bel ağrısı", "Stres boyna ve bele nasıl yansır? Ortak yol, boyun ve bel için ayrı ayrı araştırmalar, neyin işe yaradığı ve evde altı egzersiz.")
+TH_KA = '''<svg viewBox="0 0 320 150" aria-hidden="true"><path d="M46 96 H140 C160 96 168 84 186 80 L232 70 M140 96 L244 92 M142 102 L240 110 M140 108 L222 126 M150 88 L176 56 M46 122 H132" fill="none" stroke="#8fa476" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/><g fill="none" stroke="#e2ab47" stroke-width="3" stroke-linecap="round"><path d="M196 38 C188 28 204 22 196 12"/><path d="M218 40 C210 30 226 24 218 14"/><path d="M240 42 C232 32 248 26 240 16"/></g><circle cx="196" cy="94" r="30" fill="rgba(226,171,71,.2)" stroke="#e2ab47" stroke-width="3" stroke-dasharray="5 5"/></svg>'''
+C_KA = KC("kompleks-bolgesel-agri-sendromu.html", TH_KA, "Hastalık rehberi", "Kompleks bölgesel ağrı sendromu", "Kırık ya da ameliyattan sonra geçmeyen yanıcı ağrı, renk ve ısı değişikliği: nasıl tanınır, neden erken ve nazik hareket gerekir?")
+TH_MP = '''<svg viewBox="0 0 320 150" aria-hidden="true"><path d="M104 10 C100 34 100 50 108 66 L118 144 M216 10 C222 34 222 50 214 66 L204 144 M160 62 L156 144 M160 62 L164 144" fill="none" stroke="#8fa476" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/><path d="M98 26 H222" stroke="#ece5cf" stroke-opacity=".7" stroke-width="8" stroke-linecap="round"/><path d="M196 18 C204 46 206 70 202 104" fill="none" stroke="#e2ab47" stroke-width="3" stroke-dasharray="6 5"/><ellipse cx="198" cy="88" rx="12" ry="30" fill="rgba(226,171,71,.28)" stroke="#e2ab47" stroke-width="3"/></svg>'''
+C_MP = KC("uylukta-uyusma.html", TH_MP, "Hastalık rehberi", "Uylukta uyuşma ve yanma (meralgia parestetika)", "Uyluğun dış yanında yanma ve uyuşma: sıkı kemerden gebeliğe nedenleri, bel fıtığından farkı ve dört egzersiz.")
 TH_AST = '''<svg viewBox="0 0 320 150" aria-hidden="true"><circle cx="96" cy="30" r="13" fill="#8fa476"/><path d="M96 46 V88 M96 56 L72 74 L84 88 M96 56 L120 70 L134 60 M96 88 L78 112 L60 118 M96 88 L114 110 L112 138" fill="none" stroke="#8fa476" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/><path d="M214 26 V62 M214 62 C206 62 200 50 192 50 C176 52 168 84 170 114 C172 126 198 122 204 108 V70 M214 62 C222 62 228 50 236 50 C252 52 260 84 258 114 C256 126 230 122 224 108 V70" fill="none" stroke="#d8b25e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M142 34 H160 M146 46 H164" stroke="#8fb3c4" stroke-width="3" stroke-linecap="round"/></svg>'''
 C_AST = KC("astim-egzersiz.html", TH_AST, "Rehabilitasyon rehberi", "Astımda egzersiz ve nefes", "Astımla güvenle hareket etmek: uzun ısınma, soğuk hava, nefes egzersizlerinin gerçek yararı ve atakta ne yapılacağı.")
 TH_OB = '''<svg viewBox="0 0 320 150" aria-hidden="true"><path d="M78 26 L150 108 L246 62" fill="none" stroke="#8fa476" stroke-linecap="round" stroke-linejoin="round" stroke-width="20"/><path d="M78 26 L150 108 L246 62" fill="none" stroke="rgba(236,229,207,.4)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="146" cy="126" rx="22" ry="14" fill="rgba(226,171,71,.55)" stroke="#e2ab47" stroke-width="3"/></svg>'''
@@ -2772,6 +2823,8 @@ TH_KAPI = """<svg viewBox="0 0 320 150" aria-hidden="true"><circle cx="160" cy="
 C_KAPI = KC("uc-kapi.html", TH_KAPI, "Kendine iyi bak", "Üç Kapı: beden, nefes, zihin", "Duyguya üç yoldan yaklaşın: hareket, nefes ve bir isim. 6 dakikalık sesli seans, Freud’dan beyin araştırmalarına kanıt pusulası ve ustalardan öğrendiklerimiz.")
 TH_GC = '''<svg viewBox="0 0 320 150" aria-hidden="true"><path d="M60 140 H260" stroke="rgba(236,229,207,.3)" stroke-width="3" stroke-linecap="round"/><circle cx="138" cy="34" r="12" fill="#8fa476"/><path d="M138 48 C134 66 133 86 136 104 M136 104 L128 138 M136 104 L148 138 M137 60 L128 84 L133 104" fill="none" stroke="#8fa476" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="146" y="48" width="50" height="62" rx="13" fill="rgba(216,178,94,.06)" stroke="#d8b25e" stroke-width="2.5" stroke-dasharray="6 5"/><g fill="rgba(236,229,207,.6)"><ellipse cx="160" cy="64" rx="6" ry="4.6"/><ellipse cx="176" cy="63" rx="6" ry="4.6"/><ellipse cx="168" cy="77" rx="6" ry="4.6"/><ellipse cx="156" cy="90" rx="6" ry="4.6"/><ellipse cx="182" cy="88" rx="6" ry="4.6"/></g><ellipse cx="214" cy="40" rx="6" ry="4.6" fill="rgba(236,229,207,.38)"/><ellipse cx="232" cy="22" rx="5" ry="3.8" fill="rgba(236,229,207,.22)"/></svg>'''
 C_GC = KC("gorunmez-canta.html", TH_GC, "Kendine iyi bak", "Görünmez Çanta: boyun, bel ve stres", "Stresin yükü boynunuzda mı, belinizde mi? Gerginlik haritası, 6 dakikalık sesli seans, her gün bir taş ve bir bilim kartı.")
+TH_KT = '''<svg viewBox="0 0 320 150" aria-hidden="true"><circle cx="104" cy="32" r="13" fill="#8fa476"/><path d="M104 48 L100 92 M103 58 L82 76 L72 66 M103 58 L122 76 L136 70 M100 92 L82 114 L64 130 M100 92 L120 112 L122 138" fill="none" stroke="#8fa476" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/><path d="M150 20 H262 A12 12 0 0 1 274 32 V62 A12 12 0 0 1 262 74 H176 L156 88 L160 74 H150 A12 12 0 0 1 138 62 V32 A12 12 0 0 1 150 20 Z" fill="rgba(226,171,71,.14)" stroke="#e2ab47" stroke-width="3" stroke-linejoin="round"/><path d="M160 40 H250 M160 56 H222" stroke="#ece5cf" stroke-opacity=".75" stroke-width="5" stroke-linecap="round"/></svg>'''
+C_KT = KC("konusma-testi.html", TH_KT, "Kendine iyi bak", "Konuşma testi: temponuz yeterli mi?", "Cihaz gerekmez: yürürken konuşabiliyor, şarkı söyleyebiliyor musunuz? Temponuzu ve haftalık hedefe katkısını görün.")
 TH_YOL = '''<svg viewBox="0 0 320 150" aria-hidden="true"><path d="M50 138 H270" stroke="rgba(236,229,207,.3)" stroke-width="3" stroke-linecap="round"/><path d="M112 40 L122 108 H176 M124 108 V136 M172 108 V136" fill="none" stroke="rgba(236,229,207,.55)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="136" cy="32" r="13" fill="#8fa476"/><path d="M138 48 L146 96 H188 L196 132 L212 126 M142 62 L166 80 L184 76" fill="none" stroke="#8fa476" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/><path d="M220 112 A18 18 0 0 1 222 136" fill="none" stroke="#e2ab47" stroke-width="3" stroke-linecap="round"/><rect x="222" y="26" width="40" height="52" rx="16" fill="none" stroke="#d8b25e" stroke-width="4"/><path d="M228 58 C238 50 246 64 256 54" fill="none" stroke="#8fb3c4" stroke-width="3" stroke-linecap="round"/></svg>'''
 C_YOL = KC("uzun-yolculuk.html", TH_YOL, "Kendine iyi bak", "Uzun yolculukta hareket", "Uçak, otobüs ya da araba: sürenizi seçin, ne zaman kıpırdanıp ne zaman mola vereceğinizi görün; koltukta beş hareket ve pıhtı belirtileri.")
 TH_KIS = '''<svg viewBox="0 0 320 150" aria-hidden="true"><path d="M60 140 H260" stroke="#8fb3c4" stroke-width="3" stroke-linecap="round"/><circle cx="160" cy="30" r="12" fill="#8fa476"/><path d="M160 44 V100 M160 58 L134 72 L120 70 M160 58 L186 72 L200 70 M160 100 L148 120 L146 138 M160 100 L172 120 L174 138 M146 138 L134 136 M174 138 L186 136" fill="none" stroke="#8fa476" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><g fill="#ece5cf" opacity=".55"><circle cx="96" cy="34" r="3"/><circle cx="226" cy="22" r="3.5"/><circle cx="240" cy="62" r="2.5"/><circle cx="84" cy="82" r="2.5"/><circle cx="110" cy="112" r="2"/><circle cx="214" cy="104" r="2"/></g><path d="M226 22 v-7 M226 22 v7 M226 22 h-7 M226 22 h7" stroke="#ece5cf" stroke-width="1.6" stroke-linecap="round" opacity=".6"/></svg>'''
@@ -2837,9 +2890,9 @@ REGIONS = [("tum", "Tümü"), ("bel", "Bel ve sırt"), ("boyun", "Boyun, baş ve
 AGR = [(C_BACK, "bel"), (C_SNB, "bel boyun"), (C_SCIATICA, "bel"), (C_BFA, "bel"), (C_PI, "bel"), (C_SI, "bel"), (C_LS, "bel"), (C_SPL, "bel"), (C_CX, "bel"), (C_AS, "bel"), (C_SCOLIOSIS, "bel"), (C_KY, "bel"), (C_VF, "bel"), (C_UB, "bel"), (C_KB, "bel"),
        (C_NECK, "boyun"), (C_BT, "boyun"), (C_TOR, "boyun"), (C_WH, "boyun"), (C_BD, "boyun"), (C_HERNIA, "boyun"), (C_HEADACHE, "boyun"), (C_TMJ, "boyun"), (C_BRX, "boyun"), (C_VERTIGO, "boyun"), (C_CONC, "boyun"),
        (C_SHOULDER, "omuz"), (C_SO, "omuz"), (C_IMPINGE, "omuz"), (C_RC, "omuz"), (C_CF, "omuz"), (C_DI, "omuz"), (C_KL, "omuz"), (C_ACJ, "omuz"), (C_CTS, "omuz"), (C_CU, "omuz"), (C_TOS, "omuz"), (C_ELBOW, "omuz"), (C_DQ, "omuz"), (C_TF, "omuz"), (C_DUP, "omuz"), (C_MF, "omuz"), (C_GG, "omuz"), (C_WB, "omuz"), (C_HO, "omuz"), (C_GOLF, "omuz"), (C_OB, "omuz"),
-       (C_KNEE, "diz"), (C_MENISCUS, "diz"), (C_BK, "diz"), (C_ACL, "diz"), (C_PD, "diz"), (C_PFP, "diz"), (C_OS, "diz"), (C_GRP, "diz"), (C_JK, "diz"), (C_ITB, "diz"), (C_HS, "diz"), (C_HIP, "diz"), (C_FAI, "diz"), (C_KS, "diz"), (C_GTPS, "diz"),
+       (C_KNEE, "diz"), (C_MENISCUS, "diz"), (C_BK, "diz"), (C_ACL, "diz"), (C_PD, "diz"), (C_PFP, "diz"), (C_OS, "diz"), (C_GRP, "diz"), (C_JK, "diz"), (C_ITB, "diz"), (C_HS, "diz"), (C_HIP, "diz"), (C_FAI, "diz"), (C_KS, "diz"), (C_GTPS, "diz"), (C_MP, "diz"),
        (C_HEEL, "ayak"), (C_SV, "ayak"), (C_ACHILLES, "ayak"), (C_AR, "ayak"), (C_SS, "ayak"), (C_CZ, "ayak"), (C_ANKLE, "ayak"), (C_AK, "ayak"), (C_MT5, "ayak"), (C_DN, "ayak"), (C_FLAT, "ayak"), (C_HV, "ayak"), (C_TTS, "ayak"), (C_MN, "ayak"),
-       (C_UI, "kadin"), (C_POP, "kadin"), (C_DR, "kadin"), (C_PREG, "kadin bel"), (C_OSTEO, "genel"), (C_SARC, "genel"), (C_FIBRO, "genel"), (C_MY, "genel"), (C_RA, "genel"), (C_COLD, "genel"), (C_TREMOR, "genel"), (C_FACE, "genel"), (C_RLS, "genel"), (C_LC, "genel"), (C_JH, "genel")]
+       (C_UI, "kadin"), (C_POP, "kadin"), (C_DR, "kadin"), (C_PREG, "kadin bel"), (C_OSTEO, "genel"), (C_SARC, "genel"), (C_FIBRO, "genel"), (C_KA, "genel"), (C_MY, "genel"), (C_RA, "genel"), (C_COLD, "genel"), (C_TREMOR, "genel"), (C_FACE, "genel"), (C_RLS, "genel"), (C_LC, "genel"), (C_JH, "genel")]
 def region_filter():
     cnt = {r: sum(1 for _, rr in AGR if r in rr.split()) for r, _ in REGIONS}
     cnt["tum"] = len(AGR)
@@ -2847,7 +2900,7 @@ def region_filter():
             "".join(f'<button type="button" data-f="{r}" aria-pressed="{"true" if r == "tum" else "false"}"><span>{t}</span><small>{cnt[r]}</small></button>' for r, t in REGIONS) +
             '</div>')
 REHAB = [C_FALLS, C_PROSTH, C_STROKE, C_SCI, C_GBS, C_HIPFX, C_PARK, C_DEM, C_MS, C_ONCO, C_LYMPH, C_COPD, C_AST, C_CARDIAC, C_PAD, C_HF, C_DIA, C_ICU, C_HT, C_LCOV, C_GLP]
-SELF = [C_KNEE12, C_GC, C_YOL, C_KIS, C_MINDEX, C_MOOD, C_PMR, C_BA, C_KAPI, C_DOST, C_SRT, C_BAL, C_B4, C_CST, C_YH, C_AD, C_AW, C_TUG, C_FR, C_GETUP, C_PULSE, C_TG, C_WHTR, C_WALLSIT, C_PFT, C_SNACK, C_GD, C_YY, C_DB, C_ISN, C_TEMPO, C_MOLA, C_PAINU, C_PAINX, C_AG, C_SIGH, C_NATURE, C_SOCIAL, C_MORNING, C_MOVE, C_AH, C_SIT, C_SLEEP, C_STRES, C_DESK]
+SELF = [C_KNEE12, C_GC, C_KT, C_YOL, C_KIS, C_MINDEX, C_MOOD, C_PMR, C_BA, C_KAPI, C_DOST, C_SRT, C_BAL, C_B4, C_CST, C_YH, C_AD, C_AW, C_TUG, C_FR, C_GETUP, C_PULSE, C_TG, C_WHTR, C_WALLSIT, C_PFT, C_SNACK, C_GD, C_YY, C_DB, C_ISN, C_TEMPO, C_MOLA, C_PAINU, C_PAINX, C_AG, C_SIGH, C_NATURE, C_SOCIAL, C_MORNING, C_MOVE, C_AH, C_SIT, C_SLEEP, C_STRES, C_DESK]
 def _kc_info(c):
     return _re.search(r'href="([^"]+)"', c).group(1), _re.search(r"<h3>(.*?)</h3>", c).group(1)
 def agr_cards():
@@ -2918,6 +2971,9 @@ PULSE_JS = """<script>
 </script>
 """
 PILL = {
+    "konusma-testi.html": "Konuşma testi",
+    "kompleks-bolgesel-agri-sendromu.html": "Kompleks bölgesel ağrı",
+    "uylukta-uyusma.html": "Uylukta uyuşma",
     "uzun-yolculuk.html": "Uzun yolculuk",
     "astim-egzersiz.html": "Astım",
     "dirsek-bursiti.html": "Dirsek bursiti",
@@ -3219,7 +3275,7 @@ def hx_groups():
                      "".join(f'<a class="{_pc(h)}" href="{h}">{PILL[h]}{STAR if h in PREM else ""}</a>' for h, _ in map(_kc_info, cs)) + '</div></div>'
                      for n, cs in out)
 SELF_GROUPS = [
-    ("Kendinizi ölçün", ["otur-kalk-testi.html", "denge-testi.html", "dort-asamali-denge-testi.html", "sandalye-testi.html", "yurume-hizi-testi.html", "iki-dakika-adim-testi.html", "alti-dakika-yurume-testi.html", "kalk-yuru-testi.html", "dusme-riski-testi.html", "nabiz-olcer.html", "tansiyon-gunlugu.html", "bel-boy-orani.html", "hareket.html", "adim-hedefi.html", "oturma-suresi.html"]),
+    ("Kendinizi ölçün", ["konusma-testi.html", "otur-kalk-testi.html", "denge-testi.html", "dort-asamali-denge-testi.html", "sandalye-testi.html", "yurume-hizi-testi.html", "iki-dakika-adim-testi.html", "alti-dakika-yurume-testi.html", "kalk-yuru-testi.html", "dusme-riski-testi.html", "nabiz-olcer.html", "tansiyon-gunlugu.html", "bel-boy-orani.html", "hareket.html", "adim-hedefi.html", "oturma-suresi.html"]),
     ("Zamanlayıcıyla birlikte yapın", ["dizin-12-sirri.html", "duvar-oturusu.html", "pelvik-taban-zamanlayicisi.html", "ic-cekis.html", "sabah-rutini.html", "hareket-atistirmaliklari.html", "guc-devresi.html", "tempolu-yuruyus.html", "yemek-sonrasi-yuruyus.html", "denge-antrenmani.html", "sakatlanmayi-onleyen-isinma.html", "mola-zamanlayicisi.html"]),
     ("Ruh sağlığı için", ["uc-kapi.html", "ruh-sagligi-egzersiz.html", "ruh-hali-olcumu.html", "kas-gevsetme.html", "kucuk-adimlar.html", "dost-molasi.html", "stres.html"]),
     ("Ağrıyla yaşamak", ["gorunmez-canta.html", "agriyi-anlamak.html", "egzersizde-agri.html", "agri-gunlugu.html"]),

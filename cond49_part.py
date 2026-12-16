@@ -4,26 +4,27 @@
 
 _EXF2 = {e[0]: e[3] for e in EX}
 SV["so_backf"] = _EXF2["Havlu ile germe"]
-_ex2("so_pend", "cf_pendf", "Sarkaç", "Sağlam elinizle bir masaya dayanıp öne eğilin ve ağrılı kolunuzu gevşekçe sarkıtın. Kolunuzu önce öne ve arkaya, sonra yandan yana, sonra iki yöne de daireler çizerek sallayın. Kolu kasla değil, gövdenizin hafif sallanmasıyla hareket ettirin.", "Her hareketten 5–10 tekrar")
+_ex2("so_pend", "cf_pendf", "Sarkaç", "Sağlam elinizle bir masaya dayanıp öne eğilin ve ağrılı kolunuzu gevşekçe sarkıtın. Kolunuzu önce öne ve arkaya, sonra yandan yana, sonra iki yöne de daireler çizerek sallayın. Kolunuzu kasmayın, gevşek bırakın.", "Her hareketten 5–10 tekrar")
 _ex2("so_stick", "cf_stickf", "Sopa ile dışa döndürme", "Oturun, ağrılı kolunuzun dirseği gövdenize yapışık ve 90 derece bükülü olsun. Bir sopayı iki elinizle tutun ve sağlam kolunuzla iterek ağrılı elinizi rahat ettiğiniz kadar dışa doğru götürün, sonra geri getirin.", "5–10 tekrar")
 SV["so_stick"] = fig(STICK_ER_SEATED, "Dışa döndürme")
 _ex2("so_table", "towel", "Masada kaydırma", "Masaya oturun ya da önünde durun, ellerinizi masadaki bir havlunun üzerine koyun. Omuzlarınızı kaldırmadan, ellerinizi rahat ettiğiniz kadar öne doğru kaydırın, sonra geri çekin.", "5 tekrarla başlayın, her gün 1–2 artırın; günde en az 3 kez")
 _ex2("so_back", "so_backf", "Havluyla eli sırta kaydırma", "Bir havluyu sırtınızın arkasında tutun: sağlam kolunuz yukarıda, ağrılı kolunuz aşağıda olsun. Sağlam kolunuzla havluyu yavaşça yukarı çekin; ağrılı eliniz sırtınız boyunca yukarı kaysın. Zorlamayın.", "5 tekrarla başlayın, ağrınız izin verdikçe artırın")
 
 SO_FAQ = [
- ("Kortizon iğnesi yapılabilir mi?", "Eklem içine yapılan kortizon iğnesi bazı kişilerde ağrıyı bir süre azaltabilir, ama etkisi kişiden kişiye değişir ve herkes için uygun değildir. Uzun süre tekrar tekrar yapılamaz, çünkü zamanla omuz kirişlerine zarar verir."),
+ ("Kortizon iğnesi yapılabilir mi?", "Eklem içine yapılan kortizon iğnesi bazı kişilerde ağrıyı kısa süre (NICE kılavuzuna göre 2–10 hafta) azaltabilir, ama etkisi kişiden kişiye değişir ve herkes için uygun değildir. Uzun süre tekrar tekrar yapılamaz, çünkü zamanla omuz kirişlerine zarar verir."),
  ("Kapalı (artroskopik) ameliyat işe yarar mı?", "Bir NHS broşürüne göre kapalı ameliyat omuz kireçlenmesinde yararlı değildir. Çoğu kişi fizyoterapi, ağrı kesiciler, kendi kendine bakım ve gerekirse iğnelerle ameliyatsız tedavi edilir."),
- ("Protez ne zaman gerekir?", "Ağrı belirginse ve ameliyatsız tedaviler yeterince yardımcı olmadıysa omuz protezi düşünülebilir. Hangi protezin uygun olduğuna cerrahınız karar verir. 20 randomize çalışmayı (1.083 kişi) inceleyen 2020 tarihli bir Cochrane derlemesinde, omuz protezini fizyoterapi ya da başka tedavilerle karşılaştıran bir çalışma bulunmadı. Kireçlenmede tam omuz protezi yarım proteze göre ağrı ve işlevde küçük bir yarar sağlıyor olabilir, ancak kanıtın kesinliği düşük."),
+ ("Protez ne zaman gerekir?", "Ağrı belirginse ve ameliyatsız tedaviler yeterince yardımcı olmadıysa omuz protezi düşünülebilir. Hangi protezin uygun olduğuna cerrahınız karar verir. 20 randomize çalışmayı (1.083 kişi) inceleyen 2020 tarihli bir Cochrane derlemesinde, omuz protezini fizyoterapi ya da başka tedavilerle karşılaştıran bir çalışma bulunmadı. Kireçlenmede tam omuz protezi yarım proteze göre ağrı ve işlevde küçük bir yarar sağlıyor olabilir, ancak bu fark hissedilmeyecek kadar küçük olabilir ve kanıtın kesinliği düşük (3 çalışma, 126 kişi)."),
  ("Donuk omuzdan farkı ne?", "İkisinde de omuz ağrılı ve tutuktur. Ayırt etmek için hekiminiz şikâyetlerinizi dinler ve omzunuzu muayene eder. Röntgen her zaman gerekmez; hekiminiz tanıdan emin değilse isteyebilir."),
  ("Hangi sporları yapabilirim?", "Yürüyüş, bisiklet, yüzme ve düşük tempolu aerobik, tai chi, yoga, pilates gibi eklemi zorlamayan etkinlikler uygundur. Egzersiz ağrıyı ve tutukluğu azaltır, kasları güçlendirir ve genel kondisyonu artırır."),
 ]
 
 SO_SRC = [
- "Northern Devon Healthcare NHS Trust. " + ext("https://www.royaldevon.nhs.uk/media/1pckxvhv/osteoarthritis_in_the_shoulder.pdf", "Osteoarthritis in the shoulder") + ". Leaflet 527.",
+ "Northern Devon Healthcare NHS Trust. " + ext("https://www.royaldevon.nhs.uk/media/1pckxvhv/osteoarthritis_in_the_shoulder.pdf", "Osteoarthritis in the shoulder") + ". Leaflet 527 (gözden geçirme tarihi Ekim 2021).",
  "Royal United Hospitals Bath NHS Foundation Trust. " + ext("https://ruh.nhs.uk/patients/patient_information/PHY024_Shoulder_Osteoarthritis.pdf", "Shoulder osteoarthritis") + ". RUH PHY/024, April 2020.",
  "NHS Lothian. " + ext("https://policyonline.nhslothian.scot/wp-content/uploads/2024/05/Shoulder-osteoarthritis.pdf", "Shoulder osteoarthritis") + ". Version 1.0, May 2024.",
  "East Lancashire Hospitals NHS Trust. " + ext("https://www.elht.nhs.uk/application/files/3415/2293/8362/Osteoarthritis_of_the_Shoulder_-_Patient__Information_and_Exercises_-_PHYSIO_001.pdf", "Osteoarthritis of the shoulder: patient information and exercises") + ". PHYSIO-001.",
  "Craig RS, Goodier H, Singh JA, Hopewell S, Rees JL. " + ext("https://www.cochrane.org/evidence/CD012879_shoulder-replacement-surgery-osteoarthritis-and-arthritis-associated-torn-rotator-cuff-tendons", "Shoulder replacement surgery for osteoarthritis and rotator cuff tear arthropathy") + ". Cochrane Database Syst Rev. 2020;(4):CD012879.",
+ "NHS. " + ext("https://www.nhs.uk/symptoms/shoulder-pain", "Shoulder pain") + ".",
  "NICE. " + ext("https://www.nice.org.uk/guidance/ng226", "Osteoarthritis in over 16s: diagnosis and management") + ". NICE guideline NG226, 2022",
 ]
 
@@ -107,6 +108,11 @@ SO_BODY = f'''<header class="page">
     <div class="wrap">
       <h2>Ne zaman hekime başvurmalı?</h2>
       <ul class="dots redflags">
+        <li>Ani ya da çok şiddetli omuz ağrısı varsa, kolunuzu hiç hareket ettiremiyorsanız (beklemeden)</li>
+        <li>Ağrı bir düşme ya da darbeden sonra başladıysa (beklemeden)</li>
+        <li>Omzunuzun şekli değiştiyse ya da belirgin şişlik varsa (beklemeden)</li>
+        <li>Kolunuzda ya da omzunuzda geçmeyen karıncalanma veya his kaybı varsa (beklemeden)</li>
+        <li>Omzunuz ya da kolunuz dokunulduğunda sıcak veya soğuksa, ateşiniz varsa ya da kendinizi hasta hissediyorsanız (beklemeden)</li>
         <li>Egzersizler ağrınızı artırıyorsa</li>
         <li>Ağrınız ilaçlara rağmen sürüyorsa</li>
         <li>Giyinmek, yıkanmak ya da araba kullanmak gibi günlük işlerde zorlanıyorsanız</li>

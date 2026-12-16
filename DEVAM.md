@@ -925,3 +925,5 @@ Aynı gün: Katılım belgelerinin altına "Kişisel gelişim sertifikaları" (A
 
 
 16 Aralık 2026: günlük denetim — omuz kireçlenmesi, omuz ucu yaralanması, otur-kalk testi (DENETIM.md). Omuz sayfalarında acil/erken başvuru işaretleri kullanıcıya soruldu; otur-kalk yüzdeleri doğal nedenlere bağlı ölüm. Çeviri tur103. Sonraki batch: tur104 (önce i18n/done içindeki en büyük numaraya bakın).
+
+16 Aralık 2026 (2): YENİ — uylukta-uyusma (cond80, diz), kompleks-bolgesel-agri-sendromu (cond81, genel), konusma-testi (self18; betikte görünür metin yok) + haberler IL_FRAIL, IL_EDAR, IL_PONS. Kayıt: reg_aralik4.py (idempotent; haber metni değişirse betikteki N1/N2 de değişmeli). lastReviewed artık sayfadaki "Son güncelleme" tarihinden üretilir (_reviewed); make_en data-href'i de EN adrese çevirir. Önden el açma-kapama çizimi: SV["el_ackapa"] (cond58). Ayrıntılar DENETIM.md'de. Çeviri tur104–105. Sonraki batch: tur106 (önce i18n/done içindeki en büyük numaraya bakın).
