@@ -7,10 +7,10 @@ def _ex(key, base, title, text, dose):
 
 # ------------------------------------------------------------------ PARKİNSON
 _ex("pd_sts", "sts", "Güçlü kalkış",
-    "Sağlam bir sandalyenin önüne oturun, ayaklarınızı biraz geriye alın. Burnunuz ayak parmaklarınızın üzerine gelecek kadar öne eğilin ve içinizden “bir, iki, kalk” diye sayarak tek hamlede, güçlü şekilde ayağa kalkın. Kontrollü oturun.",
+    "Sağlam bir sandalyenin ön kenarına oturun, ayaklarınızı biraz geriye alın. Burnunuz ayak parmaklarınızın üzerine gelecek kadar öne eğilin ve içinizden “bir, iki, kalk” diye sayarak tek hamlede, güçlü şekilde ayağa kalkın. Kontrollü oturun.",
     "10 tekrar, günde 2 kez")
 _ex("pd_bext", "bext", "Büyük esneme",
-    "Ayakta durun, ellerinizi belinizin arkasına koyun. Göğsünüzü açıp gövdenizi rahat ettiğiniz kadar geriye esnetin, gözleriniz ileriye baksın. Öne kapanan duruşa karşı iyi bir alışkanlıktır.",
+    "Ayakta durun, ellerinizi belinizin arkasına koyun. Göğsünüzü açıp gövdenizi rahat ettiğiniz kadar geriye esnetin, gözleriniz ileriye baksın.",
     "5–10 tekrar, gün içinde birkaç kez")
 _ex("pd_thor", "thor", "Göğüs kafesini açma",
     "Sırtı alçak bir sandalyeye oturun, ellerinizi ensenizde birleştirin. Dirseklerinizi iki yana açıp göğsünüzü tavana doğru kaldırın ve hafifçe geriye esneyin. Hareketi büyük ve yavaş yapın.",
@@ -22,13 +22,13 @@ _ex("pd_tandem", "tandem", "Topuk-parmak yürüyüşü",
     "Tezgâh boyunca, bir elinizle hafifçe tutunarak yürüyün; her adımda öndeki ayağın topuğunu arkadaki ayağın parmaklarının önüne koyun. Gözleriniz ileriye baksın.",
     "10 adım, 2–3 tur")
 _ex("pd_wshift", "wshift", "Ağırlık aktarma",
-    "Tezgâhın önünde, ayaklarınız omuz genişliğinde durun. Ağırlığınızı yavaşça sağ ayağınıza, sonra sol ayağınıza aktarın; ardından öne ve arkaya. Parkinson'da dönüşler ve adım başlatma için önemlidir.",
+    "Tezgâhın önünde, ayaklarınız omuz genişliğinde durun. Ağırlığınızı yavaşça sağ ayağınıza, sonra sol ayağınıza aktarın; ardından öne ve arkaya. Ağırlığı bir bacaktan ötekine aktarmak, yürürken donma olduğunda da önerilen yollardan biridir.",
     "Her yöne 10 kez")
 
 PD_FAQ = [
- ("Egzersiz Parkinson'un ilerlemesini yavaşlatır mı?", "Umut verici bulgular var ama henüz kesin değil. Yeni tanı almış ve ilaç kullanmayan 128 kişilik SPARX çalışmasında haftada 3 kez, maksimum kalp hızının %80–85'ine ulaşan koşu bandı egzersizi yapanların hareket puanı 6 ayda neredeyse değişmedi; egzersiz yapmayanlarda ise 3 puan kötüleşti. Bu bulgu daha büyük bir faz III çalışmasında (SPARX3) test ediliyor. 294 hastanın 7 yıla kadar izlendiği 2026 tarihli bir gözlem çalışmasında, haftada 8 saatten fazla orta ya da yüksek tempolu aktivite yapanlarda düşünme becerilerindeki gerileme ve hareket belirtilerindeki kötüleşme, 4 saatten az yapanlara göre daha yavaştı."),
- ("Hangi egzersiz en iyisi?", "154 çalışmayı inceleyen Cochrane derlemesi, egzersiz türleri arasında belirgin bir fark bulmadı: dans ile yürüme, denge ve günlük işlev eğitimi hareket belirtilerinde muhtemelen orta düzeyde fayda sağlıyor. Araştırmacılara göre asıl önemli olan egzersiz yapmak; tür ikinci planda. Keyif aldığınız ve düzenli yapabileceğiniz bir hareketi seçin."),
- ("Yürürken ayaklarım yere yapışıyor, ne yapabilirim?", "Buna donma denir. Durun, dik durup ağırlığınızı bir ayağınıza aktarın, sonra büyük bir adımla başlayın. Yere çizilmiş bir çizgiyi ya da ayağınızın önündeki hayali bir engeli adımlamayı düşünmek, içinizden ya da yüksek sesle ritim saymak ya da müzik dinlemek adım başlatmayı kolaylaştırabilir."),
+ ("Egzersiz Parkinson'un ilerlemesini yavaşlatır mı?", "Umut verici bulgular var ama henüz kesin değil. Yeni tanı almış ve ilaç kullanmayan 128 kişiyle yapılan üç gruplu SPARX çalışmasında, haftada ortalama yaklaşık 3 gün, maksimum kalp hızının %80–85'ine ulaşan koşu bandı egzersizi yapanların hareket puanı 6 ayda neredeyse değişmedi; alışık oldukları egzersiz düzenini sürdürenlerde (olağan bakım grubu) ise yaklaşık 3 puan kötüleşti. Bu erken aşama (faz II) çalışma, etkiyi kesin olarak kanıtlamak için değil, daha büyük bir çalışmaya değip değmeyeceğini görmek için yapıldı. Bunu sınamak için daha büyük bir faz III çalışması (SPARX3) başlatıldı. 294 hastanın 7 yıla kadar izlendiği 2026 tarihli bir gözlem çalışmasında, haftada 8 saatten fazla orta ya da yüksek tempolu aktivite yapanlarda düşünme becerilerindeki gerileme ve hareket belirtilerindeki kötüleşme, en çok 4 saat yapanlara göre daha yavaştı. Bu tür bir çalışma, farkın egzersizden kaynaklandığını kanıtlamaz."),
+ ("Hangi egzersiz en iyisi?", "154 çalışmayı inceleyen Cochrane derlemesi, egzersiz türleri arasında fark olduğuna dair az kanıt buldu: dans ile yürüme, denge ve günlük işlev eğitimi hareket belirtilerinde muhtemelen orta düzeyde fayda sağlıyor. Araştırmacılara göre egzersizin tam olarak hangi türde olduğu ikinci planda olabilir. Keyif aldığınız ve düzenli yapabileceğiniz bir hareketi seçin."),
+ ("Yürürken ayaklarım yere yapışıyor, ne yapabilirim?", "Buna donma denir. Durun, dik durup ağırlığınızı bir ayağınıza aktarın, sonra büyük bir adımla başlayın. Yere çizilmiş ya da hayalinizde canlandırdığınız bir çizginin üzerinden adım atmak, içinizden ya da yüksek sesle ritim saymak ya da müzik dinlemek adım başlatmayı kolaylaştırabilir."),
  ("Günün hangi saatinde egzersiz yapmalıyım?", "Genellikle ilaçlarınızın en iyi etki ettiği saatler egzersiz için en uygun zamandır; hareketleriniz daha rahat olur. Önemli olan haftanın çoğu günü düzenli hareket etmektir."),
 ]
 
@@ -38,7 +38,8 @@ PD_SRC = [
  "Schenkman M, Moore CG, Kohrt WM, et al. " + ext("https://jamanetwork.com/journals/jamaneurology/fullarticle/2664948", "Effect of high-intensity treadmill exercise on motor symptoms in patients with de novo Parkinson disease: a phase 2 randomized clinical trial") + ". JAMA Neurol. 2018;75(2):219-226.",
  "Osborne JA, Botkin R, Colon-Semenza C, et al. " + ext("https://academic.oup.com/ptj/article/102/4/pzab302/6485202", "Physical therapist management of Parkinson disease: a clinical practice guideline from the American Physical Therapy Association") + ". Phys Ther. 2022;102(4):pzab302.",
  "Van Bladel A, Herssens N, Bouche K, et al. " + ext("https://journals.sagepub.com/doi/abs/10.1177/02692155231158565", "Proportion of falls reported in persons with Parkinson's disease: a meta-analysis") + ". Clin Rehabil. 2023.",
- "Ryu D, et al. Neurology. 2026. doi:10.1212/WNL.0000000000218682. Özet: " + ext("https://www.healio.com/news/neurology/20261014/physical-activity-associated-with-slower-cognitive-motor-decline-in-parkinsons-disease", "Healio, 14 October 2026") + ".",
+ "Ryu D, et al. Neurology. 2026. doi:10.1212/WNL.0000000000218682. Özet: " + ext("https://www.healio.com/news/neurology/20261014/physical-activity-associated-with-slower-cognitive-motor-decline-in-parkinsons-disease", "Healio, 14 October 2026") + "; " + ext("https://www.aan.com/PressRoom/Home/PressRelease/5370", "American Academy of Neurology, 7 October 2026") + ".",
+ "Parkinson's Foundation. " + ext("https://www.parkinson.org/library/fact-sheets/freezing", "Freezing") + ". Fact sheet.",
 ]
 
 PD_BODY = f'''<header class="page">
@@ -46,8 +47,8 @@ PD_BODY = f'''<header class="page">
     <a class="back" href="bilgi.html">{BACK}Bilgi köşesi</a>
     <p class="eyebrow">Rehabilitasyon rehberi</p>
     <h1>Parkinson hastalığında egzersiz ve evde rehabilitasyon</h1>
-    <p class="lede">Parkinson ilerleyici bir hastalık; ama düzenli egzersiz, ilaç tedavisinin yanında hareket belirtilerini ve yaşam kalitesini iyileştirmenin en önemli yollarından biri. Araştırmaların ortak mesajı: hangi egzersizi seçtiğinizden çok, düzenli yapmanız önemli.</p>
-    <p class="meta">Son güncelleme: 24 Ekim 2026</p>
+    <p class="lede">Parkinson ilerleyici bir hastalık; ama düzenli egzersiz, ilaç tedavisinin yanında hareket belirtilerini ve yaşam kalitesini iyileştirmeye yardımcı olabilir. Geniş kapsamlı bir derlemeye göre birçok egzersiz türü yarar sağlayabilir; tam olarak hangisini seçtiğiniz ikinci planda olabilir.</p>
+    <p class="meta">Son güncelleme: 17 Aralık 2026</p>
   </div>
 </header>
 
@@ -56,7 +57,7 @@ PD_BODY = f'''<header class="page">
     <div class="wrap">
       <div class="stats">
         <div class="stat"><b>8,5 milyon</b><span>Dünyada Parkinson hastalığıyla yaşayan kişi (2019)</span></div>
-        <div class="stat"><b>2 kat</b><span>Son 25 yılda hastalığın yaygınlığındaki artış</span></div>
+        <div class="stat"><b>2 kat</b><span>Son 25 yılda hastalığın yaygınlığı yaklaşık iki katına çıktı</span></div>
         <div class="stat"><b>2'de 1</b><span>Parkinson hastalarında izlem süresince en az bir kez düşenler</span></div>
         <div class="stat"><b>154</b><span>Parkinson'da egzersizi inceleyen 2024 tarihli Cochrane derlemesindeki çalışma sayısı</span></div>
       </div>
@@ -87,10 +88,10 @@ PD_BODY = f'''<header class="page">
   <section>
     <div class="wrap">
       <h2>Egzersiz neden bu kadar önemli?</h2>
-      <p class="soft">154 çalışmayı ve 7.837 kişiyi kapsayan 2024 tarihli Cochrane derlemesinde dans ile yürüme, denge ve günlük işlev eğitiminin hareket belirtilerinde muhtemelen orta düzeyde fayda sağladığı, su içi egzersizin yaşam kalitesini belirgin şekilde iyileştirdiği görüldü. Egzersiz türleri arasında belirgin bir fark bulunmadı; araştırmacılara göre asıl önemli olan egzersiz yapmak.</p>
-      <p class="soft">Yoğunluk da önemli olabilir. Yeni tanı almış, henüz ilaç kullanmayan 128 kişilik SPARX çalışmasında haftada 3 kez, maksimum kalp hızının %80–85'ine ulaşan koşu bandı egzersizi yapan grubun hareket puanı 6 ayda neredeyse değişmedi; egzersiz yapmayanlarda ise 3 puan kötüleşti.</p>
+      <p class="soft">154 çalışmayı ve 7.837 kişiyi kapsayan 2024 tarihli Cochrane derlemesinde dans ile yürüme, denge ve günlük işlev eğitiminin hareket belirtilerinde muhtemelen orta düzeyde fayda sağladığı, su içi egzersizin de yaşam kalitesini muhtemelen büyük ölçüde iyileştirdiği görüldü. Egzersiz türleri arasında fark olduğuna dair az kanıt bulundu; araştırmacılara göre tam olarak hangi türün seçildiği ikinci planda olabilir.</p>
+      <p class="soft">Yoğunluk da önemli olabilir. Yeni tanı almış, henüz ilaç kullanmayan 128 kişiyle yapılan üç gruplu SPARX çalışmasında, haftada ortalama yaklaşık 3 gün, maksimum kalp hızının %80–85'ine ulaşan koşu bandı egzersizi yapan grubun hareket puanı 6 ayda neredeyse değişmedi; alışık oldukları egzersiz düzenini sürdüren olağan bakım grubunda ise yaklaşık 3 puan kötüleşti. Orta yoğunlukta egzersiz yapan üçüncü grupta kötüleşme yaklaşık 2 puandı.</p>
       <div class="callout">
-        <p>ABD Fizyoterapi Derneği'nin 2022 kılavuzu aerobik egzersiz, kuvvet ve denge eğitimi, yürürken ritim ya da yere çizgi gibi dış uyaranların kullanımı, günlük işlere yönelik eğitim ve gerektiğinde uzaktan rehabilitasyonu içeren bir fizyoterapi yaklaşımı öneriyor.</p>
+        <p>ABD Fizyoterapi Derneği'nin 2022 kılavuzu aerobik egzersiz, kuvvet ve denge eğitimi, yürürken ritim ya da yere çizgi gibi dış uyaranların kullanımı ve günlük işlere yönelik eğitimi içeren bir fizyoterapi yaklaşımı öneriyor; uzaktan rehabilitasyonu ise daha zayıf kanıtla bir seçenek olarak sunuyor.</p>
       </div>
     </div>
   </section>

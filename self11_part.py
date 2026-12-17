@@ -225,10 +225,10 @@ ST_ROWS = "\n".join(
     for q, lab in ST_Q)
 
 ST_FAQ = [
- ("Bu sonuçlar ne kadar güvenilir?", "Hesaplayıcı, 16 çalışmadan bir milyondan fazla yetişkinin verisini aynı yöntemle yeniden analiz eden ve The Lancet’te yayımlanan bir meta-analize dayanıyor. Ancak bunlar gözlem çalışmaları: oturmanın ya da hareketsizliğin ölüme yol açtığını kanıtlamıyor. Oturma ve hareket süreleri çoğunlukla kişilerin kendi beyanıyla ölçüldü; katılımcıların çoğu 45 yaş üzerindeydi ve Batı Avrupa, ABD ya da Avustralya’da yaşıyordu. Sonuçları kişisel bir risk hesabı olarak değil, genel bir yol gösterici olarak okuyun. Başka bir meta-analizde de, hareket düzeyinden bağımsız olarak, günde yaklaşık 6–8 saati aşan toplam oturma ve 3–4 saati aşan televizyon süresiyle ölüm riskindeki artış belirginleşiyordu."),
+ ("Bu sonuçlar ne kadar güvenilir?", "Hesaplayıcı, 16 çalışmadan bir milyondan fazla yetişkinin verisini aynı yöntemle yeniden analiz eden ve The Lancet’te yayımlanan bir meta-analize dayanıyor. Oturma süresi verisi bu çalışmaların 13’ünden, televizyon verisi 6’sından geldi. Ancak bunlar gözlem çalışmaları: oturmanın ya da hareketsizliğin ölüme yol açtığını kanıtlamıyor. Oturma ve hareket süreleri çoğunlukla kişilerin kendi beyanıyla ölçüldü; katılımcıların çoğu 45 yaş üzerindeydi ve Batı Avrupa, ABD ya da Avustralya’da yaşıyordu. Sonuçları kişisel bir risk hesabı olarak değil, genel bir yol gösterici olarak okuyun. Başka bir meta-analizde de, hareket düzeyinden bağımsız olarak, günde yaklaşık 6–8 saati aşan toplam oturma ve 3–4 saati aşan televizyon süresiyle hayati riskteki artış belirginleşiyordu."),
  ("Orta tempolu hareket ne demek?", "Araştırmada orta yoğunluk, örneğin saatte yaklaşık 5,6 km hızla tempolu yürümek ya da saatte 16 km hızla bisiklet sürmek gibi etkinliklerdi. Dakikada yaklaşık 100 adımlık bir yürüyüş de orta yoğunluğa karşılık gelir."),
  ("Neden televizyon ayrıca soruluyor?", "Aynı araştırmada televizyon izleme süresi ayrıca incelendi. Günde 3 saat ve üzeri televizyon izlemek, en hareketli grup dışında daha yüksek riskle ilişkiliydi; günde 5 saat ve üzeri izlemek ise en hareketli grupta bile riskte artışla ilişkiliydi."),
- ("Hareket ölçerle yapılan araştırmalar ne gösteriyor?", "Hareket ölçer takan 44.000’den fazla orta yaşlı ve yaşlı yetişkinin verisini birleştiren 2020 tarihli bir meta-analizde, günde yaklaşık 30–40 dakika orta ya da yüksek yoğunlukta hareket, uzun oturmayla ilişkili ölüm riskindeki artışı azaltıyordu; bu süre, kişilerin kendi beyanına dayanan önceki tahminlerden kısaydı. Dünya Sağlık Örgütü de 2020 kılavuzunda oturma süresini azaltmayı ve yerine hangi yoğunlukta olursa olsun hareket koymayı öneriyor; çok oturanların önerilen hareket miktarının üzerine çıkmaya çalışmasını tavsiye ediyor."),
+ ("Hareket ölçerle yapılan araştırmalar ne gösteriyor?", "Hareket ölçer takan 44.000’den fazla orta yaşlı ve yaşlı yetişkinin verisini birleştiren 2020 tarihli bir meta-analizde, günde yaklaşık 30–40 dakika orta ya da yüksek yoğunlukta hareket, uzun oturmayla ilişkili hayati riskteki artışın daha küçük olmasıyla bağlantılıydı; bu süre, kişilerin kendi beyanına dayanan önceki tahminlerden kısaydı. Dünya Sağlık Örgütü de 2020 kılavuzunda oturma süresini azaltmayı ve yerine hangi yoğunlukta olursa olsun hareket koymayı öneriyor; çok oturanların önerilen hareket miktarının üzerine çıkmaya çalışmasını tavsiye ediyor."),
  ("Günde 60 dakikaya nasıl ulaşırım?", "Bu hareketin tek seferde yapılması gerekmez. Örneğin işe giderken 20 dakika tempolu yürüyüş, öğle arasında 15 dakika ve akşam 25 dakika yürüyüş ya da bisiklet. Uzun oturmaları sık sık bölmek de önerilir; mola zamanlayıcısı ve tempolu yürüyüş metronomu yardımcı olabilir."),
 ]
 
@@ -237,8 +237,8 @@ ST_BODY = f'''<header class="page">
     <a class="back" href="bilgi.html">{BACK}Bilgi köşesi</a>
     <p class="eyebrow">Kendine iyi bak</p>
     <h1>Günlük oturma süresi hesaplayıcısı</h1>
-    <p class="lede">Günde kaç saat oturuyorsunuz? Bir milyondan fazla kişinin verisini inceleyen büyük bir araştırma, uzun oturmanın sağlık üzerindeki olumsuz etkisinin, ne kadar hareket ettiğinize göre çok değiştiğini gösterdi: günde 60–75 dakika orta tempolu hareket edenlerde, günde 8 saatten fazla oturmak bile ölüm riskinde belirgin bir artışla ilişkili değildi. Oturma ve hareket sürelerinizi girin, araştırmada sizinkine benzer gruptaki kişilerde ne bulunduğunu görün.</p>
-    <p class="meta">Son güncelleme: 19 Ekim 2026</p>
+    <p class="lede">Günde kaç saat oturuyorsunuz? Bir milyondan fazla kişinin verisini inceleyen büyük bir araştırma, uzun oturmayla hayati risk arasındaki ilişkinin, ne kadar hareket edildiğine göre çok değiştiğini gösterdi: günde 60–75 dakika orta tempolu hareket edenlerde, günde 8 saatten fazla oturmak bile bu riskte belirgin bir artışla ilişkili değildi. Oturma ve hareket sürelerinizi girin, araştırmada sizinkine benzer gruptaki kişilerde ne bulunduğunu görün.</p>
+    <p class="meta">Son güncelleme: 17 Aralık 2026</p>
   </div>
 </header>
 
@@ -247,8 +247,8 @@ ST_BODY = f'''<header class="page">
     <div class="wrap">
       <div class="stats">
         <div class="stat"><b>1 milyon</b><span>16 çalışmada incelenen yetişkin sayısı</span></div>
-        <div class="stat"><b>60–75 dk</b><span>Bu kadar orta tempolu hareket edenlerde uzun oturma, ölüm riskinde belirgin bir artışla ilişkili değildi</span></div>
-        <div class="stat"><b>%59</b><span>En az hareket edip günde 8 saatten fazla oturanlarda, en hareketli ve en az oturanlara göre ölüm riski artışı</span></div>
+        <div class="stat"><b>60–75 dk</b><span>Bu kadar orta tempolu hareket edenlerde uzun oturma, hayati riskte belirgin bir artışla ilişkili değildi</span></div>
+        <div class="stat"><b>%59</b><span>En az hareket edip günde 8 saatten fazla oturanlarda, en hareketli ve en az oturanlara göre hayati riskteki artış</span></div>
         <div class="stat"><b>4’te 3</b><span>Katılımcılardan günde 60–75 dakikaya ulaşamayanların oranı</span></div>
       </div>
     </div>
@@ -275,7 +275,7 @@ ST_BODY = f'''<header class="page">
             </div>
           </div>
           <div class="bt-out">
-            <p class="lbl">Araştırmada, aynı hareket grubunda en az oturanlara (4 saatten az) göre ölüm riskindeki fark</p>
+            <p class="lbl">Araştırmada, aynı hareket grubunda en az oturanlara (4 saatten az) göre hayati riskteki fark</p>
             <table class="st-tab" id="st-tab">
               <thead><tr><th scope="col"></th>{"".join(f'<th scope="col">{c}</th>' for c in ST_COLS)}</tr></thead>
               <tbody>
@@ -298,14 +298,17 @@ ST_BODY = f'''<header class="page">
           <span data-k="q3">Hareket grubunuz: günde yaklaşık 50–65 dakika</span>
           <span data-k="q4">Hareket grubunuz: en hareketliler (günde 60–75 dakika ve üzeri)</span>
           <span data-k="ref">Bu grupta en az oturanlarla aynı düzeydesiniz.</span>
-          <span data-k="sig">Sizinkine benzer hareket düzeyindeki kişilerde bu kadar oturmak, 4 saatten az oturmaya göre ölüm riskinde yaklaşık %{{p}} artışla ilişkiliydi.</span>
-          <span data-k="ns">Sizinkine benzer hareket düzeyindeki kişilerde bu kadar oturmak, ölüm riskinde istatistiksel olarak anlamlı bir artışla ilişkili değildi.</span>
+          <span data-k="ref1">Az oturuyorsunuz; ancak araştırmada en az hareket edenlerde, günde 4 saatten az otursalar bile hayati risk, en hareketli gruba göre yaklaşık %27 daha yüksekti.</span>
+          <span data-k="ref2">Az oturuyorsunuz; ancak araştırmada bu hareket grubunda, günde 4 saatten az oturanlarda bile hayati risk, en hareketli gruba göre yaklaşık %12 daha yüksekti.</span>
+          <span data-k="sig">Sizinkine benzer hareket düzeyindeki kişilerde bu kadar oturmak, 4 saatten az oturmaya göre hayati riskte yaklaşık %{{p}} artışla ilişkiliydi.</span>
+          <span data-k="ns">Sizinkine benzer hareket düzeyindeki kişilerde bu kadar oturmak, hayati riskte istatistiksel olarak anlamlı bir artışla ilişkili değildi.</span>
           <span data-k="tv0">Günde 1 saatten az televizyon izlemek, karşılaştırmanın temel alındığı gruptur.</span>
-          <span data-k="tvs">Televizyon: aynı hareket grubunda günde 1 saatten az izleyenlere göre ölüm riskinde yaklaşık %{{p}} artış.</span>
+          <span data-k="tvs">Televizyon: aynı hareket grubunda günde 1 saatten az izleyenlere göre hayati riskte yaklaşık %{{p}} artış.</span>
           <span data-k="tvn">Televizyon: aynı hareket grubunda belirgin bir fark görülmedi.</span>
           <span data-k="gap">Günde 60 dakikaya ulaşmak için {{m}} dakika daha orta tempolu hareket gerekiyor.</span>
-          <span data-k="ok">Günlük hareket süreniz, uzun oturmanın etkisini dengeleyen düzeyde.</span>
-          <span data-k="none">Fark yok</span>
+          <span data-k="ok">Araştırmada günde bu kadar hareket edenlerde uzun oturma, hayati riskte belirgin bir artışla ilişkili değildi.</span>
+          <span data-k="oktv">Ancak günde 5 saat ve üzeri televizyon izlemek, en hareketli grupta da daha yüksek hayati riskle ilişkiliydi.</span>
+          <span data-k="none">Belirgin fark yok</span>
         </div>
       </div>
       <p class="count">Girdiğiniz değerler hiçbir yere gönderilmez ve kaydedilmez.</p>
@@ -317,14 +320,14 @@ ST_BODY = f'''<header class="page">
       <div>
         <h2>Oturmayı nasıl azaltırım?</h2>
         <ul class="dots">
-          <li>Uzun oturmaları sık sık bölün: her yarım saatte birkaç dakika kalkıp yürüyün.</li>
+          <li>Uzun oturmaları sık sık bölün: pratik bir hedef olarak yarım saatte bir kalkıp birkaç dakika yürüyebilirsiniz.</li>
           <li>Telefonla konuşurken ayağa kalkın ya da yürüyün.</li>
           <li>Kısa mesafeleri yürüyerek ya da bisikletle gidin.</li>
           <li>Televizyon izlerken reklam aralarında kalkın.</li>
         </ul>
       </div>
       <div>
-        <h2>Yardımcı araçlar</h2>
+        <h2>Yararlanabileceğiniz araçlar</h2>
         <ul class="dots">
           <li><a href="mola-zamanlayicisi.html">Masa başı mola zamanlayıcısı</a>: oturma molalarınızı hatırlatır.</li>
           <li><a href="tempolu-yuruyus.html">Tempolu yürüyüş metronomu</a>: yürüyüşünüzü orta tempoya taşır.</li>
@@ -351,6 +354,7 @@ ST_BODY = f'''<header class="page">
         "Bull FC, Al-Ansari SS, Biddle S, et al. " + ext("https://bjsm.bmj.com/content/54/24/1451", "World Health Organization 2020 guidelines on physical activity and sedentary behaviour") + ". Br J Sports Med. 2020;54(24):1451–1462.",
         "MRC Epidemiology Unit, University of Cambridge. " + ext("https://www.epi.ims.cam.ac.uk/blog/2016/07/28/hour-moderate-exercise-day-enough-counter-health-risks-prolonged-sitting/", "An hour of moderate exercise a day enough to counter health risks from prolonged sitting") + ". 28 July 2016.",
         "Patterson R, McNamara E, Tainio M, et al. " + ext("https://researchonline.lshtm.ac.uk/id/eprint/4647208", "Sedentary behaviour and risk of all-cause, cardiovascular and cancer mortality, and incident type 2 diabetes: a systematic review and dose response meta-analysis") + ". Eur J Epidemiol. 2018;33(9):811–829.",
+        "Tudor-Locke C, Han H, Aguiar EJ, et al. " + ext("https://bjsm.bmj.com/content/52/12/776", "How fast is fast enough? Walking cadence (steps/min) as a practical estimate of intensity in adults: a narrative review") + ". Br J Sports Med. 2018;52(12):776–788.",
       ])}
     </div>
   </section>
@@ -374,10 +378,10 @@ ST_JS = '''<script>
     var v = SIT[q][c], p = Math.round((v - 1) * 100);
     $('st-grp').textContent = S[q];
     $('st-big').textContent = c === 0 ? '–' : SIG[q][c] ? pc(p) : S.none;
-    $('st-txt').textContent = c === 0 ? S.ref : SIG[q][c] ? fill(S.sig, {p: p}) : S.ns;
+    $('st-txt').textContent = c === 0 ? (q === 'q1' ? S.ref1 : q === 'q2' ? S.ref2 : S.ref) : SIG[q][c] ? fill(S.sig, {p: p}) : S.ns;
     var t = TV[q][tv];
     $('st-tvtxt').textContent = tv === 0 ? S.tv0 : TVS[q][tv] ? fill(S.tvs, {p: Math.round((t - 1) * 100)}) : S.tvn;
-    $('st-gap').textContent = m >= 60 ? S.ok : fill(S.gap, {m: 60 - m});
+    $('st-gap').textContent = m >= 60 ? S.ok + (tv === 3 ? ' ' + S.oktv : '') : fill(S.gap, {m: 60 - m});
   }
   $('st-sit').addEventListener('input', paint); $('st-mov').addEventListener('input', paint);
   $('st-tv').addEventListener('click', function(e){
