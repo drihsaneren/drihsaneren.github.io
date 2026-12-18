@@ -28,8 +28,8 @@ SELF10_CSS = SELF9_CSS + """
 # ------------------------------------------------------------------ 1 · PELVİK TABAN ZAMANLAYICISI
 PF_FAQ = [
  ("Pelvik taban egzersizleri kimler için?", "Kadınlar ve erkekler için. Öksürürken, hapşırırken ya da gülerken idrar kaçırma, sık ve ani tuvalete gitme isteği, doğum sonrası dönem ve prostat ameliyatı sonrası bu egzersizlerin en sık önerildiği durumlardır. Bir ameliyat, doğum ya da tedavi geçirdiyseniz ekibinizin size özel önerileri olabilir; önce onlara uyun."),
- ("İşe yarıyor mu?", "Evet. 31 randomize çalışmayı ve 1.817 kadını kapsayan bir Cochrane derlemesinde, öksürük ve zorlanmayla idrar kaçırma yaşayan kadınlarda pelvik taban egzersizi yapanların %56’sı iyileştiğini bildirdi; egzersiz yapmayanlarda bu oran %6’ydı. İyileşme ya da belirgin düzelme bildirenlerin oranı ise %74’e karşı %11’di. Derleme yalnızca kadınlarda yapıldı ve çoğu çalışmanın izlem süresi bir yıldan kısaydı."),
- ("Ne zaman fark ederim?", "Kasların güçlenmesi zaman alır: en az 3 ay düzenli çalışın. İngiltere’nin ulusal sağlık kılavuzu NICE de öksürük ve zorlanmayla ya da karışık tipte idrar kaçırması olan kadınlara, bir fizyoterapistin gözetiminde en az 3 ay sürecek bir pelvik taban programı öneriyor. Başta yalnızca birkaç saniye tutabiliyor ya da birkaç tekrar yapabiliyorsanız sorun değil; devam edin ve kademeli artırın."),
+ ("İşe yarıyor mu?", "Evet. 31 randomize çalışmayı ve 1.817 kadını kapsayan bir Cochrane derlemesinde, öksürük ve zorlanmayla idrar kaçırma yaşayan kadınlarda pelvik taban egzersizi yapanların %56’sı şikâyetinin tamamen geçtiğini bildirdi; egzersiz yapmayanlarda bu oran %6’ydı (4 çalışma, 165 kadın). Şikâyeti tamamen geçen ya da azalanların oranı ise %74’e karşı %11’di (3 çalışma, 242 kadın). Derleme yalnızca kadınlarda yapıldı ve çoğu çalışmanın izlem süresi bir yıldan kısaydı."),
+ ("Ne zaman fark ederim?", "Kasların güçlenmesi zaman alır: en az 3 ay düzenli çalışın. İngiltere’de ulusal sağlık kılavuzlarını hazırlayan kurum olan NICE de öksürük ve zorlanmayla ya da karışık tipte idrar kaçırması olan kadınlara, bir fizyoterapistin gözetiminde en az 3 ay sürecek bir pelvik taban programı öneriyor. Başta yalnızca birkaç saniye tutabiliyor ya da birkaç tekrar yapabiliyorsanız sorun değil; devam edin ve kademeli artırın."),
  ("Kasları doğru çalıştırdığımı nasıl anlarım?", "Bir elinizi anüs ile cinsel organlar arasındaki bölgeye (perine) koyun: kasları sıktığınızda bu bölge elinizden uzaklaşacak şekilde yukarı kalkmalı. Kalçanızı, uyluklarınızı ya da çenenizi sıkmayın, nefesinizi tutmayın ve karnınızı içeri çekmeyin."),
 ]
 
@@ -38,8 +38,8 @@ PF_BODY = f'''<header class="page">
     <a class="back" href="bilgi.html">{BACK}Bilgi köşesi</a>
     <p class="eyebrow">Kendine iyi bak</p>
     <h1>Pelvik taban egzersiz zamanlayıcısı</h1>
-    <p class="lede">Pelvik taban kasları mesaneyi ve bağırsağı destekler; güçlü olduklarında öksürürken, hapşırırken ya da bir şey kaldırırken idrar kaçırma azalır. Bu egzersizler kadınlar ve erkekler için. Zamanlayıcı size ne zaman sıkıp ne zaman gevşeyeceğinizi sesle ve görüntüyle söyler; günde 3–4 seansı birkaç dakikada tamamlarsınız.</p>
-    <p class="meta">Son güncelleme: 19 Ekim 2026</p>
+    <p class="lede">Pelvik taban kasları mesaneyi ve bağırsağı destekler; bu kasları güçlendirmek öksürürken, hapşırırken ya da bir şey kaldırırken idrar kaçırmayı azaltmaya yardım edebilir. Bu egzersizler kadınlar ve erkekler için. Zamanlayıcı size ne zaman sıkıp ne zaman gevşeyeceğinizi sesle ve görüntüyle söyler; bir seans, seçtiğiniz ayarlara göre yaklaşık 1–4 dakika sürer.</p>
+    <p class="meta">Son güncelleme: 18 Aralık 2026</p>
   </div>
 </header>
 
@@ -183,7 +183,7 @@ PF_BODY = f'''<header class="page">
         "St George’s University Hospitals NHS Foundation Trust, Physiotherapy. " + ext("https://www.stgeorges.nhs.uk/wp-content/uploads/2026/05/PHY_PFEA_01.pdf", "Pelvic floor exercises for all") + ". PHY_PFEA_01, May 2026.",
         "St George’s University Hospitals NHS Foundation Trust, Pelvic Health Physiotherapy. " + ext("https://www.stgeorges.nhs.uk/wp-content/uploads/2025/05/PHP_PFR.pdf", "Pelvic floor muscle overactivity") + ". PHP_PFR_04, May 2025.",
         "NICE. " + ext("https://www.nice.org.uk/guidance/ng210/chapter/Recommendations", "Pelvic floor dysfunction: prevention and non-surgical management") + ". NICE guideline NG210, December 2021.",
-        "NICE. " + ext("https://www.nice.org.uk/guidance/ng123", "Urinary incontinence and pelvic organ prolapse in women: management") + ". NICE guideline NG123, 2019",
+        "NICE. " + ext("https://www.nice.org.uk/guidance/ng123", "Urinary incontinence and pelvic organ prolapse in women: management") + ". NICE guideline NG123, 2019.",
         "Dumoulin C, Cacciari LP, Hay-Smith EJC. Pelvic floor muscle training versus no treatment, or inactive control treatments, for urinary incontinence in women. Cochrane Database Syst Rev. 2018;(10):CD005654. Özet: " + ext("https://evidence.nihr.ac.uk/alert/pelvic-floor-muscle-training-can-improve-symptoms-of-urinary-incontinence/", "NIHR Evidence, 2 January 2019") + ".",
       ])}
     </div>
@@ -203,7 +203,7 @@ PF_JS = '''<script>
     $(id).addEventListener('click', function(e){
       var b = e.target.closest('button'); if (!b || run) return;
       this.querySelectorAll('button').forEach(function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
-      counts(0, 0);
+      if (plan.length) reset(); else counts(0, 0);
     });
   });
   function load(){ try { return JSON.parse(localStorage.getItem(KEY)) || {d: {}}; } catch (e) { return {d: {}}; } }
@@ -260,15 +260,17 @@ PF_JS = '''<script>
       orb.classList.remove('up'); $('pf-phase').textContent = S.paused; $('pf-cue').textContent = S.pausedc;
       this.textContent = S.start; this.classList.remove('stop'); return;
     }
-    run = true; wake(true); this.textContent = S.stop; this.classList.add('stop');
+    run = true; wake(true); paintDays(); this.textContent = S.stop; this.classList.add('stop');
     if (!plan.length){ plan = build(); enter(0); } else { t0 = performance.now(); show(plan[idx]); }
     clearInterval(iv); iv = setInterval(tick, 100); tick();
   });
-  $('pf-reset').addEventListener('click', function(){
+  function reset(){
     clearInterval(iv); iv = null; run = false; wake(false); plan = []; orb.classList.remove('up', 'fast');
     $('pf-sec').textContent = '–'; $('pf-phase').textContent = S.ready; $('pf-cue').textContent = S.readyc;
     $('pf-go').textContent = S.start; $('pf-go').classList.remove('stop'); counts(0, 0);
-  });
+  }
+  $('pf-reset').addEventListener('click', reset);
+  document.addEventListener('visibilitychange', function(){ if (!document.hidden) paintDays(); });
   counts(0, 0); paintDays();
   window.__pf = {st: function(){ return [run, idx, plan.length, plan[idx] && plan[idx][0]]; }, skip: function(){ left = 0; }};
 })();

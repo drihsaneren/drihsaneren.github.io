@@ -3,16 +3,25 @@
 # slump, bridge, abd, sideplank, hext mevcut anahtarlar (çevirileri hazır); piriformis germe bu sayfaya özel.
 
 _ex2("pi_str", "k2c", "Piriformis germe", "Sırtüstü yatın, dizleriniz bükülü olsun. Ağrılı tarafınızın ayak bileğini diğer dizinizin üzerine koyun (4 rakamı gibi). Alttaki uyluğunuzu iki elinizle tutup göğsünüze doğru yavaşça çekin; ağrılı kalçanızın arkasında hafif bir gerilme hissedin. Uyuşma ya da karıncalanma artarsa bırakın.", "30 saniye tutun, 3 tekrar")
+# Üstten görünüş: ağrılı bacak (vurgulu) 4 rakamı gibi diğer dizin üzerinde; eller alttaki uyluğu göğse çeker.
+def _pi4(k, d):  # k: göğse çekme miktarı
+    return {"o": f"M67 62 L70 {88-k} L70 {106-k}", "h": f"M53 62 L30 {80-k} L74 {84-k}",
+            "a": f"M47 32 L42 52 L64 {76-k}", "b": f"M73 32 L84 50 L75 {76-k}"}[d]
+def _pi_p(d, cls): return f'<path class="{cls}" d="{_pi4(0, d)}">{anim_d(_pi4(0, d) + ";" + _pi4(14, d) + ";" + _pi4(0, d))}</path>'
+SV["pi_str"] = fig('<rect x="20" y="3" width="80" height="114" rx="6" fill="none" stroke="#B9CBC6" stroke-width="2"/>'
+    '<circle class="hd" cx="60" cy="16" r="7"/><path class="fig" d="M47 32 H73 M60 25 V62 M53 62 H67"/>'
+    + _pi_p("o", "fig") + _pi_p("a", "fig") + _pi_p("b", "fig") + _pi_p("h", "fig hl"), "Piriformis germe, üstten görünüş")
+_ex2("pi_abd", "abd", "Yan yatarak bacak kaldırma", "Yan yatın, alttaki dizinizi hafifçe bükün. Üstteki bacağınızı dizi düz, ayak ucu öne bakacak şekilde yukarı kaldırın ve yavaşça indirin.", "Her iki yana 10–15 tekrar")
 
 PI_FAQ = [
- ("Siyatik ile piriformis sendromu aynı şey mi?", "Hayır. Siyatik, siyatik sinir boyunca bacağa yayılan ağrının adıdır ve en sık nedeni bel fıtığıdır. Piriformis sendromunda ise sinirin kalçadaki piriformis kası tarafından sıkıştırıldığı düşünülür; ortopedi pratiğinde siyatik ağrılarının yaklaşık %1’i ya da daha azının bu nedenle olduğu tahmin ediliyor. Bel fıtığı için bel fıtığı rehberimize bakabilirsiniz."),
+ ("Siyatik ile piriformis sendromu aynı şey mi?", "Hayır. Siyatik, siyatik sinir boyunca bacağa yayılan ağrının adıdır ve en sık nedeni bel fıtığıdır. Piriformis sendromunda ise sinirin kalçadaki piriformis kası tarafından sıkıştırıldığı düşünülür; 2010’daki bir derlemenin yazarları ortopedi pratiğinde siyatik ağrılarının %1’inin ya da daha azının bu nedenle olduğunu tahmin ediyor, ancak tahminler çalışmadan çalışmaya değişiyor. Bel fıtığı için bel fıtığı rehberimize bakabilirsiniz."),
  ("Uzun oturmak kötüleştirir mi?", "Oturunca, özellikle sert bir sandalyede artan ağrı bu sendromun tipik özelliklerindendir. Uzun süre oturmanız gerekiyorsa sık sık kalkıp hareket edebilir, sert yüzeyler yerine daha yumuşak bir yüzeyde oturmayı deneyebilirsiniz."),
- ("Hangi test tanı koydurur?", "Tek başına tanı koyduran bir test yok. Muayenede kullanılan pek çok test tanımlanmış, ancak doğrulukları henüz bilinmiyor. Tanı, belirtiler ve muayene bulguları birlikte değerlendirilerek ve bel kaynaklı nedenler de düşünülerek konur."),
+ ("Hangi test tanı koydurur?", "Tek başına tanı koyduran bir test yok. Muayenede kullanılan pek çok test tanımlanmış, ancak ne kadar doğru sonuç verdikleri konusunda henüz kesin bir sonuca varılamıyor. Tanı, belirtiler ve muayene bulguları birlikte değerlendirilerek ve bel kaynaklı nedenler de düşünülerek konur."),
  ("İğne ya da ameliyat gerekir mi?", "Çoğu zaman egzersiz ve etkinliği düzenlemekle başlanır. Bazı durumlarda kortizon iğnesi yardımcı olabilir; ameliyat ise çok nadiren gerekir."),
 ]
 
 PI_SRC = [
- "Hopayian K, Song F, Riera R, Sambandan S. The clinical features of the piriformis syndrome: a systematic review. Eur Spine J. 2010;19(12):2095–2109. " + ext("https://ueaeprints.uea.ac.uk/id/eprint/34961/", "ueaeprints.uea.ac.uk") + ".",
+ "Hopayian K, Song F, Riera R, Sambandan S. The clinical features of the piriformis syndrome: a systematic review. Eur Spine J. 2010;19(12):2095–2109. " + ext("https://pmc.ncbi.nlm.nih.gov/articles/PMC2997212", "PMC2997212") + ". Tam rapor: " + ext("https://ueaeprints.uea.ac.uk/id/eprint/34961/1/PS_SR_Full_report.pdf", "ueaeprints.uea.ac.uk") + ".",
  "Hopayian K, Danielyan A. Four symptoms define the piriformis syndrome: an updated systematic review of its clinical features. Eur J Orthop Surg Traumatol. 2018;28(2):155–164. " + ext("https://ueaeprints.uea.ac.uk/id/eprint/92822", "ueaeprints.uea.ac.uk") + ".",
  "Martin HD, Reddy M, Gómez-Hoyos J. " + ext("https://doi.org/10.1093/jhps/hnv029", "Deep gluteal syndrome") + ". J Hip Preserv Surg. 2015;2(2):99–107.",
  "NHS Lothian. " + ext("https://policyonline.nhslothian.scot/wp-content/uploads/2025/02/Piriformis-Syndrome.pdf", "Piriformis syndrome") + ". January 2025.",
@@ -24,8 +33,8 @@ PI_BODY = f'''<header class="page">
     <a class="back" href="bilgi.html">{BACK}Bilgi köşesi</a>
     <p class="eyebrow">Hastalık rehberi</p>
     <h1>Piriformis sendromu</h1>
-    <p class="lede">Piriformis, kalçanın derininde, bacağı dışa döndüren bir kastır; siyatik sinir bu kasın yakınından, bazen de içinden geçer. Piriformis sendromunda sinirin bu kas tarafından sıkıştırıldığı düşünülür. Kalçada, oturunca artan ve bacağın arkasına yayılabilen bir ağrıya yol açar. Tartışmalı bir tanıdır: siyatik ağrısının çok daha sık nedeni bel fıtığıdır.</p>
-    <p class="meta">Son güncelleme: 27 Ekim 2026</p>
+    <p class="lede">Piriformis, kalçanın derininde, bacağı dışa döndüren bir kastır; siyatik sinir bu kasın yakınından, bazen de içinden geçer. Piriformis sendromunda sinirin bu kas tarafından sıkıştırıldığı düşünülür. Bu sendrom, kalçada oturunca artan ve bacağın arkasına yayılabilen bir ağrıyla kendini gösterir. Tartışmalı bir tanıdır; siyatik ağrısı çok daha sık olarak bel fıtığından kaynaklanır.</p>
+    <p class="meta">Son güncelleme: 18 Aralık 2026</p>
   </div>
 </header>
 
@@ -33,9 +42,9 @@ PI_BODY = f'''<header class="page">
   <section>
     <div class="wrap">
       <div class="stats">
-        <div class="stat"><b>≤ %1</b><span>Ortopedi pratiğinde siyatik ağrıları içinde piriformis sendromunun tahmini payı</span></div>
-        <div class="stat"><b>4 bulgu</b><span>Tanıyı en çok destekleyenler: kalça ağrısı, oturunca artma, kalçada basınca hassasiyet, kası geren hareketlerle ağrı</span></div>
-        <div class="stat"><b>55 çalışma</b><span>2010’daki sistematik derlemede incelendi; kanıtların çoğu olgu sunumu</span></div>
+        <div class="stat"><b>≤ %1</b><span>2010’daki derlemenin yazarlarına göre ortopedi pratiğinde siyatik ağrıları içindeki payı; tahminler çalışmadan çalışmaya değişiyor</span></div>
+        <div class="stat"><b>4 bulgu</b><span>En sık bildirilenler: kalça ağrısı, oturunca artma, kalçada basınca hassasiyet, kası geren hareketlerle ağrı</span></div>
+        <div class="stat"><b>55 çalışma</b><span>2010’daki sistematik derlemede incelendi; konudaki yayınların çoğu olgu serisi ve anlatı derlemesi</span></div>
         <div class="stat"><b>30 saniye</b><span>Germe egzersizlerinde önerilen bekleme süresi</span></div>
       </div>
     </div>
@@ -70,13 +79,13 @@ PI_BODY = f'''<header class="page">
     <div class="wrap two">
       <div>
         <h2>Tanı neden zor?</h2>
-        <p class="soft">2010’da 55 çalışmayı inceleyen sistematik derlemede kanıtların çoğu olgu sunumları ve derlemelerden oluşuyordu. En sık bildirilen dört bulgu kalça ağrısı, kalçada siyatik çentik üzerinde basınca hassasiyet, oturunca artan ağrı ve piriformis kasını geren hareketlerle ortaya çıkan ağrıydı.</p>
-        <p class="soft">2018’deki güncel derlemeye göre muayene testlerinin doğruluğu henüz bilinmiyor; düz bacak kaldırma testinin normal çıkması bu tanıyı dışlamıyor.</p>
+        <p class="soft">2010’da 55 çalışmayı inceleyen sistematik derlemeye göre bu konudaki yayınlar çoğunlukla olgu serilerinden ve anlatı türünde derlemelerden oluşuyor. En sık bildirilen dört bulgu kalça ağrısı, kalçada siyatik çentik üzerinde basınca hassasiyet, oturunca artan ağrı ve piriformis kasını geren hareketlerle ortaya çıkan ağrıydı.</p>
+        <p class="soft">2018’deki güncel derlemeye göre eldeki çalışmalardan belirtilerin ve muayene testlerinin ne kadar doğru sonuç verdiği konusunda bir sonuca varılamıyor; düz bacak kaldırma testinin normal çıkması bu tanıyı dışlamıyor.</p>
         <p class="soft">Siyatik sinir kalçanın derininde yalnızca piriformis kasıyla değil; başka kaslar, lifli bantlar ya da damarlarla da sıkışabilir. Bu yüzden uzmanlar bugün bu tabloyu daha geniş bir adla, “derin gluteal sendrom” olarak ele almayı tercih ediyor.</p>
       </div>
       <div>
         <h2>Ne kadar sık?</h2>
-        <p class="soft">Ortopedi pratiğinde siyatik ağrıları içinde piriformis sendromunun payı %1 ya da daha az olarak tahmin ediliyor. Siyatik ağrısının en sık nedeni bel fıtığıdır; dar kanal ve bel kayması da siyatik yapabilir. Bu yüzden belden kaynaklanan nedenler de düşünülmelidir.</p>
+        <p class="soft">Kesin bilinmiyor. 2010’daki derlemenin yazarları, ortopedi pratiğinde siyatik ağrıları içinde piriformis sendromunun payını %1 ya da daha az olarak tahmin etti. Aynı derlemede, piriformis sendromunun bel fıtığına oranı için hastane ve uzmanlık merkezlerinden bildirilen tahminler ise %1’in altından yaklaşık %15’e kadar değişiyor. Siyatik ağrısının en sık nedeni bel fıtığıdır; dar kanal ve bel kayması da siyatik yapabilir. Bu yüzden belden kaynaklanan nedenler de düşünülmelidir.</p>
       </div>
     </div>
   </section>
@@ -99,7 +108,7 @@ PI_BODY = f'''<header class="page">
       <p class="eyebrow">Evde egzersiz</p>
       <h2>Kalçayı rahatlatan altı egzersiz</h2>
       <p class="soft">Hareketleri yavaş ve kontrollü yapın. Bacaktaki uyuşma ya da karıncalanma artarsa o hareketi bırakabilir, bir hekime ya da fizyoterapiste danışabilirsiniz.</p>
-      {ex_grid(["pi_str", "slump", "bridge", "abd", "sideplank", "hext"])}
+      {ex_grid(["pi_str", "slump", "bridge", "pi_abd", "sideplank", "hext"])}
     </div>
   </section>
 
