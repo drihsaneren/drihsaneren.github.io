@@ -33,17 +33,17 @@ EXT.update({
 })
 
 PROTEZ_FAQ = [
- ("Ne zaman yürümeye başlayabilirim?", "Yürümeye genellikle ameliyattan kısa süre sonra, hastanede, koltuk değneği ya da yürüteçle başlanır. Diz protezinde güvendikçe önce tek değneğe, sonra bastona geçilir; yaklaşık 6 hafta sonra, kendinizi hazır hissediyorsanız yardımcısız yürümeyi deneyebilirsiniz. Diz protezi olan 165 kişiyle yapılan bir çalışmada, taburculuktan sonra 10 gün yatarak rehabilitasyon almak, yalnızca evde izlenen 8 haftalık programa göre 26. haftada yürüme mesafesinde ek bir fark yaratmadı."),
+ ("Ne zaman yürümeye başlayabilirim?", "Yürümeye genellikle ameliyattan kısa süre sonra, hastanede, koltuk değneği ya da yürüteçle başlanır. Diz protezinde güvendikçe önce tek değneğe, sonra bastona geçilir; yaklaşık 6 hafta sonra, kendinizi hazır hissediyorsanız yardımcısız yürümeyi deneyebilirsiniz. Diz protezi olan 165 kişiyle yapılan bir çalışmada, 8 haftalık izlenen ev programından önce 10 gün yatarak rehabilitasyon alanlarla yalnızca ev programını uygulayanlar arasında 26. haftada yürüme mesafesi açısından anlamlı bir fark bulunmadı."),
  ("Ne zaman araba kullanabilirim?", "Tam diz ve kalça protezinden sonra en az 6 hafta beklemeniz önerilir; yarım (kısmi) diz protezinde bu süre 3 hafta olabilir. Araç kullanmaya başlamadan önce hekiminizden onay alın."),
- ("Kalça protezinden sonra hangi hareketlerden kaçınmalıyım?", "Birçok merkez ilk haftalarda bacak bacak üstüne atmamayı, kalçayı 90 dereceden fazla bükmemeyi ve alçak koltuklardan kaçınmayı önerir. Ancak 8.835 hastayı kapsayan bir derlemede bu kısıtlamaların rutin olarak uygulanmasının çıkık riskini azalttığı gösterilemedi; bu yüzden bazı merkezler kısıtlamaları azaltıyor. Hangi hareketlerden kaçınmanız gerektiğine ameliyat tekniğinize göre cerrahınız karar verir."),
+ ("Kalça protezinden sonra hangi hareketlerden kaçınmalıyım?", "Birçok merkez ilk haftalarda bacak bacak üstüne atmamayı, kalçayı 90 dereceden fazla bükmemeyi ve alçak koltuklardan kaçınmayı önerir. Ancak kireçlenme nedeniyle arkadan yaklaşımla ameliyat edilen 8.835 hastayı kapsayan bir derlemede bu kısıtlamaların rutin olarak uygulanmasının erken dönemde çıkık riskini azalttığı gösterilemedi; kanıtın kesinliği ise düşük. Hangi hareketlerden kaçınmanız gerektiğine ameliyat tekniğinize göre cerrahınız karar verir."),
  ("Dizimin altına yastık koyabilir miyim?", "Uyurken dizinizin altına yastık koymayın. Diz bükük pozisyonda uzun süre kalırsa tam düzleşmesi zorlaşır. Bacağınızı yükseltmek istiyorsanız yastığı dizin değil, baldır ve topuğun altına koyun."),
  ("Ne zaman işe dönebilirim?", "Kendinizi hazır hissettiğinizde; diz protezinden sonra bu genellikle 6–12 hafta, kalça protezinden sonra yaklaşık 6 haftadır. Ağır bedensel işlerde süre uzayabilir."),
- ("Ameliyattan önce egzersiz yapmalı mıyım?", "Evet. Amerikan Fizyoterapi Derneği'nin diz protezi kılavuzu ameliyat öncesinde kuvvet ve esneklik egzersizleri öneriyor. Ameliyata güçlü kaslarla girmek sonrasındaki süreci kolaylaştırır."),
+ ("Ameliyattan önce egzersiz yapmalı mıyım?", "Diz protezinde evet: Amerikan Fizyoterapi Derneği'nin kılavuzu ameliyat öncesinde kuvvet ve esneklik egzersizleri öneriyor. Kılavuza göre bunun olası yararları arasında daha az ağrı, daha iyi hareket ve hastanede daha kısa kalış var. Bu kılavuz kalça protezini kapsamıyor; kalça ameliyatından önce size uygun egzersizleri cerrahınıza ya da fizyoterapistinize sorun."),
 ]
 
 PROTEZ_SRC = [
- "Jette DU, Hunter SJ, et al. " + ext("https://academic.oup.com/ptj/article/100/9/1603/5857258", "Physical therapist management of total knee arthroplasty") + ". Phys Ther. 2020;100(9):1603.",
- "Korfitsen CB, et al. " + ext("https://actaorthop.org/actao/article/view/11958", "Hip precautions after posterior-approach total hip arthroplasty among patients with primary hip osteoarthritis do not influence early recovery: a systematic review and meta-analysis of randomized and non-randomized studies with 8,835 patients") + ". Acta Orthop. 2023;94.",
+ "Jette DU, Hunter SJ, et al. " + ext("https://academic.oup.com/ptj/article/100/9/1603/5857258", "Physical therapist management of total knee arthroplasty") + ". Phys Ther. 2020;100(9):1603–1631.",
+ "Korfitsen CB, et al. " + ext("https://actaorthop.org/actao/article/view/11958", "Hip precautions after posterior-approach total hip arthroplasty among patients with primary hip osteoarthritis do not influence early recovery: a systematic review and meta-analysis of randomized and non-randomized studies with 8,835 patients") + ". Acta Orthop. 2023;94:141–151.",
  "Buhagiar MA, Naylor JM, Harris IA, et al. " + ext("https://search.pedro.org.au/search-results/record-detail/58246", "Effect of inpatient rehabilitation vs a monitored home-based program on mobility in patients with total knee arthroplasty: the HIHO randomized clinical trial") + ". JAMA. 2017;317(10):1037–1046.",
  "NHS. " + ext("https://www.nhs.uk/tests-and-treatments/knee-replacement/recovery/", "Recovering from a knee replacement") + ".",
  "NHS. " + ext("https://www.nhs.uk/tests-and-treatments/knee-replacement/complications/", "Complications of a knee replacement") + ".",
@@ -55,8 +55,8 @@ PROTEZ_BODY = f'''<header class="page">
     <a class="back" href="bilgi.html">{BACK}Bilgi köşesi</a>
     <p class="eyebrow">Rehabilitasyon rehberi</p>
     <h1>Diz ve kalça protezi sonrası evde rehabilitasyon</h1>
-    <p class="lede">Protez ameliyatı ağrıyı azaltmak ve hareketi geri kazandırmak için yapılır; sonucun önemli bir kısmı ise ameliyattan sonraki haftalarda yapılan egzersizlere bağlıdır. Evde doğru egzersiz, güvenli bir ev düzeni ve kademeli olarak artan aktivite bu sürecin temelidir.</p>
-    <p class="meta">Son güncelleme: 24 Ekim 2026</p>
+    <p class="lede">Protez ameliyatı ağrıyı azaltmak ve hareketi geri kazandırmak için yapılır; ameliyattan sonraki haftalarda yapılan egzersizler de iyileşmenin önemli bir parçasıdır. Evde doğru egzersiz, güvenli bir ev düzeni ve kademeli olarak artan aktivite bu sürecin temelidir.</p>
+    <p class="meta">Son güncelleme: 19 Aralık 2026</p>
   </div>
 </header>
 
@@ -99,8 +99,8 @@ PROTEZ_BODY = f'''<header class="page">
         <li><b>Diz protezi: tam düzleşme</b><span>Uyurken dizinizin altına yastık koymayın; bükük kalan diz zamanla tam düzleşmeyebilir. Bacağınızı yükseltirken yastığı baldır ve topuğun altına koyun.</span></li>
         <li><b>Diz protezi: bükme</b><span>Dizin bükülme açısını artırmak ilk haftaların en önemli hedeflerinden biridir. Topuk kaydırma ve oturarak diz bükme egzersizleri bunun için kullanılır.</span></li>
         <li><b>Diz protezi: ilk 6 hafta</b><span>İlk 6 hafta bacak bacak üstüne atarak oturmayın.</span></li>
-        <li><b>Kalça protezi: hareket kısıtlamaları</b><span>Birçok merkez ilk haftalarda kalçayı 90 dereceden fazla bükmemeyi, bacak bacak üstüne atmamayı, ayaklara doğru eğilmemeyi ve alçak koltuk ya da klozetten kaçınmayı önerir. Son çalışmalar rutin kısıtlamaların çıkık riskini azaltmadığını gösteriyor; hangilerine uymanız gerektiğine cerrahınız karar verir.</span></li>
-        <li><b>Kalça protezi: aktivite</b><span>İlk aylarda zıplama, ani dönme ve düşme riski yüksek hareketlerden kaçının; her gün, rahat ettiğiniz ölçüde yürüyün.</span></li>
+        <li><b>Kalça protezi: hareket kısıtlamaları</b><span>Birçok merkez ilk haftalarda kalçayı 90 dereceden fazla bükmemeyi, bacak bacak üstüne atmamayı, ayaklara doğru eğilmemeyi ve alçak koltuk ya da klozetten kaçınmayı önerir. Arkadan yaklaşımla yapılan ameliyatları inceleyen bir derlemede rutin kısıtlamaların erken dönemde çıkık riskini azalttığı gösterilemedi, ancak kanıtın kesinliği düşük; hangilerine uymanız gerektiğine cerrahınız karar verir.</span></li>
+        <li><b>Kalça protezi: aktivite</b><span>Zıplama, ani dönme ve düşme riski yüksek hareketlerden kaçının; bunun ne kadar süreceğini cerrahınıza sorun. Her gün, rahat ettiğiniz ölçüde yürüyün.</span></li>
       </ul>
     </div>
   </section>
