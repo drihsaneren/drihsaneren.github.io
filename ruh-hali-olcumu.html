@@ -593,6 +593,7 @@
   .adv h3{font-size:19px;margin:0 0 6px}
   .adv p{margin:0;color:var(--ink-soft);font-size:15px}
   .adv p + p{margin-top:8px}
+  body.mq-on #fab{visibility:hidden!important}   /* telefondaki yüzen WhatsApp düğmesi 112 uyarısının üstünü örtmesin */
   .crisis{max-width:none;font-size:14.5px;color:var(--ink);background:rgba(201,107,90,.14);border:1px solid rgba(201,107,90,.45);border-radius:12px;padding:12px 14px;margin:0 0 16px}
   .mq-acts{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
   .mq-hist{margin-top:20px}
@@ -625,7 +626,7 @@
       "name": "Kaygı bozukluğu (anksiyete)"
     }
   ],
-  "lastReviewed": "2026-10-10",
+  "lastReviewed": "2026-12-19",
   "author": {
     "@type": "Person",
     "@id": "https://drihsaneren.com/#ihsan-eren",
@@ -706,7 +707,7 @@
     <p class="eyebrow">Kendine iyi bak</p>
     <h1>Ruh hâlinizi ölçün</h1>
     <p class="lede">Dünyada yaygın kullanılan iki kısa ölçekle son iki haftanızı değerlendirin: Dünya Sağlık Örgütü'nün iyi oluş indeksi (WHO-5) ve kaygı ile depresyon belirtilerini tarayan PHQ-4. Toplam dokuz soru, yaklaşık iki dakika. Sonuçlar tanı koymaz; ne zaman destek almanız gerektiğini görmenize yardımcı olur.</p>
-    <p class="meta">Son güncelleme: 10 Ekim 2026</p>
+    <p class="meta">Son güncelleme: 19 Aralık 2026</p>
   </div>
 </header>
 
@@ -761,7 +762,7 @@
           <span data-k="w_hi">Olağan aralıkta. Danimarka'daki genel nüfus çalışmalarında ortalama puan yaklaşık 70.</span>
           <span data-k="w_mid">Düşük. Araştırmalarda 50 ve altı, depresyon açısından değerlendirme önerilen sınır.</span>
           <span data-k="w_lo">Çok düşük. Bu düzey, araştırmalarda majör depresyonu olan hastaların iyi oluş düzeyine denk geliyor.</span>
-          <span data-k="w_item">Ölçeğin yönergesine göre bir soruya “Bazen” ya da “Hiçbir zaman” yanıtı verilmesi de daha ayrıntılı değerlendirme için bir işarettir.</span>
+          <span data-k="w_item">Ölçeğin 1998 tarihli Türkçe sürümünün yönergesine göre bir soruya “Bazen” ya da “Hiçbir zaman” yanıtı verilmesi de daha ayrıntılı değerlendirme için bir işarettir.</span>
           <span data-k="p0">Olağan</span>
           <span data-k="p1">Hafif</span>
           <span data-k="p2">Orta</span>
@@ -776,10 +777,12 @@
           <span data-k="lv_g">İyi gelen alışkanlıklarınızı sürdürün. Ruh hâli zamanla değişebilir; iki hafta sonra yeniden ölçebilirsiniz.</span>
           <span data-k="lv_m_h">Hafif belirtiler var</span>
           <span data-k="lv_m">Aşağıdaki önerilerden size uygun olanları deneyin ve iki hafta sonra yeniden ölçün. Belirtiler artarsa ya da sürerse bir hekimle konuşun.</span>
+          <span data-k="lv_i_h">Yanıtlarınızdan biri dikkat gerektirebilir</span>
+          <span data-k="lv_i">Toplam puanlarınız olağan aralıkta; ancak iyi oluş sorularından en az birine “Bazen” ya da “Hiçbir zaman” yanıtını verdiniz. Daha ayrıntılı bir değerlendirme için bir hekimle ya da ruh sağlığı uzmanıyla konuşabilirsiniz; iki hafta sonra yeniden ölçün.</span>
           <span data-k="lv_y_h">Bir uzmanla konuşmanızı öneririz</span>
           <span data-k="lv_y">Sonuçlarınız daha ayrıntılı bir değerlendirmeyi gerektirebilir. Bir hekime ya da ruh sağlığı uzmanına başvurun; belirtileriniz günlük hayatınızı etkiliyorsa beklemeyin. Bu arada aşağıdaki öneriler de destek olabilir.</span>
           <span data-k="lv_r_h">Lütfen yakın zamanda destek alın</span>
-          <span data-k="lv_r">Sonuçlarınız belirgin belirtilere işaret ediyor. Yakın zamanda bir hekime ya da ruh sağlığı uzmanına başvurmanızı öneririz. Güvendiğiniz biriyle de konuşun; yalnız değilsiniz.</span>
+          <span data-k="lv_r">Sonuçlarınız iyi oluşunuzun çok düşük olduğuna ya da belirgin belirtilere işaret ediyor. Yakın zamanda bir hekime ya da ruh sağlığı uzmanına başvurmanızı öneririz. Güvendiğiniz biriyle de konuşun; yalnız değilsiniz.</span>
           <span data-k="sub_hi">İşaretli alt puan 3 ve üzerinde: bu alanda daha ayrıntılı değerlendirme önerilir.</span>
           <span data-k="saved">Kaydedildi</span>
           <span data-k="h_h">Kayıtlarınız (yalnızca bu cihazda)</span>
@@ -803,7 +806,7 @@
       <div>
         <h2>WHO-5 nedir?</h2>
         <p class="soft">Dünya Sağlık Örgütü'nün ruh sağlığı iş birliği merkezinde geliştirilen, son iki haftadaki iyi oluşu soran beş soruluk bir ölçektir. Otuzdan fazla dile çevrildi; 213 çalışmayı inceleyen derlemeye göre hem depresyon taraması hem de tedavinin izlenmesi için uygundur.</p>
-        <p class="soft">Türkçe sürümü, birinci basamakta 1.752 yetişkin ve yaşlıyla sınandı; güvenirliği yüksek bulundu.</p>
+        <p class="soft">Türkçe sürümü, birinci basamakta 1.752 yetişkin ve yaşlıyla sınandı; güvenirliği yeterli bulundu (Cronbach alfa 0,83). Araştırmacılar 65 yaş ve üzerinde sonuçların dikkatle yorumlanmasını öneriyor.</p>
       </div>
       <div>
         <h2>PHQ-4 nedir?</h2>
@@ -817,7 +820,7 @@
       <h2>Puanlar ne anlama gelir?</h2>
       <div class="bands">
         <ul class="tx">
-          <li><b>WHO-5: 51–100</b><span>Olağan aralık. Genel nüfusta ortalama yaklaşık 70.</span></li>
+          <li><b>WHO-5: 51–100</b><span>Olağan aralık. Danimarka'da genel nüfus ortalaması yaklaşık 70; Türkçe sürümün çalışmasında ortalama 18–64 yaşta 55, 65 yaş ve üzerinde 59'du.</span></li>
           <li><b>WHO-5: 50 ve altı</b><span>Düşük iyi oluş; depresyon açısından değerlendirme önerilir.</span></li>
           <li><b>WHO-5: 28 ve altı</b><span>Majör depresyonu olan hastalardaki iyi oluş düzeyine denk gelir.</span></li>
           <li><b>WHO-5: 10 puanlık değişim</b><span>İki ölçüm arasında anlamlı kabul edilen fark.</span></li>
@@ -893,6 +896,7 @@
       <ol>
         <li>Topp CW, Østergaard SD, Søndergaard S, Bech P. <a href="https://karger.com/pps/article/84/3/167/282903/The-WHO-5-Well-Being-Index-A-Systematic-Review-of" target="_blank" rel="noopener">The WHO-5 Well-Being Index: a systematic review of the literature</a>. Psychother Psychosom. 2015;84(3):167–176.</li>
         <li>Psychiatric Research Unit, WHO Collaborating Centre in Mental Health, Frederiksborg General Hospital. <a href="https://www.psykiatri-regionh.dk/who-5/Documents/WHO5_Turkish.pdf" target="_blank" rel="noopener">WHO (Beş) İyilik Durumu İndeksi (1998 sürümü), Türkçe</a>; <a href="https://www.psykiatri-regionh.dk/who-5/who-5-questionnaires/Pages/default.aspx" target="_blank" rel="noopener">WHO-5 questionnaires</a>.</li>
+        <li>World Health Organization. <a href="https://cdn.who.int/media/docs/default-source/mental-health/who-5_english-original4da539d6ed4b49389e3afe47cda2326a.pdf" target="_blank" rel="noopener">The World Health Organization-Five Well-Being Index (WHO-5)</a>. Geneva: World Health Organization; 2024. Licence: CC BY-NC-SA 3.0 IGO.</li>
         <li>Eser E, Çevik C, Baydur H, et al. <a href="https://acikerisim.comu.edu.tr/items/052b02e4-bd78-4283-ba47-600999f3f936" target="_blank" rel="noopener">Reliability and validity of the Turkish version of the WHO-5, in adults and older adults for its use in primary care settings</a>. Prim Health Care Res Dev. 2019;20:e100.</li>
         <li>Kroenke K, Spitzer RL, Williams JBW, Löwe B. <a href="https://fis.uke.de/portal/en/publications/an-ultrabrief-screening-scale-for-anxiety-and-depression-the-phq4(3969b34b-29e4-403d-ba80-11112c46edcb).html" target="_blank" rel="noopener">An ultra-brief screening scale for anxiety and depression: the PHQ-4</a>. Psychosomatics. 2009;50(6):613–621.</li>
         <li><a href="https://www.sralab.org/sites/default/files/2018-03/PHQ4.pdf" target="_blank" rel="noopener">Patient Health Questionnaire-4 (PHQ-4)</a>. Developed by Drs. Robert L. Spitzer, Janet B.W. Williams, Kurt Kroenke and colleagues, with an educational grant from Pfizer Inc. No permission required to reproduce, translate, display or distribute.</li>
@@ -981,7 +985,7 @@
     $('rp-d').innerHTML = S.sd + ': <b>' + d + '</b>/6'; $('rp-d').className = d >= 3 ? 'hi' : '';
     $('rp-n').innerHTML = (a >= 3 || d >= 3) ? S.sub_hi : ''; $('rp-n').hidden = !(a >= 3 || d >= 3);
     var lv = (W <= 28 || P >= 9) ? 'r' : (W <= 50 || P >= 6 || a >= 3 || d >= 3) ? 'y' : (P >= 3 || low) ? 'm' : 'g';
-    $('mq-adv').className = 'adv ' + lv; $('mq-ah').innerHTML = S['lv_' + lv + '_h']; $('mq-ap').innerHTML = S['lv_' + lv];
+    $('mq-adv').className = 'adv ' + lv; var mk = lv === 'm' && P <= 2 ? 'i' : lv; $('mq-ah').innerHTML = S['lv_' + mk + '_h']; $('mq-ap').innerHTML = S['lv_' + mk];
     var b = $('mq-save'); b.disabled = false; b.textContent = b.getAttribute('data-l');
     hist();
   }
@@ -1014,6 +1018,7 @@
     var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([body], {type: 'text/calendar;charset=utf-8'})); a.download = txt(S.ics_f); document.body.appendChild(a); a.click();
     setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 1500);
   });
+  if ('IntersectionObserver' in window) new IntersectionObserver(function(es){ document.body.classList.toggle('mq-on', es[0].isIntersecting); }, {threshold: 0.12}).observe(root);
   show(-1); hist();
 })();
 </script>

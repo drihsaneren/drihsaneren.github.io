@@ -594,6 +594,7 @@
   .adv h3{font-size:19px;margin:0 0 6px}
   .adv p{margin:0;color:var(--ink-soft);font-size:15px}
   .adv p + p{margin-top:8px}
+  body.mq-on #fab{visibility:hidden!important}   /* telefondaki yüzen WhatsApp düğmesi 112 uyarısının üstünü örtmesin */
   .crisis{max-width:none;font-size:14.5px;color:var(--ink);background:rgba(201,107,90,.14);border:1px solid rgba(201,107,90,.45);border-radius:12px;padding:12px 14px;margin:0 0 16px}
   .mq-acts{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
   .mq-hist{margin-top:20px}
@@ -626,7 +627,7 @@
       "name": "Anxiety disorder"
     }
   ],
-  "lastReviewed": "2026-10-10",
+  "lastReviewed": "2026-12-19",
   "author": {
     "@type": "Person",
     "@id": "https://drihsaneren.com/#ihsan-eren",
@@ -707,7 +708,7 @@
     <p class="eyebrow">Look after yourself</p>
     <h1>Check your mood</h1>
     <p class="lede">Look back over the last two weeks with two short, widely used questionnaires: the World Health Organization’s well-being index (WHO-5) and the PHQ-4, which screens for symptoms of anxiety and depression. Nine questions in all, about two minutes. The results do not diagnose anything; they help you see when it may be time to seek support.</p>
-    <p class="meta">Last updated: 10 October 2026</p>
+    <p class="meta">Last updated: 19 December 2026</p>
   </div>
 </header>
 
@@ -762,7 +763,7 @@
           <span data-k="w_hi">Within the usual range. In general population studies in Denmark, the average score is about 70.</span>
           <span data-k="w_mid">Low. In research, 50 or below is the cut-off at which an assessment for depression is recommended.</span>
           <span data-k="w_lo">Very low. In research, this level matches the well-being of patients with major depression.</span>
-          <span data-k="w_item">According to the questionnaire’s scoring guidance, answering “Some of the time” or “At no time” to any question is also a sign that a more detailed assessment is worthwhile.</span>
+          <span data-k="w_item">According to the scoring guidance of the 1998 Turkish version, answering “Some of the time” or “At no time” to any question is also a sign that a more detailed assessment is worthwhile.</span>
           <span data-k="p0">Normal</span>
           <span data-k="p1">Mild</span>
           <span data-k="p2">Moderate</span>
@@ -777,10 +778,12 @@
           <span data-k="lv_g">Keep up the habits that do you good. Mood can change over time; you can check again in two weeks.</span>
           <span data-k="lv_m_h">There are some mild symptoms</span>
           <span data-k="lv_m">Try the suggestions below that suit you and check again in two weeks. If symptoms get worse or persist, talk to a doctor.</span>
+          <span data-k="lv_i_h">One of your answers may need attention</span>
+          <span data-k="lv_i">Your total scores are within the usual range, but you answered “Some of the time” or “At no time” to at least one well-being question. You can talk to a doctor or a mental health professional about a more detailed assessment; check again in two weeks.</span>
           <span data-k="lv_y_h">We suggest talking to a professional</span>
           <span data-k="lv_y">Your results may call for a more detailed assessment. See a doctor or a mental health professional; if your symptoms are affecting your daily life, don’t wait. In the meantime, the suggestions below may also help.</span>
           <span data-k="lv_r_h">Please seek support soon</span>
-          <span data-k="lv_r">Your results point to marked symptoms. We suggest you see a doctor or a mental health professional soon. Talk to someone you trust as well; you are not alone.</span>
+          <span data-k="lv_r">Your results point to very low well-being or marked symptoms. We suggest you see a doctor or a mental health professional soon. Talk to someone you trust as well; you are not alone.</span>
           <span data-k="sub_hi">Highlighted subscore of 3 or more: a more detailed assessment is recommended in this area.</span>
           <span data-k="saved">Saved</span>
           <span data-k="h_h">Your records (on this device only)</span>
@@ -804,7 +807,7 @@
       <div>
         <h2>What is the WHO-5?</h2>
         <p class="soft">A five-question measure of well-being over the last two weeks, developed at the World Health Organization’s collaborating centre in mental health. It has been translated into more than 30 languages; according to a review of 213 studies, it is suitable both for depression screening and for monitoring treatment.</p>
-        <p class="soft">The Turkish version was tested with 1,752 adults and older adults in primary care and showed high reliability.</p>
+        <p class="soft">The Turkish version was tested with 1,752 adults and older adults in primary care, and its reliability was satisfactory (Cronbach's alpha 0.83). The researchers advise interpreting the results with caution in people aged 65 and over.</p>
       </div>
       <div>
         <h2>What is the PHQ-4?</h2>
@@ -818,7 +821,7 @@
       <h2>What do the scores mean?</h2>
       <div class="bands">
         <ul class="tx">
-          <li><b>WHO-5: 51–100</b><span>Usual range. The population average is about 70.</span></li>
+          <li><b>WHO-5: 51–100</b><span>Usual range. The general population average in Denmark is about 70; in the study of the Turkish version, the average was 55 at ages 18–64 and 59 at 65 and over.</span></li>
           <li><b>WHO-5: 50 or below</b><span>Low well-being; an assessment for depression is recommended.</span></li>
           <li><b>WHO-5: 28 or below</b><span>Matches the level of well-being in patients with major depression.</span></li>
           <li><b>WHO-5: a 10-point change</b><span>The difference between two measurements regarded as meaningful.</span></li>
@@ -894,6 +897,7 @@
       <ol>
         <li>Topp CW, Østergaard SD, Søndergaard S, Bech P. <a href="https://karger.com/pps/article/84/3/167/282903/The-WHO-5-Well-Being-Index-A-Systematic-Review-of" target="_blank" rel="noopener">The WHO-5 Well-Being Index: a systematic review of the literature</a>. Psychother Psychosom. 2015;84(3):167–176.</li>
         <li>Psychiatric Research Unit, WHO Collaborating Centre in Mental Health, Frederiksborg General Hospital. <a href="https://www.psykiatri-regionh.dk/who-5/Documents/WHO5_Turkish.pdf" target="_blank" rel="noopener">WHO (Five) Well-Being Index (1998 version), Turkish</a>; <a href="https://www.psykiatri-regionh.dk/who-5/who-5-questionnaires/Pages/default.aspx" target="_blank" rel="noopener">WHO-5 questionnaires</a>.</li>
+        <li>World Health Organization. <a href="https://cdn.who.int/media/docs/default-source/mental-health/who-5_english-original4da539d6ed4b49389e3afe47cda2326a.pdf" target="_blank" rel="noopener">The World Health Organization-Five Well-Being Index (WHO-5)</a>. Geneva: World Health Organization; 2024. Licence: CC BY-NC-SA 3.0 IGO.</li>
         <li>Eser E, Çevik C, Baydur H, et al. <a href="https://acikerisim.comu.edu.tr/items/052b02e4-bd78-4283-ba47-600999f3f936" target="_blank" rel="noopener">Reliability and validity of the Turkish version of the WHO-5, in adults and older adults for its use in primary care settings</a>. Prim Health Care Res Dev. 2019;20:e100.</li>
         <li>Kroenke K, Spitzer RL, Williams JBW, Löwe B. <a href="https://fis.uke.de/portal/en/publications/an-ultrabrief-screening-scale-for-anxiety-and-depression-the-phq4(3969b34b-29e4-403d-ba80-11112c46edcb).html" target="_blank" rel="noopener">An ultra-brief screening scale for anxiety and depression: the PHQ-4</a>. Psychosomatics. 2009;50(6):613–621.</li>
         <li><a href="https://www.sralab.org/sites/default/files/2018-03/PHQ4.pdf" target="_blank" rel="noopener">Patient Health Questionnaire-4 (PHQ-4)</a>. Developed by Drs. Robert L. Spitzer, Janet B.W. Williams, Kurt Kroenke and colleagues, with an educational grant from Pfizer Inc. No permission required to reproduce, translate, display or distribute.</li>
@@ -982,7 +986,7 @@
     $('rp-d').innerHTML = S.sd + ': <b>' + d + '</b>/6'; $('rp-d').className = d >= 3 ? 'hi' : '';
     $('rp-n').innerHTML = (a >= 3 || d >= 3) ? S.sub_hi : ''; $('rp-n').hidden = !(a >= 3 || d >= 3);
     var lv = (W <= 28 || P >= 9) ? 'r' : (W <= 50 || P >= 6 || a >= 3 || d >= 3) ? 'y' : (P >= 3 || low) ? 'm' : 'g';
-    $('mq-adv').className = 'adv ' + lv; $('mq-ah').innerHTML = S['lv_' + lv + '_h']; $('mq-ap').innerHTML = S['lv_' + lv];
+    $('mq-adv').className = 'adv ' + lv; var mk = lv === 'm' && P <= 2 ? 'i' : lv; $('mq-ah').innerHTML = S['lv_' + mk + '_h']; $('mq-ap').innerHTML = S['lv_' + mk];
     var b = $('mq-save'); b.disabled = false; b.textContent = b.getAttribute('data-l');
     hist();
   }
@@ -1015,6 +1019,7 @@
     var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([body], {type: 'text/calendar;charset=utf-8'})); a.download = txt(S.ics_f); document.body.appendChild(a); a.click();
     setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 1500);
   });
+  if ('IntersectionObserver' in window) new IntersectionObserver(function(es){ document.body.classList.toggle('mq-on', es[0].isIntersecting); }, {threshold: 0.12}).observe(root);
   show(-1); hist();
 })();
 </script>
