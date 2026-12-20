@@ -24,7 +24,7 @@ MX_ROWS = "\n".join(
     for i, (t, n, v) in enumerate(MX_ROWS_DATA))
 
 MX_FAQ = [
- ("Egzersiz ilacın ya da terapinin yerine geçer mi?", "Hafif depresyonda egzersiz, önerilen seçeneklerden biridir. Orta ve ağır depresyonda genellikle terapi ve ilaç önerilir; egzersiz bunlara eklenebilir. Araştırmalarda egzersiz, ilaç ya da terapiyle birlikte yapıldığında da etkiliydi. Kullandığınız ilacı kendi başınıza bırakmayın; değişiklik için hekiminizle konuşun. 2026'da güncellenen Cochrane derlemesinde egzersiz, karşılaştırıldığı az sayıda çalışmada psikoterapi ve ilaç tedavisiyle benzer sonuç verdi; ancak bu çalışmalar küçüktü ve kanıt sınırlı."),
+ ("Egzersiz ilacın ya da terapinin yerine geçer mi?", "Hafif depresyonda egzersiz, önerilen seçeneklerden biridir. Orta ve ağır depresyonda genellikle terapi ve ilaç önerilir; egzersiz bunlara eklenebilir. Araştırmalarda egzersiz, ilaç ya da terapiyle birlikte yapıldığında da etkiliydi. Kullandığınız ilacı kendi başınıza bırakmayın; değişiklik için hekiminizle konuşun. 2026'da güncellenen Cochrane derlemesinde egzersiz, depresyon belirtilerinde psikoterapiye (10 çalışma, orta kesinlikte kanıt) ve ilaç tedavisine (sınırlı ve düşük kesinlikte kanıt) benzer sonuç verdi. Çalışmaların çoğu küçüktü ve uzun dönemdeki etki belirsiz."),
  ("Ne kadar sürede fark ederim?", "İngiltere'deki kılavuzda önerilen grup programı 10 hafta, kaygı çalışmasındaki program 12 hafta sürdü. Sonucu birkaç haftalık düzenli egzersizden sonra değerlendirin. Bu arada tek bir tempolu yürüyüş bile zihni toparlamaya yardımcı olabilir."),
  ("Hiç enerjim yok; nasıl başlayayım?", "Çok küçük başlayın: 10 dakikalık bir yürüyüş ya da tek bir şarkı boyunca hareket. Hafif egzersiz de işe yarıyor. Ne zaman yapacağınızı önceden belirleyin, mümkünse biriyle birlikte yapın. Yapamadığınız günler için kendinize yüklenmeyin; ertesi gün kaldığınız yerden devam edin."),
  ("En iyi egzersiz hangisi?", "Araştırmalarda yürüyüş ya da koşu, yoga ve güç çalışması öne çıktı. Ama en iyi egzersiz, düzenli yapabileceğiniz ve sevdiğiniz egzersizdir. Yoga ve güç çalışmasında yarıda bırakma daha azdı."),
@@ -48,7 +48,7 @@ MX_BODY = f'''<header class="page">
     <p class="eyebrow">Kendine iyi bak</p>
     <h1>Ruh sağlığı için egzersiz</h1>
     <p class="lede">Egzersiz yalnızca bedene değil, ruh hâline de iyi gelir. Yüzlerce çalışmayı bir araya getiren analizlere göre depresyon ve kaygı belirtilerini azaltır; düzenli hareket edenlerde depresyon da daha seyrek görülür. Bu rehber hangi egzersizin, ne kadar ve nasıl yapıldığında işe yaradığını anlatır. Egzersiz tedavinin yerine geçmez; onu tamamlar.</p>
-    <p class="meta">Son güncelleme: 23 Ekim 2026</p>
+    <p class="meta">Son güncelleme: 20 Aralık 2026</p>
   </div>
 </header>
 
@@ -57,7 +57,7 @@ MX_BODY = f'''<header class="page">
     <div class="wrap">
       <div class="stats">
         <div class="stat"><b>218 çalışma</b><span>Depresyonda egzersizi inceleyen 2024 tarihli analiz; 14.170 katılımcı (BMJ)</span></div>
-        <div class="stat"><b>%25</b><span>Haftada 2,5 saat tempolu yürüyüşe denk hareket edenlerde ileride depresyon gelişme riskinin daha düşük olması (izlem çalışmaları)</span></div>
+        <div class="stat"><b>%25</b><span>Haftada 2,5 saat tempolu yürüyüşe denk hareket edenlerde, hiç hareket etmeyenlere göre ileride depresyon gelişme riskinin daha düşük olması (izlem çalışmaları)</span></div>
         <div class="stat"><b>%18</b><span>Bunun yarısı kadar hareketle bile görülen risk düşüşü (aynı analiz, 191.130 kişi)</span></div>
         <div class="stat"><b>12 hafta</b><span>Kaygıda grup egzersizinin denendiği çalışmanın süresi; belirtiler belirgin biçimde azaldı</span></div>
       </div>
@@ -74,7 +74,7 @@ MX_BODY = f'''<header class="page">
       <div>
         <h2>Nasıl yorumlamalı?</h2>
         <ul class="dots">
-          <li>Etkiler, bilişsel davranışçı terapiyle benzer büyüklükte bulundu.</li>
+          <li>Egzersizin etkisi, bilişsel davranışçı terapinin etkisine yakın büyüklükte göründü; ancak analizde ikisi doğrudan karşılaştırılmadı ve egzersizin kanıtı daha az güvenilir.</li>
           <li>Egzersiz, ilaç ya da terapiyle birlikte yapıldığında da etkiliydi.</li>
           <li>Çalışmaların çoğu küçük ve katılımcılar hangi grupta olduğunu biliyordu; bu yüzden kanıtın güvenilirliği düşük ya da çok düşük kabul edildi.</li>
           <li>Yine de yazarlara göre egzersiz, terapi ve ilaçla birlikte temel tedavi seçeneklerinden biri olarak düşünülebilir.</li>
@@ -107,12 +107,12 @@ MX_BODY = f'''<header class="page">
       <div>
         <p class="eyebrow">Kaygı</p>
         <h2>Kaygıda 12 haftalık egzersiz</h2>
-        <p class="soft">İsveç'te birinci basamakta yapılan çalışmaya kaygı bozukluğu olan 286 kişi katıldı; yarısı en az on yıldır kaygıyla yaşıyordu. Katılımcılar 12 hafta boyunca, haftada üç kez 60 dakikalık grup egzersizine, yanlarında bir fizyoterapist varken katıldı. Seanslar ısınma, kalp-dolaşım ve güç istasyonlarından oluşan 45 dakikalık bir devre ve esnemeyle bitiyordu.</p>
+        <p class="soft">İsveç'te birinci basamakta yapılan çalışmaya kaygı bozukluğu olan 286 kişi katıldı; yarısı en az on yıldır kaygıyla yaşıyordu. Katılımcılar 12 hafta boyunca, haftada üç kez 60 dakikalık grup egzersizine, yanlarında bir fizyoterapist varken katıldı. Her seans ısınmayla başlıyor, kalp-dolaşım ve güç istasyonlarından oluşan 45 dakikalık bir devreyle sürüyor ve esnemeyle bitiyordu.</p>
       </div>
       <ul class="dots" style="align-self:center">
         <li>Hem orta hem de yüksek tempoda çalışanlarda kaygı belirtileri, yalnızca hareket önerisi alan gruba göre belirgin biçimde azaldı; uzun süredir kaygısı olanlarda da.</li>
-        <li>İyileşme olasılığı orta tempoda 3,6 kat, yüksek tempoda 4,9 kat arttı.</li>
-        <li>Egzersiz zorlaştıkça iyileşme de arttı.</li>
+        <li>Kaygı belirtilerinde iyileşme, yalnızca öneri alan gruba göre iki egzersiz grubunda da daha sık görüldü (olasılık oranı orta tempoda 3,6, yüksek tempoda 4,9). Bu oranlar, iyileşen kişi sayısının o kadar katına çıktığı anlamına gelmez.</li>
+        <li>Egzersiz zorlaştıkça kaygıdaki iyileşmenin artma eğilimi görüldü; ancak iki egzersiz grubu arasında etki büyüklüğü açısından fark bulunmadı.</li>
         <li>97 derlemeyi kapsayan incelemede de hareket, kaygı belirtilerini depresyondakine benzer ölçüde azalttı.</li>
       </ul>
     </div>
@@ -123,7 +123,7 @@ MX_BODY = f'''<header class="page">
       <p class="eyebrow">Ne kadar?</p>
       <h2>Doz: az da olsa başlayın</h2>
       <div class="kinds">
-        <div class="kind"><span class="n">1</span><h3>Hiç yoktan iyidir</h3><p>Depresyonu olmayan kişilerin yıllarca izlendiği çalışmalarda, önerilenin yarısı kadar hareket edenlerde bile ileride depresyon gelişme riski %18 daha düşüktü. Bu bir ilişkidir; yukarıdaki tedavi çalışmalarından farklı olarak neden-sonuç göstermez. Dünya Sağlık Örgütü'ne göre her hareket, hiç hareket etmemekten iyidir.</p></div>
+        <div class="kind"><span class="n">1</span><h3>Hiç yoktan iyidir</h3><p>Çoğu, başlangıçta depresyonu olmayan kişileri yıllarca izleyen çalışmalarda, önerilenin yarısı kadar hareket edenlerde bile ileride depresyon gelişme riski hiç hareket etmeyenlere göre %18 daha düşüktü. Bu bir ilişkidir; yukarıdaki tedavi çalışmalarından farklı olarak neden-sonuç göstermez. Dünya Sağlık Örgütü'ne göre her hareket, hiç hareket etmemekten iyidir.</p></div>
         <div class="kind"><span class="n">2</span><h3>Hedef 150 dakika</h3><p>Yetişkinler için hedef, haftada en az 150 dakika orta şiddette hareket. Bu, haftanın beş günü 30 dakika tempolu yürüyüş demektir; yavaş yavaş ulaşın.</p></div>
         <div class="kind"><span class="n">3</span><h3>Biraz zorlayın</h3><p>Orta ve yüksek şiddette yapılan egzersizlerde etki daha büyüktü. Rahat ettiğiniz tempodan başlayıp zamanla biraz hızlanın.</p></div>
         <div class="kind"><span class="n">4</span><h3>Haftalarca sürdürün</h3><p>İngiltere'deki kılavuz hafif depresyonda, eğitimli biri eşliğinde 10 hafta boyunca haftada birden fazla grup egzersizini seçenekler arasında sayıyor. Kaygı çalışmasındaki program 12 hafta sürdü. Sonrasında da hareketi alışkanlık hâline getirin.</p></div>

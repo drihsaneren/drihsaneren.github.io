@@ -37,21 +37,27 @@ SV["squat"] = fig(GRD +
     "Çömelme")
 
 # ------------------------------------------------------------------ 1 · SAKATLANMAYI ÖNLEYEN ISINMA
-_ex2("is_run", "walk", "Düz koşu", "Yaklaşık 30 metre arayla iki işaret koyun. Rahat bir tempoda gidip gelin; dizlerinizin içe kaçmamasına, ayağınızın üzerine yumuşak basmaya dikkat edin.", "")
-_ex2("is_out", "walk", "Koşarken kalçayı dışa açma", "Yavaş koşun; birkaç adımda bir durup bir dizinizi öne kaldırın ve yana doğru açın, sonra koşuya devam edin. Bacakları değiştirin.", "")
-_ex2("is_in", "walk", "Koşarken kalçayı içe kapama", "Yavaş koşun; birkaç adımda bir durup bir dizinizi yandan kaldırın ve öne doğru kapatın, sonra koşuya devam edin. Bacakları değiştirin.", "")
-_ex2("is_circ", "sidestep", "Yan adımlarla daire çizme", "Bir arkadaşınızla karşılıklı durun. Yan adımlarla birbirinizin etrafında küçük bir daire çizin, sonra yer değiştirip yön değiştirin. Dizlerinizi hafif bükük tutun.", "")
-_ex2("is_jmp", "walk", "Yana sıçrayıp yumuşak inme", "Yavaş koşun; birkaç adımda bir yana doğru sıçrayın ve iki ayağınızın üzerine, dizleriniz hafif bükük ve içe kaçmadan, yumuşakça inin.", "")
-_ex2("is_fb", "walk", "İleri-geri kısa koşular", "İki işaret arasında hızlıca ileri koşun, sonra küçük adımlarla geri geri dönün. Kalçanızı ve dizinizi hafif bükük tutun.", "")
-_ex2("is_plank", "plank", "Dirsekler üzerinde plank", "Yüzüstü, dirsekleriniz omuzlarınızın altında olacak şekilde ön kollarınız ve ayak parmaklarınız üzerinde yükselin. Başınızdan topuklarınıza kadar vücudunuz düz bir çizgi olsun; kalçanızı düşürmeyin.", "")
-_ex2("is_side", "sideplank", "Yan plank", "Yan yatın, dirseğiniz omzunuzun altında olsun. Kalçanızı kaldırarak omzunuzdan dizinize (kolaylaştıkça ayağınıza) kadar düz bir çizgi oluşturun ve tutun.", "")
-_ex2("is_nord", "hs_nordic", "Nordic hamstring", "Dizlerinizin üzerine çökün; bir arkadaşınız ayak bileklerinizi yere bastırsın. Gövdeniz ve kalçanız düz kalacak şekilde yavaşça öne doğru eğilin, uyluk arka kaslarınızla olabildiğince uzun süre direnin, sonra ellerinizle yere düşüşünüzü karşılayın.", "")
-_ex2("is_sls", "sls", "Tek ayak üzerinde durma", "Tek ayağınızın üzerinde, diziniz hafif bükük durun. Bir topu iki elinizle tutun ya da bir arkadaşınızla atıp tutun. Dizinizi ayak parmaklarınızın üzerinde tutun, içe kaçırmayın.", "")
-_ex2("is_sq", "squat", "Çömelip parmak ucunda yükselme", "Ayaklarınız kalça genişliğinde, kalçanızdan ve dizlerinizden bükülerek yavaşça çömelin; dizleriniz içe kaçmasın. Doğrulurken parmak uçlarınızda yükselin ve yavaşça inin.", "")
-_ex2("is_vj", "squat", "Dikey sıçrama", "Hafifçe çömelip olabildiğince yükseğe sıçrayın; dizleriniz hafif bükük ve ayak parmaklarınızın üzerinde olacak şekilde, iki ayağınızla yumuşakça inin.", "")
-_ex2("is_acr", "walk", "Saha boyunca koşu", "Sahanın bir yanından diğer yanına, en yüksek hızınızın yaklaşık %75–80'i ile koşun; dönüşte yavaş koşarak dinlenin.", "")
-_ex2("is_bnd", "walk", "Sekerek koşu", "Dizinizi yukarı kaldırarak uzun, sekmeli adımlarla koşun; her inişte dizinizi bükerek ayağınızın ön tarafına yumuşakça basın.", "")
-_ex2("is_cut", "sidestep", "Ani yön değiştirme", "Birkaç adım koşun, dış bacağınızı yere sağlamca basıp ani yön değiştirin ve en yüksek hızınızın yaklaşık %80–90'ı ile depar atın. Diziniz içe kaçmasın.", "")
+# Ortak çizimlerin başlığı bu sayfada hareketin kendi adıyla yazılır (denetim 20 Aralık 2026)
+import re as _re
+def _isx(key, base, title, text, dose):
+    _ex2(key, base, title, text, dose)
+    SV[key] = _re.sub(r"<figcaption>.*?</figcaption>", "<figcaption>" + title + "</figcaption>", SV[key])
+    assert title + "</figcaption>" in SV[key]
+_isx("is_run", "walk", "Düz koşu", "Yaklaşık 30 metre arayla iki işaret koyun. Rahat bir tempoda gidip gelin; dizlerinizin içe kaçmamasına, ayağınızın üzerine yumuşak basmaya dikkat edin.", "")
+_isx("is_out", "walk", "Koşarken kalçayı dışa açma", "Yavaş koşun; birkaç adımda bir durup bir dizinizi öne kaldırın ve yana doğru açın, sonra koşuya devam edin. Bacakları değiştirin.", "")
+_isx("is_in", "walk", "Koşarken kalçayı içe kapama", "Yavaş koşun; birkaç adımda bir durup bir dizinizi yandan kaldırın ve öne doğru kapatın, sonra koşuya devam edin. Bacakları değiştirin.", "")
+_isx("is_circ", "sidestep", "Yan adımlarla daire çizme", "Yan adımlarla ortada arkadaşınızla buluşun. Baktığınız yönü değiştirmeden birbirinizin etrafında tam bir daire çizin, sonra işaretinize dönün. Kalçanızı ve dizlerinizi hafif bükük tutun.", "")
+_isx("is_jmp", "walk", "Yana sıçrayıp yumuşak inme", "Yavaş koşun; birkaç adımda bir yana doğru sıçrayın ve iki ayağınızın üzerine, dizleriniz hafif bükük ve içe kaçmadan, yumuşakça inin.", "")
+_isx("is_fb", "walk", "İleri-geri kısa koşular", "Yaklaşık 10 metre hızlıca ileri koşun, sonra yaklaşık 5 metre hızlıca geri geri gelin; karşıdaki işarete kadar böyle sürdürün. Kalçanızı ve dizinizi hafif bükük tutun.", "")
+_isx("is_plank", "plank", "Dirsekler üzerinde plank", "Yüzüstü, dirsekleriniz omuzlarınızın altında olacak şekilde ön kollarınız ve ayak parmaklarınız üzerinde yükselin. Başınızdan topuklarınıza kadar vücudunuz düz bir çizgi olsun; kalçanızı düşürmeyin.", "")
+_isx("is_side", "sideplank", "Yan plank", "Yan yatın, dirseğiniz omzunuzun altında, alttaki diziniz 90 derece bükülü olsun. Kalçanızı kaldırarak omzunuzdan dizinize (kolaylaştıkça ayağınıza) kadar düz bir çizgi oluşturun ve tutun.", "")
+_isx("is_nord", "hs_nordic", "Nordic hamstring", "Dizlerinizin üzerine çökün; bir arkadaşınız ayak bileklerinizi yere bastırsın. Gövdeniz ve kalçanız düz kalacak şekilde yavaşça öne doğru eğilin, uyluk arka kaslarınızla olabildiğince uzun süre direnin, sonra ellerinizle yere düşüşünüzü karşılayın.", "")
+_isx("is_sls", "sls", "Tek ayak üzerinde durma", "Tek ayağınızın üzerinde, diziniz hafif bükük durun. Bir topu iki elinizle tutun; kolaylaşınca bir arkadaşınızla atıp tutabilirsiniz. Dizinizi ayak parmaklarınızın üzerinde tutun, içe kaçırmayın.", "")
+_isx("is_sq", "squat", "Çömelip parmak ucunda yükselme", "Ayaklarınız kalça genişliğinde, kalçanızdan ve dizlerinizden bükülerek, dizleriniz yaklaşık 90 derece bükülene kadar yavaşça çömelin; dizleriniz içe kaçmasın. Doğrulurken parmak uçlarınızda yükselin ve yavaşça inin.", "")
+_isx("is_vj", "squat", "Dikey sıçrama", "Dizleriniz yaklaşık 90 derece bükülene kadar çömelin, 1 saniye bekleyip olabildiğince yükseğe sıçrayın; dizleriniz hafif bükük ve ayak parmaklarınızın üzerinde olacak şekilde, iki ayağınızla yumuşakça inin.", "")
+_isx("is_acr", "walk", "Saha boyunca koşu", "Sahanın bir yanından diğer yanına, en yüksek hızınızın yaklaşık %75–80'i ile koşun; dönüşte yavaş koşarak dinlenin.", "")
+_isx("is_bnd", "walk", "Sekerek koşu", "Dizinizi yukarı kaldırarak uzun, sekmeli adımlarla koşun; her inişte dizinizi bükerek ayağınızın ön tarafına yumuşakça basın.", "")
+_isx("is_cut", "sidestep", "Ani yön değiştirme", "Birkaç adım koşun, dış bacağınızı yere sağlamca basıp ani yön değiştirin ve en yüksek hızınızın yaklaşık %80–90'ı ile depar atın. Diziniz içe kaçmasın.", "")
 
 # Her hareketin bölüm, hareket ve zamanlama planı: (anahtar, bölüm, dilimler)
 # dilim: (tür, saniye, set no). Türler: run, hold, rest, sr, sl, sw, lr, ll, work, reps
@@ -89,11 +95,11 @@ IS_STAGE = "\n".join(
             </div>''' for i, (k, part, plan) in enumerate(IS_PLAN))
 
 IS_FAQ = [
- ("Gerçekten işe yarıyor mu?", "Evet, özellikle düzenli yapıldığında. Amatör ve alt düzey futbolcularla yapılan 4 çalışmayı birleştiren bir meta-analizde bu ısınma programı sakatlanmaları %39, diz sakatlıklarını %48, uyluk arka kası sakatlıklarını %60 azalttı. Norveç'te 13–17 yaşındaki 1.892 kadın futbolcuyla yapılan çalışmada ağır sakatlanmalar %45 azaldı."),
- ("Ne sıklıkla yapmalıyım?", "Programın önerisi, her antrenmanın başında ve haftada en az 2 kez yapılmasıdır. Meta-analizdeki takımların yalnızca %13'ü bu sıklığa ulaşabildi; yani gerçek hayatta en zor kısım düzenli yapmak. Maç öncesinde yalnızca koşu bölümleri (1. ve 3. bölüm) yapılır."),
- ("Futbol oynamıyorum; bana da uygun mu?", "Program futbol için geliştirildi ve kanıtların çoğu futboldan geliyor. Ancak koşu, yön değiştirme, sıçrayıp inme ve uyluk arka kası egzersizi içeren yapısı basketbol, voleybol, hentbol gibi benzer hareketler gerektiren sporlarda da kullanılıyor. Programı kendi sporunuza uyarlamak için bir fizyoterapistten destek alabilirsiniz."),
- ("Nordic hamstring çok zor, ne yapmalıyım?", "Başta yalnızca birkaç tekrar yapın ve öne eğilmeyi kontrol edebildiğiniz kadar sürdürün. 15 çalışmayı ve 8.459 sporcuyu kapsayan bir meta-analizde, bu egzersizi içeren programlar uyluk arka kası sakatlıklarını yaklaşık yarı yarıya azalttı. İlk haftalarda uyluk arkasında gecikmiş kas ağrısı olağandır; tekrar sayısını yavaş artırın."),
- ("Ne zaman bir üst seviyeye geçmeliyim?", "Bir hareketi belirtilen süre ve tekrar sayısında zorlanmadan, doğru teknikle yapabildiğinizde. Program el kitabı, takımların genellikle 3–4 hafta sonra birlikte ilerleyebileceğini belirtiyor. Bu sayfa temel seviyeyi sayar; ileri seviyeler için antrenörünüz ya da fizyoterapistinizle çalışın."),
+ ("Gerçekten işe yarıyor mu?", "Futbolcularda evet. Amatör ve elit altı düzeydeki futbolcularla yapılan 4 çalışmayı birleştiren bir meta-analizde bu ısınma programı sakatlanmaları %39, diz sakatlıklarını %48, uyluk arka kası sakatlıklarını %60 azalttı. Norveç'te 13–17 yaşındaki 1.892 kız futbolcuyla yapılan çalışmada ağır sakatlanmalar %45, tüm sakatlanmalar %32 daha az görüldü; çalışmanın asıl ölçütü olan bacak sakatlanmalarındaki azalma ise istatistiksel olarak anlamlı değildi."),
+ ("Ne sıklıkla yapmalıyım?", "Programın önerisi, her antrenmanın başında ve haftada en az 2 kez yapılmasıdır. Meta-analizin incelediği 6 çalışmada programı uygulayan takımların yalnızca %13'ü bu sıklığa ulaşabildi; yani gerçek hayatta en zor kısım düzenli yapmak. Maç öncesinde yalnızca koşu bölümleri (1. ve 3. bölüm) yapılır."),
+ ("Futbol oynamıyorum; bana da uygun mu?", "Program futbol için geliştirildi; bu sayfadaki sonuçların çoğu da futbolculardan geliyor ve başka sporlarda aynı etkinin görüleceğini göstermez. Koşu, yön değiştirme ya da sıçrama gerektiren başka bir spor yapıyorsanız programı kendi sporunuza uyarlamak için bir fizyoterapistten destek alabilirsiniz."),
+ ("Nordic hamstring çok zor, ne yapmalıyım?", "Başta yalnızca birkaç tekrar yapın ve öne eğilmeyi kontrol edebildiğiniz kadar sürdürün. 15 çalışmayı ve 8.459 sporcuyu kapsayan bir meta-analizde, bu egzersizi içeren programlar uyluk arka kası sakatlıklarını yaklaşık yarı yarıya azalttı. Tekrar sayısı arttıkça sonraki günlerde uyluk arkasında kas ağrısı da artabilir; tekrarları yavaş artırın."),
+ ("Ne zaman bir üst seviyeye geçmeliyim?", "Bir hareketi belirtilen süre ve tekrar sayısında zorlanmadan, doğru teknikle yapabildiğinizde. Program el kitabı, kolaylık olsun diye tüm oyuncuların 3–4 hafta sonra birlikte bir üst seviyeye geçebileceğini belirtiyor. Bu sayfa temel seviyeyi sayar; ileri seviyeler için antrenörünüz ya da fizyoterapistinizle çalışın."),
 ]
 
 IS_BODY = f'''<header class="page">
@@ -101,8 +107,8 @@ IS_BODY = f'''<header class="page">
     <a class="back" href="bilgi.html">{BACK}Bilgi köşesi</a>
     <p class="eyebrow">Kendine iyi bak</p>
     <h1>Sakatlanmayı önleyen ısınma</h1>
-    <p class="lede">Futbolda sakatlanmaları azalttığı en iyi kanıtlanmış yöntemlerden biri, antrenmandan önce yapılan yaklaşık 20 dakikalık yapılandırılmış bir ısınmadır: koşu hareketleri, güç, denge ve sıçrama egzersizleri ve hızlı koşular. Bu sayfa, uluslararası futbol federasyonunun FIFA 11+ programından uyarlanmış 15 hareketi sırayla gösterir, süreleri sayar ve haftalık seanslarınızı kaydeder.</p>
-    <p class="meta">Son güncelleme: 24 Ekim 2026</p>
+    <p class="lede">Futbolda sakatlanmaları azalttığı randomize çalışmalarda gösterilen yöntemlerden biri, antrenmandan önce yapılan yaklaşık 20 dakikalık yapılandırılmış bir ısınmadır: koşu hareketleri, güç, denge ve sıçrama egzersizleri ve hızlı koşular. Bu sayfa, uluslararası futbol federasyonunun FIFA 11+ programından uyarlanmış 15 hareketi sırayla gösterir, süreleri sayar ve haftalık seanslarınızı kaydeder.</p>
+    <p class="meta">Son güncelleme: 20 Aralık 2026</p>
   </div>
 </header>
 
@@ -110,7 +116,7 @@ IS_BODY = f'''<header class="page">
   <section>
     <div class="wrap">
       <div class="stats">
-        <div class="stat"><b>−%39</b><span>Program düzenli uygulandığında tüm sakatlanmalarda azalma (4 randomize çalışma)</span></div>
+        <div class="stat"><b>−%39</b><span>FIFA 11+ programını uygulayan takımlarda tüm sakatlanmalarda azalma (4 randomize çalışma)</span></div>
         <div class="stat"><b>−%51</b><span>Nordic hamstring egzersizi içeren programlarla uyluk arka kası sakatlıklarında azalma (15 çalışma)</span></div>
         <div class="stat"><b>~20 dk</b><span>Bir seansın süresi; maç öncesinde yalnızca koşu bölümleri</span></div>
         <div class="stat"><b>Haftada 2+</b><span>Önerilen en az seans sayısı</span></div>
@@ -165,7 +171,7 @@ IS_BODY = f'''<header class="page">
           <span data-k="next">İleri</span>
           <span data-k="paused">Durduruldu</span>
           <span data-k="pausedc">Devam etmek için Başla'ya basın.</span>
-          <span data-k="run">İki işaret arasında gidip gelin</span>
+          <span data-k="run">Hareketi sürdürün</span>
           <span data-k="runc">Dizleriniz içe kaçmasın, yumuşak basın.</span>
           <span data-k="hold">{{n}}. set: tutun</span>
           <span data-k="holdc">Vücudunuz düz bir çizgide; nefesinizi tutmayın.</span>
@@ -181,6 +187,7 @@ IS_BODY = f'''<header class="page">
           <span data-k="sw">Taraf değiştirin</span>
           <span data-k="swc">Hazırlanın.</span>
           <span data-k="reps">3–5 tekrar yapın</span>
+          <span data-k="repu">tekrar yapın</span>
           <span data-k="repsc">Bitince İleri'ye basın.</span>
           <span data-k="nextis">Sıradaki: {{t}}</span>
           <span data-k="done">Isınma tamam</span>
@@ -232,11 +239,12 @@ IS_BODY = f'''<header class="page">
       <p class="eyebrow">Kaynaklar</p>
       {src_list([
         "Thorborg K, Krommes KK, Esteve E, et al. " + ext("https://bjsm.bmj.com/content/51/7/562", "Effect of specific exercise-based football injury prevention programmes on the overall injury rate in football: a systematic review and meta-analysis of the FIFA 11 and 11+ programmes") + ". Br J Sports Med. 2017;51(7):562–571.",
-        "Soligard T, Myklebust G, Steffen K, et al. " + ext("https://search.pedro.org.au/search-results/record-detail/22230", "Comprehensive warm-up programme to prevent injuries in young female footballers: cluster randomised controlled trial") + ". BMJ. 2008;337:a2469.",
+        "Soligard T, Myklebust G, Steffen K, et al. " + ext("https://pmc.ncbi.nlm.nih.gov/articles/PMC2600961/", "Comprehensive warm-up programme to prevent injuries in young female footballers: cluster randomised controlled trial") + ". BMJ. 2008;337:a2469.",
         "van Dyk N, Behan FP, Whiteley R. " + ext("https://bjsm.bmj.com/content/53/21/1362", "Including the Nordic hamstring exercise in injury prevention programmes halves the rate of hamstring injuries: a systematic review and meta-analysis of 8459 athletes") + ". Br J Sports Med. 2019;53(21):1362–1370.",
         "WakeMed Health & Hospitals. " + ext("https://www.wakemed.org/sites/default/files/pdf/Ortho/fifa%20basic%20warm%20up%20exercises.pdf", "FIFA 11+ basic warm-up exercises") + " (bölüm süreleri ve temel seviye dozları).",
         "Physiopedia. " + ext("https://www.physio-pedia.com/The_F%C3%A9d%C3%A9ration_Internationale_de_Football_Association_FIFA_11%2B", "The Fédération Internationale de Football Association FIFA 11+") + ".",
-        "FIFA Medical. " + ext("https://www.footballwest.com.au/sites/fw/files/2020-12/FIFA-11Ref-low-res.pdf", "The 11+ Referee: a complete warm-up programme") + " (ilerleme kuralı ve maç öncesi uygulama).",
+        "FIFA Medical Assessment and Research Centre (F-MARC). " + ext("https://cloud.rampinteractive.com/swiftcurrentsoccer/files/FIFA-11-Manual-PDF.pdf", "The 11+: a complete warm-up programme to prevent injuries") + " (hareket tarifleri, ilerleme kuralı ve maç öncesi uygulama).",
+        "Behan FP, Opar DA, Vermeulen R, Timmins RG, Whiteley R. " + ext("https://doi.org/10.1111/sms.14317", "The dose-response of pain throughout a Nordic hamstring exercise intervention") + ". Scand J Med Sci Sports. 2023;33(4):542–546.",
       ])}
     </div>
   </section>
@@ -290,14 +298,16 @@ IS_JS = '''<script>
     for (var j = si + 1; j < segs.length; j++) if (segs[j].ex !== segs[si].ex) return title(segs[j].ex);
     return '';
   }
+  function cueOf(s){ return S[s.k + 'c'] || (s.k === 'sr' || s.k === 'sl' ? S.holdc : (s.k === 'lr' || s.k === 'll' ? S.sidec : '')); }
   function enter(i){
     si = i; var s = segs[i]; show(s.ex); clearInterval(iv); iv = null; lastBeep = -1;
-    var lab = S[s.k], cue = S[s.k + 'c'] || (s.k === 'sr' || s.k === 'sl' ? S.holdc : (s.k === 'lr' || s.k === 'll' ? S.sidec : ''));
+    var lab = S[s.k], cue = cueOf(s);
     $('is-phase').textContent = fill(lab, {n: s.n}); $('is-cue').textContent = cue;
     var nt = nextTitle(); $('is-next').textContent = nt ? fill(S.nextis, {t: nt}) : '';
     stage = s.k === 'reps' ? 'reps' : 'time'; left = s.sec; t0 = performance.now(); run = true;
     $('is-go').textContent = stage === 'reps' ? S.next : S.pause;
     beep(s.k === 'rest' || s.k === 'sw' ? 520 : 880, .3, .18);
+    if (stage === 'reps'){ setTime('3–5', S.repu); dots(); return; }
     iv = setInterval(tick, 100); tick(); dots();
   }
   function tick(){
@@ -325,7 +335,7 @@ IS_JS = '''<script>
     if (stage === 'idle' || stage === 'done'){ segs = build(); wake(true); enter(0); return; }
     if (stage === 'reps'){ advance(); return; }
     if (run){ clearInterval(iv); iv = null; run = false; left = Math.max(0, left - (performance.now() - t0) / 1000); $('is-phase').textContent = S.paused; $('is-cue').textContent = S.pausedc; this.textContent = S.start; return; }
-    run = true; t0 = performance.now(); this.textContent = S.pause; $('is-phase').textContent = fill(S[segs[si].k], {n: segs[si].n}); iv = setInterval(tick, 100); tick();
+    run = true; t0 = performance.now(); this.textContent = S.pause; $('is-phase').textContent = fill(S[segs[si].k], {n: segs[si].n}); $('is-cue').textContent = cueOf(segs[si]); iv = setInterval(tick, 100); tick();
   });
   $('is-skip').addEventListener('click', function(){
     if (stage === 'idle' || stage === 'done') return;

@@ -91,15 +91,15 @@ MR_STEPS = [
  ("cat", 30, False, "Kedi-deve", "Eller ve dizler üzerinde. Sırtınızı yavaşça yuvarlayıp çukurlaştırın.",
   "Ellerinizin ve dizlerinizin üzerine gelin. Nefes verirken sırtınızı kedi gibi yukarı yuvarlayın, nefes alırken belinizi hafifçe çukurlaştırıp başınızı kaldırın. Acele etmeden, rahat aralıkta hareket edin."),
  ("sts", 30, False, "Sandalyeden kalkıp oturma", "Hafifçe öne eğilip kalkın, kontrollü şekilde oturun.",
-  "Sağlam bir sandalyenin önüne oturun, ayaklarınız yere tam bassın. Hafifçe öne eğilerek ayağa kalkın, tamamen doğrulun, sonra kontrollü şekilde oturun. Gerekirse ellerinizden destek alın."),
+  "Sağlam bir sandalyenin ön kısmına oturun, ayaklarınız yere tam bassın. Hafifçe öne eğilerek ayağa kalkın, tamamen doğrulun, sonra kontrollü şekilde oturun. Gerekirse ellerinizden destek alın."),
  ("bext", 30, False, "Ayakta arkaya esneme", "Eller belde. Kalçayı hafifçe öne itip rahat ettiğiniz kadar geriye esneyin.",
   "Ayaklarınız omuz genişliğinde açık dururken ellerinizi belinizin arkasına koyun. Kalçanızı hafifçe öne iterek gövdenizi rahat ettiğiniz kadar geriye esnetin, sonra doğrulun. Başınızın dönmemesi için yavaş yapın."),
  ("scap", 30, False, "Kürek kemiği sıkıştırma", "Omuzları kaldırmadan kürek kemiklerini geriye ve aşağıya yaklaştırın.",
   "Dik durun. Omuzlarınızı kulaklarınıza kaldırmadan kürek kemiklerinizi geriye ve biraz aşağıya doğru birbirine yaklaştırın, 3 saniye tutup bırakın."),
  ("rot", 30, False, "Boyun döndürme", "Başınızı yavaşça bir sağa bir sola çevirin.",
-  "Omuzlarınızı sabit tutun. Başınızı yavaşça sağa çevirin, rahat olan son noktada kısa bir süre bekleyin, sonra sola çevirin. Baş dönmesi olursa yavaşlayın ya da bırakın."),
+  "Omuzlarınızı sabit tutun. Başınızı yavaşça sağa çevirin, rahat olan son noktada kısa bir süre bekleyin, sonra sola çevirin. Baş dönmesi olursa durun."),
  ("heel2", 30, False, "Tezgâha tutunarak topuk yükseltme", "Bir yere hafifçe tutunun. Parmak uçlarına yükselip yavaşça inin.",
-  "Mutfak tezgâhına ya da sağlam bir sandalyenin arkasına hafifçe tutunun. Parmak uçlarınıza yükselin, bir an bekleyip yavaşça inin. Baldır kaslarını ısıtır, dengeye yardım eder."),
+  "Mutfak tezgâhına ya da sağlam bir sandalyenin arkasına hafifçe tutunun. Parmak uçlarınıza yükselin, bir an bekleyip yavaşça inin."),
  ("sls", 30, True, "Tek ayak üzerinde durma", "Tutunarak bir ayağınızı kaldırın; yarı sürede ayak değiştirin.",
   "Tezgâhın önünde dik durun, bir ya da iki elinizle hafifçe tutunun. Bir ayağınızı yerden kaldırıp dengede kalın; yarı sürede diğer ayağa geçin. Kolaylaştıkça tek elle, sonra parmak ucuyla tutunun."),
 ]
@@ -116,8 +116,8 @@ MR_BAR = "".join("<i></i>" for _ in MR_STEPS)
 
 MORNING_FAQ = [
  ("Sabah mı egzersiz yapmalıyım, akşam mı?", "Herkes için tek bir en iyi saat yok. En iyi zaman, düzenli olarak yapabildiğiniz zamandır. Sabah yapılan kısa bir rutin güne hareketle başlamayı kolaylaştırır; akşam yapmayı tercih ediyorsanız bu da işe yarar."),
- ("Her gün yapabilir miyim?", "Evet. Bu rutindeki hareketler hafif ve kontrollüdür; her gün yapılabilir. Hareketleri rahat olduğunuz aralıkta yapın. Bir hareket ağrınızı belirgin şekilde artırıyorsa onu atlayın. Yeni bir davranışı her gün aynı durumda tekrarlayan gönüllülerin izlendiği bir araştırmada davranışın otomatikleşmesi ortalama 66 gün sürdü; tek bir günü kaçırmak bu süreci belirgin şekilde bozmadı. Alışkanlık araştırmalarını özetleyen bir yazı, yeni davranışı her gün karşılaştığınız bir ipucuna, örneğin sabah kahvesine ya da diş fırçalamaya bağlamayı ve ilerlemeyi basit bir işaret çizelgesiyle izlemeyi öneriyor."),
- ("Sabahları çok tutuk kalkıyorum, bu normal mi?", "Uyandıktan sonra kısa süren tutukluk, özellikle kireçlenmede sık görülür ve hareket ettikçe açılır. Tutukluk yarım saatten uzun sürüyorsa, eklemlerde şişlik ve kızarıklık varsa ya da gece ağrısıyla uyanıyorsanız iltihaplı bir romatizmal hastalık açısından hekime başvurun."),
+ ("Her gün yapabilir miyim?", "Evet. Bu rutindeki hareketler hafif ve kontrollüdür; her gün yapılabilir. Hareketleri rahat olduğunuz aralıkta yapın. Bir hareket ağrınızı belirgin şekilde artırıyorsa onu atlayın. Yeni bir davranışı her gün aynı durumda tekrarlayan gönüllülerin izlendiği bir araştırmada davranışın otomatikleşme süresi kişiden kişiye 18 ile 254 gün arasında değişti (ortanca 66 gün); tek bir fırsatı kaçırmak bu süreci belirgin şekilde bozmadı. Alışkanlık araştırmalarını özetleyen bir yazı, yeni davranışı her gün karşılaştığınız bir ipucuna, örneğin kahvaltı sonrasına bağlamayı ve ilerlemeyi basit bir işaret çizelgesiyle izlemeyi öneriyor."),
+ ("Sabahları çok tutuk kalkıyorum, bu normal mi?", "Kireçlenmede sabah tutukluğu ya hiç olmaz ya da genellikle yarım saati geçmez. Tutukluk yarım saatten uzun sürüyorsa, eklemlerde şişlik ve kızarıklık varsa ya da gece ağrısıyla uyanıyorsanız iltihaplı bir romatizmal hastalık açısından hekime başvurun."),
  ("Bu rutin spor yerine geçer mi?", "Hayır, bu rutin bir ısınma ve hareketlenme alışkanlığıdır. Dünya Sağlık Örgütü yetişkinler için haftada 150–300 dakika orta yoğunlukta hareket ve en az 2 gün kas güçlendirme öneriyor. Ayrıntılar için Ne kadar hareket yeterli? sayfasına bakabilirsiniz."),
 ]
 
@@ -126,8 +126,8 @@ MORNING_BODY = f'''<header class="page">
     <a class="back" href="bilgi.html">{BACK}Bilgi köşesi</a>
     <p class="eyebrow">Kendine iyi bak</p>
     <h1>Güne 5 dakikayla başlayın</h1>
-    <p class="lede">Yatakta başlayıp ayakta biten dokuz hareket. Her hareket 30 saniye; ekrandaki zamanlayıcı sizi hareketten harekete götürür. Sabah tutukluğunu açmak ve güne hareketle başlamak için kısa, sade bir rutin.</p>
-    <p class="meta">Son güncelleme: 29 Eylül 2026</p>
+    <p class="lede">Yatakta başlayıp ayakta biten dokuz hareket. Her hareket 30 saniye; ekrandaki zamanlayıcı sizi hareketten harekete götürür. Güne hareketle başlamak için kısa, sade bir rutin.</p>
+    <p class="meta">Son güncelleme: 20 Aralık 2026</p>
   </div>
 </header>
 
@@ -236,8 +236,10 @@ MORNING_BODY = f'''<header class="page">
         "Bull FC, Al-Ansari SS, Biddle S, et al. " + ext("https://pubmed.ncbi.nlm.nih.gov/33239350/", "World Health Organization 2020 guidelines on physical activity and sedentary behaviour") + ". Br J Sports Med. 2020;54(24):1451-1462.",
         "Brooke-Wavell K, Skelton DA, Barker KL, et al. " + ext("https://bjsm.bmj.com/content/56/15/837", "Strong, steady and straight: UK consensus statement on physical activity and exercise for osteoporosis") + ". Br J Sports Med. 2022;56(15):837–846.",
         "NHS. " + ext("https://www.nhs.uk/conditions/low-blood-pressure-hypotension/", "Low blood pressure (hypotension)") + ". Page last reviewed 11 July 2023.",
-        "Lally P, van Jaarsveld CHM, Potts HWW, Wardle J. " + ext("https://doi.org/10.1002/ejsp.674", "How are habits formed: modelling habit formation in the real world") + ". Eur J Soc Psychol. 2010;40(6):998–1009",
+        "Lally P, van Jaarsveld CHM, Potts HWW, Wardle J. " + ext("https://doi.org/10.1002/ejsp.674", "How are habits formed: modelling habit formation in the real world") + ". Eur J Soc Psychol. 2010;40(6):998–1009.",
         "Gardner B, Lally P, Wardle J. " + ext("https://pmc.ncbi.nlm.nih.gov/articles/PMC3505409/", "Making health habitual: the psychology of ‘habit-formation’ and general practice") + ". Br J Gen Pract. 2012;62(605):664–666.",
+        "National Institute for Health and Care Excellence. " + ext("https://www.nice.org.uk/guidance/ng226/chapter/Recommendations", "Osteoarthritis in over 16s: diagnosis and management (NG226)") + ". 2022.",
+        "NHS. " + ext("https://www.nhs.uk/conditions/joint-pain/", "Joint pain") + ". Page last reviewed 26 February 2026.",
       ])}
     </div>
   </section>
@@ -252,7 +254,7 @@ MORNING_JS = '''<script>
   var go = $('mr-go'), prevB = $('mr-prev'), nextB = $('mr-next'), secEl = $('mr-sec'), stepEl = $('mr-step'),
       phaseEl = $('mr-phase'), msg = $('mr-msg'), arc = $('mr-arc'), snd = $('mr-sound');
   var C = 251.3, PREP = 5, N = cues.length, i = 0, phase = 'idle', left = 0, running = false, t = null, last = 0, half = false, ctx = null, lock = null;
-  var introMsg = msg.textContent;
+  var introMsg = msg.textContent, introPhase = phaseEl.textContent;
   function dur(k){ return +cues[k].getAttribute('data-t'); }
   function show(k){
     for (var j = 0; j < N; j++){
@@ -310,13 +312,13 @@ MORNING_JS = '''<script>
     beep(660, 0.15); setTimeout(function(){ beep(880, 0.3); }, 180);
   }
   go.addEventListener('click', function(){
-    if (phase === 'idle' || phase === 'done'){ msg.textContent = introMsg; enter('prep', 0); run(); }
+    if (phase === 'idle' || phase === 'done'){ msg.textContent = introMsg; enter('prep', phase === 'done' ? 0 : i); run(); }
     else if (running) pause();
-    else { phaseEl.textContent = phase === 'prep' ? (i === 0 ? S.ready : S.next) : S.work; run(); }
+    else { phaseEl.textContent = phase === 'prep' ? (i === 0 ? S.ready : S.next) : (half ? S.side : S.work); run(); }
   });
   function jump(k){
     if (k < 0 || k >= N) return;
-    if (phase === 'idle' || phase === 'done'){ phase = 'idle'; i = k; show(k); render(); return; }
+    if (phase === 'idle' || phase === 'done'){ phase = 'idle'; i = k; show(k); phaseEl.textContent = introPhase; msg.textContent = introMsg; go.textContent = S.start; render(); return; }
     enter('prep', k); if (!running) phaseEl.textContent = S.paused;
   }
   prevB.addEventListener('click', function(){ jump(i - 1); });
@@ -328,7 +330,7 @@ MORNING_JS = '''<script>
 '''
 
 page("sabah-rutini.html", "Sabah Rutini",
-     "Yatakta başlayıp ayakta biten dokuz hareketlik, yaklaşık 5 dakikalık sabah rutini. Ekrandaki zamanlayıcıyla birlikte yapın; sabah tutukluğunu açın, güne hareketle başlayın.",
+     "Yatakta başlayıp ayakta biten dokuz hareketlik, yaklaşık 5 dakikalık sabah rutini. Ekrandaki zamanlayıcıyla birlikte yapın, güne hareketle başlayın.",
      "sabah-rutini.html", SELF_CSS, MORNING_BODY, MORNING_JS + YT_JS,
      seo_title="Güne 5 Dakikayla Başlayın: Sabah Hareket Rutini | İhsan Eren",
      about={"@type": "Thing", "name": "Sabah hareket rutini"},
