@@ -51,7 +51,7 @@ CS_RJ = [("60–64", (12, 17), (14, 19)), ("65–69", (11, 16), (12, 18)), ("70�
 CS_ROWS = ('<tr data-a="20-59"><td>20–59</td><td>22,6 ± 6,2</td><td>24,2 ± 6,3</td></tr>\n' +
            "\n".join(f'<tr data-a="{a.replace("–", "-")}"><td>{a}</td><td>{w[0]}–{w[1]}</td><td>{m[0]}–{m[1]}</td></tr>' for a, w, m in CS_RJ))
 
-_ex2("cs_sts", "sts", "Sandalyeden kalkıp oturma", "Testin kendisi en iyi egzersizidir. Sağlam, kolsuz bir sandalyede kollarınız göğsünüzde çapraz, kontrollü bir hızla kalkın ve oturun. Zor geliyorsa önce kollarınızdan destek alarak ya da daha yüksek bir sandalyeyle başlayın.", "8–12 tekrar, 2–3 set, haftada 2–3 gün")
+_ex2("cs_sts", "sts", "Sandalyeden kalkıp oturma", "Sağlam, kolsuz bir sandalyede kollarınız göğsünüzde çapraz, kontrollü bir hızla kalkın ve oturun. Zor geliyorsa önce kollarınızdan destek alarak ya da daha yüksek bir sandalyeyle başlayın.", "8–12 tekrar, 2–3 set, haftada 2–3 gün")
 _ex2("cs_wall", "wallsit", "Duvarda oturma", "Sırtınızı duvara dayayın, ayaklarınızı biraz öne alın ve dizlerinizi rahat edebildiğiniz kadar bükerek kayın. Dizleriniz ayak bileklerinizin üzerinde kalsın; nefesinizi tutmayın.", "20–30 saniye, 3–4 kez")
 _ex2("cs_bridge", "bridge", "Köprü", "Sırtüstü yatın, dizleriniz bükülü ve ayaklarınız yerde olsun. Kalçanızı sıkarak yerden kaldırın, omuzlarınızdan dizlerinize düz bir çizgi oluşsun; yavaşça indirin.", "10–12 tekrar, 2–3 set")
 _ex2("cs_heel", "heel2", "Topuk yükseltme", "Bir tezgâha hafifçe tutunarak dik durun. Topuklarınızı kaldırıp parmak uçlarınızda yükselin, yavaşça inin. Kolaylaşınca tek ayakla deneyin.", "10–15 tekrar, 2–3 set")
@@ -59,9 +59,9 @@ _ex2("cs_heel", "heel2", "Topuk yükseltme", "Bir tezgâha hafifçe tutunarak di
 CS_FAQ = [
  ("Kamera görüntüm bir yere gönderiliyor mu?", "Hayır. Görüntü yalnızca sizin cihazınızda, tarayıcınızın içinde işlenir; kaydedilmez ve hiçbir sunucuya gönderilmez. Kamerayı ilk açtığınızda hareket algılama programı (Google’ın açık kaynaklı MediaPipe modeli, toplam yaklaşık 17 MB) cihazınıza indirilir; sayma işi tamamen cihazınızda yapılır. Sonuçlarınız da yalnızca bu cihazda saklanır."),
  ("Kamera yanlış sayarsa ne olur?", "Kamera sayacı bir yardımcıdır, kusursuz değildir. Bol kıyafet, kötü ışık ya da bacaklarınızın görüntüden çıkması sayımı bozabilir. Test bitince sayıyı kendiniz düzeltebilirsiniz. En güvenilir yol, yanınızdaki birinin de saymasıdır."),
- ("Kollarımı kullanmadan kalkamıyorsam?", "CDC’nin STEADI protokolüne göre kalkmak için kollarınızı kullanmanız gerekiyorsa test durdurulur ve sonuç 0 kaydedilir. Bu, bacak gücünüzün desteğe ihtiyacı olduğunu gösterir; bir fizyoterapist ya da hekimle değerlendirme yaptırmanız iyi olur."),
- ("Bu test düşüp düşmeyeceğimi kesin olarak söyler mi?", "Hayır. İngiltere’nin ulusal sağlık kılavuzu NICE (2025), düşme riskini tahmin etmek için tek başına bir test ya da puanlama aracı kullanılmamasını öneriyor; bu tür testler yürüme ve denge sorunlarını fark etmeye yardım eder. Bu yüzden son bir yılda düştüyseniz, sonucunuz ne olursa olsun bunu hekiminize söyleyin. Birden fazla kez düştüyseniz, düşmede yaralandıysanız, bilincinizi kaybettiyseniz ya da yerden yardımsız kalkamadıysanız kapsamlı bir düşme değerlendirmesi isteyebilirsiniz."),
- ("Sonucumu geliştirebilir miyim?", "Evet. Bacak gücü her yaşta egzersizle gelişebilir. Aşağıdaki egzersizlerle başlayabilir, testi birkaç haftada bir tekrarlayarak ilerlemenizi izleyebilirsiniz. Kalça kireçlenmesi olanlarda yapılan bir çalışmada 2 tekrarlık artış anlamlı bir iyileşme olarak kabul edildi."),
+ ("Kollarımı kullanmadan kalkamıyorsam?", "CDC’nin STEADI protokolüne göre kalkmak için kollarınızı kullanmanız gerekiyorsa test durdurulur ve sonuç 0 kaydedilir. Bu durumda bir fizyoterapist ya da hekimle değerlendirme yaptırmanız iyi olur."),
+ ("Bu test düşüp düşmeyeceğimi kesin olarak söyler mi?", "Hayır. İngiltere’de ulusal sağlık kılavuzlarını hazırlayan kurum olan NICE’ın 2025 kılavuzu, bir kişinin düşme riskini tahmin etmek için düşme riski tahmin araçlarının kullanılmamasını öneriyor; bu tür testler yürüme ve denge sorunlarını fark etmeye yardım eder. Bu yüzden son bir yılda düştüyseniz, sonucunuz ne olursa olsun bunu hekiminize söyleyin. Birden fazla kez düştüyseniz, düşmede yaralandıysanız, bilincinizi kaybettiyseniz ya da yerden yardımsız kalkamadıysanız kapsamlı bir düşme değerlendirmesi isteyebilirsiniz."),
+ ("Sonucumu geliştirebilir miyim?", "Evet. Bacak gücü her yaşta egzersizle gelişebilir. Aşağıdaki egzersizlerle başlayabilir, testi birkaç haftada bir tekrarlayarak ilerlemenizi izleyebilirsiniz. Kalça kireçlenmesi olan 65 hastayla yapılan bir çalışmada, kullanılan yönteme göre 2–2,6 tekrarlık artış klinik açıdan belirgin bir iyileşme olarak kabul edildi."),
 ]
 
 CS_BODY = f'''<header class="page">
@@ -70,7 +70,7 @@ CS_BODY = f'''<header class="page">
     <p class="eyebrow">Kendine iyi bak</p>
     <h1>30 saniye sandalye testi</h1>
     <p class="lede">30 saniyede bir sandalyeden kaç kez kalkabiliyorsunuz? Bu basit test bacaklarınızın gücünü ve dayanıklılığını ölçer. ABD Hastalık Kontrol ve Önleme Merkezi (CDC), yaşlılarda düşme riskini değerlendirirken bu testi kullanıyor. Telefonunuzun kamerası tekrarlarınızı sizin yerinize sayabilir; görüntünüz cihazınızdan dışarı çıkmaz.</p>
-    <p class="meta">Son güncelleme: 15 Ekim 2026</p>
+    <p class="meta">Son güncelleme: 21 Aralık 2026</p>
   </div>
 </header>
 
@@ -81,7 +81,7 @@ CS_BODY = f'''<header class="page">
         <div class="stat"><b>30 saniye</b><span>Testin süresi; kollar göğüste çapraz, kalkışlar sayılır</span></div>
         <div class="stat"><b>43 cm</b><span>Önerilen sandalye yüksekliği (yaklaşık); kolçaksız, sırtı düz</span></div>
         <div class="stat"><b>7.183 kişi</b><span>60–94 yaş için karşılaştırma değerlerinin dayandığı araştırmadaki katılımcı sayısı</span></div>
-        <div class="stat"><b>2 tekrar</b><span>Kalça kireçlenmesinde anlamlı kabul edilen en küçük iyileşme</span></div>
+        <div class="stat"><b>2–2,6 tekrar</b><span>Kalça kireçlenmesi olanlarda klinik açıdan belirgin iyileşme sayılan artış</span></div>
       </div>
     </div>
   </section>
@@ -304,8 +304,8 @@ CS_JS = '''<script>
     }
     if (a >= 20 && a <= 59){
       var m = MK[si], o2 = {m: fmt(m[0]), a: Math.round(m[0] - m[1]), b: Math.round(m[0] + m[1])};
-      if (x < m[0] - m[1]) return {t: fill(S.mklow, o2), b: S.blow, low: true};
-      if (x > m[0] + m[1]) return {t: fill(S.mkhigh, o2), b: S.bhigh};
+      if (x < o2.a) return {t: fill(S.mklow, o2), b: S.blow, low: true};
+      if (x > o2.b) return {t: fill(S.mkhigh, o2), b: S.bhigh};
       return {t: fill(S.mkmid, o2), b: S.bmid};
     }
     return {t: S.outage};
