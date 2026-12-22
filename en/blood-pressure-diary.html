@@ -868,7 +868,7 @@
     "@type": "MedicalTest",
     "name": "Home blood pressure monitoring"
   },
-  "lastReviewed": "2026-10-23",
+  "lastReviewed": "2026-12-22",
   "author": {
     "@type": "Person",
     "@id": "https://drihsaneren.com/#ihsan-eren",
@@ -897,7 +897,7 @@
       "name": "Why do I take two readings?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The first reading is often a little higher. The UK guideline (NICE) recommends taking two readings 1 minute apart each time. Blood Pressure UK also suggests that if the first reading is clearly higher than the other, you discard it and take another."
+        "text": "The first reading can sometimes be clearly higher than the next ones. The UK guideline (NICE) recommends taking two readings 1 minute apart each time. Blood Pressure UK also advises that if the first reading is much higher than the other, you ignore it and take an extra reading."
       }
     },
     {
@@ -905,7 +905,7 @@
       "name": "Why are the first day’s readings not counted?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When people start measuring at home, readings on the first day can be higher because they are getting used to it and feel anxious. For diagnosis, NICE recommends measuring for 4–7 days, discarding the first day’s readings and averaging the rest. This diary calculates the average in the same way."
+        "text": "For diagnosis, NICE recommends measuring for 4–7 days, discarding the first day's readings and averaging the rest; the guideline does not give a reason. This diary uses the readings from the last 7 days and leaves out the first day within those 7 days on which you took readings. If you have started a new series of readings for diagnosis, checking the result on day 7 of the series gives the result closest to the guideline's method."
       }
     },
     {
@@ -913,7 +913,7 @@
       "name": "My average came out above 135/85. What should I do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "This is not a diagnosis, but you should share your readings with your doctor. A home average of 135/85 or above (145/85 or above at age 80 and over) suggests high blood pressure. Your doctor makes the diagnosis and decides on treatment by assessing it together with clinic readings. Do not change your medicine based on single readings."
+        "text": "This is not a diagnosis; you can share your readings with your doctor. A home average of 135/85 or higher suggests high blood pressure. Your doctor makes the diagnosis by assessing it together with clinic readings and plans any treatment. Do not change your medicine based on single readings."
       }
     },
     {
@@ -921,7 +921,7 @@
       "name": "Which device should I use?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Use a clinically validated device that measures at the upper arm; wrist and finger devices are not recommended. The cuff should fit the size of your arm, and the device should be calibrated at least every 2 years. You can take your device with you when you see your doctor or nurse and have it checked for accuracy."
+        "text": "Use a clinically validated upper-arm monitor; wrist and finger monitors are not recommended. The cuff should fit the size of your arm, and the monitor should be recalibrated at least every 2 years. You can take your monitor with you to a check-up and have it checked for accuracy."
       }
     },
     {
@@ -957,7 +957,7 @@
     <p class="eyebrow">Look after yourself</p>
     <h1>Home blood pressure diary</h1>
     <p class="lede">If your doctor has asked you to measure your blood pressure at home, or you want to keep a regular eye on your own numbers, this diary makes it easier. It times the 5 minutes’ rest before measuring and the 1 minute between two readings, records your readings, calculates your average using the UK guideline’s method and prepares a file you can take to your doctor.</p>
-    <p class="meta">Last updated: 23 October 2026</p>
+    <p class="meta">Last updated: 22 December 2026</p>
   </div>
 </header>
 
@@ -967,7 +967,7 @@
       <div class="stats">
         <div class="stat"><b>2 × 2</b><span>Two readings 1 minute apart, morning and evening</span></div>
         <div class="stat"><b>4–7 days</b><span>Recommended measuring period for diagnosis; the first day’s readings are not included in the average</span></div>
-        <div class="stat"><b>135/85</b><span>Home average that suggests high blood pressure; 145/85 at age 80 and over</span></div>
+        <div class="stat"><b>135/85</b><span>The home-average threshold that suggests high blood pressure; NICE does not change this diagnostic threshold with age</span></div>
         <div class="stat"><b>5 minutes</b><span>Time to sit and rest quietly before measuring</span></div>
       </div>
     </div>
@@ -991,7 +991,6 @@
               <div><label for="tg-d">Diastolic</label><input id="tg-d" type="number" inputmode="numeric" min="30" max="160" placeholder="e.g. 82"></div>
               <div><label for="tg-p">Pulse</label><input id="tg-p" type="number" inputmode="numeric" min="30" max="220" placeholder="e.g. 72"></div>
             </div>
-            <label class="mz-chk"><input type="checkbox" id="tg-80"> I am 80 or older</label>
             <label class="mz-chk"><input type="checkbox" id="tg-sound" checked> Sound cues</label>
             <div class="controls" style="margin-top:12px"><button type="button" class="cta" id="tg-add">Add reading</button></div>
             <p class="tg-msg" id="tg-msg" aria-live="polite"></p>
@@ -1078,7 +1077,7 @@
       </div>
       <div>
         <h2>What does the result mean?</h2>
-        <p class="soft">It is the average that counts, not single readings. A home average below 135/85 is considered normal; 135/85 or above (145/85 or above at age 80 and over) suggests high blood pressure. Home readings alone are not a diagnosis; your doctor assesses them together with clinic readings.</p>
+        <p class="soft">Look at the average, not at single readings. A home average below 135/85 is considered normal; 135/85 or higher suggests high blood pressure. 145/85 is the target NICE gives for people aged 80 and over who are on treatment, not a diagnostic threshold; your doctor sets your own target. A home reading alone does not make a diagnosis; your doctor assesses it together with clinic readings.</p>
         <div class="callout">
           <p>Do not change or stop your medicine based on single readings. Share your readings with your doctor.</p>
         </div>
@@ -1090,10 +1089,10 @@
     <div class="wrap">
       <h2>Frequently asked questions</h2>
       <div class="faq">
-<details><summary>Why do I take two readings?</summary><p>The first reading is often a little higher. The UK guideline (NICE) recommends taking two readings 1 minute apart each time. Blood Pressure UK also suggests that if the first reading is clearly higher than the other, you discard it and take another.</p></details>
-<details><summary>Why are the first day’s readings not counted?</summary><p>When people start measuring at home, readings on the first day can be higher because they are getting used to it and feel anxious. For diagnosis, NICE recommends measuring for 4–7 days, discarding the first day’s readings and averaging the rest. This diary calculates the average in the same way.</p></details>
-<details><summary>My average came out above 135/85. What should I do?</summary><p>This is not a diagnosis, but you should share your readings with your doctor. A home average of 135/85 or above (145/85 or above at age 80 and over) suggests high blood pressure. Your doctor makes the diagnosis and decides on treatment by assessing it together with clinic readings. Do not change your medicine based on single readings.</p></details>
-<details><summary>Which device should I use?</summary><p>Use a clinically validated device that measures at the upper arm; wrist and finger devices are not recommended. The cuff should fit the size of your arm, and the device should be calibrated at least every 2 years. You can take your device with you when you see your doctor or nurse and have it checked for accuracy.</p></details>
+<details><summary>Why do I take two readings?</summary><p>The first reading can sometimes be clearly higher than the next ones. The UK guideline (NICE) recommends taking two readings 1 minute apart each time. Blood Pressure UK also advises that if the first reading is much higher than the other, you ignore it and take an extra reading.</p></details>
+<details><summary>Why are the first day’s readings not counted?</summary><p>For diagnosis, NICE recommends measuring for 4–7 days, discarding the first day's readings and averaging the rest; the guideline does not give a reason. This diary uses the readings from the last 7 days and leaves out the first day within those 7 days on which you took readings. If you have started a new series of readings for diagnosis, checking the result on day 7 of the series gives the result closest to the guideline's method.</p></details>
+<details><summary>My average came out above 135/85. What should I do?</summary><p>This is not a diagnosis; you can share your readings with your doctor. A home average of 135/85 or higher suggests high blood pressure. Your doctor makes the diagnosis by assessing it together with clinic readings and plans any treatment. Do not change your medicine based on single readings.</p></details>
+<details><summary>Which device should I use?</summary><p>Use a clinically validated upper-arm monitor; wrist and finger monitors are not recommended. The cuff should fit the size of your arm, and the monitor should be recalibrated at least every 2 years. You can take your monitor with you to a check-up and have it checked for accuracy.</p></details>
 <details><summary>Why do home readings matter?</summary><p>In some people, blood pressure is high only at the clinic, while in others it looks normal at the clinic but is high during the day. The European Society of Cardiology recommends out-of-office readings for diagnosis and notes that measuring your own blood pressure also supports sticking with treatment.</p></details>
       </div>
       <p class="soft" style="margin-top:18px">Exercise and lifestyle advice for lowering blood pressure is in the <a href="high-blood-pressure.html">exercise for high blood pressure</a> guide; for isometric exercise, see the <a href="wall-sit-blood-pressure.html">wall sit timer</a>.</p>
@@ -1114,7 +1113,7 @@
       <p class="eyebrow">Sources</p>
       <ol>
         <li>National Institute for Health and Care Excellence. Hypertension in adults: diagnosis and management. NICE guideline NG136. Summary of home monitoring: <a href="https://gpnotebook.com/pages/cardiovascular-medicine/home-self-blood-pressure-monitoring" target="_blank" rel="noopener">GPnotebook</a>.</li>
-        <li>NHS 111 Wales. <a href="https://111.wales.nhs.uk/Bloodpressure(high)" target="_blank" rel="noopener">Blood pressure (high)</a>. Last updated 4 December 2024.</li>
+        <li>NHS 111 Wales. <a href="https://111.wales.nhs.uk/Bloodpressure(high)" target="_blank" rel="noopener">Blood pressure (high)</a>. Last updated 1 December 2026.</li>
         <li>University Hospitals Birmingham NHS Foundation Trust. <a href="https://www.uhb.nhs.uk/media/cdkdecer/pi-renal-blood-pressure-self-monitoring.pdf" target="_blank" rel="noopener">Self-blood pressure monitoring: key points</a>. PI25/3366/06, October 2025.</li>
         <li>Blood Pressure UK. <a href="https://www.bloodpressureuk.org/BloodPressureandyou/Homemonitoring/Howtomeasure" target="_blank" rel="noopener">How to measure your blood pressure at home</a>.</li>
         <li>McEvoy JW, McCarthy CP, Bruno RM, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Eur Heart J. 2024;45(38):3912–4018. Summary: <a href="https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2024/09/05/14/11/2024-esc-guidelines-for-bp-esc-2024" target="_blank" rel="noopener">American College of Cardiology</a>.</li>
@@ -1191,7 +1190,7 @@
   function load(){ try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) { return []; } }
   function save(l){ try { localStorage.setItem(KEY, JSON.stringify(l.slice(-200))); } catch (e) {} }
   function dkey(d){ return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
-  function cut(){ return $('tg-80').checked ? [145, 85] : [135, 85]; }
+  function cut(){ return [135, 85]; }
   function summary(){
     var l = load(), now = new Date(), from = dkey(new Date(now.getFullYear(), now.getMonth(), now.getDate() - 6));
     var w = l.filter(function(r){ return dkey(new Date(r.t)) >= from; });
@@ -1199,7 +1198,7 @@
     var ks = Object.keys(days).sort(), use = [];
     ks.slice(1).forEach(function(k){ use = use.concat(days[k]); });
     var avg = null;
-    if (use.length){ var s = 0, d = 0; use.forEach(function(r){ s += r.s; d += r.d; }); avg = [Math.round(s / use.length), Math.round(d / use.length)]; }
+    if (use.length){ var s = 0, d = 0; use.forEach(function(r){ s += r.s; d += r.d; }); avg = [s / use.length, d / use.length]; }
     return {days: ks.length, n: w.length, avg: avg, all: l};
   }
   function paint(){
@@ -1208,7 +1207,7 @@
     if (!r.n){ $('tg-txt').textContent = S.none; av.hidden = badge.hidden = true; }
     else if (r.days < 4){ $('tg-txt').textContent = fill(S.few, {n: r.days}); av.hidden = badge.hidden = true; }
     else {
-      av.hidden = false; av.innerHTML = r.avg[0] + '/' + r.avg[1] + '<small></small>'; av.querySelector('small').textContent = S.avgu;
+      av.hidden = false; av.innerHTML = Math.floor(r.avg[0]) + '/' + Math.floor(r.avg[1]) + '<small></small>'; av.querySelector('small').textContent = S.avgu;
       var hi = r.avg[0] >= c[0] || r.avg[1] >= c[1];
       $('tg-txt').textContent = fill(hi ? S.over : S.under, {c: c[0] + '/' + c[1]});
       badge.hidden = false; badge.textContent = hi ? S.bno : S.bok; badge.classList.toggle('no', hi);
@@ -1250,7 +1249,6 @@
   });
   $('tg-reset').addEventListener('click', reset);
   $('tg-z').addEventListener('click', function(e){ var b = e.target.closest('button'); if (b) pickZ(b.getAttribute('data-v')); });
-  $('tg-80').addEventListener('change', paint);
   $('tg-add').addEventListener('click', function(){
     var s = parseInt($('tg-s').value, 10), d = parseInt($('tg-d').value, 10), p = $('tg-p').value === '' ? null : parseInt($('tg-p').value, 10), msg = $('tg-msg');
     msg.classList.remove('warn');
