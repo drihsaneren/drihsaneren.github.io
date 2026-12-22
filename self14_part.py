@@ -22,10 +22,10 @@ SELF14_CSS = SELF13_CSS + """
 
 # ------------------------------------------------------------------ 1 · EV TANSİYON GÜNLÜĞÜ
 TG_FAQ = [
- ("Neden iki ölçüm yapıyorum?", "İlk ölçüm çoğu zaman biraz yüksek çıkar. İngiltere’nin kılavuzu (NICE) her seferde 1 dakika arayla iki ölçüm yapılmasını öneriyor. Blood Pressure UK da ilk ölçüm diğerinden belirgin yüksekse onu atıp bir ölçüm daha yapmayı öneriyor."),
- ("Neden ilk günün ölçümleri sayılmıyor?", "Ev ölçümüne yeni başlayanlarda ilk günün değerleri, alışma ve heyecan nedeniyle daha yüksek olabilir. NICE, tanı için 4–7 gün boyunca ölçüm yapılmasını, ilk günün ölçümlerinin atılıp kalanların ortalamasının alınmasını öneriyor. Bu günlük de ortalamayı aynı şekilde hesaplar."),
- ("Ortalamam 135/85’in üzerinde çıktı, ne yapmalıyım?", "Bu bir tanı değildir, ama ölçümlerinizi hekiminizle paylaşmanız gerekir. Evde ölçülen ortalamanın 135/85 ya da üzerinde olması (80 yaş ve üzerinde 145/85 ya da üzerinde) yüksek tansiyonu düşündürür. Tanıyı ve tedaviyi hekiminiz muayene ölçümleriyle birlikte değerlendirerek koyar. Tek tek ölçümlere bakarak ilacınızı değiştirmeyin."),
- ("Hangi cihazı kullanmalıyım?", "Üst koldan ölçen, doğruluğu klinik olarak test edilmiş bir cihaz kullanın; bilekten ya da parmaktan ölçen cihazlar önerilmiyor. Manşon kolunuzun çevresine uygun olmalı ve cihaz en az 2 yılda bir kalibre edilmeli. Cihazınızı bir muayeneye götürüp doğru ölçtüğünü kontrol ettirebilirsiniz."),
+ ("Neden iki ölçüm yapıyorum?", "İlk ölçüm bazen sonrakilerden belirgin yüksek çıkabilir. İngiltere’nin kılavuzu (NICE) her seferde 1 dakika arayla iki ölçüm yapılmasını öneriyor. Blood Pressure UK da ilk ölçüm diğerinden belirgin yüksekse onu atıp bir ölçüm daha yapmayı öneriyor."),
+ ("Neden ilk günün ölçümleri sayılmıyor?", "NICE, tanı için 4–7 gün boyunca ölçüm yapılmasını, ilk günün ölçümlerinin atılıp kalanların ortalamasının alınmasını öneriyor; kılavuz bunun nedenini açıklamıyor. Bu günlük son 7 günün ölçümlerini kullanır ve bu 7 gün içinde ölçüm yaptığınız ilk günü ortalamaya katmaz. Tanı için yeni bir ölçüm dizisine başladıysanız sonuca dizinin 7. gününde bakmanız kılavuzun yöntemine en yakın sonucu verir."),
+ ("Ortalamam 135/85’in üzerinde çıktı, ne yapmalıyım?", "Bu bir tanı değildir; ölçümlerinizi hekiminizle paylaşabilirsiniz. Evde ölçülen ortalamanın 135/85 ya da üzerinde olması yüksek tansiyonu düşündürür. Tanıyı hekiminiz muayene ölçümleriyle birlikte değerlendirerek koyar ve tedaviyi o planlar. Tek tek ölçümlere bakarak ilacınızı değiştirmeyin."),
+ ("Hangi cihazı kullanmalıyım?", "Üst koldan ölçen, doğruluğu klinik olarak test edilmiş bir cihaz kullanın; bilekten ya da parmaktan ölçen cihazlar önerilmiyor. Manşon kolunuzun çevresine uygun olmalı ve cihaz en az 2 yılda bir kalibre edilmeli. Kontrole giderken cihazınızı yanınızda götürüp doğru ölçtüğünü kontrol ettirebilirsiniz."),
  ("Ev ölçümü neden önemli?", "Bazı kişilerde tansiyon yalnızca muayenehanede yüksek çıkar, bazılarında ise muayenede normal görünürken gün içinde yüksektir. Avrupa Kardiyoloji Derneği tanı için muayene dışı ölçümleri öneriyor ve kendi tansiyonunu ölçmenin tedaviye uyumu da desteklediğini belirtiyor."),
 ]
 
@@ -35,7 +35,7 @@ TG_BODY = f'''<header class="page">
     <p class="eyebrow">Kendine iyi bak</p>
     <h1>Ev tansiyon günlüğü</h1>
     <p class="lede">Hekiminiz evde tansiyon ölçmenizi istediyse, ya da kendi değerlerinizi düzenli izlemek istiyorsanız bu günlük işinizi kolaylaştırır. Ölçümden önceki 5 dakikalık dinlenmeyi ve iki ölçüm arasındaki 1 dakikayı sayar, ölçümlerinizi kaydeder, İngiltere kılavuzunun yöntemiyle ortalamanızı hesaplar ve hekiminize götürebileceğiniz bir dosya hazırlar.</p>
-    <p class="meta">Son güncelleme: 23 Ekim 2026</p>
+    <p class="meta">Son güncelleme: 22 Aralık 2026</p>
   </div>
 </header>
 
@@ -45,7 +45,7 @@ TG_BODY = f'''<header class="page">
       <div class="stats">
         <div class="stat"><b>2 × 2</b><span>Sabah ve akşam, 1 dakika arayla ikişer ölçüm</span></div>
         <div class="stat"><b>4–7 gün</b><span>Tanı için önerilen ölçüm süresi; ilk günün ölçümleri ortalamaya katılmaz</span></div>
-        <div class="stat"><b>135/85</b><span>Evde ölçülen ortalamada yüksek tansiyonu düşündüren sınır; 80 yaş ve üzerinde 145/85</span></div>
+        <div class="stat"><b>135/85</b><span>Evde ölçülen ortalamada yüksek tansiyonu düşündüren sınır; NICE bu tanı sınırını yaşa göre değiştirmiyor</span></div>
         <div class="stat"><b>5 dakika</b><span>Ölçümden önce sessizce oturup dinlenme süresi</span></div>
       </div>
     </div>
@@ -69,7 +69,6 @@ TG_BODY = f'''<header class="page">
               <div><label for="tg-d">Küçük</label><input id="tg-d" type="number" inputmode="numeric" min="30" max="160" placeholder="ör. 82"></div>
               <div><label for="tg-p">Nabız</label><input id="tg-p" type="number" inputmode="numeric" min="30" max="220" placeholder="ör. 72"></div>
             </div>
-            <label class="mz-chk"><input type="checkbox" id="tg-80"> 80 yaş ve üzerindeyim</label>
             <label class="mz-chk"><input type="checkbox" id="tg-sound" checked> Sesli uyarı</label>
             <div class="controls" style="margin-top:12px"><button type="button" class="cta" id="tg-add">Ölçümü ekle</button></div>
             <p class="tg-msg" id="tg-msg" aria-live="polite"></p>
@@ -156,7 +155,7 @@ TG_BODY = f'''<header class="page">
       </div>
       <div>
         <h2>Sonuç ne anlama gelir?</h2>
-        <p class="soft">Tek tek ölçümlere değil, ortalamaya bakılır. Evde ölçülen ortalamanın 135/85’in altında olması normal kabul ediliyor; 135/85 ya da üzeri (80 yaş ve üzerinde 145/85 ya da üzeri) yüksek tansiyonu düşündürür. Ev ölçümü tek başına tanı koydurmaz; hekiminiz muayene ölçümleriyle birlikte değerlendirir.</p>
+        <p class="soft">Tek tek ölçümlere değil, ortalamaya bakılır. Evde ölçülen ortalamanın 135/85’in altında olması normal kabul ediliyor; 135/85 ya da üzeri yüksek tansiyonu düşündürür. 145/85 ise NICE'ın tedavi gören 80 yaş ve üzerindeki kişiler için verdiği hedeftir, tanı sınırı değildir; kendi hedefinizi hekiminiz belirler. Ev ölçümü tek başına tanı koydurmaz; hekiminiz muayene ölçümleriyle birlikte değerlendirir.</p>
         <div class="callout">
           <p>Tek tek ölçümlere bakarak ilacınızı değiştirmeyin ya da bırakmayın. Ölçümlerinizi hekiminizle paylaşın.</p>
         </div>
@@ -178,7 +177,7 @@ TG_BODY = f'''<header class="page">
       <p class="eyebrow">Kaynaklar</p>
       {src_list([
         "National Institute for Health and Care Excellence. Hypertension in adults: diagnosis and management. NICE guideline NG136. Ev ölçümü özeti: " + ext("https://gpnotebook.com/pages/cardiovascular-medicine/home-self-blood-pressure-monitoring", "GPnotebook") + ".",
-        "NHS 111 Wales. " + ext("https://111.wales.nhs.uk/Bloodpressure(high)", "Blood pressure (high)") + ". Last updated 4 December 2024.",
+        "NHS 111 Wales. " + ext("https://111.wales.nhs.uk/Bloodpressure(high)", "Blood pressure (high)") + ". Last updated 1 December 2026.",
         "University Hospitals Birmingham NHS Foundation Trust. " + ext("https://www.uhb.nhs.uk/media/cdkdecer/pi-renal-blood-pressure-self-monitoring.pdf", "Self-blood pressure monitoring: key points") + ". PI25/3366/06, October 2025.",
         "Blood Pressure UK. " + ext("https://www.bloodpressureuk.org/BloodPressureandyou/Homemonitoring/Howtomeasure", "How to measure your blood pressure at home") + ".",
         "McEvoy JW, McCarthy CP, Bruno RM, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Eur Heart J. 2024;45(38):3912–4018. Özet: " + ext("https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2024/09/05/14/11/2024-esc-guidelines-for-bp-esc-2024", "American College of Cardiology") + ".",
@@ -203,7 +202,7 @@ TG_JS = '''<script>
   function load(){ try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) { return []; } }
   function save(l){ try { localStorage.setItem(KEY, JSON.stringify(l.slice(-200))); } catch (e) {} }
   function dkey(d){ return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
-  function cut(){ return $('tg-80').checked ? [145, 85] : [135, 85]; }
+  function cut(){ return [135, 85]; }
   function summary(){
     var l = load(), now = new Date(), from = dkey(new Date(now.getFullYear(), now.getMonth(), now.getDate() - 6));
     var w = l.filter(function(r){ return dkey(new Date(r.t)) >= from; });
@@ -211,7 +210,7 @@ TG_JS = '''<script>
     var ks = Object.keys(days).sort(), use = [];
     ks.slice(1).forEach(function(k){ use = use.concat(days[k]); });
     var avg = null;
-    if (use.length){ var s = 0, d = 0; use.forEach(function(r){ s += r.s; d += r.d; }); avg = [Math.round(s / use.length), Math.round(d / use.length)]; }
+    if (use.length){ var s = 0, d = 0; use.forEach(function(r){ s += r.s; d += r.d; }); avg = [s / use.length, d / use.length]; }
     return {days: ks.length, n: w.length, avg: avg, all: l};
   }
   function paint(){
@@ -220,7 +219,7 @@ TG_JS = '''<script>
     if (!r.n){ $('tg-txt').textContent = S.none; av.hidden = badge.hidden = true; }
     else if (r.days < 4){ $('tg-txt').textContent = fill(S.few, {n: r.days}); av.hidden = badge.hidden = true; }
     else {
-      av.hidden = false; av.innerHTML = r.avg[0] + '/' + r.avg[1] + '<small></small>'; av.querySelector('small').textContent = S.avgu;
+      av.hidden = false; av.innerHTML = Math.floor(r.avg[0]) + '/' + Math.floor(r.avg[1]) + '<small></small>'; av.querySelector('small').textContent = S.avgu;
       var hi = r.avg[0] >= c[0] || r.avg[1] >= c[1];
       $('tg-txt').textContent = fill(hi ? S.over : S.under, {c: c[0] + '/' + c[1]});
       badge.hidden = false; badge.textContent = hi ? S.bno : S.bok; badge.classList.toggle('no', hi);
@@ -262,7 +261,6 @@ TG_JS = '''<script>
   });
   $('tg-reset').addEventListener('click', reset);
   $('tg-z').addEventListener('click', function(e){ var b = e.target.closest('button'); if (b) pickZ(b.getAttribute('data-v')); });
-  $('tg-80').addEventListener('change', paint);
   $('tg-add').addEventListener('click', function(){
     var s = parseInt($('tg-s').value, 10), d = parseInt($('tg-d').value, 10), p = $('tg-p').value === '' ? null : parseInt($('tg-p').value, 10), msg = $('tg-msg');
     msg.classList.remove('warn');

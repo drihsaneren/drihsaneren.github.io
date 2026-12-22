@@ -4,7 +4,7 @@
 # cond10_part.py'den sonra exec edilir. Bu sayfada bilerek "seans planla" kartı yok: ilk adım hekim muayenesi.
 
 _ex2("cold_apump", "apump", "Ayak bileği pompası", "Otururken ayaklarınızı yerden hafifçe kaldırın. Ayak uçlarınızı kendinize doğru çekin, sonra ileri uzatın; ritmik ve canlı bir tempoda yapın.", "30 saniye, 2–3 tur")
-_ex2("cold_heel", "heel2", "Tezgâha tutunarak topuk yükseltme", "Tezgâha hafifçe tutunun. İki topuğunuzu birlikte kaldırıp parmak uçlarınızda yükselin ve yavaşça inin. Baldır kaslarını çalıştırır, bacaklardaki dolaşımı hareketlendirir.", "15–20 tekrar")
+_ex2("cold_heel", "heel2", "Tezgâha tutunarak topuk yükseltme", "Tezgâha hafifçe tutunun. İki topuğunuzu birlikte kaldırıp parmak uçlarınızda yükselin ve yavaşça inin. Baldır kaslarını çalıştırır.", "15–20 tekrar")
 _ex2("cold_hand", "tglide", "El açıp kapama", "Ellerinizi önünüze uzatın. Parmaklarınızı sıkıca yumruk yapın, sonra olabildiğince açıp gerin; canlı bir tempoda tekrarlayın.", "20 tekrar, 2 tur")
 
 # ============================================================== SÜREKLİ ÜŞÜME
@@ -12,7 +12,7 @@ COLD_FAQ = [
  ("Testlerim normal çıktı ama hâlâ üşüyorum. Ne yapmalıyım?", "Normal testler sık görülen nedenleri dışlamaya yardımcı olur, ama şikâyetinizi geçersiz kılmaz. Bazı insanlar soğuğa yapısal olarak daha duyarlıdır. Günlük önlemleri birkaç hafta düzenli uygulayın. Şikâyet artarsa ya da kilo değişikliği, belirgin yorgunluk, parmaklarda renk değişikliği gibi yeni belirtiler eklenirse yeniden hekiminize başvurun."),
  ("Ellerim ve ayaklarım hep soğuk; bu Raynaud mu?", "Her soğuk el Raynaud değildir. Raynaud'da parmaklar soğukta ya da stres altında belirgin şekilde renk değiştirir, uyuşur, karıncalanır ya da ağrır; belirtiler dakikalar ile saatler arasında sürebilir. Renk değişikliği yoksa tablo Raynaud'dan çok soğuğa duyarlılığı düşündürür. Emin olmak için hekiminize danışın."),
  ("Tamamlayıcı yöntemler üşümeye iyi gelir mi?", "Kanıt sınırlı. Raynaud fenomeninde 20 çalışmayı inceleyen derlemeye göre biyogeribildirim işe yaramıyor; ısı koruyucu eldiven tek bir çalışmada yararlı bulundu; ginkgo, antioksidanlar ve yağ asitleri için anlamlı bir yarar gösterilemedi. Bir yöntem denemek isterseniz önce altta yatan nedenin araştırıldığından emin olun."),
- ("Egzersiz üşümeyi azaltır mı?", "Küçük bir çalışma bunu destekliyor: üşüyen 16 genç kadından iki hafta boyunca düzenli yürüyüş ve hafif koşu yapanlarda parmak uçları ve ayaklardaki üşüme hissi azaldı, uyku da iyileşti. Çalışma küçük olduğu için sonuç kesin sayılmaz; yine de düzenli hareket, denemeye değer güvenli bir adımdır."),
+ ("Egzersiz üşümeyi azaltır mı?", "Küçük bir çalışma bunu destekliyor: üşüyen 16 genç kadından iki hafta boyunca haftada en az dört gün tempolu yürüyüş ya da koşu yapan 8 kişide parmak uçları ve ayaklardaki üşüme hissi azaldı, uyku da iyileşti. Çalışma küçük olduğu için sonuç kesin sayılmaz; yine de düzenli hareket, denemeye değer güvenli bir adımdır."),
 ]
 
 COLD_SRC = [
@@ -28,8 +28,8 @@ COLD_BODY = f'''<header class="page">
     <a class="back" href="bilgi.html">{BACK}Bilgi köşesi</a>
     <p class="eyebrow">Hastalık rehberi</p>
     <h1>Sürekli üşüme (soğuğa duyarlılık)</h1>
-    <p class="lede">Herkes üşürken üşümek doğaldır; ama çevrenizdekiler rahatken siz hep üşüyorsanız buna soğuğa duyarlılık denir. Çoğu zaman altta tiroid bezinin az çalışması, kansızlık ya da düşük kilo gibi bulunup düzeltilebilen bir neden vardır; bu yüzden ilk adım hekim muayenesi ve birkaç kan testidir. Bu rehber olası nedenleri, günlük önlemleri ve tamamlayıcı yöntemler için kanıtın ne dediğini özetliyor.</p>
-    <p class="meta">Son güncelleme: 7 Ekim 2026</p>
+    <p class="lede">Herkes üşürken üşümek doğaldır; ama çevrenizdekiler rahatken siz hep üşüyorsanız buna soğuğa duyarlılık denir. Altta tiroid bezinin az çalışması, kansızlık ya da düşük kilo gibi bulunup tedavi edilebilen bir neden olabilir; bu yüzden ilk adım hekim muayenesi ve birkaç kan testidir. Bu rehber olası nedenleri, günlük önlemleri ve tamamlayıcı yöntemler için kanıtın ne dediğini özetliyor.</p>
+    <p class="meta">Son güncelleme: 22 Aralık 2026</p>
   </div>
 </header>
 
@@ -39,7 +39,7 @@ COLD_BODY = f'''<header class="page">
       <div class="stats">
         <div class="stat"><b>4 test</b><span>İlk aşamada çoğunlukla istenenler: tam kan sayımı, genel biyokimya, TSH ve tiroid hormonları</span></div>
         <div class="stat"><b>30 yaş</b><span>Parmaklarda renk değişikliği ilk kez bu yaştan sonra başladıysa hekime görünmek gerekir</span></div>
-        <div class="stat"><b>2 hafta</b><span>Küçük bir çalışmada el ve ayak üşümesini azaltan yürüyüş ve hafif koşu programının süresi</span></div>
+        <div class="stat"><b>2 hafta</b><span>Küçük bir çalışmada parmak ucu ve ayak üşümesini azaltan tempolu yürüyüş ya da koşu programının süresi</span></div>
         <div class="stat"><b>20 çalışma</b><span>Raynaud'da tamamlayıcı yöntemleri inceleyen derleme; sonuçların çoğu kesin değil</span></div>
       </div>
     </div>
@@ -49,7 +49,7 @@ COLD_BODY = f'''<header class="page">
     <div class="wrap two">
       <div>
         <h2>Neden hep üşürüm?</h2>
-        <p class="soft">Vücut ısısını tiroid hormonları, kan dolaşımı, kas kütlesi ve deri altındaki yağ tabakası birlikte ayarlar. Bunlardan biri aksadığında aynı ortamda başkalarından daha çok üşürsünüz. Üşüme çoğu zaman tek başına bir hastalık değil, altta yatan bir durumun belirtisidir.</p>
+        <p class="soft">Vücut ısısını tiroid hormonları, kan dolaşımı, kas kütlesi ve deri altındaki yağ tabakası birlikte ayarlar. Bunlardan biri aksadığında aynı ortamda başkalarından daha çok üşürsünüz. Üşüme tek başına bir hastalık değil, altta yatan bir durumun belirtisi olabilir.</p>
         <p class="soft">Bu yüzden uzun süredir devam eden ya da aşırı üşümede ilk yapılacak şey hekime başvurmaktır. Neden bulunursa tedavi o nedene yöneliktir.</p>
       </div>
       <div>
@@ -71,7 +71,7 @@ COLD_BODY = f'''<header class="page">
     <div class="wrap">
       <h2>İlk adım: muayene ve testler</h2>
       <p class="soft">Hekiminiz öykünüzü dinler, muayene eder ve çoğunlukla şu testleri ister: tam kan sayımı, genel biyokimya, TSH ve tiroid hormonları. Öykünüze göre başka testler eklenebilir. Kullandığınız ilaçları da söyleyin; bazı ilaçlar parmaklardaki dolaşımı etkileyebilir.</p>
-      <p class="soft">Soğukta ya da stres altında parmaklarınız belirgin şekilde renk değiştiriyor, uyuşuyor, karıncalanıyor ya da ağrıyorsa bu Raynaud fenomeni olabilir. Çoğu kişide zararsızdır; ancak belirtiler şiddetliyse, yalnızca tek taraftaysa, 30 yaşından sonra başladıysa ya da eklem ağrısı, cilt döküntüsü ve kas güçsüzlüğü eşlik ediyorsa altta yatan bir romatizmal hastalık açısından değerlendirilmelidir.</p>
+      <p class="soft">Soğukta ya da stres altında parmaklarınız belirgin şekilde renk değiştiriyor, uyuşuyor, karıncalanıyor ya da ağrıyorsa bu Raynaud fenomeni olabilir. Çoğu kişide zararsızdır; ancak belirtiler şiddetliyse, yalnızca tek taraftaysa, 30 yaşından sonra başladıysa ya da eklem ağrısı, cilt döküntüsü ya da kas güçsüzlüğü eşlik ediyorsa altta yatan bir romatizmal hastalık açısından değerlendirilmelidir.</p>
       <div class="callout">
         <p>Testlerinizin normal çıkması şikâyetinizin gerçek olmadığı anlamına gelmez. Bazı insanlar soğuğa yapısal olarak daha duyarlıdır; aşağıdaki önlemler bu durumda da işe yarayabilir. Şikâyet değişir ya da yeni belirtiler eklenirse yeniden değerlendirilmek üzere hekiminize başvurun.</p>
       </div>
@@ -84,8 +84,8 @@ COLD_BODY = f'''<header class="page">
       <ul class="tx">
         <li><b>Sıcak tutun</b><span>Soğuk havada sıcak giyinin, özellikle ellerinizi ve ayaklarınızı koruyun; evinizi ılık tutun.</span></li>
         <li><b>Ani ısı değişikliği</b><span>Sıcak ortamdan soğuğa birden çıkmaktan kaçının; dışarı çıkmadan önce giyinin.</span></li>
-        <li><b>Düzenli hareket</b><span>Düzenli egzersiz dolaşımı destekler. Üşüyen 16 genç kadınla yapılan küçük bir çalışmada, iki hafta boyunca haftada en az dört gün yürüyüş ve hafif koşu yapanlarda parmak uçları ve ayaklardaki üşüme hissi azaldı; cilt sıcaklığı ise değişmedi.</span></li>
-        <li><b>Sigara</b><span>Sigara dolaşımı olumsuz etkiler; bırakmak için hekiminizden destek isteyin.</span></li>
+        <li><b>Düzenli hareket</b><span>NHS, Raynaud fenomeninde düzenli egzersizi öneriyor. Üşüyen 16 genç kadınla yapılan küçük bir çalışmada, iki hafta boyunca haftada en az dört gün tempolu yürüyüş ya da koşu yapan 8 kişide parmak uçları ve ayaklardaki üşüme hissi azaldı, egzersiz yapmayan 8 kişide değişiklik olmadı; cilt sıcaklığı ise değişmedi.</span></li>
+        <li><b>Sigara</b><span>NHS sigara içilmemesini öneriyor; bırakmak için hekiminizden destek isteyebilirsiniz.</span></li>
         <li><b>Kafein</b><span>Çay, kahve, kola ve çikolatadaki kafeini azaltmak bazı kişilerde belirtileri hafifletebilir.</span></li>
         <li><b>Gevşeme</b><span>Stres ve kaygı belirtileri tetikleyebilir; nefes egzersizleri ya da yoga gibi gevşeme yöntemlerini deneyin.</span></li>
         <li><b>Beslenme</b><span>Dengeli ve yeterli beslenin; çok düşük kilo üşümeyi artırır.</span></li>
@@ -115,7 +115,7 @@ COLD_BODY = f'''<header class="page">
     <div class="wrap">
       <p class="eyebrow">Evde egzersiz</p>
       <h2>Isınmak için altı hareket</h2>
-      <p class="soft">Kaslar çalışırken ısı üretir. Üşüdüğünüzde yerinizde durmak yerine birkaç dakika hareket edin; bu hareketler evde ya da masa başında yapılabilir.</p>
+      <p class="soft">Üşüdüğünüzde yerinizde durmak yerine birkaç dakika hareket edebilirsiniz; bu hareketler evde ya da masa başında yapılabilir.</p>
       {ex_grid(["cold_apump", "cold_heel", "cold_hand", "fb_sts", "cr_wall", "cr_walk"])}
     </div>
   </section>

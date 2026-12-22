@@ -728,7 +728,7 @@ STRES_HELP = ("Ne zaman destek almalı?", "Stres, kaygı ya da çökkünlük haf
 STRES_FAQ = [
  ("Stres anında nefes egzersizi nasıl yapılır?", "Rahat bir yere oturun ve omuzlarınızı bırakın. Burnunuzdan 4 saniye nefes alın, 6 saniyede yavaşça verin. Bir tur 10 saniye sürer; 6 tur yaklaşık 1 dakikadır. Nefesi yavaşlatmak bedenin sakinleşmesine yardım eder."),
  ("Kutu nefesi ve 4-7-8 nefesi nasıl yapılır?", "Kutu nefesinde 4 saniye nefes alın, 4 saniye tutun, 4 saniye verin ve 4 saniye tutun. 4-7-8 tekniğinde burnunuzdan 4 saniye alın, 7 saniye tutun ve dudaklarınız hafif aralık, 8 saniyede verin. Tutma aşamalarını zorlamadan yapın; ciddi kalp ya da akciğer hastalığınız varsa tutmalı teknikleri hekiminize danışın."),
- ("Nefes egzersizlerinin yararı kanıtlandı mı?", "785 yetişkini kapsayan randomize çalışmaların 2023 tarihli bir meta-analizinde nefes çalışmaları, stres, kaygı ve depresif belirtilerde küçük ile orta düzeyde azalma sağladı. Çalışmaların yanlılık riski orta düzeydeydi; daha iyi tasarlanmış araştırmalara ihtiyaç var."),
+ ("Nefes egzersizlerinin yararı kanıtlandı mı?", "Randomize çalışmaların 2023 tarihli bir meta-analizinde (stres için 12 çalışma, 785 yetişkin) nefes çalışmaları, stres, kaygı ve depresif belirtilerde küçük ile orta düzeyde azalma sağladı. Çalışmaların yanlılık riski orta düzeydeydi; daha iyi tasarlanmış araştırmalara ihtiyaç var."),
  ("Dünya Sağlık Örgütü'nün stres rehberindeki beş beceri nedir?", "Ayağınızı yere basmak, zor düşüncelerden sıyrılmak, değerlerinize göre davranmak, kendinize nazik olmak ve duygulara yer açmaktır. Amaç stresi tamamen yok etmek değil, zor duygular varken de sizin için önemli olana dönebilmektir."),
 ]
 STRES_BODY = f'''<header class="page">
@@ -737,7 +737,7 @@ STRES_BODY = f'''<header class="page">
     <p class="eyebrow">Kendine iyi bak</p>
     <h1>Stresli anlarda ne yapabilirsiniz?</h1>
     <p class="lede">Dünya Sağlık Örgütü'nün herkes için hazırladığı resimli rehberden uyarlanmış, günde birkaç dakikanızı alan beş beceri ve bir nefes egzersizi.</p>
-    <p class="meta">Son güncelleme: {UPDATED}</p>
+    <p class="meta">Son güncelleme: 22 Aralık 2026</p>
   </div>
 </header>
 
