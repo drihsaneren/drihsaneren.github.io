@@ -286,10 +286,10 @@ page("pelvik-taban-zamanlayicisi.html", "Pelvik Taban Egzersiz Zamanlayıcısı"
 
 # ------------------------------------------------------------------ 2 · TEMPOLU YÜRÜYÜŞ METRONOMU
 TP_FAQ = [
- ("Neden dakikada 100 adım?", "ABD’de laboratuvarda yapılan iki çalışmada (21–40 ve 41–60 yaş arası yetişkinler), dakikada yaklaşık 100 adımlık yürüyüşün orta yoğunluğa (3 MET), yaklaşık 130 adımın ise yüksek yoğunluğa (6 MET) karşılık geldiği görüldü. Her 10 adımlık artış yaklaşık 1 MET daha fazla eforu gösterir. Adım sayarak yürüyüşünüzün “tempolu” olup olmadığını pratik olarak anlayabilirsiniz. Konuyu inceleyen bir derleme de dakikada 100 adımı, sağlıklı yetişkinlerde orta yoğunluk için tutarlı bir pratik eşik olarak görüyor; yaşlılarda daha düşük bir tempo yetebilir, ama bu konudaki veriler sınırlı."),
+ ("Neden dakikada 100 adım?", "ABD’de laboratuvarda yapılan iki çalışmada (21–40 ve 41–60 yaş arası yetişkinler), dakikada yaklaşık 100 adımlık yürüyüşün orta yoğunluğa (3 MET), yaklaşık 130 adımın ise yüksek yoğunluğa (6 MET) karşılık geldiği görüldü. 100 ile 130 adım arasında her 10 adımlık artış yaklaşık 1 MET daha fazla eforu gösterir. Adım sayarak yürüyüşünüzün “tempolu” olup olmadığını pratik olarak anlayabilirsiniz. Konuyu inceleyen bir derleme de dakikada 100 adımı, sağlıklı yetişkinlerde orta yoğunluk için tutarlı bir pratik eşik olarak görüyor; yaşlılarda daha düşük bir tempo yetebilir, ama bu konudaki veriler sınırlı."),
  ("Bu tempo herkes için aynı mı?", "Hayır. Bu değerler sağlıklı yetişkinlerin ortalamasıdır ve kişiden kişiye değişir. Kondisyonu düşük, yaşı ileri ya da kilosu fazla biri için dakikada 100 adım daha zorlayıcı olabilir. Rahat ettiğiniz bir tempoyla başlayın ve kademeli artırın. Kalp hastalığınız varsa ya da yürürken göğüs ağrısı, baş dönmesi veya konuşmanızı engelleyen nefes darlığı olursa durun ve hekiminize danışın."),
  ("Telefon cebimdeyken çalışır mı?", "Sayfa açıkken ekran kapanmasın diye ekran kilidi engellenir; sesler de bu sayede devam eder. Bazı telefonlarda ekran kilitlenirse ya da başka bir uygulamaya geçerseniz ses duraksayabilir. En iyisi ses açıkken ekranı açık bırakıp telefonu cebinizde taşımaktır."),
- ("Adım sayısı mı önemli, tempo mu?", "15 çalışmayı birleştiren 2022 tarihli bir meta-analizde günlük adım sayısı arttıkça ölüm riski azaldı; azalma 60 yaş ve üstünde yaklaşık 6.000–8.000, daha gençlerde 8.000–10.000 adımda düzleşti. Toplam adım sayısı hesaba katıldığında tempoyla ilişki zayıfladı. Yani önce gün içindeki toplam yürüyüşü artırmak, tempoyu ise kondisyonu geliştirmek için kullanmak mantıklı görünüyor. 57 çalışmayı inceleyen 2025 tarihli bir derlemede ise günde 7.000 adım atanlarda ölüm riski 2.000 adım atanlara göre %47 daha düşüktü ve yararın büyük kısmı 5.000–7.000 adım civarında ortaya çıkıyordu."),
+ ("Adım sayısı mı önemli, tempo mu?", "15 kohort çalışmasını birleştiren 2022 tarihli bir meta-analizde, günde daha çok adım atanlarda hayati risk (her nedene bağlı ölüm) daha düşüktü; bu ilişki 60 yaş ve üstünde yaklaşık 6.000–8.000, daha gençlerde 8.000–10.000 adımda düzleşiyordu. Bu çalışmalar gözlemseldir; neden-sonuç ilişkisini kanıtlamaz. Toplam adım sayısı hesaba katıldığında tempoyla ilişki zayıfladı ya da kayboldu; yazarlar bu konudaki kanıtı tutarsız buldu. Yani önce gün içindeki toplam yürüyüşü artırmak, tempoyu ise kondisyonu geliştirmek için kullanmak mantıklı görünüyor. 57 çalışmayı inceleyen 2025 tarihli bir sistematik derleme ve meta-analizde ise günde 7.000 adım atanlarda hayati risk (her nedene bağlı ölüm) 2.000 adım atanlara göre yaklaşık %47 daha düşüktü; risk eğrisindeki düşüş 5.000–7.000 adım civarından sonra yavaşlıyordu. Bu bulgu da gözlemsel verilere dayanır."),
  ("Haftada ne kadar yürümeliyim?", "Dünya Sağlık Örgütü yetişkinlere haftada en az 150–300 dakika orta yoğunlukta ya da 75–150 dakika yüksek yoğunlukta aerobik aktivite öneriyor. Bu, haftada 5 gün günde 30 dakikalık tempolu yürüyüşle karşılanabilir; daha kısa yürüyüşler de sayılır."),
 ]
 
@@ -299,7 +299,7 @@ TP_BODY = f'''<header class="page">
     <p class="eyebrow">Kendine iyi bak</p>
     <h1>Tempolu yürüyüş metronomu</h1>
     <p class="lede">Yürüyüşünüz gerçekten “tempolu” mu? Araştırmalar, dakikada yaklaşık 100 adımın orta yoğunlukta egzersize karşılık geldiğini gösteriyor. Bu metronom seçtiğiniz tempoda her adımınız için bir ses çalar; siz de adımlarınızı sese uydurursunuz. Önce 15 saniyede kaç adım attığınızı sayarak bugünkü temponuzu ölçebilirsiniz.</p>
-    <p class="meta">Son güncelleme: 24 Ekim 2026</p>
+    <p class="meta">Son güncelleme: 23 Aralık 2026</p>
   </div>
 </header>
 
@@ -309,7 +309,7 @@ TP_BODY = f'''<header class="page">
       <div class="stats">
         <div class="stat"><b>100 adım/dk</b><span>Orta yoğunluğun yaklaşık eşiği (3 MET)</span></div>
         <div class="stat"><b>130 adım/dk</b><span>Yüksek yoğunluğun yaklaşık eşiği (6 MET)</span></div>
-        <div class="stat"><b>+10 adım</b><span>Dakikadaki her 10 adım, yaklaşık 1 MET daha fazla efor</span></div>
+        <div class="stat"><b>+10 adım</b><span>100–130 adım/dk arasında her 10 adım, yaklaşık 1 MET daha fazla efor</span></div>
         <div class="stat"><b>150 dk</b><span>Haftalık en az orta yoğunlukta aktivite önerisi</span></div>
       </div>
     </div>
@@ -409,7 +409,7 @@ TP_BODY = f'''<header class="page">
         <h2>Nasıl yürümeli?</h2>
         <ul class="dots">
           <li>İlk 2–3 dakikayı rahat bir tempoyla yürüyerek ısının, sonra metronoma geçin.</li>
-          <li>Adımlarınızı uzatmaya çalışmayın; temponuzu artırmak için adım sıklığınızı artırın.</li>
+          <li>Temponuzu, adımlarınızı metronomun sesine uydurarak ayarlayın.</li>
           <li>Dik durun, kollarınızı dirsekten bükerek doğal sallayın.</li>
           <li>Rahat ayakkabı giyin ve düz, güvenli bir yol seçin.</li>
         </ul>
@@ -438,11 +438,11 @@ TP_BODY = f'''<header class="page">
       <p class="eyebrow">Kaynaklar</p>
       {src_list([
         "Tudor-Locke C, Aguiar EJ, Han H, et al. " + ext("https://ijbnpa.biomedcentral.com/track/pdf/10.1186/s12966-019-0769-6", "Walking cadence (steps/min) and intensity in 21–40 year olds: CADENCE-adults") + ". Int J Behav Nutr Phys Act. 2019;16:8.",
-        "Tudor-Locke C, Ducharme SW, Aguiar EJ, et al. " + ext("https://doi.org/10.1186/s12966-020-01045-z", "Walking cadence (steps/min) and intensity in 41 to 60-year-old adults: the CADENCE-adults study") + ". Int J Behav Nutr Phys Act. 2020;17.",
+        "Tudor-Locke C, Ducharme SW, Aguiar EJ, et al. " + ext("https://doi.org/10.1186/s12966-020-01045-z", "Walking cadence (steps/min) and intensity in 41 to 60-year-old adults: the CADENCE-adults study") + ". Int J Behav Nutr Phys Act. 2020;17:137.",
         "World Health Organization. " + ext("https://www.who.int/publications/i/item/9789240015128", "WHO guidelines on physical activity and sedentary behaviour") + ". 2020.",
-        "Paluch AE, Bajpai S, Bassett DR, et al. " + ext("https://doi.org/10.1016/S2468-2667(21)00302-9", "Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts") + ". Lancet Public Health. 2022;7(3):e219–e228",
+        "Paluch AE, Bajpai S, Bassett DR, et al. " + ext("https://doi.org/10.1016/S2468-2667(21)00302-9", "Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts") + ". Lancet Public Health. 2022;7(3):e219–e228.",
         "Tudor-Locke C, Han H, Aguiar EJ, et al. " + ext("https://bjsm.bmj.com/content/52/12/776", "How fast is fast enough? Walking cadence (steps/min) as a practical estimate of intensity in adults: a narrative review") + ". Br J Sports Med. 2018;52(12):776–788.",
-        "Ding D, et al. " + ext("https://www.thelancet.com/journals/lanpub/article/PIIS2468-2667(25)00164-1/fulltext", "Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis") + ". Lancet Public Health. 2025.",
+        "Ding D, Nguyen B, Nau T, et al. " + ext("https://www.thelancet.com/journals/lanpub/article/PIIS2468-2667(25)00164-1/fulltext", "Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis") + ". Lancet Public Health. 2025;10(8):e668–e681.",
       ])}
     </div>
   </section>
@@ -462,7 +462,7 @@ TP_JS = '''<script>
   function band(){ $('tp-band').textContent = S['b' + seg('tp-cad')]; }
   ['tp-cad', 'tp-dur'].forEach(function(id){
     $(id).addEventListener('click', function(e){
-      var b = e.target.closest('button'); if (!b || run) return;
+      var b = e.target.closest('button'); if (!b || run || (el && id === 'tp-dur')) return;
       this.querySelectorAll('button').forEach(function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
       band(); if (!el) $('tp-left').textContent = mmss(seg('tp-dur') * 60);
     });
@@ -529,7 +529,7 @@ TP_JS = '''<script>
     $('tp-steps').textContent = '0'; $('tp-el').textContent = '0:00'; $('tp-left').textContent = mmss(seg('tp-dur') * 60);
     $('tp-phase').textContent = S.ready; $('tp-cue').textContent = S.readyc; $('tp-go').textContent = S.start; $('tp-go').classList.remove('stop');
   });
-  document.addEventListener('visibilitychange', function(){ if (run && ctx) { clearInterval(sched); sched = setInterval(schedule, document.hidden ? 400 : 25); schedule(); } });
+  document.addEventListener('visibilitychange', function(){ if (run && ctx) { clearInterval(sched); sched = setInterval(schedule, document.hidden ? 400 : 25); schedule(); if (!document.hidden) wake(true); } });
   // 15 saniyelik adım sayımı
   var civ = null;
   $('tc-go').addEventListener('click', function(){

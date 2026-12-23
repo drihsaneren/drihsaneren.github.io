@@ -287,22 +287,22 @@ K_LVNAME = {n: t for n, t, _ in K_LEVELS}
 
 # (yıl, düzey, başlık, metin, kaynak notu)
 K_TL = [
- ("1895", 5, "Bastırılmış duygu, bedensel belirti", "Breuer ve Freud, açıklanamayan bedensel şikâyetlerin bastırılmış acı anılarla ilgili olabileceğini öne sürdü. Bugün bu tablonun bir bölümüne fonksiyonel nörolojik bozukluk deniyor: Beyin sağlam, ama çalışma biçiminde bir aksama var. Tedavide fizyoterapi ve psikoterapi birlikte kullanılıyor.", "Breuer ve Freud, 1895; Worcestershire NHS"),
- ("1907", 5, "Duyguyu deride ölçmek", "Jung, insanlara kelimeler söyleyip akıllarına gelen ilk kelimeyi sordu ve bu sırada derideki elektriksel değişimi ölçtü. Duygusal yükü olan kelimelerde ibre belirgin biçimde oynadı. Psikolojinin bedeni ölçtüğü ilk deneylerden biri; bu ölçüm bugün de araştırmalarda kullanılıyor.", "Peterson ve Jung, Brain, 1907"),
+ ("1895", 5, "Bastırılmış duygu, bedensel belirti", "Breuer ve Freud, açıklanamayan bedensel şikâyetlerin bastırılmış acı anılarla ilgili olabileceğini öne sürdü. Bugün bu tablonun bir bölümüne fonksiyonel nörolojik bozukluk deniyor: Beyin sağlam, ama çalışma biçiminde bir aksama var. Tedavide fizyoterapi ve psikoterapi birlikte kullanılıyor.", "Breuer ve Freud, 1895; Raynor ve Baslet, 2021; Worcestershire NHS"),
+ ("1907", 5, "Duyguyu deride ölçmek", "Jung, insanlara kelimeler söyleyip akıllarına gelen ilk kelimeyi sordu ve bu sırada derideki elektriksel değişimi ölçtü. Duygusal yükü olan kelimelerde ibre belirgin biçimde oynadı. Deri iletkenliğiyle duyguyu ölçen erken çalışmalardan biri (daha önce de benzer ölçümler yapılmıştı); bu ölçüm bugün de araştırmalarda kullanılıyor.", "Peterson ve Jung, Brain, 1907"),
  ("1929", 1, "Kasları sıkıp bırakmak", "Edmund Jacobson, aşamalı kas gevşetmeyi kitaplaştırdı. Kaygıda gevşeme eğitimini inceleyen 27 çalışmalık analizde etki orta-büyük düzeydeydi.", "Jacobson, 1929; Manzoni ve ark., 2008"),
  ("1933", 5, "Kas zırhı", "Wilhelm Reich, Karakter Analizi’nde ve sonraki çalışmalarında, bastırılan duyguların bedende süregiden kas gerginliği olarak bir “zırh” oluşturduğunu öne sürdü. Fikir bilimsel olarak doğrulanmadı; ama beden odaklı pek çok terapiye ilham verdi.", "Reich, Karakter Analizi, 1933"),
  ("1987", 1, "Bir park yürüyüşü", "Francine Shapiro, yürürken göz hareketlerinin rahatsız edici anılarının yükünü hafiflettiğini fark etti. 1989’daki ilk kontrollü çalışmanın ardından gelişen EMDR, 2013’te Dünya Sağlık Örgütü’nün travma sonrası stres bozukluğunda önerdiği tedaviler arasına girdi.", "Shapiro, 1989; EMDR Institute"),
  ("1995", 3, "Polivagal teori", "Stephen Porges, güvende hissetme ile vagus siniri arasında bağ kuran bir kuram öne sürdü. Klinikte çok popüler; ancak temel varsayımları 2023’te ayrıntılı biçimde eleştirildi. Bazı klinisyenler, kuram tartışmalı olsa da önerdiği nefes, ses ve hareket pratiklerini yararlı buluyor.", "Porges, 1995; Grossman, 2023; Giroux ve ark., 2023"),
  ("1996", 4, "Ruhsal Teknoloji ve PEAT", "Živorad Mihajlović Slavinski’nin Sırbistan’da kurduğu topluluk ve geliştirdiği PEAT yöntemi. İşe yaradığını gösteren karşılaştırmalı bir araştırma bulamadık; ne aldığımızı aşağıda anlatıyoruz.", "Pinal Villanueva, 2024"),
- ("2006", 1, "Tek bir egzersiz seansı", "158 çalışmayı ve 13.101 kişiyi bir araya getiren analizde, tek bir egzersiz seansı bile insanları daha canlı ve enerjik hissettirdi. En iyi sonuçlar hafif tempoda ve 35 dakikaya kadar süren seanslarda görüldü.", "Reed ve Ones, 2006"),
- ("2006", 2, "Duyguları yazmak", "Duygularını yazıya döken kişileri inceleyen 146 çalışmanın birlikte değerlendirmesinde küçük ama gerçek bir fayda görüldü.", "Frattaroli, 2006"),
- ("2007", 2, "Adını koymak", "UCLA’da 30 kişiyle yapılan beyin görüntüleme çalışmasında, öfkeli ya da korkmuş bir yüze bakarken duyguya isim vermek, beyindeki tehlike alarmı sayılan bölgenin (amigdala) tepkisini azalttı.", "Lieberman ve ark., 2007"),
+ ("2006", 1, "Tek bir egzersiz seansı", "158 çalışmayı ve 13.101 kişiyi bir araya getiren analizde, tek bir aerobik egzersiz seansı bile insanları daha canlı ve enerjik hissettirdi. Etki özellikle hafif tempoda ve 35 dakikaya kadar süren seanslarda tutarlı biçimde olumluydu.", "Reed ve Ones, 2006"),
+ ("2006", 2, "Duyguları yazmak", "Duygularını yazıya döken kişileri inceleyen 146 çalışmanın birlikte değerlendirmesinde küçük ama istatistiksel olarak anlamlı bir fayda görüldü.", "Frattaroli, 2006"),
+ ("2007", 2, "Adını koymak", "UCLA’da 30 kişiyle yapılan beyin görüntüleme çalışmasında, öfkeli ya da korkmuş bir yüze bakarken yüzdeki duyguya isim vermek, yüze cinsiyetine uygun bir ad seçmeye kıyasla, duygusal tepkilerde rol oynayan bölgenin (amigdala) tepkisini azalttı.", "Lieberman ve ark., 2007"),
  ("2007", 4, "Duygu Kodu", "Bradley Nelson’ın, “hapsolmuş duyguları” kas testi ve mıknatısla bulup serbest bırakmayı öne süren yöntemi. Yöntemi test eden bir araştırma bulamadık; dayandığı kas testi ise çift kör bir araştırmada şanstan iyi sonuç vermedi.", "Schwartz ve ark., 2014"),
- ("2014", 2, "Duyguların beden haritası", "Finlandiya’da 701 kişi, farklı duyguları hissettiklerinde bedenlerinin neresinde bir şeylerin canlandığını ya da söndüğünü boyadı. Her duygunun kendine özgü bir haritası çıktı; haritalar Batı Avrupa ile Doğu Asya’da benzerdi.", "Nummenmaa ve ark., 2014"),
- ("2016", 2, "Bilerek alınan plasebo", "Portekiz’de 97 bel ağrılı hasta, içinde ilaç olmadığını bilerek 3 hafta boyunca hap aldı ve ağrıları yaklaşık %30 azaldı; yalnızca olağan tedaviye devam edenlerde azalma yaklaşık %9’du. Beklenti ve ilişki, iyileşmenin gerçek bir parçası olabilir.", "Carvalho ve ark., 2016"),
+ ("2014", 2, "Duyguların beden haritası", "Finlandiya, İsveç ve Tayvan’dan 701 kişi, farklı duyguları hissettiklerinde bedenlerinin neresinde bir şeylerin canlandığını ya da söndüğünü boyadı. Her duygunun kendine özgü bir haritası çıktı; haritalar Batı Avrupa ile Doğu Asya’da benzerdi.", "Nummenmaa ve ark., 2014"),
+ ("2016", 2, "Bilerek alınan plasebo", "Portekiz’de 97 bel ağrılı hasta, içinde ilaç olmadığını bilerek 3 hafta boyunca hap aldı ve olağan ve en şiddetli ağrıları yaklaşık %30 azaldı; yalnızca olağan tedaviye devam edenlerde bu azalma yaklaşık %9 ve %16’da kaldı. Beklenti ve ilişki, iyileşmenin gerçek bir parçası olabilir.", "Carvalho ve ark., 2016"),
  ("2017", 2, "Somatik Deneyimleme", "Beden duyumlarına odaklanan bir travma terapisi, 63 kişilik bir araştırmada 15 seansta, bekleyen gruba göre travma sonrası stres belirtilerini belirgin biçimde azalttı. Tek bir araştırma; tekrarlanması gerekiyor.", "Brom ve ark., 2017"),
- ("2017", 2, "Dakikada 6 nefes", "Nefesini dakikada yaklaşık 6’ya yavaşlatan grup, ardından gelen stresli bir zihin görevinde daha düşük büyük tansiyon değerleri gösterdi ve kendini daha iyi hissettiğini söyledi.", "Front Public Health, 2017"),
- ("2023", 2, "Döngüsel iç çekiş", "Bir ay boyunca her gün 5 dakika iki kez alıp uzun veren kişilerin olumlu duyguları, meditasyon yapanlara göre daha çok arttı ve dinlenirken daha yavaş nefes almaya başladılar.", "Balban ve ark., 2023"),
+ ("2017", 2, "Dakikada 6 nefes", "Nefesini dakikada yaklaşık 6’ya yavaşlatan grup, nefes çalışmasının ardından daha olumlu bir ruh hâli bildirdi ve sonraki stresli zihin görevinde daha düşük büyük tansiyon değerleri gösterdi (95 üniversite öğrencisi, tek seans).", "Steffen ve ark., 2017"),
+ ("2023", 2, "Döngüsel iç çekiş", "Bir ay boyunca her gün 5 dakika iki kez alıp uzun veren kişilerin olumlu duyguları, meditasyon yapanlara göre daha çok arttı; günlük solunum hızları da meditasyon yapanlara göre daha çok düştü (108 kişilik, çoğu üniversite öğrencisi olan keşif amaçlı bir çalışma).", "Balban ve ark., 2023"),
  ("2024", 1, "Egzersiz ve depresyon", "218 çalışmayı ve 14.170 kişiyi inceleyen analizde yürüyüş ya da koşu, yoga ve güç çalışması depresyon belirtilerini azalttı; önerilen tempo arttıkça fayda da büyüdü.", "Noetel ve ark., 2024"),
 ]
 
@@ -338,7 +338,7 @@ K_MASTERS = [
   "Yaşanmış zor duyguların bedende “hapsolmuş duygular” olarak kaldığını öne sürer. Uygulayıcı bunları kolu bastırarak yapılan bir kas testiyle arar ve alından enseye doğru gezdirilen bir mıknatısla “serbest bırakmaya” çalışır.",
   "Duyguyu bedende aramak fikri bizde de var. Ama kas testi ya da mıknatıs yerine sizin kendi farkındalığınızı kullanıyoruz; çünkü kas testi, 51 kişilik çift kör bir araştırmada şanstan iyi sonuç vermedi."),
  (1, "Edmund Jacobson", "Amerikalı hekim, 1888–1983",
-  "Gerginliği fark etmenin yolunun, kası önce bilerek sıkıp sonra bırakmak olduğunu gösterdi ve aşamalı kas gevşetmeyi geliştirdi.",
+  "Gerginliği fark etmenin yolunun, kası önce bilerek sıkıp sonra bırakmak olduğunu öne sürdü ve aşamalı kas gevşetmeyi geliştirdi.",
   "Beden kapısında omuzlarınızı sıkıp bırakarak gerginlik ile gevşeme arasındaki farkı fark etmeniz. Ayrıntılı rehber: <a href=\"kas-gevsetme.html\">Kas gevşetme</a>."),
  (1, "Francine Shapiro", "Amerikalı psikolog, 1948–2019",
   "Bir park yürüyüşünde fark ettiği küçük bir şeyi ciddiye aldı, sonra sınadı. Bu gözlemden doğan EMDR, bugün travma sonrası stres bozukluğunda önerilen tedaviler arasında.",
@@ -372,13 +372,14 @@ K_SRC = [
  "Brom D, Stokar Y, Lawi C, et al. Somatic experiencing for posttraumatic stress disorder: a randomized controlled outcome study. J Trauma Stress. 2017;30(3):304–312. " + ext("https://cris.huji.ac.il/en/publications/somatic-experiencing-for-posttraumatic-stress-disorder-a-randomiz/", "cris.huji.ac.il") + ".",
  "Carvalho C, Caetano JM, Cunha L, et al. Open-label placebo treatment in chronic low back pain: a randomized controlled trial. Pain. 2016;157(12):2766–2772. Haber: " + ext("https://www.medicalnewstoday.com/articles/313522", "Medical News Today") + ".",
  "Porges SW. Orienting in a defensive world: mammalian modifications of our evolutionary heritage. A polyvagal theory. Psychophysiology. 1995;32(4):301–318.",
- "Grossman P. " + ext("https://zenodo.org/records/7955274", "Fundamental challenges and likely refutations of the five basic premises of the polyvagal theory") + ". 2023.",
+ "Grossman P. " + ext("https://zenodo.org/records/7955274", "Fundamental challenges and likely refutations of the five basic premises of the polyvagal theory") + ". Biol Psychol. 2023;180.",
  "Giroux C, Ahlers D, Miawotoe A. " + ext("https://journalofpsychiatryreform.com/2023/10/17/polyvagal-approaches-scientifically-questionable-but-useful-in-practice/", "Polyvagal approaches: scientifically questionable but useful in practice") + ". J Psychiatry Reform. 2023;10(11).",
  "Breuer J, Freud S. Studien über Hysterie. Leipzig, Wien: Deuticke; 1895.",
- "Worcestershire Acute Hospitals NHS Trust. " + ext("https://www.worcsacute.nhs.uk/leaflets/what-is-functional-neurological-disorder-fnd/", "What is functional neurological disorder (FND)?") + ".",
- "Peterson F, Jung CG. Psycho-physical investigations with the galvanometer and pneumograph in normal and insane individuals. Brain. 1907;30(2):153–218. " + ext("https://www.mpi.nl/node/47641", "mpi.nl") + ".",
+ "Raynor G, Baslet G. " + ext("https://pmc.ncbi.nlm.nih.gov/articles/PMC8564048/", "A historical review of functional neurological disorder and comparison to contemporary models") + ". Epilepsy Behav Rep. 2021;16:100489.",
+"Worcestershire Acute Hospitals NHS Trust. " + ext("https://www.worcsacute.nhs.uk/leaflets/what-is-functional-neurological-disorder-fnd/", "What is functional neurological disorder (FND)?") + ".",
+ "Peterson F, Jung CG. Psycho-physical investigations with the galvanometer and pneumograph in normal and insane individuals. Brain. 1907;30(2):153–218. " + ext("https://doi.org/10.1093/brain/30.2.153", "doi:10.1093/brain/30.2.153") + ".",
  "Jacobson E. Progressive relaxation. Chicago: University of Chicago Press; 1929.",
- "Reich W. Charakteranalyse. Wien: Selbstverlag; 1933.",
+ "Reich W. Charakteranalyse: Technik und Grundlagen für Studierende und praktizierende Analytiker. Kopenhagen, Prag, Zürich: Verlag für Sexualpolitik; 1933.",
  "Elezović N. " + ext("https://www.bib.irb.hr/1046538", "Živorad Mihajlović Slavinski – author of globally influental systems of spiritual technology") + ". CEENASWE konferansı, Belgrad, 2016.",
  "Pinal Villanueva M. " + ext("https://eap-iea.org/index.php/eap/article/view/1259", "Processing entities: healing practices and body conceptions in the New Age group “Spiritual Technology”") + ". Etnoantropološki problemi. 2024;19(2):573–595.",
  "Mihajlović Slavinski Ž. PEAT: Primordial Energy Activation and Transcendence and the Neutralization of Polarities. Kitap.",
@@ -400,7 +401,7 @@ K_BODY = f'''<header class="page">
           <a class="cta" href="#seans">6 dakikalık seansa başla</a>
           <a class="cta ghost" href="#pusula">Kanıt pusulası</a>
         </div>
-        <p class="meta">Son güncelleme: 12 Ekim 2026</p>
+        <p class="meta">Son güncelleme: 23 Aralık 2026</p>
       </div>
       <div class="k-venn">
         <svg class="orb" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49"/><circle class="dot" cx="50" cy="1" r="1.3"/></svg>
@@ -419,8 +420,8 @@ K_BODY = f'''<header class="page">
       <div class="stats">
         <div class="stat"><b>701 kişi</b><span>Duyguları bedenlerinin neresinde hissettiklerini işaretledi: her duygunun kendine özgü bir haritası çıktı</span></div>
         <div class="stat"><b>158 çalışma</b><span>Tek bir egzersiz seansı bile insanı daha canlı hissettiriyor; en iyi sonuç hafif tempoda</span></div>
-        <div class="stat"><b>5 dakika</b><span>Her gün iki kez alıp uzun veren nefesle bir ayda olumlu duygular, meditasyona göre daha çok arttı</span></div>
-        <div class="stat"><b>30 kişi</b><span>Beyin görüntülemede, bir duyguya isim vermek beyindeki tehlike alarmının tepkisini azalttı</span></div>
+        <div class="stat"><b>5 dakika</b><span>Küçük bir çalışmada, bir ay boyunca her gün 5 dakika döngüsel iç çekiş (burundan iki kez alıp uzun verme) yapanların olumlu duyguları, meditasyon yapanlara göre daha çok arttı</span></div>
+        <div class="stat"><b>30 kişi</b><span>Beyin görüntülemede, bir yüzdeki duyguya isim vermek, yüzün cinsiyetine uygun ad seçmeye kıyasla amigdalanın tepkisini azalttı (laboratuvar bulgusu)</span></div>
       </div>
     </div>
   </section>
@@ -556,8 +557,8 @@ K_BODY = f'''<header class="page">
 
         <div class="k-s" hidden>
           <span data-k="rec_ok">Bugün kapılarınız açık görünüyor. Tam tur, iyi hâlinizi pekiştirmek için de güzel bir alışkanlık.</span>
-          <span data-k="rec_body">Bedeniniz gergin görünüyor. Hareket, gerginliği boşaltmanın en doğrudan yolu olabilir.</span>
-          <span data-k="rec_bodyz">Zihniniz çok doluyken düşünerek sakinleşmek zordur. Önce bedenden girmeyi deneyin.</span>
+          <span data-k="rec_body">Bedeniniz gergin görünüyor. Kısa bir hareketle başlamayı deneyebilirsiniz.</span>
+          <span data-k="rec_bodyz">Zihniniz çok doluysa önce bedenden girmeyi deneyebilirsiniz.</span>
           <span data-k="rec_breath">Nefesiniz sıkışmış görünüyor. Uzun nefes verişler, nefesinizi ve ruh hâlinizi yavaşça toparlayabilir.</span>
           <span data-k="rec_mind">Zihniniz dolu ama ulaşılabilir görünüyor. Hissettiğinize bir isim vermek iyi gelebilir.</span>
           <span data-k="rec_lab">Öneri:</span>
@@ -621,20 +622,20 @@ K_BODY = f'''<header class="page">
       <div class="k-why">
         <article class="wb" id="kapi-beden">
           <p class="kk">Kapı 1 · Beden</p>
-          <h3>Hareket, duyguya en hızlı uzanan yol olabilir</h3>
-          <p>158 çalışmayı birleştiren bir analizde tek bir aerobik egzersiz seansı, kendini canlı ve enerjik hissetmeyi orta düzeyde artırdı; etki en az yarım saat sürdü ve en iyi sonuçlar hafif tempoda görüldü. Uzun vadede ise 218 çalışmayı inceleyen 2024 tarihli analizde yürüyüş ya da koşu, yoga ve güç çalışması depresyon belirtilerini azalttı.</p>
+          <h3>Hareket, ruh hâlini kısa sürede etkileyebilir</h3>
+          <p>158 çalışmayı birleştiren bir analizde tek bir aerobik egzersiz seansı, kendini canlı ve enerjik hissetmeyi orta düzeyde artırdı; etki en az yarım saat sürüyor gibi görünüyordu ve hafif tempoda tutarlı biçimde olumluydu. Uzun vadede ise 218 çalışmayı inceleyen 2024 tarihli analizde, depresyonu olan kişilerde yürüyüş ya da koşu, yoga ve güç çalışması depresyon belirtilerini azalttı (araştırmacılar kanıtın kesinliğini düşük ya da çok düşük buldu).</p>
           <p class="k-small">Seanstaki 90 saniyelik yürüyüş bu etkileri tek başına sağlamaz; amacı kapıyı aralamaktır. Daha fazlası için <a href="ruh-sagligi-egzersiz.html">Ruh sağlığı için egzersiz</a> ve <a href="kas-gevsetme.html">Kas gevşetme</a> sayfalarına bakabilirsiniz.</p>
         </article>
         <article class="wn" id="kapi-nefes">
           <p class="kk">Kapı 2 · Nefes</p>
           <h3>Hem kendiliğinden hem isteğinizle çalışan sistem</h3>
-          <p>Nefes, kendiliğinden işleyen ama istediğimizde yönetebildiğimiz ender bedensel işlevlerden biridir. Stanford’daki bir çalışmada bir ay boyunca her gün 5 dakika döngüsel iç çekiş yapanların olumlu duyguları meditasyon yapanlardan daha çok arttı ve dinlenme hâlindeki solunum hızları düştü. Dakikada yaklaşık 6 nefese yavaşlatılan başka bir çalışmada katılımcılar, stres altında daha düşük büyük tansiyon değerleri gösterdi.</p>
+          <p>Nefes, kendiliğinden işleyen ama istediğimizde kolayca yönetebildiğimiz bir bedensel işlevdir. Stanford’daki bir çalışmada bir ay boyunca her gün 5 dakika döngüsel iç çekiş yapanların olumlu duyguları meditasyon yapanlardan daha çok arttı ve günlük solunum hızları da meditasyon yapanlara göre daha çok düştü. Dakikada yaklaşık 6 nefese yavaşlatılan başka bir çalışmada katılımcılar, stres altında daha düşük büyük tansiyon değerleri gösterdi.</p>
           <p class="k-small">Tek tek çalışmalar; sonuçlar umut verici ama kesin değil. Daha uzun bir uygulama için <a href="ic-cekis.html">5 dakikalık iç çekiş nefesi</a>.</p>
         </article>
         <article class="wz" id="kapi-zihin">
           <p class="kk">Kapı 3 · Zihin</p>
           <h3>Adını koymak</h3>
-          <p>UCLA’da 30 kişiyle yapılan bir beyin görüntüleme çalışmasında, öfkeli ya da korkmuş yüzlere bakarken duyguya bir isim vermek, beyindeki tehlike alarmı sayılan bölgenin (amigdala) tepkisini azalttı. Finlandiya’da 701 kişiyle yapılan çalışmada ise her duygu bedende kendine özgü bir harita çizdi. Duyguları yazmak da işe yarayabilir: 146 çalışmayı birleştiren analizde etki küçük ama anlamlıydı.</p>
+          <p>UCLA’da 30 kişiyle yapılan bir beyin görüntüleme çalışmasında, öfkeli ya da korkmuş yüzlere bakarken yüzdeki duyguya bir isim vermek, yüzün cinsiyetine uygun bir ad seçmeye kıyasla duygusal tepkilerde rol oynayan bölgenin (amigdala) tepkisini azalttı. Finlandiyalı araştırmacıların Finlandiya, İsveç ve Tayvan’dan 701 kişiyle yaptığı çalışmada ise insanlar her duyguyu bedenlerinde kendine özgü bir haritayla bildirdi. Duyguları yazmak da işe yarayabilir: 146 çalışmayı birleştiren analizde etki küçük ama istatistiksel olarak anlamlıydı.</p>
           <p class="k-small">Çoğu laboratuvar bulgusu; günlük hayattaki etkileri hâlâ araştırılıyor. Ruh hâlinizi izlemek için <a href="ruh-hali-olcumu.html">Ruh hâlinizi ölçün</a>.</p>
         </article>
       </div>
@@ -646,7 +647,7 @@ K_BODY = f'''<header class="page">
       <p class="eyebrow">Yaklaşımımız</p>
       <h2>Üç Kapı’nın beş ilkesi</h2>
       <ol class="k-pr">
-        <li><small>Bilimsel bulgu</small><b>Duygu bedende yaşar</b><span>Duygular yalnızca kafada değil; göğüste, karında, omuzlarda hissedilir. Bedeni dinlemek, duyguyu anlamanın bir yoludur.</span></li>
+        <li><small>Bilimsel bulgu</small><b>Duygular bedende de hissedilir</b><span>İnsanlar farklı duyguları göğüste, karında, omuzlarda farklı biçimlerde hissettiklerini bildiriyor.</span></li>
         <li><small>Klinik yaklaşım</small><b>Aşağıdan yukarıya</b><span>Zihin çok doluyken düşünerek çıkmak zordur. Önce beden ve nefes, sonra kelimeler.</span></li>
         <li><small>Bulgu ve yaklaşım</small><b>Adını koy, yanında kal</b><span>Bir duyguyu hemen değiştirmeye çalışmak yerine önce fark edip adlandırın ve birkaç nefes boyunca yanında kalın.</span></li>
         <li><small>Ölçüm</small><b>Kendi verinize bakın</b><span>Her seansın öncesinde ve sonrasında ölçün; size neyin iyi geldiğini zamanla kendi sonuçlarınız gösterir.</span></li>
@@ -680,7 +681,7 @@ K_BODY = f'''<header class="page">
       <div class="k-why2">
         <h3>Kanıtı olmayan bir yöntem neden bazı insanlara iyi geliyor?</h3>
         <ul class="dots">
-          <li><b>Beklenti ve ilişki:</b> Portekiz’de 97 kişiyle yapılan bir araştırmada, içinde ilaç olmadığını bilerek hap alan bel ağrılı hastaların ağrısı yaklaşık %30 azaldı; yalnızca olağan tedaviye devam edenlerde bu oran yaklaşık %9’du. Araştırmacılar sıcak ve anlayışlı bir ilişkinin önemine dikkat çekti.</li>
+          <li><b>Beklenti ve ilişki:</b> Portekiz’de 97 kişiyle yapılan bir araştırmada, içinde ilaç olmadığını bilerek hap alan bel ağrılı hastaların ağrısı yaklaşık %30 azaldı; yalnızca olağan tedaviye devam edenlerde olağan ağrıdaki azalma yaklaşık %9’du. Araştırmacılar sıcak ve anlayışlı bir ilişkinin önemine dikkat çekti.</li>
           <li><b>Dikkat ve adlandırma:</b> Bu yöntemlerin çoğu, kişiyi bir duyguyu fark edip adlandırmaya yönlendirir; bunun kendisi bile duygusal tepkiyi azaltabilir.</li>
           <li><b>Sakin bir ortam:</b> Yavaş nefes, dokunuş ve birinin size zaman ayırması kendi başına rahatlatıcı olabilir.</li>
           <li><b>Zamanla hafifleme:</b> Pek çok sıkıntı zaman içinde kendiliğinden azalır ve bu, o sırada yapılan şeye mal edilebilir.</li>

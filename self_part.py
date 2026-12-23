@@ -545,9 +545,9 @@ NEEDS = [(7, "7 saat"), (7.5, "7,5 saat"), (8, "8 saat"), (8.5, "8,5 saat"), (9,
 NEED_BTNS = "".join(f'<button type="button" data-v="{v}" aria-pressed="{"true" if v == 8 else "false"}">{t}</button>' for v, t in NEEDS)
 
 SLEEP_FAQ = [
- ("Yetişkinler kaç saat uyumalı?", "Amerikan Uyku Tıbbı Akademisi ile Uyku Araştırmaları Derneği'nin ortak önerisine göre 18–60 yaş arasındaki yetişkinler düzenli olarak gecede 7 saat ya da daha fazla uyumalı. Gecede 9 saatten uzun uykunun sağlık riskiyle ilişkili olup olmadığı ise belirsiz. UK Biobank'ta yaklaşık 96 bin kişinin bileklik verileriyle yapılan 2026 tarihli bir çalışmada, gecede 5 saatten az uyumak 37 hastalıkla ilişkiliydi ve çoğu hastalıkta risk 6–8 saat uyuyanlarda en düşüktü; bu bir gözlem çalışmasıdır."),
- ("Öğleden sonra içtiğim kahve uykumu etkiler mi?", "Etkileyebilir. Bir çalışmada yatmadan 6 saat önce alınan 400 mg kafein (yaklaşık 2–3 fincan kahve), ölçülen uyku süresini bir saatten fazla kısalttı. Uyku sorununuz varsa kahve ve çayı öğleden sonranın erken saatlerinde bırakmayı deneyin."),
- ("Kronik uykusuzlukta ilk tercih tedavi nedir?", "Amerikan Hekimler Koleji (ACP), kronik uykusuzlukta ilk tedavi olarak uykusuzluğa yönelik bilişsel davranışçı terapiyi öneriyor. Bu tedavi uyku düzenini, yatakla uyku arasındaki bağı ve uykuyla ilgili kaygıları ele alır. Uyku ilacı kullanıp kullanmamaya hekiminizle birlikte karar verebilirsiniz."),
+ ("Yetişkinler kaç saat uyumalı?", "Amerikan Uyku Tıbbı Akademisi ile Uyku Araştırmaları Derneği'nin ortak önerisine göre 18–60 yaş arasındaki yetişkinler düzenli olarak gecede 7 saat ya da daha fazla uyumalı. Genç yetişkinlerde, uyku borcunu kapatanlarda ve hastalığı olanlarda düzenli olarak 9 saatten fazla uyumak uygun olabilir; diğerleri için 9 saatten uzun uykunun sağlık riskiyle ilişkili olup olmadığı belirsiz. UK Biobank'ta yaklaşık 96 bin kişinin bileklik verileriyle yapılan 2026 tarihli bir çalışmada, gecede 5 saatten az uyumak 37 hastalıkla ilişkiliydi ve çoğu hastalıkta risk 6–8 saat uyuyanlarda en düşüktü; bu bir gözlem çalışmasıdır."),
+ ("Öğleden sonra içtiğim kahve uykumu etkiler mi?", "Etkileyebilir. 12 sağlıklı kişiyle yapılan bir çalışmada yatmadan 6 saat önce hap olarak verilen 400 mg kafein, cihazla ölçülen uyku süresini bir saatten fazla kısalttı; katılımcıların kendi uyku günlükleri bu kaybı belirgin biçimde yansıtmadı. Uyku sorununuz varsa kahve ve çayı öğleden sonranın erken saatlerinde bırakmayı deneyin."),
+ ("Kronik uykusuzlukta ilk tercih tedavi nedir?", "Amerikan Hekimler Koleji (ACP), kronik uykusuzlukta ilk tedavi olarak uykusuzluğa yönelik bilişsel davranışçı terapiyi öneriyor. Bu tedavi uyku düzenini, yatakla uyku arasındaki bağı ve uykuyla ilgili kaygıları ele alır. Bilişsel davranışçı terapi tek başına yeterli olmazsa, kısa süreli ilaç kullanımının yararlarını, zararlarını ve maliyetini hekiminizle konuşarak birlikte karar verebilirsiniz."),
  ("Horlamak önemli mi?", "Tek başına horlama her zaman bir hastalık işareti değildir. Yüksek sesli horlamaya uykuda nefes durmaları, boğulur gibi uyanma ya da gündüz aşırı uyku hali eşlik ediyorsa uyku apnesi açısından bir hekime başvurun."),
 ]
 
@@ -557,7 +557,7 @@ SLEEP_BODY = f'''<header class="page">
     <p class="eyebrow">Kendine iyi bak</p>
     <h1>İyi uyku için</h1>
     <p class="lede">Uyku, iyileşmenin en az konuşulan parçası. Kaç saat uyumalı, kahve uykuyu nasıl etkiler, uyku ile ağrı arasında nasıl bir ilişki var? Aşağıdaki planlayıcıyla kendi yatma saatinizi de hesaplayın.</p>
-    <p class="meta">Son güncelleme: 24 Ekim 2026</p>
+    <p class="meta">Son güncelleme: 23 Aralık 2026</p>
   </div>
 </header>
 
@@ -567,7 +567,7 @@ SLEEP_BODY = f'''<header class="page">
       <div class="stats">
         <div class="stat"><b>7+ saat</b><span>Yetişkinler için önerilen gecelik uyku süresi</span></div>
         <div class="stat"><b>1 saatten fazla</b><span>Yatmadan 6 saat önce alınan yüksek doz kafeinin kısalttığı uyku süresi</span></div>
-        <div class="stat"><b>İki yönlü</b><span>Uyku ile ağrı arasındaki ilişki: biri bozulunca diğeri de etkilenir</span></div>
+        <div class="stat"><b>Tek gece</b><span>Sağlıklı gönüllülerde uykusuz geçen tek bir gece ağrıya duyarlılığı artırdı</span></div>
         <div class="stat"><b>İlk tercih</b><span>Kronik uykusuzlukta ilaçtan önce önerilen bilişsel davranışçı terapi</span></div>
       </div>
     </div>
@@ -594,7 +594,7 @@ SLEEP_BODY = f'''<header class="page">
           </ul>
         </div>
       </div>
-      <p class="count">Hafta sonu dahil her gün aynı saatte kalkmak, uyku düzenini oturtmanın en etkili yollarından biridir.</p>
+      <p class="count">Hafta sonu dahil her gün aynı saatte kalkmayı deneyebilirsiniz.</p>
     </div>
   </section>
 
@@ -602,7 +602,7 @@ SLEEP_BODY = f'''<header class="page">
     <div class="wrap two">
       <div>
         <h2>Uyku ve ağrı</h2>
-        <p class="soft">Uyku ile ağrı birbirini besler: ağrı uykuyu böler, kötü uyku da ağrıya duyarlılığı artırır. Sağlıklı gönüllülerde tek bir gece uykusuz kalmanın bile ağrıya duyarlılığı artırdığı gösterildi. Bu yüzden bel, boyun ya da eklem ağrısıyla yaşayan biri için uykuyu iyileştirmek, tedavinin bir parçasıdır.</p>
+        <p class="soft">Uyku ile ağrı arasında bir bağ var. Sağlıklı gönüllülerde tek bir gece uykusuz kalmanın bile ağrıya duyarlılığı artırdığı gösterildi. Bir başka çalışmada bir gecelik uykunun kötüleşmesi ertesi gün daha fazla ağrıyla ilişkili bulundu; bu çalışma neden-sonuç ilişkisini kanıtlamak için tasarlanmamıştı. Ağrıyla yaşıyorsanız uyku sorunlarınızı da hekiminiz ya da fizyoterapistinizle konuşabilirsiniz.</p>
       </div>
       <ul class="dots" style="align-self:center">
         <li>Yan yatıyorsanız dizlerinizin arasına bir yastık koymak bel ve kalçayı rahatlatabilir.</li>
@@ -618,9 +618,9 @@ SLEEP_BODY = f'''<header class="page">
       <h2>İyi uyku için alışkanlıklar</h2>
       <p class="soft">Bu alışkanlıklar tek başına kronik uykusuzluğu her zaman çözmez, ama iyi bir temel oluşturur.</p>
       <div class="kinds">
-        <div class="kind"><span class="n">1</span><h3>Aynı saatte kalkın</h3><p>Hafta sonu da dahil her gün aynı saatte kalkın. Sabah gün ışığına çıkmak iç saatinizi ayarlar.</p></div>
+        <div class="kind"><span class="n">1</span><h3>Aynı saatte kalkın</h3><p>Hafta sonu da dahil her gün aynı saatte kalkın.</p></div>
         <div class="kind"><span class="n">2</span><h3>Yatak uyku içindir</h3><p>Yaklaşık 20 dakikada uyuyamazsanız kalkın, loş ışıkta sakin bir şeyle uğraşın; uykunuz gelince dönün.</p></div>
-        <div class="kind"><span class="n">3</span><h3>Kafeini erken bırakın</h3><p>Kahve ve çayı öğleden sonranın erken saatlerinde bırakın; kafein saatlerce etkisini sürdürür.</p></div>
+        <div class="kind"><span class="n">3</span><h3>Kafeini erken bırakın</h3><p>Kahve ve çayı öğleden sonranın erken saatlerinde bırakın; yatmadan 6 saat önce alınan yüksek doz kafein bile uykuyu kısaltabilir.</p></div>
         <div class="kind"><span class="n">4</span><h3>Gün içinde hareket edin</h3><p>Düzenli hareket, gün ışığı ve kısa tutulan öğle uykuları gece uykusunu destekler. <a href="sabah-rutini.html">Sabah rutini</a> iyi bir başlangıç olabilir.</p></div>
       </div>
       <p class="soft" style="margin-top:18px">Yatmadan önce zihniniz meşgulse <a href="stres.html">nefes egzersizleri</a> yardımcı olabilir.</p>
@@ -672,8 +672,8 @@ SLEEP_BODY = f'''<header class="page">
         "Drake C, Roehrs T, Shambroom J, Roth T. " + ext("https://jcsm.aasm.org/doi/10.5664/jcsm.3170", "Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed") + ". J Clin Sleep Med. 2013;9(11):1195-1200.",
         "Qaseem A, Kansagara D, Forciea MA, et al. " + ext("https://pubmed.ncbi.nlm.nih.gov/27136449/", "Management of chronic insomnia disorder in adults: a clinical practice guideline from the American College of Physicians") + ". Ann Intern Med. 2016;165(2):125-133.",
         "Krause AJ, Prather AA, Wager TD, Lindquist MA, Walker MP. " + ext("https://www.jneurosci.org/content/39/12/2291", "The pain of sleep loss: a brain characterization in humans") + ". J Neurosci. 2019;39(12):2291-2300.",
-        "Staffe AT, Bech MW, Clemmensen SLK, et al. " + ext("https://pmc.ncbi.nlm.nih.gov/articles/PMC6892491/", "Total sleep deprivation increases pain sensitivity, impairs conditioned pain modulation and facilitates temporal summation of pain in healthy participants") + ". PLoS One. 2019.",
-        "Luo J, et al. PLOS Med. 2026. doi:10.1371/journal.pmed.1005213. Özet: " + ext("https://www.healio.com/news/primary-care/20260923/sleep-patterns-may-influence-over-150-diseases", "Healio, 23 September 2026") + ".",
+        "Staffe AT, Bech MW, Clemmensen SLK, et al. " + ext("https://pmc.ncbi.nlm.nih.gov/articles/PMC6892491/", "Total sleep deprivation increases pain sensitivity, impairs conditioned pain modulation and facilitates temporal summation of pain in healthy participants") + ". PLoS One. 2019;14(12):e0225849.",
+        "Luo J, Liu R, Yin J, Cao W, Sun S, Chen R. Accelerometer-derived real-world sleep stages and risk of incident diseases: a UK Biobank cohort study and phenome-wide association analysis. PLoS Med. 2026;23(9):e1005213. doi:10.1371/journal.pmed.1005213. Özet: " + ext("https://www.healio.com/news/primary-care/20260923/sleep-patterns-may-influence-over-150-diseases", "Healio, 23 Eylül 2026") + ".",
       ])}
     </div>
   </section>
