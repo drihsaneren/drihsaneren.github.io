@@ -12,11 +12,11 @@ _ex2("lc_push", "sk_push", "Duvar şınavı", "Ellerinizi göğüs hizasında du
 _ex2("lc_walk", "walk", "Kısa yürüyüşler", "Ev içinde ya da yakın çevrede kısa yürüyüşler yapın. Belirtileriniz ertesi gün kötüleşmiyorsa süreyi çok az artırın; kötü günlerde azaltın.", "Belirtilere göre ayarlanan, kısa bölümler")
 
 LC_FAQ = [
- ("Egzersiz beni kötüleştirir mi?", "Bazı kişilerde evet. Uzun COVID'li kişilerin bir kısmında bedensel, zihinsel ya da sosyal bir çabadan sonra, çoğu zaman 12 saat ya da daha geç, belirtiler belirgin kötüleşir; buna egzersiz sonrası belirti alevlenmesi denir. Dünya Fizyoterapi Konfederasyonu egzersiz önermeden önce bu durumun sorgulanmasını öneriyor. Sizde varsa egzersizi zorlamak yerine enerjinizi planlamak öncelikli olmalıdır."),
+ ("Egzersiz beni kötüleştirir mi?", "Bazı kişilerde evet. Uzun COVID'li kişilerin bir kısmında bedensel, zihinsel, duygusal ya da sosyal bir çabadan sonra, çoğu zaman 12 saat ya da daha geç, belirtiler belirgin kötüleşir; buna egzersiz sonrası belirti alevlenmesi denir. Dünya Fizyoterapi Konfederasyonu egzersiz önermeden önce bu durumun sorgulanmasını öneriyor. Sizde varsa egzersizi zorlamak yerine enerjinizi planlamak öncelikli olmalıdır."),
  ("Enerjiyi planlamak (pacing) ne demek?", "Etkinliklerinizi, belirtilerinizi alevlendirmeyecek bir sınırın içinde tutacak şekilde planlamaktır. Bu, hareketten kaçınmak değil; iyi günlerde de aşırıya kaçmadan, gün içine dinlenme araları koyarak ilerlemektir. Belirtiler artmaya başladığında durun, dinlenin ve planınızı yeniden düzenleyin. Bir günlük ya da uygulama, sınırınızı fark etmenize yardımcı olabilir."),
- ("Kademeli egzersiz tedavisi uygun mu?", "Egzersiz sonrası belirti alevlenmesi olan kişilerde önerilmiyor. Dünya Fizyoterapi Konfederasyonu, belirtilerden bağımsız olarak süre ya da yükü önceden belirlenmiş aralıklarla artıran programların uzun COVID'de kullanılmamasını, belirtilere göre sürekli ayarlanan hareketin tercih edilmesini öneriyor."),
- ("Egzersize başlamadan önce neler kontrol edilmeli?", "Dünya Sağlık Örgütü, egzersiz programına başlamadan önce çabayla oksijen düşmesinin ve kalp sorunlarının araştırılıp tedavi edilmesini güçlü şekilde öneriyor. Ayağa kalkınca baş dönmesi, çarpıntı ya da bayılma hissi varsa bu da değerlendirilmeli; bu durumda yatarak ya da oturarak yapılan egzersizlerle başlamak gerekebilir."),
- ("Egzersizin yararı gösterildi mi?", "Bazı gruplarda evet. İskoçya'da 233 kişiyle yapılan bir çalışmada 3 ay boyunca her gün yapılan kişiye özel direnç egzersizleri yürüme mesafesini olağan bakıma göre ortalama 36,5 metre artırdı, el kavrama gücünü, yaşam kalitesini, kaygı ve depresyon belirtilerini iyileştirdi; ancak yorgunluk ölçümlerinde fark yoktu. COVID nedeniyle hastanede yatmış 585 kişiyle yapılan başka bir çalışmada 8 haftalık çevrim içi grup egzersizi ve psikolojik destek, yaşam kalitesini bir yıl boyunca iyileştirdi."),
+ ("Kademeli egzersiz tedavisi uygun mu?", "Egzersiz sonrası belirti alevlenmesi olan kişilerde önerilmiyor. Dünya Fizyoterapi Konfederasyonu, belirtilerden bağımsız olarak süre ya da yükü önceden belirlenmiş aralıklarla artıran programların bu kişilerde kullanılmamasını, belirtilere göre sürekli ayarlanan hareketin tercih edilmesini öneriyor."),
+ ("Egzersize başlamadan önce neler kontrol edilmeli?", "Dünya Sağlık Örgütü, egzersiz programına başlamadan önce çabayla oksijen düşmesinin ve kalp sorunlarının araştırılıp tedavi edilmesini güçlü şekilde öneriyor. Ayağa kalkınca baş dönmesi, çarpıntı ya da bayılma hissi varsa bu da değerlendirilmeli; Dünya Fizyoterapi Konfederasyonu bu durumda dik durmayı gerektirmeyen (yatarak ya da oturarak yapılan) egzersizleri öneriyor."),
+ ("Egzersizin yararı gösterildi mi?", "Bazı gruplarda evet. İskoçya'da 233 kişiyle yapılan bir çalışmada 3 ay boyunca her gün yapılan kişiye özel direnç egzersizleri yürüme mesafesini olağan bakıma göre ortalama 36,5 metre artırdı, el kavrama gücünü, yaşam kalitesini, kaygı ve depresyon belirtilerini iyileştirdi; çalışmanın özetinde yorgunluğa etkisi bildirilmiyor. COVID nedeniyle hastanede yatmış 585 kişiyle yapılan başka bir çalışmada 8 haftalık çevrim içi grup egzersizi ve psikolojik destek, yaşam kalitesini 3. ve 12. ayda küçük ölçüde iyileştirdi (6. aydaki fark anlamlı değildi)."),
  ("Ne kadar sürer?", "Kişiden kişiye çok değişir. Dünya Sağlık Örgütü'nün aktardığı tahminlere göre 2021 sonuna kadar enfeksiyon geçirenlerin yaklaşık %3,7'sinde uzun COVID gelişti ve bunların %15'inde belirtiler 12 ay sonra hâlâ sürüyordu. Çoğu kişi zamanla düzelir; belirtilerin iniş çıkışlı olması olağandır."),
 ]
 
@@ -36,7 +36,7 @@ LC_BODY = f'''<header class="page">
     <p class="eyebrow">Rehabilitasyon rehberi</p>
     <h1>Uzun COVID'de hareket ve nefes</h1>
     <p class="lede">COVID-19'dan sonra aylarca süren yorgunluk, nefes darlığı ve düşünmede güçlük yaşayan kişilerde hareket, iyileşmenin önemli bir parçası olabilir; ama yanlış dozda yapılırsa belirtileri alevlendirebilir. Bu rehber uzun COVID'in ne olduğunu, egzersize başlamadan önce nelere dikkat etmeniz gerektiğini, enerjinizi nasıl planlayacağınızı ve evde yapabileceğiniz hafif hareketleri anlatıyor.</p>
-    <p class="meta">Son güncelleme: 24 Ekim 2026</p>
+    <p class="meta">Son güncelleme: 24 Aralık 2026</p>
   </div>
 </header>
 
@@ -63,7 +63,7 @@ LC_BODY = f'''<header class="page">
         <h2>Egzersizden önce</h2>
         <p class="soft">Dünya Sağlık Örgütü ve Dünya Fizyoterapi Konfederasyonu, egzersize başlamadan önce şunların değerlendirilmesini öneriyor:</p>
         <ul class="dots">
-          <li><b>Egzersiz sonrası belirti alevlenmesi:</b> Bedensel, zihinsel ya da sosyal bir çabadan sonra, çoğu zaman 12 saat ya da daha geç ortaya çıkan belirgin kötüleşme.</li>
+          <li><b>Egzersiz sonrası belirti alevlenmesi:</b> Bedensel, zihinsel, duygusal ya da sosyal bir çabadan sonra, çoğu zaman 12 saat ya da daha geç ortaya çıkan belirgin kötüleşme.</li>
           <li><b>Çabayla oksijen düşmesi:</b> Hafif bir çaba sırasında ya da sonrasında oksijen değerinin 3 puan ya da daha fazla düşmesi araştırılmalıdır.</li>
           <li><b>Kalp sorunları:</b> Göğüs ağrısı, çarpıntı ya da açıklanamayan nefes darlığı varsa önce kalp değerlendirmesi gerekir.</li>
           <li><b>Ayağa kalkınca baş dönmesi:</b> Çarpıntı, baş dönmesi ya da bayılma hissi varsa yatarak ya da oturarak yapılan egzersizlerle başlamak gerekebilir.</li>
@@ -82,7 +82,7 @@ LC_BODY = f'''<header class="page">
         <li><b>Planla</b><span>Ağır işleri güne ve haftaya yayın, iyi günlerde de aşırıya kaçmayın. Bir günlükle hangi etkinliğin ertesi gün belirtileri artırdığını izleyin.</span></li>
       </ul>
       <div class="callout">
-        <p>Dünya Fizyoterapi Konfederasyonu, uzun COVID'de belirtilerden bağımsız olarak süre ya da yükü düzenli aralıklarla artıran kademeli egzersiz programlarının kullanılmamasını, hareketin her gün belirtilere göre ayarlanmasını öneriyor.</p>
+        <p>Dünya Fizyoterapi Konfederasyonu, egzersiz sonrası belirti alevlenmesi olan kişilerde belirtilerden bağımsız olarak süre ya da yükü düzenli aralıklarla artıran kademeli egzersiz programlarının kullanılmamasını, hareketin her gün belirtilere göre ayarlanmasını öneriyor.</p>
       </div>
     </div>
   </section>
@@ -90,8 +90,8 @@ LC_BODY = f'''<header class="page">
   <section>
     <div class="wrap">
       <h2>Araştırmalar ne gösteriyor?</h2>
-      <p class="soft">İskoçya'da en az 4 haftadır belirtileri süren 233 kişiyle yapılan randomize çalışmada, 3 ay boyunca her gün evde yapılan kişiye özel direnç egzersizleri (yatağa bağlı olanlar için yatarak, diğerleri için oturarak ya da ayakta; önce kol, üçüncü haftadan sonra bacak egzersizleri) yürüme testindeki mesafeyi olağan bakıma göre ortalama 36,5 metre artırdı. El kavrama gücü, yaşam kalitesi, kaygı ve depresyon belirtileri de iyileşti; yorgunluk ve nefes darlığı ölçümlerinde ise fark görülmedi.</p>
-      <p class="soft">COVID-19 nedeniyle hastanede yatmış ve 3 aydan uzun süredir yakınmaları olan 585 kişiyle yapılan REGAIN çalışmasında, 8 hafta süren çevrim içi, denetimli grup egzersizi ve psikolojik destek programı yaşam kalitesini bir yıl boyunca iyileştirdi; 3. ayda sağlığını “çok daha iyi” bulanların oranı %17'ye karşı %8'di ve programın zarar verdiğine dair bir işaret görülmedi. Bu sonuçların hastanede yatmamış ve egzersiz sonrası belirgin alevlenme yaşayan kişilere ne ölçüde uyduğu bilinmiyor.</p>
+      <p class="soft">İskoçya'da en az 4 haftadır belirtileri süren 233 kişiyle yapılan randomize çalışmada, 3 ay boyunca her gün evde yapılan kişiye özel direnç egzersizleri (yatağa bağlı olanlar için yatarak, diğerleri için oturarak ya da ayakta; önce kol, üçüncü haftadan itibaren bacak egzersizleri) yürüme testindeki mesafeyi olağan bakıma göre ortalama 36,5 metre artırdı. El kavrama gücü, yaşam kalitesi, kaygı ve depresyon belirtileri de iyileşti. Çalışmanın özetinde yorgunluk ve nefes darlığına etkisi bildirilmiyor.</p>
+      <p class="soft">COVID-19 nedeniyle hastanede yatmış ve 3 aydan uzun süredir yakınmaları olan 585 kişiyle yapılan REGAIN çalışmasında, 8 hafta süren çevrim içi, denetimli grup egzersizi ve psikolojik destek programı, tek bir çevrim içi danışmanlık görüşmesinden oluşan olağan bakıma göre yaşam kalitesini 3. ve 12. ayda küçük ölçüde iyileştirdi (6. aydaki fark anlamlı değildi); 3. ayda sağlığını “çok daha iyi” bulanların oranı %17'ye karşı %8'di ve programın zarar verdiğine dair bir işaret görülmedi. Bu sonuçların hastanede yatmamış ve egzersiz sonrası belirgin alevlenme yaşayan kişilere ne ölçüde uyduğu bilinmiyor.</p>
     </div>
   </section>
 

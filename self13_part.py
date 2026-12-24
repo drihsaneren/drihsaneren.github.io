@@ -17,10 +17,10 @@ SELF13_CSS = SELF12_CSS + """
 
 # ------------------------------------------------------------------ 1 · YEMEK SONRASI YÜRÜYÜŞ
 YY_FAQ = [
- ("Kimler için?", "En güçlü veri tip 2 diyabeti olanlardan geliyor: Yeni Zelanda’da tip 2 diyabetli 41 yetişkinle yapılan bir çalışmada, her ana öğünden sonra 10 dakika yürümek, aynı toplam süreyi günde bir kez 30 dakika yürümeye göre yemek sonrası kan şekerini ortalama %12, akşam yemeğinden sonra ise %22 daha çok düşürdü. Yedi çalışmayı birleştiren bir analizde, çoğu diyabeti olmayan kişilerde bile yemekten sonraki birkaç dakikalık hafif yürüyüş kan şekerini ve insülini düşürdü."),
- ("Yemekten ne kadar sonra yürümeliyim?", "Yemeği bitirdikten kısa süre sonra başlamak iyi bir alışkanlık. Analizin yazarlarına göre kan şekeri genellikle yemekten 60–90 dakika sonra zirveye çıkıyor; bu zirveden önce yapılan hareket en iyi sonucu veriyor."),
- ("Ne kadar yürümek yeterli?", "Çalışmada her öğünden sonra 10 dakika yürüyüş kullanıldı. Yemekten sonraki 2–5 dakikalık kısa ve hafif yürüyüşlerin de kan şekerini düşürdüğü görüldü; ayakta durmak da oturmaktan iyiydi ama yürümek kadar etkili değildi. Zamanınız azsa kısa bir yürüyüş bile hiç yürümemekten iyidir."),
- ("Günlük egzersizimin yerine geçer mi?", "Tek başına yetmez, ama ona katkı sağlar. Dünya Sağlık Örgütü yetişkinlere haftada en az 150 dakika orta yoğunlukta hareket ve haftada en az 2 gün kas güçlendirme öneriyor ve her hareketin sayıldığını vurguluyor. Amerikan Diyabet Derneği de diyabeti olanlara düzenli egzersizin yanında, uzun oturmanın her 30 dakikada bir birkaç dakikalık hafif hareketle bölünmesini öneriyor."),
+ ("Kimler için?", "En güçlü veri tip 2 diyabeti olanlardan geliyor: Yeni Zelanda’da tip 2 diyabetli 41 yetişkinle yapılan bir çalışmada, her ana öğünden sonra 10 dakika yürümek, aynı toplam süreyi günde bir kez 30 dakika yürümeye göre yemek sonrası kan şekerini ortalama %12, akşam yemeğinden sonra ise %22 daha çok düşürdü. Yedi çalışmayı birleştiren bir analizde, çoğu diyabeti olmayan yetişkinlerde uzun oturmayı gün boyunca her 20–30 dakikada bir birkaç dakikalık hafif yürüyüşle bölmek de kan şekerini düşürdü."),
+ ("Yemekten ne kadar sonra yürümeliyim?", "Yemeği bitirdikten kısa süre sonra başlamak iyi bir alışkanlık. Analizin baş yazarı bir söyleşide kan şekerinin genellikle yemekten 60–90 dakika sonra zirveye çıktığını ve bu zirveden önce yapılan hareketin en iyi sonucu verebileceğini söylüyor."),
+ ("Ne kadar yürümek yeterli?", "Çalışmada her öğünden sonra 10 dakika yürüyüş kullanıldı. Başka çalışmalarda, uzun oturmayı her 20–30 dakikada bir 2–5 dakikalık hafif yürüyüşle bölmenin de kan şekerini düşürdüğü görüldü; ayakta durmak da oturmaktan iyiydi ama yürümek kadar etkili değildi. Zamanınız azsa kısa bir yürüyüş bile hiç yürümemekten iyidir."),
+ ("Günlük egzersizimin yerine geçer mi?", "Tek başına yetmez, ama ona katkı sağlar. Dünya Sağlık Örgütü yetişkinlere haftada en az 150 dakika orta yoğunlukta hareket ve haftada en az 2 gün kas güçlendirme öneriyor ve biraz hareketin hiç hareket etmemekten iyi olduğunu vurguluyor. Amerikan Diyabet Derneği de diyabeti olanlara düzenli egzersizin yanında, uzun oturmanın her 30 dakikada bir birkaç dakikalık hafif hareketle bölünmesini öneriyor."),
  ("İnsülin ya da şeker ilacı kullanıyorsam?", "İnsülin ya da gliklazid gibi bazı şeker tabletlerini kullanıyorsanız egzersiz şekerinizi düşürebilir. Düzenli yürümeye başlayınca ilaç dozunun azaltılması gerekebileceği için planınızı diyabet ekibinizle konuşun. Şekerinizi ölçüyorsanız yürüyüşten önce, sırasında ve sonra bakın; yanınızda her zaman hızlı etkili bir şeker bulundurun. Terleme, titreme, baş dönmesi, açlık ya da çarpıntı gibi düşük şeker belirtilerinde durun ve şeker alın."),
 ]
 
@@ -30,7 +30,7 @@ YY_BODY = f'''<header class="page">
     <p class="eyebrow">Kendine iyi bak</p>
     <h1>Yemek sonrası yürüyüş</h1>
     <p class="lede">Yemekten sonra kısa bir yürüyüş, kan şekerinin yükselmesini yumuşatır. Tip 2 diyabetli kişilerle yapılan bir çalışmada, her öğünden sonra 10 dakika yürümek, aynı süreyi günde bir kez yürümekten daha etkili oldu. Bu zamanlayıcı öğününüzü ve süreyi seçmenizi, yürüyüşünüzü saymayı ve gün içinde hangi öğünlerden sonra yürüdüğünüzü işaretlemeyi sağlar.</p>
-    <p class="meta">Son güncelleme: 23 Ekim 2026</p>
+    <p class="meta">Son güncelleme: 24 Aralık 2026</p>
   </div>
 </header>
 
@@ -40,7 +40,7 @@ YY_BODY = f'''<header class="page">
       <div class="stats">
         <div class="stat"><b>%12</b><span>Her öğünden sonra 10 dakika yürüyüşle yemek sonrası kan şekerinde ek düşüş (tip 2 diyabet, 41 kişi)</span></div>
         <div class="stat"><b>%22</b><span>Akşam yemeğinden sonra görülen ek düşüş</span></div>
-        <div class="stat"><b>2–5 dk</b><span>Yemekten sonraki kısa, hafif yürüyüş bile kan şekerini ve insülini düşürdü (7 çalışma)</span></div>
+        <div class="stat"><b>2–5 dk</b><span>Uzun oturmayı her 20–30 dakikada bir bölen kısa, hafif yürüyüşler bile kan şekerini düşürdü (7 çalışma)</span></div>
         <div class="stat"><b>30 dk</b><span>Uzun oturmayı her 30 dakikada bir birkaç dakikalık hafif hareketle bölme önerisi (Amerikan Diyabet Derneği)</span></div>
       </div>
     </div>
@@ -112,7 +112,7 @@ YY_BODY = f'''<header class="page">
     <div class="wrap two">
       <div>
         <h2>Neden işe yarıyor?</h2>
-        <p class="soft">Yemekten sonra kan şekeri yükselir. Çalışan kaslar kandaki şekeri kullandığı için, bu sırada yapılan kısa bir yürüyüş yükselişi azaltır ve şekerin daha yavaş inip çıkmasını sağlar. Yedi çalışmanın birleştirildiği analizde ayakta durmak da oturmaktan iyiydi, ama yalnızca hafif yürüyüş hem kan şekerini hem insülini düşürdü.</p>
+        <p class="soft">Yemekten sonra kan şekeri yükselir. Çalışan kaslar kandaki şekeri kullandığı için, bu sırada yapılan kısa bir yürüyüş yükselişi azaltır. Uzun oturmayı kısa aralarla bölen çalışmaları birleştiren analizde ayakta durmak da oturmaktan iyiydi, ama yalnızca hafif yürüyüş hem kan şekerini (7 çalışma) hem insülini (4 çalışma) düşürdü.</p>
       </div>
       <div>
         <h2>Alışkanlık hâline getirmek için</h2>
@@ -140,7 +140,7 @@ YY_BODY = f'''<header class="page">
       <p class="eyebrow">Kaynaklar</p>
       {src_list([
         "Reynolds AN, Mann JI, Williams S, Venn BJ. " + ext("https://doi.org/10.1007/s00125-016-4085-2", "Advice to walk after meals is more effective for lowering postprandial glycaemia in type 2 diabetes mellitus than advice that does not specify timing: a randomised crossover study") + ". Diabetologia. 2016;59(12):2572–2578. Haber: " + ext("https://hcplive.com/view/type-2-diabetes-exercise-time-matters", "HCPLive") + ".",
-        "Buffey AJ, Herring MP, Langley CK, et al. The acute effects of interrupting prolonged sitting time in adults with standing and light-intensity walking on biomarkers of cardiometabolic health: a systematic review and meta-analysis. Sports Med. 2022;52:1765–1787. Haber: " + ext("https://mdedge.com/fedprac/article/256982/diabetes/short-walks-after-meals-can-cut-diabetes-risk", "MDedge, 11 August 2022") + ".",
+        "Buffey AJ, Herring MP, Langley CK, et al. The acute effects of interrupting prolonged sitting time in adults with standing and light-intensity walking on biomarkers of cardiometabolic health in adults: a systematic review and meta-analysis. Sports Med. 2022;52:1765–1787. Haber: " + ext("https://mdedge.com/fedprac/article/256982/diabetes/short-walks-after-meals-can-cut-diabetes-risk", "MDedge, 11 August 2022") + ".",
         "Colberg SR, Sigal RJ, Yardley JE, et al. " + ext("https://doi.org/10.2337/dc16-1728", "Physical activity/exercise and diabetes: a position statement of the American Diabetes Association") + ". Diabetes Care. 2016;39(11):2065–2079. Haber: " + ext("https://www.ajmc.com/view/american-diabetes-association-issues-recommendations-for-physical-activity-exercise", "AJMC") + ".",
         "Bull FC, Al-Ansari SS, Biddle S, et al. " + ext("https://bjsm.bmj.com/content/54/24/1451", "World Health Organization 2020 guidelines on physical activity and sedentary behaviour") + ". Br J Sports Med. 2020;54(24):1451–1462.",
         "Know Diabetes (NHS West and North London). " + ext("https://www.knowdiabetes.org.uk/be-healthier/move-more/exercise-and-staying-safe/", "Exercise and staying safe") + ".",
@@ -176,20 +176,21 @@ YY_JS = '''<script>
       box.appendChild(el);
     }
   }
-  var total = 600, left = 600, t0 = 0, run = false, iv = null, lastMin = -1, halfDone = false;
+  var total = 600, left = 600, t0 = 0, run = false, iv = null, lastMin = -1, halfDone = false, dk0 = '';
   function setTotal(){ total = left = (+seg('yy-min')) * 60; $('yy-sec').textContent = mmss(left); halfDone = false; lastMin = -1; }
   function tick(){
     var rem = left - (performance.now() - t0) / 1000;
     $('yy-sec').textContent = mmss(rem);
     var m = Math.ceil(rem / 60);
-    if (m !== lastMin && rem < total - 1 && rem > 1){ if (lastMin !== -1) beep(660, .12, .12); lastMin = m; }
+    var hz = !halfDone && rem <= total / 2;
+    if (m !== lastMin && rem < total - 1 && rem > 1){ if (lastMin !== -1 && !hz) beep(660, .12, .12); lastMin = m; }
     if (!halfDone && rem <= total / 2){ halfDone = true; $('yy-phase').textContent = S.half; beep(880, .2, .16); }
     if (rem <= 0) finish();
   }
   function finish(){
     clearInterval(iv); iv = null; run = false; wake(false);
     beep(660, .2, .18); setTimeout(function(){ beep(880, .2, .18); }, 220); setTimeout(function(){ beep(1100, .35, .18); }, 440);
-    var o = load(), k = dkey(new Date()); o.d[k] = o.d[k] || {}; o.d[k][seg('yy-meal')] = 1;
+    var o = load(), k = dk0 || dkey(new Date()); o.d[k] = o.d[k] || {}; o.d[k][seg('yy-meal')] = 1;
     var ks = Object.keys(o.d).sort(); while (ks.length > 120) delete o.d[ks.shift()];
     save(o); paint();
     $('yy-phase').textContent = S.done; $('yy-cue').textContent = S.donec; $('yy-sec').textContent = '✓';
@@ -207,6 +208,7 @@ YY_JS = '''<script>
       $('yy-phase').textContent = S.paused; $('yy-cue').textContent = S.pausedc; this.textContent = S.start; this.classList.remove('stop'); return;
     }
     if (left <= 0) setTotal();
+    if (left === total) dk0 = dkey(new Date());
     try { ctx = ctx || new (window.AudioContext || window.webkitAudioContext)(); if (ctx.resume) ctx.resume(); } catch (e) {}
     run = true; wake(true); t0 = performance.now(); this.textContent = S.stop; this.classList.add('stop');
     $('yy-phase').textContent = halfDone ? S.half : S.run; $('yy-cue').textContent = S.runc; beep(880, .3, .2);
@@ -218,6 +220,7 @@ YY_JS = '''<script>
   });
   var h = new Date().getHours(); pick('yy-meal', h < 11 ? 'k' : h < 16 ? 'o' : 'a');
   setTotal(); paint();
+  document.addEventListener('visibilitychange', function(){ if (!document.hidden) paint(); });
   window.__yy = {st: function(){ return [run, Math.round(left), seg('yy-meal')]; }, ff: function(s){ t0 -= s * 1000; }};
 })();
 </script>
