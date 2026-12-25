@@ -15,9 +15,9 @@ HT_FAQ = [
  ("Egzersiz yapınca ilacımı bırakabilir miyim?", "Kendi kendinize bırakmayın. Egzersiz tansiyonu düşürür ve bazı kişilerde ilaç ihtiyacını azaltabilir, ama ilaç kararını tansiyon ölçümlerinize ve genel riskinize bakarak hekiminiz verir. Bir İngiltere hastanesinin broşürü de tek tek ölçümlere bakarak ilaç değiştirmemeyi, önce hekime danışmayı öneriyor."),
  ("Hangi egzersiz en etkili?", "Hepsi işe yarıyor. 93 çalışmayı birleştiren bir meta-analizde dayanıklılık egzersizi tansiyonu ortalama 3,5/2,5 mmHg, tansiyonu yüksek olanlarda 8,3/5,2 mmHg düşürdü; en büyük düşüş izometrik egzersizlerdeydi (10,9/6,2 mmHg), ama bu sonuç az sayıda çalışmaya dayanıyordu. Daha yeni ve büyük bir analizde de duvar oturuşu gibi izometrik egzersizler öne çıktı. En iyi egzersiz, düzenli yapabileceğiniz egzersizdir."),
  ("Ağırlık kaldırmak tansiyonumu yükseltir mi?", "Düzenli direnç egzersizi dinlenme tansiyonunu yükseltmez, tersine düşürür; Avrupa Kardiyoloji Derneği haftada 2–3 gün direnç egzersizini öneriyor. Egzersiz sırasında nefesinizi tutmayın ve çok ağır yüklerden kaçının. Tansiyonunuz kontrol altında değilse önce hekiminize danışın."),
- ("Evde ölçtüğüm değer neden muayenedekinden farklı?", "Bazı kişilerde tansiyon yalnızca muayenehanede yüksek çıkar (“beyaz önlük” etkisi), bazılarında ise muayenede normal görünürken gün içinde yüksektir. Bu yüzden Avrupa Kardiyoloji Derneği tanı için muayene dışı ölçümleri, yani ev ölçümünü ya da 24 saatlik ölçümü öneriyor. Evde ortalama 135/85’in altı (80 yaş ve üzerinde 145/85’in altı) normal kabul ediliyor."),
+ ("Evde ölçtüğüm değer neden muayenedekinden farklı?", "Bazı kişilerde tansiyon yalnızca muayenehanede yüksek çıkar (“beyaz önlük” etkisi), bazılarında ise muayenede normal görünürken gün içinde yüksektir. Bu yüzden Avrupa Kardiyoloji Derneği tanı için muayene dışı ölçümleri, yani ev ölçümünü ya da 24 saatlik ölçümü öneriyor. Evde ortalama 135/85 ve üzeri yüksek tansiyonu düşündürür; bu tanı sınırı yaşa göre değişmez. (145/85, İngiltere’nin kılavuzu NICE’ın 80 yaş ve üzerinde tedavi görenler için önerdiği hedef değerdir, tanı sınırı değildir.)"),
  ("Evde nasıl ve ne zaman ölçmeliyim?", "İngiltere’nin kılavuzu (NICE) tanı için 4–7 gün boyunca sabah ve akşam, 1 dakika arayla ikişer ölçüm yapılmasını, ilk günün ölçümlerinin atılıp kalanların ortalamasının alınmasını öneriyor. Ölçmeden önce 5 dakika dinlenin, sırtınız destekli ve bacaklarınız çapraz olmadan oturun, kolunuzu kalp hizasında bir masaya koyun ve ölçüm sırasında konuşmayın."),
- ("Ne kadar tuz yemeliyim?", "Avrupa Kardiyoloji Derneği günde 2 gramdan az sodyum, yani yaklaşık 5 gram tuz (bir çay kaşığı) öneriyor. Ayrıca böbrek hastalığı olmayanlarda meyve ve sebzeyle potasyum alımının artırılmasını, alkolden kaçınılmasını ve sağlıklı kilonun korunmasını öneriyor."),
+ ("Ne kadar tuz yemeliyim?", "Avrupa Kardiyoloji Derneği günde 2 gramdan az sodyum, yani yaklaşık 5 gram tuz (bir çay kaşığı) öneriyor. Ayrıca tuzlu beslenen ve orta ya da ileri evre böbrek hastalığı olmayan kişilerde meyve ve sebzeyle potasyum alımının artırılmasının düşünülebileceğini, alkolden kaçınılmasını ve sağlıklı kilonun korunmasını öneriyor."),
 ]
 
 HT_SRC = [
@@ -28,7 +28,7 @@ HT_SRC = [
  "Hansford HJ, Parmenter BJ, McLeod KA, et al. " + ext("https://rune.une.edu.au/web/handle/1959.11/31894", "The effectiveness and safety of isometric resistance training for adults with high blood pressure: a systematic review and meta-analysis") + ". Hypertens Res. 2021;44(11):1373–1384.",
  "Naci H, Salcher-Konrad M, Dias S, et al. " + ext("https://bjsm.bmj.com/content/53/14/859.abstract", "How does exercise treatment compare with antihypertensive medications? A network meta-analysis of 391 randomised controlled trials assessing exercise and medication effects on systolic blood pressure") + ". Br J Sports Med. 2019;53(14):859–869.",
  "National Institute for Health and Care Excellence. Hypertension in adults: diagnosis and management. NICE guideline NG136. Ev ölçümü özeti: " + ext("https://gpnotebook.com/pages/cardiovascular-medicine/home-self-blood-pressure-monitoring", "GPnotebook") + ".",
- "NHS 111 Wales. " + ext("https://111.wales.nhs.uk/Bloodpressure(high)", "Blood pressure (high)") + ". Last updated 4 December 2024.",
+ "NHS 111 Wales. " + ext("https://111.wales.nhs.uk/Bloodpressure(high)", "Blood pressure (high)") + ". Last updated 1 December 2026.",
  "nidirect (Northern Ireland). " + ext("https://www.nidirect.gov.uk/articles/high-blood-pressure-hypertension", "High blood pressure (hypertension)") + ". Last updated 26 February 2026.",
  "University Hospitals Birmingham NHS Foundation Trust. " + ext("https://www.uhb.nhs.uk/media/cdkdecer/pi-renal-blood-pressure-self-monitoring.pdf", "Self-blood pressure monitoring: key points") + ". PI25/3366/06, October 2025.",
  "Blood Pressure UK. " + ext("https://www.bloodpressureuk.org/BloodPressureandyou/Homemonitoring/Howtomeasure", "How to measure your blood pressure at home") + ".",
@@ -40,7 +40,7 @@ HT_BODY = f'''<header class="page">
     <p class="eyebrow">Rehabilitasyon rehberi</p>
     <h1>Yüksek tansiyonda egzersiz</h1>
     <p class="lede">Yüksek tansiyon çoğu zaman hiçbir belirti vermez; bu yüzden ölçülmeden fark edilmez. Düzenli egzersiz tansiyonu düşürmenin en etkili ilaç dışı yollarından biridir ve tansiyonu yüksek olanlarda etkisi bazı ilaçlarınkine yakın olabilir. Bu rehber değerlerin ne anlama geldiğini, hangi egzersizin ne kadar düşürdüğünü, evde nasıl doğru ölçüleceğini ve altı ev egzersizini anlatıyor.</p>
-    <p class="meta">Son güncelleme: 23 Ekim 2026</p>
+    <p class="meta">Son güncelleme: 25 Aralık 2026</p>
   </div>
 </header>
 
@@ -66,7 +66,7 @@ HT_BODY = f'''<header class="page">
           <li><b>Yükselmiş:</b> büyük tansiyon 120–139 ya da küçük tansiyon 70–89.</li>
           <li><b>Yüksek tansiyon (hipertansiyon):</b> 140/90 ve üzeri.</li>
         </ul>
-        <p class="soft">Tek bir yüksek ölçüm tanı koydurmaz; tanı için genellikle evde ya da 24 saatlik cihazla yapılan ölçümlerle doğrulama gerekir. 40 yaş üstündeki herkesin en az 5 yılda bir tansiyonunu ölçtürmesi öneriliyor.</p>
+        <p class="soft">Tek bir yüksek ölçüm tanı koydurmaz; tanı için genellikle evde ya da 24 saatlik cihazla yapılan ölçümlerle doğrulama gerekir. Avrupa Kardiyoloji Derneği tansiyonun 40 yaş ve üzerindekilerde en az yılda bir, daha gençlerde en az 3 yılda bir ölçülmesini öneriyor.</p>
       </div>
       <div>
         <h2>Kimlerde daha sık?</h2>
@@ -84,7 +84,7 @@ HT_BODY = f'''<header class="page">
   <section>
     <div class="wrap">
       <h2>Egzersiz tansiyonu ne kadar düşürür?</h2>
-      <p class="soft">93 rastgele kontrollü çalışmayı ve 5.223 yetişkini kapsayan bir meta-analizde dinlenme tansiyonu dayanıklılık egzersiziyle ortalama 3,5/2,5, dinamik direnç egzersiziyle 1,8/3,2, izometrik egzersizle 10,9/6,2 mmHg düştü. Dayanıklılık egzersizinin etkisi tansiyonu yüksek olanlarda daha büyüktü (8,3/5,2 mmHg). Tansiyonu yüksek 1.143 yetişkinle yapılan 24 çalışmanın analizinde izometrik egzersiz büyük tansiyonu 7, küçük tansiyonu 4 mmHg düşürdü ve yan etki riskini artırmadı.</p>
+      <p class="soft">93 rastgele kontrollü çalışmayı ve 5.223 yetişkini kapsayan bir meta-analizde dinlenme tansiyonu dayanıklılık egzersiziyle ortalama 3,5/2,5, dinamik direnç egzersiziyle 1,8/3,2, izometrik egzersizle 10,9/6,2 mmHg düştü. Dayanıklılık egzersizinin etkisi tansiyonu yüksek olanlarda daha büyüktü (8,3/5,2 mmHg). Tansiyonu 130/85 ya da üzerinde olan 1.143 yetişkinle yapılan 24 çalışmanın analizinde izometrik egzersiz büyük tansiyonu yaklaşık 7, küçük tansiyonu 4 mmHg düşürdü; yan etki riskinde anlamlı bir artış görülmedi.</p>
       <p class="soft">391 çalışmayı birleştiren bir ağ meta-analizinde, tansiyonu yüksek olanlarda dayanıklılık ve direnç egzersizinin büyük tansiyonu düşürme etkisi, sık kullanılan tansiyon ilaçlarınınkinden belirgin farklı bulunmadı. Ancak egzersiz ile ilacı doğrudan karşılaştıran bir çalışma yoktu ve tansiyonu yüksek kişilerde yapılan egzersiz çalışmaları azdı.</p>
       <div class="callout">
         <p>Avrupa Kardiyoloji Derneği haftada en az 150 dakika orta ya da 75 dakika yüksek şiddette aerobik egzersizin yanında, haftada 2–3 gün dinamik ya da izometrik direnç egzersizi öneriyor. Egzersiz ilaç tedavisinin yerini tutmayabilir; ilacınızı hekiminize danışmadan bırakmayın.</p>

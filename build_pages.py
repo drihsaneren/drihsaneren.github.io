@@ -1996,12 +1996,12 @@ NEWS = [
       rel=("Tansiyon için duvar oturuşu", "duvar-oturusu.html")),
  dict(il=IL_EXPAIN, g="hareket", cat="Ağrı", date="Ekim 2026",
       title="Egzersiz birçok ağrı türünü azaltıyor: 221 bin kişilik büyük derleme",
-      text="Avustralya'daki Adelaide Üniversitesi'nden araştırmacılar, egzersizin ağrıya etkisini inceleyen 157 sistematik derlemeyi bir araya getirdi: toplam 2.736 randomize çalışma ve 221.279 katılımcı. PAIN Reports dergisinde yayımlanan analizde egzersiz; kireçlenme, migren, nörolojik ve romatizmal hastalıklar ile kansere bağlı ağrı dahil hem kısa süreli hem uzun süreli ağrıda azalmayla ilişkiliydi. Ağrı 0–10 ölçeğinde ortalama 1,1 puan azaldı. Aerobik egzersiz, direnç çalışması, yoga, pilates ve tai chi'nin hepsinde yarar görüldü; daha düşük yoğunluklu ve haftada toplam 2 saatten kısa programlar da anlamlı fayda sağladı.",
+      text="Avustralya'daki Adelaide Üniversitesi'nden araştırmacılar, egzersizin ağrıya etkisini inceleyen 157 sistematik derlemeyi bir araya getirdi: toplam 2.736 randomize çalışma ve 221.279 katılımcı. PAIN Reports dergisinde yayımlanan analizde egzersiz; kireçlenme, migren, nörolojik ve iltihaplı (inflamatuvar) hastalıklar ile kansere bağlı ağrı dahil hem kısa süreli hem uzun süreli ağrıda azalmayla ilişkiliydi. Ağrı 0–10 ölçeğinde ortalama 1,1 puan azaldı. Aerobik egzersiz, direnç çalışması, yoga, pilates ve tai chi'nin hepsinde yarar görüldü; daha düşük yoğunluklu ve haftada toplam 2 saatten kısa programlar da anlamlı fayda sağladı.",
       point="Bu, var olan derlemelerin bir araya getirildiği bir analiz; hangi egzersizin kime en uygun olduğunu söylemiyor. Araştırmacılar bu azalmanın, yaygın ağrı ilaçlarıyla bildirilen ortalama etkiden yaklaşık %60 daha büyük olduğunu belirtiyor; ancak bu karşılaştırma farklı çalışmalardan yapıldı, doğrudan bir karşılaştırma değil. Mesaj yine de net: Ağrıda hareket, tedavinin temel parçalarından biri.",
       src=[("SciTechDaily (Adelaide Üniversitesi), 6 Ekim 2026", "https://scitechdaily.com/study-finds-exercise-may-be-a-surprisingly-powerful-treatment-for-pain/"), ("PAIN Reports, Ağustos 2026", "https://doi.org/10.1097/PR9.0000000000001455"), ("Adelaide Üniversitesi, 24 Eylül 2026", "https://adelaide.edu.au/about/news/2026/less-is-more--exercise-rivals-common-pain-meds/")],
       rel=("Ağrıyı anlamak", "agriyi-anlamak.html")),
  dict(il=IL_SPAF, g="hareket", cat="Kas gücü", date="Ekim 2026",
-      title="Kondisyon 30'ların ortasında azalmaya başlıyor; hareket bu düşüşü yavaşlatıyor",
+      title="Kondisyon 30'ların ortasında azalmaya başlıyor; hareket bu düşüşü yavaşlatabilir",
       text="İsveç'teki Karolinska Enstitüsü'nün yürüttüğü SPAF çalışmasında, 1958 doğumlu, rastgele seçilmiş 427 kişinin aerobik kondisyonu, kas dayanıklılığı ve patlayıcı kas gücü 16 yaşından 63 yaşına kadar, 47 yıl boyunca tekrar tekrar ölçüldü. Aerobik kondisyon ve kas dayanıklılığı 26–36 yaş arasında zirveye ulaştı ve 30'ların ortasında azalmaya başladı; patlayıcı güç daha da erken zirve yaptı. Düşüş önce yavaştı, yaş ilerledikçe hızlandı: 63 yaşında performans zirvenin ortalama %30–48 altındaydı. Düşüş kadınlarda ve erkeklerde benzerdi. Yetişkinlikte düzenli harekete başlayanların fiziksel kapasitesi yaklaşık %5–10 arttı.",
       point="Bunlar ortalamalar; herkes 35 yaşında birden güçsüzleşmiyor. Hareket düşüşü tamamen durduramasa da yavaşlatabiliyor ve başlamak için hiçbir yaş geç değil. Ergenlikte aktif olanlar yetişkinlikte de daha iyi kondisyonu korudu. Araştırmacılar katılımcıları 68 yaşında yeniden ölçmeyi planlıyor.",
       src=[("ScienceDaily (Karolinska Enstitüsü), 14 Ekim 2026", "https://www.sciencedaily.com/releases/2026/10/261014000912.htm"), ("Journal of Cachexia, Sarcopenia and Muscle, 2025", "https://doi.org/10.1002/jcsm.70134"), ("Karolinska Enstitüsü, 16 Aralık 2025", "https://news.ki.se/long-term-study-reveals-physical-ability-peaks-at-age-35")],
@@ -2428,7 +2428,7 @@ NEWS_BODY = f'''<header class="page">
     <p class="eyebrow">Bilim gündemi</p>
     <h1>Geleceğin tıbbı, bugün</h1>
     <p class="lede">Tıbbın öncü alanlarındaki önemli gelişmelerin kısa ve anlaşılır özetleri. Her haberin altında kaynağı var.</p>
-    <p class="meta">Son güncelleme: 24 Aralık 2026</p>
+    <p class="meta">Son güncelleme: 25 Aralık 2026</p>
   </div>
 </header>
 <main>
