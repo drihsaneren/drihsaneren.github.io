@@ -190,6 +190,11 @@ randevu/appointment, eczacı/pharmacist, tel: bağlantısı, "eklem esnekliği",
 | 2 | dusuk-ayak.html | Düşük ayak | Hastalık rehberi | tamamlandı | 26 Aralık 2026 | 1/3/2 | yeni sayfa; yayın öncesi bağımsız denetim (tur116) |
 | 2 | topuk-kaldirma-testi.html | Topuk kaldırma testi | Kendine iyi bak | tamamlandı | 26 Aralık 2026 | 0/3/5 | yeni sayfa; yayın öncesi bağımsız denetim (tur116) |
 | 2 | ev-guvenligi.html | Ev güvenliği listesi | Kendine iyi bak | tamamlandı | 26 Aralık 2026 | 1/2/1 | yeni sayfa; yayın öncesi bağımsız denetim (tur116) |
+| 2 | gut-hastaligi.html | Gut hastalığı | Hastalık rehberi | tamamlandı | 26 Aralık 2026 | 0/4/2 | yeni sayfa; yayın öncesi bağımsız denetim (tur117) |
+| 2 | dusuk-el.html | Düşük el (radial sinir felci) | Hastalık rehberi | tamamlandı | 26 Aralık 2026 | 1/3/2 | yeni sayfa; yayın öncesi bağımsız denetim (tur117) |
+| 2 | bobrek-hastaligi-egzersiz.html | Böbrek hastalığında egzersiz | Rehabilitasyon rehberi | tamamlandı | 26 Aralık 2026 | 0/3/3 | yeni sayfa; yayın öncesi bağımsız denetim (tur117) |
+| 2 | ayak-bilegi-esneklik-testi.html | Ayak bileği esneklik testi | Kendine iyi bak | tamamlandı | 26 Aralık 2026 | 0/1/4 | yeni sayfa; yayın öncesi bağımsız denetim (tur117) |
+| 2 | haftalik-hareket-plani.html | Haftalık hareket planlayıcısı | Kendine iyi bak | tamamlandı | 26 Aralık 2026 | 0/1/3 | yeni sayfa; yayın öncesi bağımsız denetim (tur117) |
 | 2 | uylukta-uyusma.html | Uylukta uyuşma ve yanma (meralgia parestetika) | Hastalık rehberi | tamamlandı | 16 Aralık 2026 | 0/3/3 | yeni sayfa; yayın öncesi bağımsız denetim (tur104) |
 | 2 | kompleks-bolgesel-agri-sendromu.html | Kompleks bölgesel ağrı sendromu | Hastalık rehberi | tamamlandı | 16 Aralık 2026 | 1/5/3 | yeni sayfa; yayın öncesi bağımsız denetim (tur104) |
 | 2 | konusma-testi.html | Konuşma testi: temponuz yeterli mi? | Kendine iyi bak | tamamlandı | 16 Aralık 2026 | 1/1/3 | yeni sayfa; yayın öncesi bağımsız denetim (tur104) |
@@ -899,3 +904,7 @@ Testler: check tur115 24 birim 0 sorun, make_en toplam eksik 0, search_index (16
 - Topuk testi: 7 ve üzeri tekrar farkında ayrı ileti (uyum sınırları ±6), geri sayımda durdurunca kayıt yok, sekme gizlenince kaydetmeden durur, sayacın süreyi saydığı yazıldı.
 - Tam metni açılamayanlar: PubMed 43139199 (yalnız arama sonucundaki özet görüldü), Nature Aging makalesi (72 kişi Boston Globe'dan; EurekAlert okundu), PubMed 36893804 (Cochrane sayfası okundu). Düşük ayakta araç kullanma yanıtı kaynaksız, genel güvenlik önerisi.
 
+## 26 Aralık 2026 (3): yeni içerik, yayın öncesi bağımsız denetim (tur117)
+- Kritik: düşük elde ani başlangıç, başka belirti olmasa da acil servise yönlendirildi (küçük inme yalnız el güçsüzlüğü yapabilir); ağrı ağacındaki cümle de.
+- Önemli: gut kaynakçasında PMC6297580 künyesi (Abhishek 2017) ve "reçeteli atak ilacına hemen başlayın / ürik asit ilacını kesmeyin"; böbrekte ilk 3 ay kısıtı yalnız diyaliz sırasındaki egzersiz için; düşük elde bileği aşağı bükme çıkarıldı, yerine başparmak açma; güç egzersizi haberinde "birleştirenlerde en büyük fark" yanlıştı.
+- Tam metni açılamayan: McBride 2026 (ortalamalar FitnessNorms özetinden; 60–79 Iakovidis 2026'da doğrulandı), REMODEL Lancet makalesi (haber metinlerinden). Kaynaksız genel güvenlik önerileri: fistül titreşimi, potasyum, protezli eklem, uyuşan elde yanık uyarısı.
