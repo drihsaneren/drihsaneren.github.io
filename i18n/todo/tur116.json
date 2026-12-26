@@ -1,0 +1,1822 @@
+[
+ {
+  "id": "tur116-0",
+  "kind": "text",
+  "tr": "Boyunda Omurilik Basısı: Servikal Miyelopati | İhsan Eren"
+ },
+ {
+  "id": "tur116-1",
+  "kind": "attr",
+  "tr": "Ellerde beceriksizlik ve yürürken dengesizlik bir aradaysa: boyunda omurilik basısı nedir, karpal tünel ve boyun fıtığından farkı, tanı, ameliyat kararı, acil işaretler."
+ },
+ {
+  "id": "tur116-2",
+  "kind": "text",
+  "tr": "Boyunda omurilik basısı (servikal miyelopati)"
+ },
+ {
+  "id": "tur116-3",
+  "kind": "text",
+  "tr": "Elleriniz beceriksizleşti, düğme iliklemek ya da yazı yazmak zorlaştı mı? Yürürken dengeniz bozuluyor mu? Bunlardan biri, özellikle de ikisi bir aradaysa nedeni boyunda omuriliğe binen bası olabilir. Sinsi başlar, başka hastalıklarla karışır ve erken tanınması önemlidir. Bu sayfa belirtileri tanımanıza ve doğru zamanda doğru hekime ulaşmanıza yardım etmek için hazırlandı."
+ },
+ {
+  "id": "tur116-4",
+  "kind": "text",
+  "tr": "Tanı çoğunlukla 50 yaşından sonra konur; 40 yaşından önce seyrektir"
+ },
+ {
+  "id": "tur116-5",
+  "kind": "text",
+  "tr": "15 ay"
+ },
+ {
+  "id": "tur116-6",
+  "kind": "text",
+  "tr": "Belirtilerin başlamasından tanıya kadar geçen ortalama süre (5 çalışma, 897 kişi); çalışmalar arasında çok değişiyor"
+ },
+ {
+  "id": "tur116-7",
+  "kind": "text",
+  "tr": "Tanı almış kişilerde elde uyuşma görülme sıklığı"
+ },
+ {
+  "id": "tur116-8",
+  "kind": "text",
+  "tr": "Tanı almış kişilerde yürüme bozukluğu görülme sıklığı"
+ },
+ {
+  "id": "tur116-9",
+  "kind": "text",
+  "tr": "Yaşla birlikte boyun omurlarındaki diskler, eklemler ve bağlar değişir; omuriliğin geçtiği kanal daralabilir. Daralma omuriliği sıkıştırıp işlevini bozarsa buna dejeneratif servikal miyelopati denir. Tıp dilinde “servikal” boyun, “miyelopati” omurilik hastalığı demektir."
+ },
+ {
+  "id": "tur116-10",
+  "kind": "text",
+  "tr": "Gidişi kişiden kişiye çok değişir. Hafif ve orta düzeyde olup ameliyatsız izlenenlerin %20–60'ında üç ile altı yıl içinde kötüleşme bildirilmiştir; kimin kötüleşeceği önceden kestirilemiyor."
+ },
+ {
+  "id": "tur116-11",
+  "kind": "text",
+  "tr": "Ellerde uyuşma, karıncalanma ve ince işlerde beceri kaybı"
+ },
+ {
+  "id": "tur116-12",
+  "kind": "text",
+  "tr": "Yürürken dengesizlik, bacaklarda sertlik ya da güçsüzlük, düşmeler"
+ },
+ {
+  "id": "tur116-13",
+  "kind": "text",
+  "tr": "Boyunda ağrı ya da tutukluk; hastaların yaklaşık yarısında boyun ağrısı yoktur"
+ },
+ {
+  "id": "tur116-14",
+  "kind": "text",
+  "tr": "Boynu öne eğince sırttan aşağı inen, elektrik çarpması gibi his"
+ },
+ {
+  "id": "tur116-15",
+  "kind": "text",
+  "tr": "İdrar ya da dışkı kontrolünde değişiklik"
+ },
+ {
+  "id": "tur116-16",
+  "kind": "text",
+  "tr": "Neyle karışır?"
+ },
+ {
+  "id": "tur116-17",
+  "kind": "text",
+  "tr": "42 hastalık bir çalışmada hastaların %43'üne önce karpal tünel tanısı konmuştu. İki elde birden uyuşma varsa ve yürüyüş de bozulduysa boyun da değerlendirilmelidir. <a href=\"karpal-tunel-sendromu.html\">Karpal tünel</a> rehberi."
+ },
+ {
+  "id": "tur116-18",
+  "kind": "text",
+  "tr": "Boyun fıtığı (sinir kökü basısı)"
+ },
+ {
+  "id": "tur116-19",
+  "kind": "text",
+  "tr": "Çoğu zaman tek kola yayılan ağrı. Muayenede refleksler sinir kökü basısında azalır, omurilik basısında artar. <a href=\"boyun-fitigi.html\">Boyun fıtığı</a> rehberi."
+ },
+ {
+  "id": "tur116-20",
+  "kind": "text",
+  "tr": "Bel kanalı darlığı"
+ },
+ {
+  "id": "tur116-21",
+  "kind": "text",
+  "tr": "Yürürken bacaklarda ağrı ve ağırlık, oturunca rahatlama; ellerde yakınma beklenmez. <a href=\"dar-kanal.html\">Dar kanal</a> rehberi."
+ },
+ {
+  "id": "tur116-22",
+  "kind": "text",
+  "tr": "Başka sinir sistemi hastalıkları"
+ },
+ {
+  "id": "tur116-23",
+  "kind": "text",
+  "tr": "Multipl skleroz, B12 vitamini eksikliği ve motor nöron hastalığı benzer yakınmalar yapabilir. Ayrımı hekim muayene ve tetkiklerle yapar."
+ },
+ {
+  "id": "tur116-24",
+  "kind": "text",
+  "tr": "Hekiminiz ellerinizin gücüne ve becerisine, reflekslerinize, his duyunuza ve yürüyüşünüze bakar. Şüphe varsa boyun MR'ı istenir; tanı için temel tetkik budur. MR'daki basının derecesi yakınmaların ağırlığıyla her zaman uyuşmaz; bu yüzden görüntü muayeneyle birlikte değerlendirilir."
+ },
+ {
+  "id": "tur116-25",
+  "kind": "text",
+  "tr": "Başvuracağınız bölüm nöroloji ya da beyin ve sinir cerrahisi olabilir; fizik tedavi ve rehabilitasyon hekiminiz de sizi yönlendirebilir. Acil başvuru gerektiren durumlar sayfanın sonundadır."
+ },
+ {
+  "id": "tur116-26",
+  "kind": "text",
+  "tr": "Karar neye göre verilir?"
+ },
+ {
+  "id": "tur116-27",
+  "kind": "text",
+  "tr": "Orta ve ağır düzey"
+ },
+ {
+  "id": "tur116-28",
+  "kind": "text",
+  "tr": "Uluslararası kılavuz, omurilik üzerindeki basıyı kaldıran ameliyatı öneriyor. Belirtiler ilerliyorsa da aynı öneri geçerli."
+ },
+ {
+  "id": "tur116-29",
+  "kind": "text",
+  "tr": "Hafif ve değişmeyen"
+ },
+ {
+  "id": "tur116-30",
+  "kind": "text",
+  "tr": "Yakınmalara yönelik tedavi ve düzenli kontrol. Kötüleşme olursa cerrahi yeniden değerlendirilir."
+ },
+ {
+  "id": "tur116-31",
+  "kind": "text",
+  "tr": "Yakınma yok, yalnız MR'da bası"
+ },
+ {
+  "id": "tur116-32",
+  "kind": "text",
+  "tr": "Koruyucu ameliyat önerilmiyor. Hangi belirtilere dikkat edeceğinizi öğrenin; biri ortaya çıkarsa beklemeden başvurun."
+ },
+ {
+  "id": "tur116-33",
+  "kind": "text",
+  "tr": "Zamanlama"
+ },
+ {
+  "id": "tur116-34",
+  "kind": "text",
+  "tr": "Yaklaşık 750 hastalık bir araştırma dizisi, belirtilerin başlamasından sonraki altı ay içinde tedavi edilenlerin en iyi iyileşme şansına sahip olduğunu düşündürüyor."
+ },
+ {
+  "id": "tur116-35",
+  "kind": "text",
+  "tr": "Tanı konduysa günlük hayatta"
+ },
+ {
+  "id": "tur116-36",
+  "kind": "text",
+  "tr": "Boynunuza manipülasyon ya da elle sert uygulama yaptırmayın"
+ },
+ {
+  "id": "tur116-37",
+  "kind": "text",
+  "tr": "Boyna büyük yük ya da darbe bindiren işlerden kaçının: üst gövdeyle ağırlık çalışması, darbeli sporlar"
+ },
+ {
+  "id": "tur116-38",
+  "kind": "text",
+  "tr": "Düşme riskini azaltın: iyi aydınlatma, kaymayan ayakkabı, toplanmış kablolar. <a href=\"ev-guvenligi.html\">Ev güvenliği listesi</a> yardımcı olabilir"
+ },
+ {
+  "id": "tur116-39",
+  "kind": "text",
+  "tr": "El becerinizi ve yürüyüşünüzü izleyin; değişiklik olursa kontrol tarihini beklemeden haber verin"
+ },
+ {
+  "id": "tur116-40",
+  "kind": "text",
+  "tr": "Aşağıdakiler Londra'daki King's College Hastanesi'nin broşüründen; kendi cerrahınızın söyledikleri önceliklidir."
+ },
+ {
+  "id": "tur116-41",
+  "kind": "text",
+  "tr": "Kısa yürüyüşlerle başlayıp yavaş yavaş artırma"
+ },
+ {
+  "id": "tur116-42",
+  "kind": "text",
+  "tr": "Eve döndükten sonraki ilk haftadan itibaren her gün denge, bacak gücü ve el becerisi egzersizleri"
+ },
+ {
+  "id": "tur116-43",
+  "kind": "text",
+  "tr": "Hafif işe 2–4, ağır bedensel işe 6–12 hafta sonra dönüş"
+ },
+ {
+  "id": "tur116-44",
+  "kind": "text",
+  "tr": "Ağırlık çalışması, darbeli egzersiz ve yüzmeye 6 hafta ara"
+ },
+ {
+  "id": "tur116-45",
+  "kind": "text",
+  "tr": "Boyun fıtığından farkı ne?"
+ },
+ {
+  "id": "tur116-46",
+  "kind": "text",
+  "tr": "Boyun fıtığı çoğu zaman omurilikten çıkan tek bir sinir kökünü sıkıştırır; ağrı ve uyuşma genellikle bir kola yayılır. Omurilik basısında ise etkilenen, omuriliğin kendisidir: iki elde beceriksizlik, yürürken dengesizlik ve bacaklarda sertlik görülebilir. Fıtık, omurilik basısının nedenlerinden biri de olabilir."
+ },
+ {
+  "id": "tur116-47",
+  "kind": "text",
+  "tr": "MR'ımda omurilikte bası yazıyor ama hiç yakınmam yok. Ne yapmalıyım?"
+ },
+ {
+  "id": "tur116-48",
+  "kind": "text",
+  "tr": "Bu sık görülen bir bulgudur: 40–80 yaş arası 183 gönüllünün 108'inde (%59) MR'da bası vardı, yalnızca ikisi yakınma bildirdi. Yakınmasız 199 kişinin izlendiği bir çalışmada ise bir yılda %8'inde, izlem boyunca toplam %22'sinde hastalık gelişti. Koruyucu amaçla ameliyat önerilmiyor; hangi belirtilerde başvuracağınızı hekiminizle konuşun."
+ },
+ {
+  "id": "tur116-49",
+  "kind": "text",
+  "tr": "Fizik tedavi basıyı geçirir mi?"
+ },
+ {
+  "id": "tur116-50",
+  "kind": "text",
+  "tr": "Hayır; egzersiz omurilik üzerindeki basıyı kaldırmaz. Ameliyat olmamış 167 kişiyle yapılan bir ankette, fizyoterapi alan 82 kişinin 16'sı (%19,5) yarar gördüğünü söyledi; hafif ve orta düzeyde bu oran yaklaşık %29, ağır düzeyde %6 idi. Rehabilitasyonun yeri ve içeriği, sizi izleyen omurga ekibiyle birlikte belirlenir."
+ },
+ {
+  "id": "tur116-51",
+  "kind": "text",
+  "tr": "Boynuma manipülasyon yaptırabilir miyim?"
+ },
+ {
+  "id": "tur116-52",
+  "kind": "text",
+  "tr": "Hayır. Omurilik basısı olan ya da bundan şüphelenilen kişilerde boyun manipülasyonu (boynu “kütletme”) yapılmamalıdır; omurilikteki hasarı artırabilir. Boyun çekme (traksiyon) için de benzer riskler bildirilmiştir. Sizi tedavi eden herkese bu tanıyı söyleyin."
+ },
+ {
+  "id": "tur116-53",
+  "kind": "text",
+  "tr": "Ameliyat her şeyi eski hâline getirir mi?"
+ },
+ {
+  "id": "tur116-54",
+  "kind": "text",
+  "tr": "Ameliyatın ilk amacı kötüleşmeyi durdurmaktır. Bir Londra hastanesinin hasta broşürüne göre uzun dönemde yaklaşık yarısı bir miktar iyileşme bildirir, %40'ı aynı kalır, en çok %10'u kötüleşir. İyileşmenin büyük bölümü ilk aylarda olur; 12 aydan sonra ek iyileşme olasılığı düşüktür."
+ },
+ {
+  "id": "tur116-55",
+  "kind": "text",
+  "tr": "Yürümeniz ya da el beceriniz günler içinde hızla kötüleşiyorsa"
+ },
+ {
+  "id": "tur116-56",
+  "kind": "text",
+  "tr": "İdrarınızı ya da dışkınızı tutamıyor, idrar yapamıyorsanız ya da cinsel işlevde yeni bir kayıp varsa"
+ },
+ {
+  "id": "tur116-57",
+  "kind": "text",
+  "tr": "Makat ve cinsel organ çevresinde uyuşma başladıysa"
+ },
+ {
+  "id": "tur116-58",
+  "kind": "text",
+  "tr": "Düşme ya da kazadan sonra kollarda veya bacaklarda güçsüzlük ya da uyuşma geliştiyse (112; boynu oynatmayın)"
+ },
+ {
+  "id": "tur116-59",
+  "kind": "text",
+  "tr": "Boyun ameliyatından sonra nefes almakta ya da yutmakta güçlük veya boyunda hızla artan şişlik geliştiyse (112)"
+ },
+ {
+  "id": "tur116-60",
+  "kind": "text",
+  "tr": "Ameliyattan sonra kol ya da bacakta yeni güçsüzlük başladıysa"
+ },
+ {
+  "id": "tur116-61",
+  "kind": "text",
+  "tr": "Ellerinizde yeni ve artan beceri kaybı ya da yürürken açıklanamayan dengesizlik varsa (ikisi bir aradaysa daha da önemlidir)"
+ },
+ {
+  "id": "tur116-62",
+  "kind": "text",
+  "tr": "İki elinizde birden uyuşma var ve giderek artıyorsa"
+ },
+ {
+  "id": "tur116-63",
+  "kind": "text",
+  "tr": "Nedeni açıklanamayan, yineleyen düşmeleriniz varsa"
+ },
+ {
+  "id": "tur116-64",
+  "kind": "text",
+  "tr": "Ameliyat yaranızda kızarıklık, akıntı ya da artan ağrı varsa (ameliyat ekibinizi arayın)"
+ },
+ {
+  "id": "tur116-65",
+  "kind": "text",
+  "tr": "Tanısı konmuş omurilik basısında ya da boyun ameliyatından sonra, cerrahınızın onayıyla rehabilitasyon için ev ortamında kapsamlı fonksiyonel değerlendirme ve kişiye özel rehabilitasyon seansı planlamak isterseniz WhatsApp'tan iletişime geçebilirsiniz."
+ },
+ {
+  "id": "tur116-66",
+  "kind": "wa",
+  "tr": "Merhaba, boyunda omurilik basısı ya da ameliyatı sonrası (cerrah onaylı) rehabilitasyon için evde değerlendirme ve seans planlamak istiyorum."
+ },
+ {
+  "id": "tur116-67",
+  "kind": "text",
+  "tr": "King's College Hospital NHS Foundation Trust. <a href=\"https://www.kch.nhs.uk/wp-content/uploads/2023/12/3464-Degenerative-Cervical-Myelopathy-PIL-v10_FINAL.pdf\" target=\"_blank\" rel=\"noopener\">Degenerative cervical myelopathy: preparing you for neck surgery and recovery</a>. Aralık 2023."
+ },
+ {
+  "id": "tur116-68",
+  "kind": "text",
+  "tr": "Ev güvenliği listesi"
+ },
+ {
+  "id": "tur116-69",
+  "kind": "ld",
+  "tr": "Dejeneratif servikal miyelopati"
+ },
+ {
+  "id": "tur116-70",
+  "kind": "text",
+  "tr": "Ayak Başparmağı Kireçlenmesi: Halluks Rijidus | İhsan Eren"
+ },
+ {
+  "id": "tur116-71",
+  "kind": "attr",
+  "tr": "Yürürken ayak başparmağının kökünde ağrı ve tutukluk: halluks rijidus nedir, guttan farkı, hangi ayakkabı ve tabanlık, dört egzersiz ve uyarı işaretleri."
+ },
+ {
+  "id": "tur116-72",
+  "kind": "text",
+  "tr": "Ayak başparmağı kireçlenmesi (halluks rijidus)"
+ },
+ {
+  "id": "tur116-73",
+  "kind": "text",
+  "tr": "Yürürken adımınızı iterken ayak başparmağınızın kökünde ağrı mı var? Parmağınız eskisi gibi yukarı bükülmüyor mu? Ayağın en sık kireçlenen eklemi burasıdır. Eklemi eski hâline döndüren bir tedavi yok, ama doğru ayakkabı ve birkaç alışkanlık değişikliği yürümeyi kolaylaştırabilir."
+ },
+ {
+  "id": "tur116-74",
+  "kind": "text",
+  "tr": "50 yaş üstünde yakınma veren başparmak kireçlenmesi görülme oranı"
+ },
+ {
+  "id": "tur116-75",
+  "kind": "text",
+  "tr": "Bu kişilerde yürüme ve hareket güçlüğü bildirenlerin oranı"
+ },
+ {
+  "id": "tur116-76",
+  "kind": "text",
+  "tr": "Kendi kendine önlemlerle düzelmezse bir uzmana görünmek için önerilen süre"
+ },
+ {
+  "id": "tur116-77",
+  "kind": "text",
+  "tr": "6 çalışma"
+ },
+ {
+  "id": "tur116-78",
+  "kind": "text",
+  "tr": "Ameliyatsız tedaviler için 2024 Cochrane derlemesindeki toplam araştırma sayısı; kanıt hâlâ sınırlı"
+ },
+ {
+  "id": "tur116-79",
+  "kind": "text",
+  "tr": "Başparmağın köküyle ayak tarak kemiği arasındaki eklemin kireçlenmesidir. Hareket azaldığında “halluks limitus”, eklem neredeyse hiç bükülmediğinde “halluks rijidus” denir."
+ },
+ {
+  "id": "tur116-80",
+  "kind": "text",
+  "tr": "En çok parmak bükülünce, yani adımı iterken duyulan ağrı"
+ },
+ {
+  "id": "tur116-81",
+  "kind": "text",
+  "tr": "Eklemde tutukluk; bazı kişilerde ağrısız tutukluk"
+ },
+ {
+  "id": "tur116-82",
+  "kind": "text",
+  "tr": "Eklemin üstünde sert çıkıntı, şişlik ve ayakkabı vurması"
+ },
+ {
+  "id": "tur116-83",
+  "kind": "text",
+  "tr": "Yük öbür tarafa kaydığı için ayağın başka yerlerinde ağrı"
+ },
+ {
+  "id": "tur116-84",
+  "kind": "text",
+  "tr": "Çoğu zaman belirgin bir neden bulunamaz"
+ },
+ {
+  "id": "tur116-85",
+  "kind": "text",
+  "tr": "Geçmişte parmakta burkulma ya da kırık"
+ },
+ {
+  "id": "tur116-86",
+  "kind": "text",
+  "tr": "Bazı ayak yapıları ve ailede benzer sorun"
+ },
+ {
+  "id": "tur116-87",
+  "kind": "text",
+  "tr": "Gut ve romatoid artrit gibi iltihaplı hastalıklar"
+ },
+ {
+  "id": "tur116-88",
+  "kind": "text",
+  "tr": "Tanı genellikle yakınmanız ve ayak muayenesiyle konur. Röntgen çoğu kişide gerekmez; daha çok ameliyat düşünülüyorsa istenir."
+ },
+ {
+  "id": "tur116-89",
+  "kind": "text",
+  "tr": "Ayakkabınıza bakın"
+ },
+ {
+  "id": "tur116-90",
+  "kind": "text",
+  "tr": "Taban"
+ },
+ {
+  "id": "tur116-91",
+  "kind": "text",
+  "tr": "Aranan"
+ },
+ {
+  "id": "tur116-92",
+  "kind": "text",
+  "tr": "Ön kısmı kolay bükülmeyen, sert taban. Ayakkabının ön kısmı elinizde kolayca bükülüyorsa parmağınızı da büker."
+ },
+ {
+  "id": "tur116-93",
+  "kind": "text",
+  "tr": "Kavisli (rocker) taban"
+ },
+ {
+  "id": "tur116-94",
+  "kind": "text",
+  "tr": "Yandan bakınca ucu yerden hafif kalkık taban, parmağı bükmeden öne yuvarlanmanızı sağlar. 102 kişilik bir çalışmada tabanlıkla benzer ağrı azalması görüldü, ama yan etki daha sıktı (%39'a karşı %16); yeni başlayan bel ağrısı da bunlar arasındaydı."
+ },
+ {
+  "id": "tur116-95",
+  "kind": "text",
+  "tr": "Burun"
+ },
+ {
+  "id": "tur116-96",
+  "kind": "text",
+  "tr": "Geniş ve yüksek burun, eklemin üstüne denk gelen dikişi olmayan yüz. Sivri burunlu modellerden kaçının."
+ },
+ {
+  "id": "tur116-97",
+  "kind": "text",
+  "tr": "1–2 cm kadar alçak topuk ve bağcık gibi ayağı tutan bir bağlama. Yüksek topuk parmağı bükülü tutar."
+ },
+ {
+  "id": "tur116-98",
+  "kind": "text",
+  "tr": "Başka neler yapılabilir?"
+ },
+ {
+  "id": "tur116-99",
+  "kind": "text",
+  "tr": "<strong>Etkinliği değiştirin, bırakmayın:</strong> alevlenmede koşu ve zıplama yerine bir süre bisiklet ya da yüzme seçebilirsiniz."
+ },
+ {
+  "id": "tur116-100",
+  "kind": "text",
+  "tr": "<strong>Sıcak ya da soğuk:</strong> beze sarılı olarak en çok 15 dakika; uygulamalar arasında birkaç saat bırakın. Diyabetiniz, dolaşım bozukluğunuz ya da ayağınızda his kaybı varsa uygulamayın."
+ },
+ {
+  "id": "tur116-101",
+  "kind": "text",
+  "tr": "<strong>Ağrı kesici:</strong> parasetamol ya da ağrı kesici jel yardımcı olabilir. Sizin için uygun olanı eczacınıza ya da hekiminize sorun."
+ },
+ {
+  "id": "tur116-102",
+  "kind": "text",
+  "tr": "<strong>Tabanlık:</strong> kavis destekli ve sertleştirici tabanlıkların sahte tabanlığa üstünlüğü, hastanın hissedeceği büyüklükte bulunmadı; yine de bazı kişiler rahatladığını söylüyor."
+ },
+ {
+  "id": "tur116-103",
+  "kind": "text",
+  "tr": "<strong>Eklem içi iğne:</strong> 151 kişilik bir çalışmada tek doz hyalüronik asit, sahte iğneden daha iyi sonuç vermedi."
+ },
+ {
+  "id": "tur116-104",
+  "kind": "text",
+  "tr": "Baldır ve ayak kasları için dört egzersiz"
+ },
+ {
+  "id": "tur116-105",
+  "kind": "text",
+  "tr": "Hareketler İskoçya ve Kuzey İrlanda'daki sağlık kurumlarının hasta broşürlerinden alındı; egzersizin bu eklemdeki etkisini gösteren güçlü araştırma yok. Başparmağınızı ağrıya karşı zorlayarak bükmeyin. Bir hareket ağrınızı artırıyor ya da yeni ağrı yapıyorsa bırakın ve danışın."
+ },
+ {
+  "id": "tur116-106",
+  "kind": "text",
+  "tr": "Duvara dönük durun. Ağrılı ayağınızı geriye alın; ayak ucunuz öne baksın, topuğunuz yerde kalsın. Baldırınızda gerilme hissedene kadar öndeki bacağınıza doğru eğilin."
+ },
+ {
+  "id": "tur116-107",
+  "kind": "text",
+  "tr": "20–30 saniye tutun, günde 3–4 kez"
+ },
+ {
+  "id": "tur116-108",
+  "kind": "text",
+  "tr": "Aynı duruşta iki dizinizi de bükün ve ağırlığınızın çoğunu arkadaki ayağınıza verin. Gerilmeyi baldırınızın alt kısmında hissedin."
+ },
+ {
+  "id": "tur116-109",
+  "kind": "text",
+  "tr": "Ayağınız yere düz bassın. Başparmağınızı kıvırmadan hafifçe yere bastırın; topuğunuzu oynatmadan ayak kavsinizi yükseltin, bekleyin ve bırakın."
+ },
+ {
+  "id": "tur116-110",
+  "kind": "text",
+  "tr": "2 saniye tutun, 15 tekrar"
+ },
+ {
+  "id": "tur116-111",
+  "kind": "text",
+  "tr": "Parmakları ayrı ayrı kaldırma"
+ },
+ {
+  "id": "tur116-112",
+  "kind": "text",
+  "tr": "Oturun, ayağınız yere düz bassın. Önce başparmağınızı yerde tutup öbür dört parmağı birlikte kaldırın. Sonra küçük parmakları yerde tutup yalnız başparmağınızı ağrısız aralıkta kaldırın. İlk günlerde parmaklarınızı elinizle tutarak yardım edebilirsiniz."
+ },
+ {
+  "id": "tur116-113",
+  "kind": "text",
+  "tr": "Gün içinde, ağrı artmadıkça"
+ },
+ {
+  "id": "tur116-114",
+  "kind": "text",
+  "tr": "Halluks valgustan farkı ne?"
+ },
+ {
+  "id": "tur116-115",
+  "kind": "text",
+  "tr": "Halluks valgusta başparmak öbür parmaklara doğru eğilir ve ayağın iç kenarında çıkıntı oluşur. Halluks rijidusta ise asıl sorun eklemin bükülmemesidir; kemik çıkıntı daha çok eklemin üstündedir. İkisi bir arada da olabilir. <a href=\"halluks-valgus.html\">Halluks valgus</a> rehberimize bakabilirsiniz."
+ },
+ {
+  "id": "tur116-116",
+  "kind": "text",
+  "tr": "Gut hastalığından nasıl ayırt edilir?"
+ },
+ {
+  "id": "tur116-117",
+  "kind": "text",
+  "tr": "Gut atağı genellikle aniden başlar; eklem çok ağrılı, sıcak, şiş ve kızarık olur. Kireçlenmede ağrı yavaş gelişir ve daha çok parmak bükülünce, yani yürürken duyulur. Böyle bir atak ilk kez oluyorsa birkaç gün içinde hekime görünün; ağrı giderek artıyorsa ya da ateş, titreme veya bulantı varsa eklemde enfeksiyon olabilir, aynı gün başvurun."
+ },
+ {
+  "id": "tur116-118",
+  "kind": "text",
+  "tr": "Eklemdeki değişiklik geri dönmez, ama ağrı dalgalanır ve kaçınılmaz olarak kötüleşmez. Önce ayakkabı ve etkinlik düzenlenir; ameliyat ancak öbür yollar yetmezse düşünülür."
+ },
+ {
+  "id": "tur116-119",
+  "kind": "text",
+  "tr": "Karbon tabanlık almalı mıyım?"
+ },
+ {
+  "id": "tur116-120",
+  "kind": "text",
+  "tr": "Deneyebilirsiniz, ama beklentiniz ölçülü olsun. 100 kişilik bir çalışmada 12 hafta sonra gerçek tabanlık kullananların %61'i, sahte tabanlık kullananların %34'ü iyileştiğini söyledi; ağrı puanındaki fark ise 100 üzerinden yaklaşık 7 puandı. Aynı çalışmayı değerlendiren 2024 tarihli Cochrane derlemesi, farkın hastaların hissedeceği kadar büyük olmadığı sonucuna vardı."
+ },
+ {
+  "id": "tur116-121",
+  "kind": "text",
+  "tr": "Ayakkabı, tabanlık, egzersiz ve ağrı kesici denendiği hâlde ağrı günlük hayatınızı bozuyorsa ortopedi hekimi değerlendirir. Seçenekler arasında kemik çıkıntının tıraşlanması ve eklemin dondurulması (füzyon) vardır; hangisinin uygun olduğu eklemin durumuna göre değişir."
+ },
+ {
+  "id": "tur116-122",
+  "kind": "text",
+  "tr": "Aynı gün hekime ya da acil servise başvurun:"
+ },
+ {
+  "id": "tur116-123",
+  "kind": "text",
+  "tr": "Eklemde aniden başlayan ağrı ve şişlikle birlikte ateş, titreme, bulantı ya da giderek artan ağrı varsa (eklemde enfeksiyon olabilir)"
+ },
+ {
+  "id": "tur116-124",
+  "kind": "text",
+  "tr": "Diyabetiniz varsa ve ayağınızda yara, kızarıklık, sıcaklık ya da renk değişikliği geliştiyse"
+ },
+ {
+  "id": "tur116-125",
+  "kind": "text",
+  "tr": "Yaralanmadan sonra ayağınızın üzerine basamıyorsanız"
+ },
+ {
+  "id": "tur116-126",
+  "kind": "text",
+  "tr": "Hekiminizden görüş alın:"
+ },
+ {
+  "id": "tur116-127",
+  "kind": "text",
+  "tr": "Eklem ilk kez aniden kızarıp şiştiyse, birkaç gün içinde (gut olabilir)"
+ },
+ {
+  "id": "tur116-128",
+  "kind": "text",
+  "tr": "Altı haftalık önlemlere karşın ağrı sürüyor ya da artıyorsa"
+ },
+ {
+  "id": "tur116-129",
+  "kind": "text",
+  "tr": "Ayak başparmağınızdaki ağrı ve tutukluk için ev ortamında kapsamlı fonksiyonel değerlendirme ve kişiye özel rehabilitasyon seansı planlamak isterseniz WhatsApp'tan iletişime geçebilirsiniz."
+ },
+ {
+  "id": "tur116-130",
+  "kind": "wa",
+  "tr": "Merhaba, ayak başparmağı kireçlenmesi (halluks rijidus) için evde değerlendirme ve seans planlamak istiyorum."
+ },
+ {
+  "id": "tur116-131",
+  "kind": "text",
+  "tr": "NHS Lothian. <a href=\"https://policyonline.nhslothian.scot/wp-content/uploads/2023/03/Big_toe_joint_pain.pdf\" target=\"_blank\" rel=\"noopener\">Big toe joint pain: information and self-management guide for patients</a>. Mayıs 2022."
+ },
+ {
+  "id": "tur116-132",
+  "kind": "text",
+  "tr": "Belfast Health and Social Care Trust. <a href=\"https://belfasttrust.hscni.net/service/podiatry/your-feet-your-health/msk-advice-and-support/painful-big-toe-joint/painful-big-toe-joint-hallux-limitus-rigidus-patient-information/\" target=\"_blank\" rel=\"noopener\">Painful big toe joint (hallux limitus/rigidus): patient information</a>."
+ },
+ {
+  "id": "tur116-133",
+  "kind": "text",
+  "tr": "NHS. <a href=\"https://www.nhs.uk/conditions/gout/\" target=\"_blank\" rel=\"noopener\">Gout</a>. 24 Ağustos 2023."
+ },
+ {
+  "id": "tur116-134",
+  "kind": "ld",
+  "tr": "Halluks rijidus"
+ },
+ {
+  "id": "tur116-135",
+  "kind": "text",
+  "tr": "Düşük Ayak: Nedenleri, Tedavisi ve Egzersizler | İhsan Eren"
+ },
+ {
+  "id": "tur116-136",
+  "kind": "attr",
+  "tr": "Yürürken ayak ucu takılıyorsa: düşük ayak neden olur, bel fıtığı mı dizdeki sinir mi, ortez ne işe yarar? Dört egzersiz, düşmeyi önleme ve acil işaretler."
+ },
+ {
+  "id": "tur116-137",
+  "kind": "text",
+  "tr": "Düşük ayak: ayağın ucunu kaldıramamak"
+ },
+ {
+  "id": "tur116-138",
+  "kind": "text",
+  "tr": "Yürürken ayağınızın ucu yere mi takılıyor, adım atarken dizinizi fazla mı kaldırıyorsunuz? Ayağı yukarı kaldıran kaslar zayıfladığında böyle olur. Düşük ayak bir hastalık değil, altta yatan bir nedenin belirtisidir. Önce neden bulunur, sonra takılıp düşmeyi önlemeye ve kası güçlendirmeye çalışılır."
+ },
+ {
+  "id": "tur116-139",
+  "kind": "text",
+  "tr": "Dizin dış yanı"
+ },
+ {
+  "id": "tur116-140",
+  "kind": "text",
+  "tr": "Sorumlu sinir (peroneal sinir) burada derinin hemen altından geçer ve baskıya en açık yeridir"
+ },
+ {
+  "id": "tur116-141",
+  "kind": "text",
+  "tr": "Ortalama 10,9 kg veren 150 kişilik bir grupta bu sinirde sorun görülenler"
+ },
+ {
+  "id": "tur116-142",
+  "kind": "text",
+  "tr": "Ayak bileği ortezinin ayağı bacağa göre tuttuğu açı"
+ },
+ {
+  "id": "tur116-143",
+  "kind": "text",
+  "tr": "2 yıla kadar"
+ },
+ {
+  "id": "tur116-144",
+  "kind": "text",
+  "tr": "Sinir hasarında tam iyileşmenin sürebileceği zaman"
+ },
+ {
+  "id": "tur116-145",
+  "kind": "text",
+  "tr": "Ayak ucu ya da parmaklar yere sürtünür, halıya takılır"
+ },
+ {
+  "id": "tur116-146",
+  "kind": "text",
+  "tr": "Merdiven çıkar gibi diz yüksek kaldırılarak yürünür"
+ },
+ {
+  "id": "tur116-147",
+  "kind": "text",
+  "tr": "Ayak yere “şap” diye iner"
+ },
+ {
+  "id": "tur116-148",
+  "kind": "text",
+  "tr": "Topuk üzerinde yürümek zorlaşır ya da olanaksızlaşır"
+ },
+ {
+  "id": "tur116-149",
+  "kind": "text",
+  "tr": "Ayak sırtında ve bacağın dış yanında uyuşma olabilir"
+ },
+ {
+  "id": "tur116-150",
+  "kind": "text",
+  "tr": "Çoğu zaman tek ayaktadır. İki ayakta birden olması başka nedenleri düşündürür."
+ },
+ {
+  "id": "tur116-151",
+  "kind": "text",
+  "tr": "<strong>Dizin dış yanında sinir baskısı:</strong> uzun süre bacak bacak üstüne atma, çömelme, diz çökme, dizin altına oturan alçı, uzun yatış"
+ },
+ {
+  "id": "tur116-152",
+  "kind": "text",
+  "tr": "<strong>Yaralanma ve ameliyat:</strong> diz çıkığı, baldır kemiği kırığı, kalça ya da diz protezi"
+ },
+ {
+  "id": "tur116-153",
+  "kind": "text",
+  "tr": "Belden çıkan sinir:"
+ },
+ {
+  "id": "tur116-154",
+  "kind": "text",
+  "tr": "bel fıtığı"
+ },
+ {
+  "id": "tur116-155",
+  "kind": "text",
+  "tr": "<strong>Yaygın sinir hasarı:</strong> <a href=\"diyabetik-noropati.html\">diyabet</a>, kalıtsal sinir hastalıkları"
+ },
+ {
+  "id": "tur116-156",
+  "kind": "text",
+  "tr": "<strong>Beyin ve omurilik:</strong> <a href=\"inme-rehabilitasyonu.html\">inme</a>, <a href=\"multipl-skleroz.html\">multipl skleroz</a>, <a href=\"boyunda-omurilik-basisi.html\">omurilik basısı</a>"
+ },
+ {
+  "id": "tur116-157",
+  "kind": "text",
+  "tr": "Hekiminiz yürüyüşünüze, bacak ve ayak kaslarınızın gücüne ve his kaybının yerine bakar. Nedene göre röntgen, ultrason, MR ya da tomografi istenebilir. Sinir iletim testi ve EMG, sinirin nerede ve ne kadar etkilendiğini göstermeye yardım eder."
+ },
+ {
+  "id": "tur116-158",
+  "kind": "text",
+  "tr": "İtalya'da 11 merkezde bu siniri etkilenen 69 kişinin alındığı, 49'unun izlendiği bir çalışmada güç, sinir ölçümleri ve günlük işlev zamanla belirgin biçimde düzeldi. Başlangıçta ayağı kaldıran kası daha güçlü olanların gidişi daha iyiydi."
+ },
+ {
+  "id": "tur116-159",
+  "kind": "text",
+  "tr": "Baskıyı kaldırmak"
+ },
+ {
+  "id": "tur116-160",
+  "kind": "text",
+  "tr": "Bacak bacak üstüne atmayın, uzun süre çömelmeyin. Yatarken dizin dış yanını sert yüzeyden koruyun."
+ },
+ {
+  "id": "tur116-161",
+  "kind": "text",
+  "tr": "Ayak bileği ortezi (AFO)"
+ },
+ {
+  "id": "tur116-162",
+  "kind": "text",
+  "tr": "Ayağın düşmesini engeller, takılmayı azaltır. Ayağınızda his kaybı varsa ortezin vurduğu yerleri her gün kontrol edin."
+ },
+ {
+  "id": "tur116-163",
+  "kind": "text",
+  "tr": "Zayıf kasları güçlendirme, baldırı germe, yürüme ve denge çalışması. En iyi programı gösteren araştırma henüz yetersiz."
+ },
+ {
+  "id": "tur116-164",
+  "kind": "text",
+  "tr": "Elektrik uyarımı"
+ },
+ {
+  "id": "tur116-165",
+  "kind": "text",
+  "tr": "Kimlere?"
+ },
+ {
+  "id": "tur116-166",
+  "kind": "text",
+  "tr": "Özellikle inme ya da multipl skleroza bağlı düşük ayakta, yürürken ayağı kaldırmaya yardım edebilir."
+ },
+ {
+  "id": "tur116-167",
+  "kind": "text",
+  "tr": "Sinir kesildiyse, üzerine kitle bastıysa ya da ameliyatsız tedaviye karşın düzelme yoksa sinir ameliyatı; kalıcı durumlarda tendon aktarımı ya da eklem dondurma düşünülebilir."
+ },
+ {
+  "id": "tur116-168",
+  "kind": "text",
+  "tr": "Takılıp düşmemek için"
+ },
+ {
+  "id": "tur116-169",
+  "kind": "text",
+  "tr": "Ayağı iyi saran, destekli ayakkabı giyin; evde terlikle dolaşmayın"
+ },
+ {
+  "id": "tur116-170",
+  "kind": "text",
+  "tr": "Halı ve kabloları toplayın, yürüdüğünüz yolu aydınlatın"
+ },
+ {
+  "id": "tur116-171",
+  "kind": "text",
+  "tr": "Merdivende trabzan kullanın, ilk ve son basamağı parlak bantla işaretleyin"
+ },
+ {
+  "id": "tur116-172",
+  "kind": "text",
+  "tr": "Gerekiyorsa baston kullanın"
+ },
+ {
+  "id": "tur116-173",
+  "kind": "text",
+  "tr": "<a href=\"ev-guvenligi.html\">Ev güvenliği listesi</a> ile odaları tek tek gözden geçirebilirsiniz."
+ },
+ {
+  "id": "tur116-174",
+  "kind": "text",
+  "tr": "Ayağı kaldıran kas ve baldır için dört egzersiz"
+ },
+ {
+  "id": "tur116-175",
+  "kind": "text",
+  "tr": "Hareketler ve sayılar NHS Tayside'ın multipl sklerozlu kişiler için hazırladığı sayfadan alındı. Neden bulunmadan başlamayın; ameliyat, kırık ya da alçı sonrasıysa cerrahınızın iznini bekleyin. Germeleri ağrıya zorlamadan yapın. Güçsüzlük artıyorsa bırakıp hekiminize başvurun."
+ },
+ {
+  "id": "tur116-176",
+  "kind": "text",
+  "tr": "Ayak ucunu kaldırma"
+ },
+ {
+  "id": "tur116-177",
+  "kind": "text",
+  "tr": "Oturun ya da uzanın. Bacağınızı oynatmadan ayak ucunuzu ve parmaklarınızı kendinize doğru çekin, yavaşça bırakın. Ayağınız çok güçsüzse uzanarak yapın; tabanınıza doladığınız bir kemer ya da havluyla yardım edin, ama işin çoğunu kaslarınız yapsın."
+ },
+ {
+  "id": "tur116-178",
+  "kind": "text",
+  "tr": "20–30 tekrar, 2–3 set"
+ },
+ {
+  "id": "tur116-179",
+  "kind": "text",
+  "tr": "Öbür ayakla direnç"
+ },
+ {
+  "id": "tur116-180",
+  "kind": "text",
+  "tr": "Sağlam ayağınızı güçsüz ayağınızın üzerine koyun. Alttaki ayağınızın ucunu bu hafif dirence karşı kaldırın; üstteki ayak hareketi durdurmasın."
+ },
+ {
+  "id": "tur116-181",
+  "kind": "text",
+  "tr": "10–20 tekrar, 3 set"
+ },
+ {
+  "id": "tur116-182",
+  "kind": "text",
+  "tr": "Duvara tutunun. Güçsüz bacağınızı geriye alın; dizi düz, topuğu yerde kalsın. Öndeki dizinizi baldırınızda gerilme hissedene kadar bükün. Dengeniz zayıfsa bunun yerine havluyla germeyi yapın."
+ },
+ {
+  "id": "tur116-183",
+  "kind": "text",
+  "tr": "Oturarak havluyla germe"
+ },
+ {
+  "id": "tur116-184",
+  "kind": "text",
+  "tr": "Bacağınızı uzatarak oturun, havluyu ayağınızın ön kısmına dolayın. Ayağınızı gevşek bırakıp nazikçe kendinize doğru çekin."
+ },
+ {
+  "id": "tur116-185",
+  "kind": "text",
+  "tr": "Düşük ayak kalıcı mı?"
+ },
+ {
+  "id": "tur116-186",
+  "kind": "text",
+  "tr": "Nedenine ve sinirin ne kadar etkilendiğine bağlıdır. Bacak bacak üstüne atmak gibi geçici bir baskıdan sonra kendiliğinden düzelebilir. Sinir hasarında iyileşme yavaştır; tam toparlanma iki yılı bulabilir. Bazı durumlarda kalıcı olur."
+ },
+ {
+  "id": "tur116-187",
+  "kind": "text",
+  "tr": "Bel fıtığından mı, dizdeki sinirden mi olduğu nasıl anlaşılır?"
+ },
+ {
+  "id": "tur116-188",
+  "kind": "text",
+  "tr": "Muayenede hangi kasların zayıfladığına ve uyuşmanın yerine bakılır; ayrım gerekirse sinir iletim testi ve EMG ile yapılır. Belden bacağa inen ağrı bel kaynaklı bir nedeni düşündürür. Evde kendi kendinize ayırmaya çalışmayın."
+ },
+ {
+  "id": "tur116-189",
+  "kind": "text",
+  "tr": "Ayak bileği ortezi (AFO) kullanmak kası tembelleştirir mi?"
+ },
+ {
+  "id": "tur116-190",
+  "kind": "text",
+  "tr": "Ortez ayağı dik açıda tutarak takılmayı azaltır. Gerekip gerekmediğine, hangi türün uygun olduğuna ve ne zaman takacağınıza sizi izleyen ekip karar verir. Egzersizle birlikte kullanılabilir."
+ },
+ {
+  "id": "tur116-191",
+  "kind": "text",
+  "tr": "Kilo verdikten sonra başladı, ilgisi olabilir mi?"
+ },
+ {
+  "id": "tur116-192",
+  "kind": "text",
+  "tr": "Olabilir. Hızlı ya da belirgin kilo kaybı, dizin dış yanından geçen siniri baskıya açık hâle getirebilir. Bacak bacak üstüne atmayı bırakın ve kilo kaybınızı da hekiminize söyleyin; istemeden kilo verdiyseniz nedeni ayrıca araştırılmalıdır."
+ },
+ {
+  "id": "tur116-193",
+  "kind": "text",
+  "tr": "Araba kullanabilir miyim?"
+ },
+ {
+  "id": "tur116-194",
+  "kind": "text",
+  "tr": "Sağ ayağınız etkilendiyse pedalları güvenle kullanamayabilirsiniz. Hekiminizle konuşmadan araç kullanmayın; ortezle pedal kullanımı da ayrıca değerlendirilmelidir."
+ },
+ {
+  "id": "tur116-195",
+  "kind": "text",
+  "tr": "Hemen acil servise gidin; inme belirtisinde 112'yi arayın:"
+ },
+ {
+  "id": "tur116-196",
+  "kind": "text",
+  "tr": "Bacağınızda ya da vücudunuzun bir yarısında aniden güçsüzlük başladıysa, özellikle yüzde kayma, kolda güçsüzlük ya da konuşma bozukluğu varsa (inme olabilir; 112'yi arayın)"
+ },
+ {
+  "id": "tur116-197",
+  "kind": "text",
+  "tr": "İdrar yapamıyor, idrar ya da dışkınızı tutamıyorsanız veya makat ve cinsel organ çevreniz uyuştuysa"
+ },
+ {
+  "id": "tur116-198",
+  "kind": "text",
+  "tr": "Bel ağrısıyla birlikte bir ya da iki bacağınızda his kaybı geliştiyse ya da bacağınızdaki güçsüzlük saatler veya günler içinde artıyorsa"
+ },
+ {
+  "id": "tur116-199",
+  "kind": "text",
+  "tr": "Kaza, darbe, ameliyat ya da alçıdan sonra baldırınız çok gerginse, ağrı giderek dayanılmaz oluyorsa ya da ayağınız soğuk, soluk veya morsa"
+ },
+ {
+  "id": "tur116-200",
+  "kind": "text",
+  "tr": "Düşük ayak yeni başladıysa, ağrı olmasa bile"
+ },
+ {
+  "id": "tur116-201",
+  "kind": "text",
+  "tr": "Bacağınız alçıdayken fark ettiyseniz: aynı gün alçıyı yapan ekibe, ulaşamazsanız acil servise başvurun"
+ },
+ {
+  "id": "tur116-202",
+  "kind": "text",
+  "tr": "Diz ya da kalça ameliyatından sonra fark ettiyseniz: aynı gün ameliyat ekibinizi arayın"
+ },
+ {
+  "id": "tur116-203",
+  "kind": "text",
+  "tr": "İki ayağınızda birden varsa ya da giderek artıyorsa"
+ },
+ {
+  "id": "tur116-204",
+  "kind": "text",
+  "tr": "Nedeni araştırılmış düşük ayakta güçlendirme ve yürüme çalışması için ev ortamında kapsamlı fonksiyonel değerlendirme ve kişiye özel rehabilitasyon seansı planlamak isterseniz WhatsApp'tan iletişime geçebilirsiniz."
+ },
+ {
+  "id": "tur116-205",
+  "kind": "wa",
+  "tr": "Merhaba, düşük ayak için evde değerlendirme ve seans planlamak istiyorum."
+ },
+ {
+  "id": "tur116-206",
+  "kind": "text",
+  "tr": "Lowth M, Vincent P. <a href=\"https://patient.info/foot-care/foot-drop\" target=\"_blank\" rel=\"noopener\">Foot drop</a>. Patient.info. 7 Haziran 2023."
+ },
+ {
+  "id": "tur116-207",
+  "kind": "text",
+  "tr": "NHS Tayside. <a href=\"https://www.nhstayside.scot.nhs.uk/OurServicesA-Z/Physiotherapy/PROD_387693\" target=\"_blank\" rel=\"noopener\">Managing drop foot</a>."
+ },
+ {
+  "id": "tur116-208",
+  "kind": "text",
+  "tr": "MedlinePlus. <a href=\"https://medlineplus.gov/ency/article/007761.htm\" target=\"_blank\" rel=\"noopener\">Foot drop</a>."
+ },
+ {
+  "id": "tur116-209",
+  "kind": "ld",
+  "tr": "Düşük ayak"
+ },
+ {
+  "id": "tur116-210",
+  "kind": "text",
+  "tr": "Topuk Kaldırma Testi: Baldır Gücünüzü Ölçün | İhsan Eren"
+ },
+ {
+  "id": "tur116-211",
+  "kind": "attr",
+  "tr": "Tek ayak ucunda kaç kez yükselebiliyorsunuz? Tempolu sayaçla baldır gücünüzü evde ölçün, iki bacağınızı ve araştırma değerlerini karşılaştırın."
+ },
+ {
+  "id": "tur116-212",
+  "kind": "text",
+  "tr": "Topuk kaldırma testi: baldırınız ne kadar dayanıklı?"
+ },
+ {
+  "id": "tur116-213",
+  "kind": "text",
+  "tr": "Yürürken, merdiven çıkarken ve koşarken sizi öne iten başlıca kaslardan biri baldırınızdır. Tek ayak ucunda kaç kez yükselebildiğiniz, bu kasın gücü ve dayanıklılığı hakkında fikir verir. Aşağıdaki sayaç tempoyu tutar ve sayar; siz yalnızca yükselip inin."
+ },
+ {
+  "id": "tur116-214",
+  "kind": "text",
+  "tr": "Kadınlarda ortanca tekrar (baskın bacak; çoğu kişi 13–43 arasında)"
+ },
+ {
+  "id": "tur116-215",
+  "kind": "text",
+  "tr": "Erkeklerde ortanca tekrar (baskın bacak; çoğu kişi 14–53 arasında)"
+ },
+ {
+  "id": "tur116-216",
+  "kind": "text",
+  "tr": "60 yaş üstünde ortalama tekrar; yalnızca 216 kişinin verisi"
+ },
+ {
+  "id": "tur116-217",
+  "kind": "text",
+  "tr": "2 saniye"
+ },
+ {
+  "id": "tur116-218",
+  "kind": "text",
+  "tr": "Bir tekrar: 1 saniyede yüksel, 1 saniyede in"
+ },
+ {
+  "id": "tur116-219",
+  "kind": "text",
+  "tr": "Duvara dönük, çıplak ayakla, kaymayan düz bir zeminde durun"
+ },
+ {
+  "id": "tur116-220",
+  "kind": "text",
+  "tr": "Parmak uçlarınızla duvara hafifçe dokunun; yük vermeyin"
+ },
+ {
+  "id": "tur116-221",
+  "kind": "text",
+  "tr": "Önce iki ayakla 10 kez yükselip inerek ısının"
+ },
+ {
+  "id": "tur116-222",
+  "kind": "text",
+  "tr": "Sonra tek ayak üzerinde durun, diziniz düz kalsın"
+ },
+ {
+  "id": "tur116-223",
+  "kind": "text",
+  "tr": "Şu durumlarda yapmayın"
+ },
+ {
+  "id": "tur116-224",
+  "kind": "text",
+  "tr": "Aşil tendonunuzda ya da baldırınızda yeni yaralanma veya ameliyat varsa"
+ },
+ {
+  "id": "tur116-225",
+  "kind": "text",
+  "tr": "Tek baldırınızda şişlik, sıcaklık ve ağrı varsa (damarda pıhtı olabilir; aynı gün hekime başvurun; nefes darlığı ya da göğüs ağrısı da varsa 112'yi arayın)"
+ },
+ {
+  "id": "tur116-226",
+  "kind": "text",
+  "tr": "Tek ayak üzerinde güvenle duramıyorsanız"
+ },
+ {
+  "id": "tur116-227",
+  "kind": "text",
+  "tr": "Hekiminiz ayağınıza yük vermenizi sınırladıysa"
+ },
+ {
+  "id": "tur116-228",
+  "kind": "text",
+  "tr": "Bacağınızı seçin ve başlayın"
+ },
+ {
+  "id": "tur116-229",
+  "kind": "attr",
+  "tr": "Hangi bacak?"
+ },
+ {
+  "id": "tur116-230",
+  "kind": "text",
+  "tr": "Hazır olunca başlayın"
+ },
+ {
+  "id": "tur116-231",
+  "kind": "text",
+  "tr": "Şu durumlarda “Durdum”a basın: topuğunuzu artık kaldıramıyorsanız, tempoyu kaçırdıysanız, diziniz bükülüyorsa ya da duvara yaslanmanız gerekiyorsa. Ağrı ya da baş dönmesi olursa hemen bırakın; göğüs ağrısı ya da nefes darlığı olursa 112'yi arayın. Sayaç hareketinizi görmez, süreyi sayar: telefonu elinizin altında tutun ya da düğmeye bir yakınınız bassın. İki bacak arasında 2 dakika dinlenin."
+ },
+ {
+  "id": "tur116-232",
+  "kind": "attr",
+  "tr": "Ses"
+ },
+ {
+  "id": "tur116-233",
+  "kind": "text",
+  "tr": "Sesli tempo"
+ },
+ {
+  "id": "tur116-234",
+  "kind": "text",
+  "tr": "Sağ<b id=\"tk-r\">–</b>"
+ },
+ {
+  "id": "tur116-235",
+  "kind": "text",
+  "tr": "Sol<b id=\"tk-l\">–</b>"
+ },
+ {
+  "id": "tur116-236",
+  "kind": "text",
+  "tr": "Karşılaştırmak için seçin"
+ },
+ {
+  "id": "tur116-237",
+  "kind": "text",
+  "tr": "En iyi sonucunuz <b class=\"tk-b\"></b> tekrar. Araştırmaya katılanların çoğu bunun üzerindeydi (<span class=\"tk-rg\"></span>). Birkaç gün sonra yineleyin; sonuç yine düşükse bir uzmana danışmanız iyi olur."
+ },
+ {
+  "id": "tur116-238",
+  "kind": "text",
+  "tr": "En iyi sonucunuz <b class=\"tk-b\"></b> tekrar. Araştırmaya katılanların çoğunun bulunduğu aralıktasınız (<span class=\"tk-rg\"></span>)."
+ },
+ {
+  "id": "tur116-239",
+  "kind": "text",
+  "tr": "En iyi sonucunuz <b class=\"tk-b\"></b> tekrar. Araştırmaya katılanların çoğundan yüksek (<span class=\"tk-rg\"></span>)."
+ },
+ {
+  "id": "tur116-240",
+  "kind": "text",
+  "tr": "En iyi sonucunuz <b class=\"tk-b\"></b> tekrar. 60 yaş üstünde yapılan üç çalışmanın ortalaması yaklaşık 12 tekrardı, ama çalışmalar birbirinden çok farklıydı. Bu sayıyı hedef değil, kendi başlangıç noktanız olarak görün."
+ },
+ {
+  "id": "tur116-241",
+  "kind": "text",
+  "tr": "İki bacağınız arasında <b id=\"tk-d\"></b> tekrar fark var. Aynı kişide test yinelendiğinde de birkaç tekrarlık oynama görülebilir; o bacakta ağrı varsa yine de danışın."
+ },
+ {
+  "id": "tur116-242",
+  "kind": "text",
+  "tr": "İki bacağınız arasında <b class=\"tk-d2\"></b> tekrar fark var. Bu, testin olağan oynamasından (yaklaşık 6 tekrar) büyük. Birkaç gün sonra yineleyin; sürüyorsa bir hekime ya da fizyoterapiste danışın."
+ },
+ {
+  "id": "tur116-243",
+  "kind": "text",
+  "tr": "Araştırmada test, 10 derece eğimli bir yüzeyde ve çoğu spor yapan, ortanca yaşı 30 olan (18–81 yaş) kişilerle yapıldı. Evde düz zeminde yaptığınız için karşılaştırma yaklaşıktır. Bu araç tanı koymaz; sonuçlar kaydedilmez."
+ },
+ {
+  "id": "tur116-244",
+  "kind": "text",
+  "tr": "Sayım düşük çıktı, ne anlama gelir?"
+ },
+ {
+  "id": "tur116-245",
+  "kind": "text",
+  "tr": "Tek başına bir hastalık göstermez. Yorgunluk, ayakkabı, kilo ve hareketlilik düzeyi sonucu etkiler. Birkaç gün sonra aynı koşullarda yineleyin. Sayınız sürekli düşükse ya da tek ayak ucunda hiç yükselemiyorsanız bir hekime ya da fizyoterapiste danışın."
+ },
+ {
+  "id": "tur116-246",
+  "kind": "text",
+  "tr": "İki bacağım farklı çıktı, normal mi?"
+ },
+ {
+  "id": "tur116-247",
+  "kind": "text",
+  "tr": "Küçük farklar olağandır; test tekrarlandığında aynı bacakta bile birkaç tekrar oynayabilir. Yaklaşık 500 kişilik bir araştırmada baskın olan ve olmayan bacak arasında anlamlı fark bulunmadı. Belirgin ve yineleyen bir fark varsa, özellikle o bacakta ağrı ya da eski bir yaralanma da varsa değerlendirme iyi olur."
+ },
+ {
+  "id": "tur116-248",
+  "kind": "text",
+  "tr": "Neden herkes için tek bir hedef sayı yok?"
+ },
+ {
+  "id": "tur116-249",
+  "kind": "text",
+  "tr": "Çünkü araştırmalar testi farklı yaptı: bazıları eğimli yüzey kullandı, bazıları düz zemin; tempo ve destek de değişti. 60 yaş üstünde veriler çok az (216 kişi) ve çalışmalar arasında büyük farklar var. En yararlı karşılaştırma kendi önceki sonucunuzladır."
+ },
+ {
+  "id": "tur116-250",
+  "kind": "text",
+  "tr": "Baldırımı nasıl güçlendirebilirim?"
+ },
+ {
+  "id": "tur116-251",
+  "kind": "text",
+  "tr": "Tezgâha tutunup iki ayakla topuk kaldırarak başlayabilirsiniz; kolaylaştıkça ağırlığı tek bacağa kaydırın. Aşil tendonunuzda ağrı varsa önce <a href=\"asil-tendinopatisi.html\">Aşil tendinopatisi</a> rehberine bakın."
+ },
+ {
+  "id": "tur116-252",
+  "kind": "text",
+  "tr": "Bacak gücünüzün başka bir ölçüsü için <a href=\"sandalye-testi.html\">30 saniye sandalye testi</a>, dengeniz için <a href=\"denge-testi.html\">denge testi</a> sayfasına bakabilirsiniz."
+ },
+ {
+  "id": "tur116-253",
+  "kind": "text",
+  "tr": "Baldır gücünüz ve yürüyüşünüz için ev ortamında kapsamlı fonksiyonel değerlendirme ve kişiye özel rehabilitasyon seansı planlamak isterseniz WhatsApp'tan iletişime geçebilirsiniz."
+ },
+ {
+  "id": "tur116-254",
+  "kind": "wa",
+  "tr": "Merhaba, baldır güçsüzlüğü ve yürüyüş değerlendirmesi için evde değerlendirme ve seans planlamak istiyorum."
+ },
+ {
+  "id": "tur116-255",
+  "kind": "text",
+  "tr": "Yüksel"
+ },
+ {
+  "id": "tur116-256",
+  "kind": "text",
+  "tr": "İn"
+ },
+ {
+  "id": "tur116-257",
+  "kind": "text",
+  "tr": "Durdum"
+ },
+ {
+  "id": "tur116-258",
+  "kind": "text",
+  "tr": "2 dakika dinlenip öbür bacağa geçebilirsiniz."
+ },
+ {
+  "id": "tur116-259",
+  "kind": "text",
+  "tr": "İki bacak da tamam."
+ },
+ {
+  "id": "tur116-260",
+  "kind": "text",
+  "tr": "Tekrar sayılmadı. Hazır olunca yeniden başlayın."
+ },
+ {
+  "id": "tur116-261",
+  "kind": "ld",
+  "tr": "Baldır kası gücü ve dayanıklılığı"
+ },
+ {
+  "id": "tur116-262",
+  "kind": "text",
+  "tr": "Ev Güvenliği Listesi: Düşmeye Karşı 16 Soru | İhsan Eren"
+ },
+ {
+  "id": "tur116-263",
+  "kind": "attr",
+  "tr": "Evde düşmeyi önlemek için oda oda 16 soru: halı, kablo, ışık, banyo, merdiven. Yanıtlayın, yapılacaklar listeniz çıksın, yakınınıza gönderin."
+ },
+ {
+  "id": "tur116-264",
+  "kind": "text",
+  "tr": "Ev güvenliği listesi: düşmeye karşı 16 soru"
+ },
+ {
+  "id": "tur116-265",
+  "kind": "text",
+  "tr": "65 yaş ve üzerindekilerin yaklaşık üçte biri her yıl düşüyor ve düşmelerin çoğu evde oluyor. İyi haber: pek çok tehlike birkaç dakikada düzeltilebilir. Kendi evinizi ya da anne babanızın evini oda oda dolaşın, soruları yanıtlayın; yapılacaklar listeniz kendiliğinden çıksın."
+ },
+ {
+  "id": "tur116-266",
+  "kind": "text",
+  "tr": "65 yaş ve üzerinde her yıl düşenlerin yaklaşık oranı"
+ },
+ {
+  "id": "tur116-267",
+  "kind": "text",
+  "tr": "Tehlikeleri azaltan programlarda tüm çalışmaların ortalama azalması; riski yüksek olmayanlarda azalma gösterilmedi"
+ },
+ {
+  "id": "tur116-268",
+  "kind": "text",
+  "tr": "Düşme riski yüksek kişilerde aynı programlarla azalma"
+ },
+ {
+  "id": "tur116-269",
+  "kind": "text",
+  "tr": "16 soru"
+ },
+ {
+  "id": "tur116-270",
+  "kind": "text",
+  "tr": "ABD Hastalık Kontrol ve Önleme Merkezleri'nin (CDC) listesinden"
+ },
+ {
+  "id": "tur116-271",
+  "kind": "text",
+  "tr": "Liste"
+ },
+ {
+  "id": "tur116-272",
+  "kind": "text",
+  "tr": "Evinizi oda oda gözden geçirin"
+ },
+ {
+  "id": "tur116-273",
+  "kind": "text",
+  "tr": "“Evet” dediğiniz her soru, düzeltilecek bir şey olduğunu gösterir. Merdiven ya da tabureye çıkmayı gerektiren işleri kendiniz yapmayın, yardım isteyin."
+ },
+ {
+  "id": "tur116-274",
+  "kind": "text",
+  "tr": "Yerler"
+ },
+ {
+  "id": "tur116-275",
+  "kind": "text",
+  "tr": "Odalarda yürürken eşyaların çevresinden dolaşmanız gerekiyor mu?"
+ },
+ {
+  "id": "tur116-276",
+  "kind": "text",
+  "tr": "Eşyaların yerini değiştirtin; yürüdüğünüz yol açık olsun."
+ },
+ {
+  "id": "tur116-277",
+  "kind": "text",
+  "tr": "Yerde küçük halı ya da kilim var mı?"
+ },
+ {
+  "id": "tur116-278",
+  "kind": "text",
+  "tr": "Küçük halıları kaldırın ya da altlarına çift taraflı bant veya kaydırmaz altlık koyun."
+ },
+ {
+  "id": "tur116-279",
+  "kind": "text",
+  "tr": "Yerde ayakkabı, kitap, gazete gibi eşyalar duruyor mu?"
+ },
+ {
+  "id": "tur116-280",
+  "kind": "text",
+  "tr": "Yerdeki eşyaları toplayın, yerleri boş tutun."
+ },
+ {
+  "id": "tur116-281",
+  "kind": "text",
+  "tr": "Kabloların üzerinden geçmeniz gerekiyor mu?"
+ },
+ {
+  "id": "tur116-282",
+  "kind": "text",
+  "tr": "Kabloları toplayıp duvar kenarına sabitleyin; gerekirse elektrikçiye yeni bir priz taktırın."
+ },
+ {
+  "id": "tur116-283",
+  "kind": "text",
+  "tr": "Mutfak"
+ },
+ {
+  "id": "tur116-284",
+  "kind": "text",
+  "tr": "Sık kullandığınız eşyalar yüksek raflarda mı?"
+ },
+ {
+  "id": "tur116-285",
+  "kind": "text",
+  "tr": "Sık kullandığınız eşyaları bel hizasındaki raflara indirin."
+ },
+ {
+  "id": "tur116-286",
+  "kind": "text",
+  "tr": "Kullandığınız basamaklı tabure sallanıyor mu?"
+ },
+ {
+  "id": "tur116-287",
+  "kind": "text",
+  "tr": "Tutunma çubuğu olan sağlam bir tabure alın. Sandalyeyi asla basamak olarak kullanmayın."
+ },
+ {
+  "id": "tur116-288",
+  "kind": "text",
+  "tr": "Yatak odası"
+ },
+ {
+  "id": "tur116-289",
+  "kind": "text",
+  "tr": "Yatağın yanındaki lambaya uzanmak zor mu?"
+ },
+ {
+  "id": "tur116-290",
+  "kind": "text",
+  "tr": "Yatağın yanındaki lambayı yatarken kolayca uzanabileceğiniz bir yere koyun."
+ },
+ {
+  "id": "tur116-291",
+  "kind": "text",
+  "tr": "Yataktan tuvalete giden yol karanlık mı?"
+ },
+ {
+  "id": "tur116-292",
+  "kind": "text",
+  "tr": "Yataktan tuvalete giden yola gece lambası takın; hava kararınca kendiliğinden yananları da var."
+ },
+ {
+  "id": "tur116-293",
+  "kind": "text",
+  "tr": "Banyo ve tuvalet"
+ },
+ {
+  "id": "tur116-294",
+  "kind": "text",
+  "tr": "Küvetin ya da duşun zemini kaygan mı?"
+ },
+ {
+  "id": "tur116-295",
+  "kind": "text",
+  "tr": "Küvete ya da duşa kaydırmaz paspas veya yapışkanlı kaydırmaz şerit koyun."
+ },
+ {
+  "id": "tur116-296",
+  "kind": "text",
+  "tr": "Küvete girip çıkarken ya da tuvaletten kalkarken desteğe ihtiyaç duyuyor musunuz?"
+ },
+ {
+  "id": "tur116-297",
+  "kind": "text",
+  "tr": "Küvetin içine ve yanına, tuvaletin yanına tutunma barı taktırın. Havluluk ve lavaboya yüklenmeyin."
+ },
+ {
+  "id": "tur116-298",
+  "kind": "text",
+  "tr": "Merdivenler"
+ },
+ {
+  "id": "tur116-299",
+  "kind": "text",
+  "tr": "Basamaklarda eşya duruyor mu?"
+ },
+ {
+  "id": "tur116-300",
+  "kind": "text",
+  "tr": "Basamaklardaki her şeyi kaldırın."
+ },
+ {
+  "id": "tur116-301",
+  "kind": "text",
+  "tr": "Kırık ya da düzgün olmayan basamak var mı?"
+ },
+ {
+  "id": "tur116-302",
+  "kind": "text",
+  "tr": "Kırık ya da düzgün olmayan basamakları onartın."
+ },
+ {
+  "id": "tur116-303",
+  "kind": "text",
+  "tr": "Merdivenin altında ya da üstünde ışık veya düğme eksik mi?"
+ },
+ {
+  "id": "tur116-304",
+  "kind": "text",
+  "tr": "Elektrikçiye merdivenin iki ucuna da ışık ve düğme taktırın."
+ },
+ {
+  "id": "tur116-305",
+  "kind": "text",
+  "tr": "Merdiven ampulü yanmış mı?"
+ },
+ {
+  "id": "tur116-306",
+  "kind": "text",
+  "tr": "Yanmış merdiven ampulünü bir yakınınıza değiştirtin."
+ },
+ {
+  "id": "tur116-307",
+  "kind": "text",
+  "tr": "Basamaktaki halı gevşek ya da yırtık mı?"
+ },
+ {
+  "id": "tur116-308",
+  "kind": "text",
+  "tr": "Merdiven halısını her basamağa sıkıca sabitletin ya da kaldırıp kaydırmaz şerit yapıştırın."
+ },
+ {
+  "id": "tur116-309",
+  "kind": "text",
+  "tr": "Trabzan yok mu, gevşek ya da kırık mı, yalnız bir yanda mı?"
+ },
+ {
+  "id": "tur116-310",
+  "kind": "text",
+  "tr": "Trabzan taktırın ya da onartın; iki yanda da merdiven boyunca uzanan trabzan olsun."
+ },
+ {
+  "id": "tur116-311",
+  "kind": "text",
+  "tr": "<b id=\"eg-a\">0</b> / 16 soru yanıtlandı"
+ },
+ {
+  "id": "tur116-312",
+  "kind": "text",
+  "tr": "Listedeki soruların hiçbirinde düzeltilecek bir şey çıkmadı. Düzeni korumak için listeyi arada bir yineleyebilirsiniz."
+ },
+ {
+  "id": "tur116-313",
+  "kind": "text",
+  "tr": "Yapılacaklar: <span id=\"eg-c\"></span>"
+ },
+ {
+  "id": "tur116-314",
+  "kind": "text",
+  "tr": "Listeyi WhatsApp'tan bir yakınıma gönder"
+ },
+ {
+  "id": "tur116-315",
+  "kind": "text",
+  "tr": "Yanıtlarınız kaydedilmez; sayfayı kapatınca silinir. Liste bilgilendirme amaçlıdır, düşme riskinizi ölçmez. Kendi riskiniz için <a href=\"dusme-riski-testi.html\">düşme riski testine</a> bakabilirsiniz."
+ },
+ {
+  "id": "tur116-316",
+  "kind": "text",
+  "tr": "Ev düzenlemesi düşmeleri gerçekten azaltır mı?"
+ },
+ {
+  "id": "tur116-317",
+  "kind": "text",
+  "tr": "2023 tarihli Cochrane derlemesine göre evdeki tehlikeleri azaltan programlar düşme sıklığını muhtemelen %26 azaltıyor (12 çalışma, 5.293 kişi). Azalma, düşme riski yüksek kişilerden kaynaklanıyor: onlarda %38. Riske göre seçilmemiş kişilerde ise düşme sıklığı azalmadı (6 çalışma, 3.780 kişi). Bu programları çoğunlukla ergoterapist gibi uzmanlar eve gelerek uyguladı; bir listeyi kendi başınıza doldurmanın aynı sonucu verdiği gösterilmedi."
+ },
+ {
+  "id": "tur116-318",
+  "kind": "text",
+  "tr": "Kimler daha çok yarar görür?"
+ },
+ {
+  "id": "tur116-319",
+  "kind": "text",
+  "tr": "Son bir yılda düşmüş, yakın zamanda hastanede yatmış ya da giyinme ve yıkanma gibi günlük işlerde desteğe ihtiyaç duyan kişiler. Bu durumdaysanız evinizi bir uzmanla birlikte gözden geçirmeniz daha yararlı olabilir."
+ },
+ {
+  "id": "tur116-320",
+  "kind": "text",
+  "tr": "Evim güvenli, başka ne yapabilirim?"
+ },
+ {
+  "id": "tur116-321",
+  "kind": "text",
+  "tr": "Güç ve denge egzersizi, ilaçlarınızın ve görmenizin gözden geçirilmesi, uygun ayakkabı. <a href=\"dusme-onleme.html\">Düşmeleri önleme</a> rehberimizde ayrıntılarını bulabilirsiniz."
+ },
+ {
+  "id": "tur116-322",
+  "kind": "text",
+  "tr": "Kiracıyım, duvara bar taktıramıyorum. Ne yapabilirim?"
+ },
+ {
+  "id": "tur116-323",
+  "kind": "text",
+  "tr": "Halıları kaldırmak, kabloları toplamak, gece lambası ve kaydırmaz paspas gibi değişiklikler duvara dokunmadan yapılabilir. Tutunma barına ihtiyacınız varsa ev sahibinizle konuşun."
+ },
+ {
+  "id": "tur116-324",
+  "kind": "text",
+  "tr": "Düşerseniz ne yapacağınızı önceden bilmek de önemlidir: <a href=\"dustukten-sonra-kalkma.html\">düştükten sonra yerden kalkma</a>."
+ },
+ {
+  "id": "tur116-325",
+  "kind": "text",
+  "tr": "Düştükten sonra hemen 112'yi arayın:"
+ },
+ {
+  "id": "tur116-326",
+  "kind": "text",
+  "tr": "Başınızı çarptıysanız ve bilinç kaybı, kusma, uyku hâli ya da şiddetli baş ağrısı varsa"
+ },
+ {
+  "id": "tur116-327",
+  "kind": "text",
+  "tr": "Kan sulandırıcı kullanıyor ve başınızı çarptıysanız"
+ },
+ {
+  "id": "tur116-328",
+  "kind": "text",
+  "tr": "Kalkamıyor, ayağınıza basamıyor ya da kalçanızda şiddetli ağrı duyuyorsanız"
+ },
+ {
+  "id": "tur116-329",
+  "kind": "text",
+  "tr": "Bayılarak düştüyseniz ya da göğüs ağrısı, konuşma bozukluğu veya bir yanınızda güçsüzlük varsa"
+ },
+ {
+  "id": "tur116-330",
+  "kind": "text",
+  "tr": "Boynunuzda ya da sırtınızda şiddetli ağrı, kol veya bacaklarınızda uyuşma varsa (kımıldamadan bekleyin)"
+ },
+ {
+  "id": "tur116-331",
+  "kind": "text",
+  "tr": "<strong>Hekiminizle konuşun:</strong> son bir yılda düştüyseniz, düşmekten korktuğunuz için daha az hareket ediyorsanız ya da ayağa kalkınca başınız dönüyorsa."
+ },
+ {
+  "id": "tur116-332",
+  "kind": "text",
+  "tr": "Ev düzeniniz, dengeniz ve bacak gücünüz için ev ortamında kapsamlı fonksiyonel değerlendirme ve kişiye özel rehabilitasyon seansı planlamak isterseniz WhatsApp'tan iletişime geçebilirsiniz."
+ },
+ {
+  "id": "tur116-333",
+  "kind": "wa",
+  "tr": "Merhaba, düşmeyi önleme, ev düzeni ve denge değerlendirmesi için evde değerlendirme ve seans planlamak istiyorum."
+ },
+ {
+  "id": "tur116-334",
+  "kind": "text",
+  "tr": "Centers for Disease Control and Prevention. <a href=\"https://www.cdc.gov/steadi/pdf/steadi_checkforsafety_brochure-print.pdf\" target=\"_blank\" rel=\"noopener\">Check for Safety: a home fall prevention checklist for older adults</a>. STEADI. 2017."
+ },
+ {
+  "id": "tur116-335",
+  "kind": "text",
+  "tr": "Evde düşmeyi önlemek için yapılacaklar:"
+ },
+ {
+  "id": "tur116-336",
+  "kind": "ld",
+  "tr": "Evde düşmeleri önleme"
+ },
+ {
+  "id": "tur116-337",
+  "kind": "text",
+  "tr": "Diz kireçlenmesinde 72 çalışma: egzersiz işlevi artırabilir, türü belirgin fark yaratmıyor"
+ },
+ {
+  "id": "tur116-338",
+  "kind": "text",
+  "tr": "Ameliyata hazırlık"
+ },
+ {
+  "id": "tur116-339",
+  "kind": "text",
+  "tr": "Ameliyattan önce egzersiz: 96 çalışmaya göre hastanede kalış kısalabilir"
+ },
+ {
+  "id": "tur116-340",
+  "kind": "text",
+  "tr": "Uyku ve beyin"
+ },
+ {
+  "id": "tur116-341",
+  "kind": "text",
+  "tr": "Uykuda beyni yıkayan sıvı dalgaları yaşla zayıflıyor"
+ },
+ {
+  "id": "tur116-342",
+  "kind": "text",
+  "tr": "18 Aralık 2026'da Frontiers in Physiology'de yayımlanan derleme, diz kireçlenmesinde egzersizi inceleyen 72 randomize çalışmayı (5.056 kişi) birleştirdi. Egzersiz yapanlar hem kendi bildirdikleri günlük işlevde hem de yürüme ve sandalyeden kalkma gibi ölçülen testlerde ortalama olarak daha iyi sonuç aldı. Egzersizin türü sonucu anlamlı biçimde değiştirmedi. Kişilerin kendi bildirdiği işlevde kazanç gözetimli programlarda görüldü; gözetimsiz programlarda ortalama etki sıfıra yakındı."
+ },
+ {
+  "id": "tur116-343",
+  "kind": "text",
+  "tr": "Araştırmacılar kanıtın kesinliğini bildirilen işlev için düşük, ölçülen testler için çok düşük buldu; 72 çalışmanın yalnızca 6'sında yanlılık riski düşüktü ve sonuçlar çalışmadan çalışmaya çok değişti. Haftalık doz için verilen değer de keşif amaçlı, bir reçete değil. Aynı ay Osteoarthritis and Cartilage'da çıkan yıllık değerlendirme de belirli bir doz ya da türün tutarlı üstünlüğünü bulmadı. Yani sürdürebileceğiniz egzersizi seçmek makul bir başlangıç; bir fizyoterapistle başlamak yardımcı olabilir."
+ },
+ {
+  "id": "tur116-344",
+  "kind": "text",
+  "tr": "Kaynaklar: <a href=\"https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2026.2019497/full\" target=\"_blank\" rel=\"noopener\">Frontiers in Physiology, 18 Aralık 2026</a> · <a href=\"https://pubmed.ncbi.nlm.nih.gov/43139199/\" target=\"_blank\" rel=\"noopener\">Osteoarthritis and Cartilage, 4 Aralık 2026</a>"
+ },
+ {
+  "id": "tur116-345",
+  "kind": "text",
+  "tr": "British Journal of Anaesthesia'nın Aralık 2026 sayısındaki derleme, ameliyat öncesi egzersiz programlarını karşılaştırdı: 96 randomize çalışma, 7.396 kişi, ortanca yaş 66; çalışmaların yaklaşık %41'i ortopedik ameliyatlarla ilgiliydi. Dayanıklılık, solunum ve günlük işlev egzersizlerini birleştiren programlar, olağan bakıma göre hastanede kalışı ortalama 3,4 gün kısalttı (orta düzeyde kanıt). Aynı birleşim daha az ameliyat sonrası sorunla da ilişkiliydi, ama bu sonucun kesinliği çok düşük. Dayanıklılık ve güç egzersizi birlikte yaşam kalitesini artırabilir."
+ },
+ {
+  "id": "tur116-346",
+  "kind": "text",
+  "tr": "Hiçbir egzersiz türü ameliyattan sonraki bedensel toparlanmayı anlamlı biçimde iyileştirmedi. 96 çalışmanın 74'ünde yanlılık riski yüksekti; tek başına solunum egzersizinin kalış süresine etkisi, uç değerli üç çalışma çıkarılınca anlamlılığını yitirdi. Ameliyatınız planlandıysa hangi egzersizin size uygun olduğunu cerrahınıza ve anestezi hekiminize sorun; bu yüzden ameliyatınızı ertelemeyin."
+ },
+ {
+  "id": "tur116-347",
+  "kind": "text",
+  "tr": "Kaynak: <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC13814853/\" target=\"_blank\" rel=\"noopener\">British Journal of Anaesthesia, Aralık 2026 (tam metin)</a>"
+ },
+ {
+  "id": "tur116-348",
+  "kind": "text",
+  "tr": "Protez sonrası rehabilitasyon rehberi →"
+ },
+ {
+  "id": "tur116-349",
+  "kind": "text",
+  "tr": "Beyni çevreleyen sıvı, derin uykuda yavaş dalgalar hâlinde akar; bu akışın atıkların uzaklaştırılmasına yardım ettiği düşünülüyor. ABD'de MIT öncülüğünde yapılan ve 13 Kasım 2026'da Nature Aging'de yayımlanan çalışmada 18–39 ve 60–84 yaş arası toplam 72 sağlıklı kişi gece MR cihazında uyurken izlendi. Uykudaki sıvı dalgaları ileri yaştakilerde belirgin biçimde daha küçüktü. Bu azalma, derin uykuya özgü yavaş beyin dalgalarının zayıflamasıyla ve damarların beyin etkinliğine daha az yanıt vermesiyle ilişkiliydi."
+ },
+ {
+  "id": "tur116-350",
+  "kind": "text",
+  "tr": "Çalışma bir anlık görüntü sunuyor: atık temizliğini doğrudan ölçmedi ve bu değişimin bunamaya yol açtığını göstermiyor; katılımcıların hiçbirinde böyle bir hastalık yoktu. İleri yaştaki bazı kişilerin dalgaları gençlerinki kadar güçlüydü, nedeni henüz bilinmiyor. İleri yaşta bu akışı artırdığı gösterilmiş bir yöntem de yok. Uykunuz uzun süredir bozuksa, horlama ve nefes durması varsa hekiminize danışın."
+ },
+ {
+  "id": "tur116-351",
+  "kind": "text",
+  "tr": "Kaynaklar: <a href=\"https://www.nature.com/articles/s43587-026-01270-4\" target=\"_blank\" rel=\"noopener\">Nature Aging, 13 Kasım 2026</a> · <a href=\"https://www.eurekalert.org/news-releases/1151756\" target=\"_blank\" rel=\"noopener\">MIT / EurekAlert, 13 Kasım 2026</a>"
+ },
+ {
+  "id": "tur116-352",
+  "kind": "text",
+  "tr": "Topuk kaldırma testi"
+ },
+ {
+  "id": "tur116-353",
+  "kind": "text",
+  "tr": "Boyunda omurilik basısı"
+ },
+ {
+  "id": "tur116-354",
+  "kind": "text",
+  "tr": "Ayak başparmağı kireçlenmesi"
+ },
+ {
+  "id": "tur116-355",
+  "kind": "text",
+  "tr": "Ayak başparmağının diğer parmaklara doğru yatması ve ekleminin iç yanda kemiksi bir çıkıntı yapması halluks valgustur; çıkıntı egzersizle düzelmez, ama doğru ayakkabı, ped ve tabanlıkla ağrı çoğu zaman azalır. Parmak arasında, en sık 3. ve 4. parmaklar arasında yanma, batma ya da ayakkabının içinde çakıl taşı varmış gibi bir his Morton nöromasını düşündürür. Adımı iterken başparmağın kökünde ağrı ve tutukluk, eklemin kireçlenmesine bağlı olabilir. Başparmak ekleminde birden başlayan kızarık, sıcak ve çok ağrılı şişlik ise gut olabilir; hekime başvurun."
+ },
+ {
+  "id": "tur116-356",
+  "kind": "text",
+  "tr": "Düztabanlık çoğu kişide soruna yol açmaz; ağrı varsa, kavis sonradan düştüyse ya da yalnızca tek ayak etkilendiyse değerlendirme gerekir. Diyabeti olan birinde ayaklarda yanma, karıncalanma ve uyuşma diyabetik nöropatiyi düşündürür; her gün yapılan ayak kontrolü yaraları erken yakalamaya yardım eder. Yanma ve uyuşma yalnızca tek ayağın tabanındaysa tarsal tünel sendromu da akla gelir. Ayak ucunuzu kaldıramıyor, yürürken yere takılıyorsa (düşük ayak) beklemeden hekime başvurun."
+ },
+ {
+  "id": "tur116-357",
+  "kind": "text",
+  "tr": "Ellerde beceriksizlik ve yürürken dengesizlik bir aradaysa: neyle karışır, tanı nasıl konur, ne zaman acildir?"
+ },
+ {
+  "id": "tur116-358",
+  "kind": "text",
+  "tr": "Adım iterken başparmak kökünde ağrı ve tutukluk (halluks rijidus): ayakkabı seçimi, guttan farkı ve dört egzersiz."
+ },
+ {
+  "id": "tur116-359",
+  "kind": "text",
+  "tr": "Ayak ucunuz yere mi takılıyor? Nedenleri, ortez, takılıp düşmeyi önleme ve dört egzersiz."
+ },
+ {
+  "id": "tur116-360",
+  "kind": "text",
+  "tr": "Düşmeye karşı 16 soru: evi oda oda dolaşın, yapılacaklar listeniz çıksın, yakınınıza gönderin."
+ },
+ {
+  "id": "tur116-361",
+  "kind": "text",
+  "tr": "Tek ayak ucunda kaç kez yükselebiliyorsunuz? Tempolu sayaç saysın, iki bacağınızı karşılaştırın."
+ },
+ {
+  "id": "tur116-362",
+  "kind": "text",
+  "tr": "Omurilik basısı"
+ },
+ {
+  "id": "tur116-363",
+  "kind": "text",
+  "tr": "Başparmak kireçlenmesi"
+ }
+]
