@@ -1198,6 +1198,41 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drihsaneren.com/boyunda-omurilik-basisi.html"/>
   </url>
   <url>
+    <loc>https://drihsaneren.com/haftalik-hareket-plani.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://drihsaneren.com/haftalik-hareket-plani.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drihsaneren.com/en/weekly-activity-planner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drihsaneren.com/haftalik-hareket-plani.html"/>
+  </url>
+  <url>
+    <loc>https://drihsaneren.com/ayak-bilegi-esneklik-testi.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://drihsaneren.com/ayak-bilegi-esneklik-testi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drihsaneren.com/en/ankle-mobility-test.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drihsaneren.com/ayak-bilegi-esneklik-testi.html"/>
+  </url>
+  <url>
+    <loc>https://drihsaneren.com/bobrek-hastaligi-egzersiz.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://drihsaneren.com/bobrek-hastaligi-egzersiz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drihsaneren.com/en/kidney-disease-exercise.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drihsaneren.com/bobrek-hastaligi-egzersiz.html"/>
+  </url>
+  <url>
+    <loc>https://drihsaneren.com/dusuk-el.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://drihsaneren.com/dusuk-el.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drihsaneren.com/en/wrist-drop.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drihsaneren.com/dusuk-el.html"/>
+  </url>
+  <url>
+    <loc>https://drihsaneren.com/gut-hastaligi.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://drihsaneren.com/gut-hastaligi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drihsaneren.com/en/gout.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drihsaneren.com/gut-hastaligi.html"/>
+  </url>
+  <url>
     <loc>https://drihsaneren.com/en/</loc>
     <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://drihsaneren.com/"/>
@@ -2393,5 +2428,40 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://drihsaneren.com/boyunda-omurilik-basisi.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://drihsaneren.com/en/degenerative-cervical-myelopathy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drihsaneren.com/boyunda-omurilik-basisi.html"/>
+  </url>
+  <url>
+    <loc>https://drihsaneren.com/en/weekly-activity-planner.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://drihsaneren.com/haftalik-hareket-plani.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drihsaneren.com/en/weekly-activity-planner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drihsaneren.com/haftalik-hareket-plani.html"/>
+  </url>
+  <url>
+    <loc>https://drihsaneren.com/en/ankle-mobility-test.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://drihsaneren.com/ayak-bilegi-esneklik-testi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drihsaneren.com/en/ankle-mobility-test.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drihsaneren.com/ayak-bilegi-esneklik-testi.html"/>
+  </url>
+  <url>
+    <loc>https://drihsaneren.com/en/kidney-disease-exercise.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://drihsaneren.com/bobrek-hastaligi-egzersiz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drihsaneren.com/en/kidney-disease-exercise.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drihsaneren.com/bobrek-hastaligi-egzersiz.html"/>
+  </url>
+  <url>
+    <loc>https://drihsaneren.com/en/wrist-drop.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://drihsaneren.com/dusuk-el.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drihsaneren.com/en/wrist-drop.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drihsaneren.com/dusuk-el.html"/>
+  </url>
+  <url>
+    <loc>https://drihsaneren.com/en/gout.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://drihsaneren.com/gut-hastaligi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drihsaneren.com/en/gout.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drihsaneren.com/gut-hastaligi.html"/>
   </url>
 </urlset>
