@@ -195,6 +195,11 @@ randevu/appointment, eczacı/pharmacist, tel: bağlantısı, "eklem esnekliği",
 | 2 | bobrek-hastaligi-egzersiz.html | Böbrek hastalığında egzersiz | Rehabilitasyon rehberi | tamamlandı | 26 Aralık 2026 | 0/3/3 | yeni sayfa; yayın öncesi bağımsız denetim (tur117) |
 | 2 | ayak-bilegi-esneklik-testi.html | Ayak bileği esneklik testi | Kendine iyi bak | tamamlandı | 26 Aralık 2026 | 0/1/4 | yeni sayfa; yayın öncesi bağımsız denetim (tur117) |
 | 2 | haftalik-hareket-plani.html | Haftalık hareket planlayıcısı | Kendine iyi bak | tamamlandı | 26 Aralık 2026 | 0/1/3 | yeni sayfa; yayın öncesi bağımsız denetim (tur117) |
+| 2 | polimiyalji-romatika.html | Polimiyalji romatika | Hastalık rehberi | tamamlandı | 26 Aralık 2026 | 0/2/0 | yeni sayfa; yayın öncesi bağımsız denetim (tur118) |
+| 2 | diz-bursiti.html | Diz kapağı bursiti | Hastalık rehberi | tamamlandı | 26 Aralık 2026 | 0/0/2 | yeni sayfa; yayın öncesi bağımsız denetim (tur118) |
+| 2 | ampute-rehabilitasyonu.html | Bacak ampütasyonu sonrası | Rehabilitasyon rehberi | tamamlandı | 26 Aralık 2026 | 1/2/1 | yeni sayfa; yayın öncesi bağımsız denetim (tur118) |
+| 2 | kol-bukme-testi.html | 30 saniye kol bükme testi | Kendine iyi bak | tamamlandı | 26 Aralık 2026 | 0/1/2 | yeni sayfa; yayın öncesi bağımsız denetim (tur118) |
+| 2 | baston-yurutec-ayari.html | Baston ve yürüteç ayarı | Kendine iyi bak | tamamlandı | 26 Aralık 2026 | 0/2/0 | yeni sayfa; yayın öncesi bağımsız denetim (tur118) |
 | 2 | uylukta-uyusma.html | Uylukta uyuşma ve yanma (meralgia parestetika) | Hastalık rehberi | tamamlandı | 16 Aralık 2026 | 0/3/3 | yeni sayfa; yayın öncesi bağımsız denetim (tur104) |
 | 2 | kompleks-bolgesel-agri-sendromu.html | Kompleks bölgesel ağrı sendromu | Hastalık rehberi | tamamlandı | 16 Aralık 2026 | 1/5/3 | yeni sayfa; yayın öncesi bağımsız denetim (tur104) |
 | 2 | konusma-testi.html | Konuşma testi: temponuz yeterli mi? | Kendine iyi bak | tamamlandı | 16 Aralık 2026 | 1/1/3 | yeni sayfa; yayın öncesi bağımsız denetim (tur104) |
@@ -908,3 +913,8 @@ Testler: check tur115 24 birim 0 sorun, make_en toplam eksik 0, search_index (16
 - Kritik: düşük elde ani başlangıç, başka belirti olmasa da acil servise yönlendirildi (küçük inme yalnız el güçsüzlüğü yapabilir); ağrı ağacındaki cümle de.
 - Önemli: gut kaynakçasında PMC6297580 künyesi (Abhishek 2017) ve "reçeteli atak ilacına hemen başlayın / ürik asit ilacını kesmeyin"; böbrekte ilk 3 ay kısıtı yalnız diyaliz sırasındaki egzersiz için; düşük elde bileği aşağı bükme çıkarıldı, yerine başparmak açma; güç egzersizi haberinde "birleştirenlerde en büyük fark" yanlıştı.
 - Tam metni açılamayan: McBride 2026 (ortalamalar FitnessNorms özetinden; 60–79 Iakovidis 2026'da doğrulandı), REMODEL Lancet makalesi (haber metinlerinden). Kaynaksız genel güvenlik önerileri: fistül titreşimi, potasyum, protezli eklem, uyuşan elde yanık uyarısı.
+
+## 26 Aralık 2026 (4): yeni içerik, yayın öncesi bağımsız denetim (tur118)
+- Kritik: ampütasyonda sağlam bacakta ani ağrı, soğukluk, solukluk (ani damar tıkanması) "aynı gün" yerine 112 listesine alındı; sepsis işaretleri eklendi.
+- Önemli: polimiyaljide kortizonun ruhsal yan etkisi ve durmayan kusma acil/aynı gün listesine; ayna çalışması 8 araştırma ve örtülü ayna sonucuyla yeniden yazıldı; kol testinde yaş ve cinsiyet seçilmeden sonuç çıkmıyor; baston payı 1,3 cm (delikler ~2,5 cm aralıklı); mola haberinde uyum oranları üç grup için de verildi.
+- Doğrulanamayan: Miller 2001 özeti (yalnız arama sonucunda görüldü), Rikli ve Jones 1999 özgün makaleleri (normlar FROG ve Topend'den), kriptojenik inme derlemesinin tam metni (haberde yazıldı). Polimiyalji egzersiz tekrarları kaynaksız başlangıç önerisi (sayfada yazıyor).
