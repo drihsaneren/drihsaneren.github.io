@@ -45,7 +45,7 @@ YH_NORM = [("20–29", 1.36, 1.34), ("30–39", 1.43, 1.34), ("40–49", 1.43, 1
 YH_ROWS = "\n".join(f'<tr data-i="{i}"><td>{a}</td><td>{str(w).replace(".", ",")}</td><td>{str(m).replace(".", ",")}</td></tr>' for i, (a, m, w) in enumerate(YH_NORM))
 
 YH_FAQ = [
- ("Neden yürüme hızı önemli?", "Yürümek; kaslarınızı, eklemlerinizi, dengenizi, kalbinizi, akciğerlerinizi ve sinir sisteminizi birlikte kullanmayı gerektirir. Bu yüzden yürüme hızı, yaşlılarda genel sağlığın basit bir göstergesi olarak kullanılıyor. 65 yaş üstü 34.485 kişinin izlendiği dokuz çalışmanın birleştirildiği analizde, daha hızlı yürüyenlerin daha uzun yaşadığı görüldü. Bu bir ilişkidir; test tek başına bir hastalığı göstermez. Bazı uzmanlar yürüme hızını nabız ve tansiyon gibi bir “yaşam bulgusu” olarak da tanımlıyor."),
+ ("Neden yürüme hızı önemli?", "Yürüme hızı; bacak kaslarının gücü, denge, kondisyon, eklem konum duyusu ve görme gibi birçok vücut yapısı ve işlevinin birlikte çalışmasının sonucudur. Bu yüzden yürüme hızı, yaşlılarda genel sağlığın basit bir göstergesi olarak kullanılıyor. 65 yaş ve üzeri 34.485 kişinin izlendiği dokuz çalışmanın birleştirildiği analizde, daha hızlı yürüyenlerin daha uzun yaşadığı görüldü. Bu bir ilişkidir; test tek başına bir hastalığı göstermez. Bazı uzmanlar yürüme hızını nabız ve tansiyon gibi bir “yaşam bulgusu” olarak da tanımlıyor."),
  ("Hızlı mı yürümeliyim?", "Hayır. Testte her zamanki, rahat temponuzla yürüyün. Amaç günlük yürüyüşünüzü ölçmektir; yarışmayın."),
  ("Baston ya da yürüteçle yapabilir miyim?", "Evet. Günlük hayatta kullandığınız baston ya da yürüme yardımcısıyla yapabilirsiniz. Karşılaştırma için her seferinde aynı şekilde yapmanız yeterli."),
  ("Hızım düşük çıktı, ne yapmalıyım?", "Bu bir tanı değildir. Bacak gücü, denge ve düzenli yürüyüş yürüme hızını destekler; aşağıdaki egzersizlerle başlayabilirsiniz. Son zamanlarda yürüyüşünüz belirgin yavaşladıysa, sık düşüyorsanız ya da nefes darlığı ve göğüs ağrısı gibi yakınmalarınız varsa bir hekime görünün."),
@@ -56,8 +56,8 @@ YH_BODY = f'''<header class="page">
     <a class="back" href="bilgi.html">{BACK}Bilgi köşesi</a>
     <p class="eyebrow">Kendine iyi bak</p>
     <h1>Yürüme hızı testi</h1>
-    <p class="lede">Her zamanki temponuzla 4 metreyi kaç saniyede yürüyorsunuz? Yürüme hızı, yaşlılarda genel sağlığın basit bir göstergesi olarak kullanılıyor: 65 yaş üstü 34.485 kişinin verilerinin birleştirildiği bir analizde, daha hızlı yürüyenlerin daha uzun yaşadığı görüldü. Bu bir tanı değil, ama izlemeye değer bir ölçü. Aşağıdaki süreölçerle ölçün ve yaşınızdaki ortalamayla karşılaştırın.</p>
-    <p class="meta">Son güncelleme: 16 Ekim 2026</p>
+    <p class="lede">Her zamanki temponuzla 4 metreyi kaç saniyede yürüyorsunuz? Yürüme hızı, yaşlılarda genel sağlığın basit bir göstergesi olarak kullanılıyor: 65 yaş ve üzeri 34.485 kişinin verilerinin birleştirildiği bir analizde, daha hızlı yürüyenlerin daha uzun yaşadığı görüldü. Bu bir tanı değil, ama izlemeye değer bir ölçü. Aşağıdaki süreölçerle ölçün ve yaşınızdaki ortalamayla karşılaştırın.</p>
+    <p class="meta">Son güncelleme: 26 Aralık 2026</p>
   </div>
 </header>
 
@@ -66,9 +66,9 @@ YH_BODY = f'''<header class="page">
     <div class="wrap">
       <div class="stats">
         <div class="stat"><b>4 metre</b><span>Testin mesafesi; yeriniz darsa 3 metre de kullanılabilir</span></div>
-        <div class="stat"><b>%12</b><span>Her 0,1 m/sn daha hızlı yürüyüşle ilişkili ölüm riski azalması (65 yaş üstü)</span></div>
-        <div class="stat"><b>1,0 m/sn</b><span>Bu hız ve üzeri, beklenenden daha uzun yaşamla ilişkiliydi</span></div>
-        <div class="stat"><b>0,8 m/sn</b><span>Yaklaşık olarak ortalama yaşam beklentisine karşılık gelen hız</span></div>
+        <div class="stat"><b>%12</b><span>Her 0,1 m/sn daha hızlı yürüyüşle ilişkili hayati risk azalması (65 yaş ve üzeri)</span></div>
+        <div class="stat"><b>1,0 m/sn</b><span>Bu hız ve üzeri, beklenenden daha uzun yaşamla ilişkiliydi (65 yaş ve üzeri)</span></div>
+        <div class="stat"><b>0,8 m/sn</b><span>Yaklaşık olarak ortalama yaşam beklentisine karşılık gelen hız (65 yaş ve üzeri)</span></div>
       </div>
     </div>
   </section>
@@ -77,7 +77,7 @@ YH_BODY = f'''<header class="page">
     <div class="wrap">
       <p class="eyebrow">Kendinizi ölçün</p>
       <h2>Süreölçerle ölçün</h2>
-      <p class="soft">Yerde başlangıç ve bitiş çizgilerini işaretleyin. Süreyi yanınızdaki biri tutsun: “Başla” dediği anda süreölçeri başlatsın, bir ayağınız bitiş çizgisini tamamen geçince durdursun. İki deneme yapın; hızlı olanı sonucunuzdur.</p>
+      <p class="soft">Yerde başlangıç ve bitiş çizgilerini işaretleyin. Süreyi yanınızdaki biri tutsun: “Başla” desin ve siz yürümeye başladığınız anda süreölçeri başlatsın; bir ayağınız bitiş çizgisini tamamen geçince durdursun. İki deneme yapın; hızlı olanı sonucunuzdur.</p>
       <div class="tool">
         <div class="bt">
           <div class="bt-opt">
@@ -112,7 +112,7 @@ YH_BODY = f'''<header class="page">
           <div class="bt-run">
             <div class="yh-time"><b id="yh-sec">0,00</b><span>saniye</span></div>
             <p class="bt-phase" id="yh-phase" aria-live="polite">Hazır</p>
-            <p class="bt-cue" id="yh-cue">Kişi iki ayağı başlangıç çizgisinde dursun. “Başla” derken süreölçeri başlatın.</p>
+            <p class="bt-cue" id="yh-cue">Kişi iki ayağı başlangıç çizgisinde dursun. “Başla” deyin; kişi yürümeye başladığı anda süreölçeri başlatın.</p>
             <button type="button" class="bt-tap" id="yh-go">Başla</button>
             <div class="controls" style="margin-top:10px;justify-content:center">
               <button type="button" class="cta ghost" id="yh-reset">Denemeleri sıfırla</button>
@@ -121,7 +121,7 @@ YH_BODY = f'''<header class="page">
         </div>
         <div class="yh-strings" hidden>
           <span data-k="ready">Hazır</span>
-          <span data-k="readyc">Kişi iki ayağı başlangıç çizgisinde dursun. “Başla” derken süreölçeri başlatın.</span>
+          <span data-k="readyc">Kişi iki ayağı başlangıç çizgisinde dursun. “Başla” deyin; kişi yürümeye başladığı anda süreölçeri başlatın.</span>
           <span data-k="run">Yürüyor</span>
           <span data-k="runc">Bir ayak bitiş çizgisini tamamen geçince durdurun.</span>
           <span data-k="start">Başla</span>
@@ -137,9 +137,9 @@ YH_BODY = f'''<header class="page">
           <span data-k="noage">Karşılaştırma için yaşınızı girin.</span>
           <span data-k="outage">Bu yaş için güvenilir bir karşılaştırma değeri yok.</span>
           <span data-k="avg">Yaş grubunuzun ortalaması {{m}} m/sn.</span>
-          <span data-k="hi">1,0 m/sn ve üzeri, 65 yaş üstü kişilerde beklenenden daha uzun yaşamla ilişkiliydi.</span>
-          <span data-k="mid">0,8 m/sn civarı, 65 yaş üstü kişilerde yaklaşık ortalama yaşam beklentisine karşılık geliyordu; 1,0 m/sn ve üzeri daha uzun yaşamla ilişkiliydi.</span>
-          <span data-k="lo">0,8 m/sn’nin altındaki hızlar, 65 yaş üstü kişilerde daha kısa yaşam beklentisiyle ilişkiliydi. Bu bir tanı değildir; güç, denge ve yürüyüş çalışmalarıyla başlayabilir, bir hekim ya da fizyoterapistle konuşabilirsiniz.</span>
+          <span data-k="hi">1,0 m/sn ve üzeri, 65 yaş ve üzeri kişilerde beklenenden daha uzun yaşamla ilişkiliydi.</span>
+          <span data-k="mid">0,8 m/sn civarı, 65 yaş ve üzeri kişilerde yaklaşık ortalama yaşam beklentisine karşılık geliyordu; 1,0 m/sn ve üzeri daha uzun yaşamla ilişkiliydi.</span>
+          <span data-k="lo">0,8 m/sn’nin altındaki hızlar, 65 yaş ve üzeri kişilerde daha kısa yaşam beklentisiyle ilişkiliydi. Bu bir tanı değildir; güç, denge ve yürüyüş çalışmalarıyla başlayabilir, bir hekim ya da fizyoterapistle konuşabilirsiniz.</span>
           <span data-k="bok">Ortalamanın üzerinde ya da yakınında</span>
           <span data-k="blow">Ortalamanın altında</span>
           <span data-k="wa">Merhaba, drihsaneren.com’daki yürüme hızı testini yaptım: {{v}} m/sn ({{d}} metre, {{s}} saniye). Değerlendirme hakkında bilgi almak istiyorum.</span>
@@ -157,7 +157,7 @@ YH_BODY = f'''<header class="page">
         <ol class="steps">
           <li><span>Düz ve boş bir zeminde <strong>4 metreyi</strong> (yer darsa 3 metreyi) ölçün; başlangıç ve bitiş çizgilerini bantla işaretleyin.</span></li>
           <li><span>Kişi <strong>iki ayağı başlangıç çizgisinde</strong> dursun. Bitiş çizgisinden sonra da birkaç adım yürüyebileceği boş alan olsun.</span></li>
-          <li><span>“Başla” deyin ve süreölçeri başlatın. Kişi <strong>her zamanki temposuyla</strong> bitiş çizgisini geçene kadar yürüsün.</span></li>
+          <li><span>“Başla” deyin; kişi yürümeye başladığı anda süreölçeri başlatın. Kişi <strong>her zamanki temposuyla</strong> bitiş çizgisini geçene kadar yürüsün.</span></li>
           <li><span>Bir ayak bitiş çizgisini <strong>tamamen geçtiği anda</strong> durdurun. İki deneme yapın; hızlı olanı sayılır.</span></li>
         </ol>
       </div>
@@ -207,7 +207,7 @@ YH_BODY = f'''<header class="page">
     <div class="wrap col sources">
       <p class="eyebrow">Kaynaklar</p>
       {src_list([
-        "Studenski S, Perera S, Patel K, et al. " + ext("https://immattersacp.org/weekly/archives/2011/01/11/4.htm", "Gait speed and survival in older adults") + ". JAMA. 2011;305:50–58.",
+        "Studenski S, Perera S, Patel K, et al. " + ext("https://pmc.ncbi.nlm.nih.gov/articles/PMC3080184/", "Gait speed and survival in older adults") + ". JAMA. 2011;305(1):50–58.",
         "Bohannon RW, Andrews AW. " + ext("https://www.physicaltherapy.utoronto.ca/sites/default/files/assets/files/11walking-speed-age-and-sex-specific-normative-values-final.pdf", "Normal walking speed: a descriptive meta-analysis") + ". Physiotherapy. 2011;97:182–189.",
         "Harvard eFrailty. " + ext("https://efrailty.hsl.harvard.edu/ToolSPPB.html", "Short Physical Performance Battery (SPPB)") + ": gait speed test instructions.",
         "Middleton A, Fritz SL, Lusardi M. " + ext("https://pubmed.ncbi.nlm.nih.gov/24812254/", "Walking speed: the functional vital sign") + ". J Aging Phys Act. 2015;23(2):314–322",
@@ -242,7 +242,7 @@ YH_JS = '''<script>
     });
     var res = $('yh-res'); if (best == null){ res.hidden = true; return; }
     res.hidden = false;
-    var v = dist / best, a = age(), b = band(a);
+    var v = dist / best, vr = Math.round(v * 100) / 100, a = age(), b = band(a);
     $('yh-lab').textContent = fill(S.lab, {s: fmt(best, 2), d: dist});
     $('yh-speed').textContent = fmt(v, 2) + ' ' + S.ms;
     $('yh-kmh').textContent = fill(S.kmh, {k: fmt(v * 3.6, 1)});
@@ -254,7 +254,7 @@ YH_JS = '''<script>
       txt = fill(S.avg, {m: fmt(m, 2)});
       badge.hidden = false; badge.textContent = ok ? S.bok : S.blow; badge.classList.toggle('no', !ok);
     }
-    if (a != null && a >= 65) txt += ' ' + (v >= 1.0 ? S.hi : v >= 0.8 ? S.mid : S.lo);
+    if (a != null && a >= 65) txt += ' ' + (vr >= 1.0 ? S.hi : vr >= 0.8 ? S.mid : S.lo);
     $('yh-txt').textContent = txt;
     $('yh-wa').href = WA + encodeURIComponent(fill(S.wa, {v: fmt(v, 2), d: dist, s: fmt(best, 2)}));
   }

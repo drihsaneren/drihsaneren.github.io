@@ -12,18 +12,18 @@ _ex2("gl_heel", "heel2", "Topuk yükseltme", "Tezgâha hafifçe tutunun. İki to
 _ex2("gl_walk", "walk", "Tempolu yürüyüş", "Konuşabildiğiniz ama biraz nefes nefese kaldığınız bir tempoda yürüyün. Güç egzersizlerini yapmadığınız günlerde de hareketli kalmanın kolay bir yoludur.", "Haftada en az 150 dakika; günlere yayın")
 
 GL_FAQ = [
- ("Zayıflama ilacı kullanırken ne kadar kas kaybederim?", "Kişiden kişiye değişiyor. Semaglutidin büyük çalışmasındaki vücut kompozisyonu ölçümlerinde, yağ kütlesi %19,3, yağsız (kas dahil) doku kütlesi %9,7 azaldı. Yağ daha fazla azaldığı için vücuttaki yağsız doku oranı aslında arttı. Araştırmacılar bu ilaçlarla kaybedilen kilonun yaklaşık %15–50'sinin yağsız dokudan geldiğini tahmin ediyor."),
+ ("Zayıflama ilacı kullanırken ne kadar kas kaybederim?", "Kişiden kişiye değişiyor. Semaglutidin büyük çalışmasındaki vücut kompozisyonu ölçümlerinde, yağ kütlesi %19,3, yağsız (kas dahil) doku kütlesi %9,7 azaldı. Yağ daha fazla azaldığı için vücuttaki yağsız doku oranı aslında arttı. Amerikan derneklerinin ortak raporuna göre bu çalışmada kaybedilen ortalama 13,6 kilonun 5,3 kilosu (yaklaşık %38) yağsız dokuydu; kas yağsız dokunun yaklaşık yarısı olduğundan bu, kaybedilen kilonun yaklaşık beşte birinin kas olduğu anlamına geliyor."),
  ("Kas kaybı her zaman kötü mü?", "Kilo verirken bir miktar yağsız doku kaybı beklenir. Ancak güç ve hareket kabiliyeti, özellikle ileri yaşta ve zaten kas kütlesi az olanlarda önemlidir. Yaşlı ve obez 160 kişiyle yapılan bir çalışmada, kilo vermeyi aerobik ve güç egzersizleriyle birlikte yapanların bedensel işlevi en çok iyileşti."),
  ("Ne kadar protein almalıyım?", "Amerikan beslenme ve obezite dernekleri, kas kaybını sınırlamak için güç egzersiziyle birlikte yeterli protein alınmasını öneriyor. İştah azaldığında her öğüne bir protein kaynağı (yumurta, yoğurt, peynir, baklagil, et, tavuk ya da balık) eklemek işe yarar. Devam eden bir araştırmada günde vücut ağırlığının kilogramı başına 1,6 gram protein hedefleniyor. Böbrek hastalığınız varsa protein miktarını hekiminizle belirleyin."),
- ("Egzersiz ilacın etkisini artırır mı?", "Bir çalışma bunu destekliyor. Düşük kalorili diyetle ortalama 13 kilo vermiş 195 kişi bir yıl izlendiğinde, kiloyu en iyi koruyanlar liraglutid ile egzersizi birlikte uygulayanlardı: plaseboya göre 9,5 kilo daha az kiloya sahiplerdi ve vücut yağ oranları en çok bu grupta azaldı. Yağsız dokuyu koruyan tek grup ise egzersiz grubuydu."),
- ("İlacı bırakınca ne olur?", "Kilonun bir kısmı geri gelebilir. Semaglutidi 68 hafta kullanıp bırakan 327 kişinin izlendiği çalışmada, bir yıl içinde verilen kilonun yaklaşık üçte ikisi geri alındı ve kalp-damar sağlığındaki iyileşmeler de büyük ölçüde başa döndü. Bu yüzden güç egzersizi ve beslenme alışkanlıklarını ilaç kullanırken kazanmak önemlidir."),
+ ("Egzersiz ilacın etkisini artırır mı?", "Bu kesin değil. Düşük kalorili diyetle ortalama 13 kilo vermiş 195 kişi bir yıl izlendiğinde, plaseboya göre en büyük fark liraglutid ile egzersizi birlikte uygulayanlardaydı (9,5 kilo daha az) ve vücut yağ oranları en çok bu grupta azaldı; ancak birlikte uygulama ile yalnızca liraglutid arasındaki kilo farkı istatistiksel olarak anlamlı değildi. Yağsız dokuyu koruyan tek grup ise egzersiz grubuydu."),
+ ("İlacı bırakınca ne olur?", "Kilonun bir kısmı geri gelebilir. 68 haftalık çalışmanın ardından semaglutid ya da plaseboyu bırakan 327 kişinin izlendiği çalışmada, semaglutid grubundaki 228 kişi bir yıl içinde verdikleri kilonun yaklaşık üçte ikisini geri aldı ve kalp-damar sağlığındaki iyileşmeler de büyük ölçüde başa döndü. Bu yüzden güç egzersizi ve beslenme alışkanlıklarını ilaç kullanırken kazanmak önemlidir."),
  ("Güç egzersizinin bu ilaçlarla birlikte yararı kanıtlandı mı?", "Kanıtlar yeni gelmeye başladı. Kasım 2026'da yayımlanan 120 kişilik T-REx çalışmasında, tirzepatid kullanırken haftada 3 gün gözetim altında güç egzersizi yapanlar yağsız dokudan yaklaşık dörtte bir daha az kaybetti ve güçlendi; yalnızca ilaç kullananların gücü azaldı. Bu tek bir çalışma ve egzersiz kaybı tamamen önlemedi; 232 kişinin alınması planlanan başka bir çalışma da sürüyor. Güç egzersizinin diyetle kilo verirken kası koruduğu zaten iyi biliniyor ve kılavuzlar bu ilaçlarla birlikte güç egzersizini öneriyor."),
 ]
 
 GL_SRC = [
  "World Health Organization. " + ext("https://www.who.int/news/item/01-12-2025-who-issues-global-guideline-on-the-use-of-glp-1-medicines-in-treating-obesity", "WHO issues global guideline on the use of GLP-1 medicines in treating obesity") + ". 1 December 2025.",
- "Mozaffarian D, Agarwal M, Alexander L, et al. Nutritional priorities to support GLP-1 therapy for obesity: a joint Advisory from the American College of Lifestyle Medicine, the American Society for Nutrition, the Obesity Medicine Association, and The Obesity Society. Am J Clin Nutr. 2025;122:344–367. Özet: " + ext("https://patientcareonline.com/view/glp-1-therapy-for-obesity-requires-substantial-nutritional-framework-multidisciplinary-support-joint-advisory-warns", "Patient Care, 9 July 2025") + ".",
- "Wilding JPH, et al. STEP 1 çalışmasının vücut kompozisyonu (DXA) alt çalışması, bildiri özeti: " + ext("https://www.newswise.com/pdf_docs/16159288255831_Wilding%20Abstract.pdf", "Newswise") + ".",
+ "Mozaffarian D, Agarwal M, Aggarwal M, et al. Nutritional priorities to support GLP-1 therapy for obesity: a joint Advisory from the American College of Lifestyle Medicine, the American Society for Nutrition, the Obesity Medicine Association, and The Obesity Society. Am J Clin Nutr. 2025;122:344–367. Özet: " + ext("https://patientcareonline.com/view/glp-1-therapy-for-obesity-requires-substantial-nutritional-framework-multidisciplinary-support-joint-advisory-warns", "Patient Care, 9 July 2025") + ".",
+ "Wilding JPH, Batterham RL, Calanna S, et al. " + ext("https://pmc.ncbi.nlm.nih.gov/articles/PMC8089287/", "Impact of semaglutide on body composition in adults with overweight or obesity: exploratory analysis of the STEP 1 study") + ". J Endocr Soc. 2021;5(Suppl 1):A16–A17.",
  "Wilding JPH, Batterham RL, Davies M, et al. " + ext("https://figshare.le.ac.uk/articles/journal_contribution/Weight_regain_and_cardiometabolic_effects_after_withdrawal_of_semaglutide_The_STEP_1_trial_extension/20012732/1", "Weight regain and cardiometabolic effects after withdrawal of semaglutide: the STEP 1 trial extension") + ". Diabetes Obes Metab. 2022;24(8):1553–1564.",
  "Lundgren JR, Janus C, Jensen SBK, et al. Healthy weight loss maintenance with exercise, liraglutide, or both combined. N Engl J Med. 2021;384(18):1719–1730. Özet: " + ext("https://www.mcmasteroptimalaging.org/full-article/plus/healthy-weight-loss-maintenance-exercise-liraglutide-combined-98902", "McMaster Optimal Aging Portal") + ".",
  "D'Souza AC, Lau KJ, Phillips SM. " + ext("https://bjsm.bmj.com/content/56/13/771", "Exercise in the maintenance of weight loss: health benefits beyond lost weight on the scale") + ". Br J Sports Med. 2022;56(13):771.",
@@ -40,7 +40,7 @@ GL_BODY = f'''<header class="page">
     <p class="eyebrow">Rehabilitasyon rehberi</p>
     <h1>Zayıflama ilacı kullanırken kaslarınızı koruyun</h1>
     <p class="lede">Semaglutid ve tirzepatid gibi GLP-1 ilaçları, obezite tedavisinde güçlü bir kilo kaybı sağlıyor. Ancak hızlı kilo kaybında yağın yanında kas da kaybedilebilir; bu da güç ve hareket kabiliyetini etkileyebilir. Bu rehber, ilaç kullanırken kaslarınızı korumak için güç egzersizinin, yeterli proteinin ve düzenli hareketin neden önemli olduğunu ve evde yapabileceğiniz altı egzersizi anlatıyor.</p>
-    <p class="meta">Son güncelleme: 6 Aralık 2026</p>
+    <p class="meta">Son güncelleme: 26 Aralık 2026</p>
   </div>
 </header>
 
@@ -50,7 +50,7 @@ GL_BODY = f'''<header class="page">
       <div class="stats">
         <div class="stat"><b>1 milyar+</b><span>Dünyada obeziteyle yaşayan kişi (Dünya Sağlık Örgütü)</span></div>
         <div class="stat"><b>%19 / %10</b><span>Semaglutid çalışmasında yağ kütlesindeki ve yağsız doku kütlesindeki ortalama azalma</span></div>
-        <div class="stat"><b>%15–50</b><span>Bu ilaçlarla kaybedilen kilonun yağsız dokudan gelen tahmini payı</span></div>
+        <div class="stat"><b>%38</b><span>Semaglutid çalışmasında kaybedilen kilonun yağsız dokudan gelen payı (13,6 kilonun 5,3 kilosu)</span></div>
         <div class="stat"><b>2/3</b><span>İlaç bırakıldıktan sonraki bir yılda geri alınan kilo payı (semaglutid çalışması)</span></div>
       </div>
     </div>
@@ -78,9 +78,9 @@ GL_BODY = f'''<header class="page">
     <div class="wrap">
       <h2>Egzersizin yararı</h2>
       <p class="soft">Danimarka'da düşük kalorili diyetle ortalama 13,1 kilo vermiş 195 kişi bir yıl boyunca egzersiz, liraglutid, ikisi birden ya da plasebo grubuna ayrıldı. Plaseboya göre egzersiz grubu 4,1, liraglutid grubu 6,8, ikisini birlikte uygulayanlar 9,5 kilo daha az kiloya sahipti. Vücut yağ oranı birlikte uygulayanlarda 3,9 puanla en çok azaldı; yağsız dokuyu koruyan tek grup ise egzersiz grubuydu.</p>
-      <p class="soft">Obez ve kırılganlığı olan 65 yaş üstü 160 kişiyle yapılan 6 aylık bir çalışmada, kilo vermeyi aerobik ve güç egzersizlerinin ikisiyle birlikte yapanların bedensel işlevi en çok iyileşti.</p>
+      <p class="soft">Obez ve kırılganlığı olan 65 yaş ve üzeri 160 kişiyle yapılan 6 aylık bir çalışmada, kilo vermeyi aerobik ve güç egzersizlerinin ikisiyle birlikte yapanların bedensel işlevi en çok iyileşti.</p>
       <div class="callout">
-        <p>Kasım 2026'da yayımlanan T-REx çalışmasında, diyabeti olmayan, hareketsiz 50–70 yaş arası 120 kişi 40 hafta boyunca tirzepatid kullandı; rastgele seçilen yarısı ayrıca haftada 3 gün, gözetim altında giderek ağırlaşan güç egzersizi yaptı. İki grup da yaklaşık 22 kilo verdi. Egzersiz yapanlar yağsız dokudan yaklaşık dörtte bir daha az kaybetti (3,6 kg'a karşı 4,7 kg) ve güçleri arttı; yalnızca ilaç kullananların ise gücü azaldı. Egzersiz kaybı azalttı, ama durdurmadı. Semaglutid ya da tirzepatide yeni başlayanlarda haftada 3 gün evde güç egzersizi ve günde kilogram başına 1,6 gram protein hedefini sınayan, 232 kişinin alınması planlanan başka bir randomize çalışma da sürüyor.</p>
+        <p>Kasım 2026'da yayımlanan T-REx çalışmasında, diyabeti olmayan, hareketsiz 50–70 yaş arası 120 kişi 40 hafta boyunca tirzepatid kullandı; rastgele seçilen yarısı ayrıca haftada 3 gün, gözetim altında giderek ağırlaşan güç egzersizi yaptı. İki grup da yaklaşık 22 kilo verdi. Egzersiz yapanlar yağsız dokudan yaklaşık dörtte bir daha az kaybetti (3,6 kg'a karşı 4,7 kg) ve güçleri arttı; yalnızca ilaç kullananların ise gücü azaldı. Egzersiz kaybı azalttı, ama durdurmadı. Semaglutid ya da tirzepatide yeni başlayanlarda haftada 3 gün güç egzersizi ve günde kilogram başına 1,6 gram protein hedefini sınayan, 232 kişinin alınması planlanan başka bir randomize çalışma da sürüyor.</p>
       </div>
     </div>
   </section>
@@ -91,7 +91,7 @@ GL_BODY = f'''<header class="page">
       <ul class="tx">
         <li><b>Güç</b><span>Haftada en az 2–3 gün, büyük kas gruplarını çalıştıran egzersizler yapın. Bir seti son birkaç tekrar zorlayacak kadar yapın; kolaylaştıkça direnci artırın.</span></li>
         <li><b>Protein</b><span>İştahınız azaldığında öncelikle proteinli yiyecekleri tüketin; her öğüne bir protein kaynağı ekleyin.</span></li>
-        <li><b>Hareket</b><span>Haftada en az 150 dakika tempolu yürüyüş ya da benzeri bir aktiviteyle günlük hareketi sürdürün.</span></li>
+        <li><b>Hareket&#8288;</b><span>Haftada en az 150 dakika tempolu yürüyüş ya da benzeri bir aktiviteyle günlük hareketi sürdürün.</span></li>
         <li><b>Sıvı ve yan etkiler</b><span>Bulantı, kabızlık ya da ishal varsa ekibinize bildirin; az az ve sık yemek yardımcı olabilir.</span></li>
         <li><b>Takip</b><span>Kilonun yanında gücünüzü de izleyin; örneğin <a href="sandalye-testi.html">30 saniye sandalye testini</a> birkaç haftada bir tekrarlayın.</span></li>
       </ul>

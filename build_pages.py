@@ -2026,8 +2026,8 @@ NEWS = [
       rel=("Diz kireçlenmesi rehberi", "diz-kireclenmesi.html")),
  dict(il=IL_ACLX, g="hareket", cat="Diz", date="Eylül 2026",
       title="Ön çapraz bağ ameliyatından sonra süren diz yakınmalarında gözetimli egzersiz güvenli, yararı ılımlı",
-      text="Avustralya'da La Trobe Üniversitesi'nin yürüttüğü ve 29 Eylül 2026'da Annals of Internal Medicine'de yayımlanan SUPER-Knee çalışmasına, ön çapraz bağ ameliyatından 9–36 ay sonra hâlâ diz yakınmaları olan 18–40 yaş arası 184 kişi katıldı. Yarısı 4 ay boyunca fizyoterapist gözetiminde ilerleyici egzersiz ve eğitim aldı; diğer yarısı tek bir eğitim seansı ve kendi başına egzersiz için kaynaklar. 4. ayda diz yakınma ve işlev puanı (KOOS4, 0–100) gözetimli grupta 14,1, diğer grupta 9,4 puan iyileşti; aradaki fark 4,8 puandı. Ağrıda anlamlı düzelme bildirenler %73'e karşı %40'tı ve uyluk kas gücü gözetimli grupta daha çok arttı. MR'da kıkırdak kalınlığı ve yapısında iki grup arasında 4. ve 12. ayda fark görülmedi.",
-      point="Aradaki fark ılımlı ve 12. ayda, kontrol grubu da iyileşmeye devam ettiği için daraldı. Çalışma körlenmemişti; katılımcılar hangi grupta olduklarını biliyordu ve sonuçların çoğu kendi bildirimlerine dayanıyor. Ön çapraz bağ ameliyatı olan genç yetişkinler erken diz kireçlenmesi açısından risk altında; bu çalışmada yoğun egzersizin kıkırdağa zarar verdiğine dair bir işaret görülmedi.",
+      text="Avustralya'da La Trobe Üniversitesi'nin yürüttüğü ve 29 Eylül 2026'da Annals of Internal Medicine'de yayımlanan SUPER-Knee çalışmasına, ön çapraz bağ ameliyatından 9–36 ay sonra hâlâ diz yakınmaları olan 18–40 yaş arası 184 kişi katıldı. Yarısı 4 ay boyunca fizyoterapist gözetiminde ilerleyici egzersiz ve eğitim aldı; diğer yarısı tek bir eğitim seansı ve kendi başına egzersiz için kaynaklar. 4. ayda diz yakınma ve işlev puanı (KOOS4, 0–100) gözetimli grupta 14,1, diğer grupta 9,4 puan iyileşti; iki grup arasındaki düzeltilmiş fark 4,8 puandı. Ağrıda anlamlı düzelme bildirenler %73'e karşı %40'tı ve uyluk kas gücü gözetimli grupta daha çok arttı. MR'da kıkırdak kalınlığı ve yapısında iki grup arasında 4. ve 12. ayda fark görülmedi.",
+      point="Aradaki fark ılımlı ve 12. ayda, kontrol grubu da iyileşmeye devam ettiği için daraldı. Çalışma körlenmemişti; katılımcılar hangi grupta olduklarını biliyordu ve sonuçların çoğu kendi bildirimlerine dayanıyor. Ön çapraz bağ ameliyatı olan genç yetişkinler erken diz kireçlenmesi açısından risk altında; bu çalışmada gözetimli egzersizin kıkırdağa zarar verdiğine dair bir işaret görülmedi.",
       src=[("Annals of Internal Medicine, 29 Eylül 2026", "https://doi.org/10.7326/ANNALS-26-02460"), ("News-Medical, 29 Eylül 2026", "https://news-medical.net/news/20260929/Exercise-therapy-reduces-knee-osteoarthritis-risk-after-ACL-surgery.aspx"), ("Medical Dialogues, 5 Ekim 2026", "https://medicaldialogues.in/orthopaedics/news/supervised-physical-therapy-provides-greater-pain-relief-after-acl-surgery-jama-180518")],
       rel=("Ön çapraz bağ rehberi", "on-capraz-bag.html")),
  dict(il=IL_ISOWEEK, g="kalp", cat="Tansiyon", date="Eylül 2026",
@@ -2044,8 +2044,8 @@ NEWS = [
       rel=("İnme sonrası rehabilitasyon", "inme-rehabilitasyonu.html")),
  dict(il=IL_BLOOD, g="tani", cat="Alzheimer", feat=True, date="Eylül 2026",
       title="Alzheimer için kan testleri çoğalıyor",
-      text="ABD'de Gıda ve İlaç Dairesi (FDA), Mayıs 2025'ten bu yana beyindeki amiloid ve tau değişikliklerini kandan ölçen dört testin kullanımına izin verdi. Son ikisi Ağustos 2026'da geldi. Bu testler beyin görüntülemesine ya da bel sıvısı alınmasına gerek kalmadan tanıyı kolaylaştırabilir.",
-      point="Önemli: Testler yalnızca hafıza şikâyeti olan kişilerde, hekim değerlendirmesinin parçası olarak kullanılmak üzere izin aldı. Şikâyeti olmayan sağlıklı kişilerde tarama için uygun değiller.",
+      text="ABD'de Gıda ve İlaç Dairesi (FDA), Mayıs 2025'ten bu yana kandaki tau ve amiloid proteinlerini ölçerek beyinde amiloid birikimi olasılığını tahmin eden dört testin kullanımına izin verdi. Son ikisi Ağustos 2026'da geldi. Bu testler, beyin görüntülemesi ya da bel sıvısı alınması gibi ileri incelemelerin gerekip gerekmediğine karar vermeye yardımcı olabilir; tek başına tanı koydurmaz.",
+      point="Önemli: Testler yalnızca bilişsel yakınması ya da belirtisi olan kişilerde (yaş sınırı teste göre değişiyor), hekim değerlendirmesinin parçası olarak kullanılmak üzere izin aldı. Şikâyeti olmayan sağlıklı kişilerde tarama için uygun değiller.",
       src=[("TIME, 22 Eylül 2026", "https://time.com/article/2026/09/22/who-should-get-new-blood-tests-for-alzheimers-disease/"), ("Healio, 21 Ağustos 2026", "https://www.healio.com/news/neurology/20260821/fda-clears-precivityad2-alzheimers-disease-blood-test-as-early-as-age-40-years"), ("Pharmacy Times, 25 Ağustos 2026", "https://www.pharmacytimes.com/view/fda-clears-elecsys-phospho-tau-blood-test-for-alzheimer-disease")]),
  dict(il=IL_ONCOEX, g="hareket", cat="Kanser", date="Eylül 2026",
       title="Kanser tedavisinde yapılandırılmış egzersiz: daha uzun yaşam, daha az nüks",
@@ -2428,7 +2428,7 @@ NEWS_BODY = f'''<header class="page">
     <p class="eyebrow">Bilim gündemi</p>
     <h1>Geleceğin tıbbı, bugün</h1>
     <p class="lede">Tıbbın öncü alanlarındaki önemli gelişmelerin kısa ve anlaşılır özetleri. Her haberin altında kaynağı var.</p>
-    <p class="meta">Son güncelleme: 25 Aralık 2026</p>
+    <p class="meta">Son güncelleme: 26 Aralık 2026</p>
   </div>
 </header>
 <main>
