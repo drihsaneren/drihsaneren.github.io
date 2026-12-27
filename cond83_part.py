@@ -97,7 +97,7 @@ HR_BODY = f'''<header class="page">
       <ul class="dots">
         <li><strong>Etkinliği değiştirin, bırakmayın:</strong> alevlenmede koşu ve zıplama yerine bir süre bisiklet ya da yüzme seçebilirsiniz.</li>
         <li><strong>Sıcak ya da soğuk:</strong> beze sarılı olarak en çok 15 dakika; uygulamalar arasında birkaç saat bırakın. Diyabetiniz, dolaşım bozukluğunuz ya da ayağınızda his kaybı varsa uygulamayın.</li>
-        <li><strong>Ağrı kesici:</strong> parasetamol ya da ağrı kesici jel yardımcı olabilir. Sizin için uygun olanı eczacınıza ya da hekiminize sorun.</li>
+        <li><strong>Ağrı kesici:</strong> ağrı kesici kullanmanız gerekiyorsa hangisinin size uygun olduğunu hekiminize sorun.</li>
         <li><strong>Tabanlık:</strong> kavis destekli ve sertleştirici tabanlıkların sahte tabanlığa üstünlüğü, hastanın hissedeceği büyüklükte bulunmadı; yine de bazı kişiler rahatladığını söylüyor.</li>
         <li><strong>Eklem içi iğne:</strong> 151 kişilik bir çalışmada tek doz hyalüronik asit, sahte iğneden daha iyi sonuç vermedi.</li>
       </ul>
