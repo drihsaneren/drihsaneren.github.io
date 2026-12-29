@@ -27,9 +27,9 @@ SELF10_CSS = SELF9_CSS + """
 
 # ------------------------------------------------------------------ 1 · PELVİK TABAN ZAMANLAYICISI
 PF_FAQ = [
- ("Pelvik taban egzersizleri kimler için?", "Kadınlar ve erkekler için. Öksürürken, hapşırırken ya da gülerken idrar kaçırma, sık ve ani tuvalete gitme isteği, doğum sonrası dönem ve prostat ameliyatı sonrası bu egzersizlerin en sık önerildiği durumlardır. Bir ameliyat, doğum ya da tedavi geçirdiyseniz ekibinizin size özel önerileri olabilir; önce onlara uyun."),
- ("İşe yarıyor mu?", "Evet. 31 randomize çalışmayı ve 1.817 kadını kapsayan bir Cochrane derlemesinde, öksürük ve zorlanmayla idrar kaçırma yaşayan kadınlarda pelvik taban egzersizi yapanların %56’sı şikâyetinin tamamen geçtiğini bildirdi; egzersiz yapmayanlarda bu oran %6’ydı (4 çalışma, 165 kadın). Şikâyeti tamamen geçen ya da azalanların oranı ise %74’e karşı %11’di (3 çalışma, 242 kadın). Derleme yalnızca kadınlarda yapıldı ve çoğu çalışmanın izlem süresi bir yıldan kısaydı."),
- ("Ne zaman fark ederim?", "Kasların güçlenmesi zaman alır: en az 3 ay düzenli çalışın. İngiltere’de ulusal sağlık kılavuzlarını hazırlayan kurum olan NICE de öksürük ve zorlanmayla ya da karışık tipte idrar kaçırması olan kadınlara, bir fizyoterapistin gözetiminde en az 3 ay sürecek bir pelvik taban programı öneriyor. Başta yalnızca birkaç saniye tutabiliyor ya da birkaç tekrar yapabiliyorsanız sorun değil; devam edin ve kademeli artırın."),
+ ("Pelvik taban egzersizleri kimler için?", "Kadınlar ve erkekler için. Öksürürken, hapşırırken ya da gülerken idrar kaçırma, sık ve ani tuvalete gitme isteği, doğum sonrası dönem ve prostat ameliyatı sonrası bu egzersizlerin önerildiği durumlar arasındadır. Bir ameliyat, doğum ya da tedavi geçirdiyseniz ekibinizin size özel önerileri olabilir; önce onlara uyun."),
+ ("İşe yarıyor mu?", "Evet. 31 randomize çalışmayı ve 1.817 kadını kapsayan bir Cochrane derlemesinde, öksürük ve zorlanmayla idrar kaçırma yaşayan kadınlarda pelvik taban egzersizi yapanların %56’sı şikâyetinin tamamen geçtiğini bildirdi; egzersiz yapmayanlarda bu oran %6’ydı (4 çalışma, 165 kadın). Şikâyeti tamamen geçen ya da azalanların oranı ise %74’e karşı %11’di (3 çalışma, 242 kadın). Derleme yalnızca kadınlarda yapıldı ve çalışmalardaki izlem süresi ortalama bir yıldan kısaydı."),
+ ("Ne zaman fark ederim?", "Kasların güçlenmesi zaman alır: en az 3 ay düzenli çalışın. İngiltere’de ulusal sağlık kılavuzlarını hazırlayan kurum olan NICE de öksürük ve zorlanmayla ya da karışık tipte idrar kaçırması olan kadınlara, bir fizyoterapist ya da bu alanda deneyimli bir sağlık profesyonelinin gözetiminde en az 3 ay sürecek bir pelvik taban programı öneriyor. Başta yalnızca birkaç saniye tutabiliyor ya da birkaç tekrar yapabiliyorsanız sorun değil; devam edin ve kademeli artırın."),
  ("Kasları doğru çalıştırdığımı nasıl anlarım?", "Bir elinizi anüs ile cinsel organlar arasındaki bölgeye (perine) koyun: kasları sıktığınızda bu bölge elinizden uzaklaşacak şekilde yukarı kalkmalı. Kalçanızı, uyluklarınızı ya da çenenizi sıkmayın, nefesinizi tutmayın ve karnınızı içeri çekmeyin."),
 ]
 
@@ -39,7 +39,7 @@ PF_BODY = f'''<header class="page">
     <p class="eyebrow">Kendine iyi bak</p>
     <h1>Pelvik taban egzersiz zamanlayıcısı</h1>
     <p class="lede">Pelvik taban kasları mesaneyi ve bağırsağı destekler; bu kasları güçlendirmek öksürürken, hapşırırken ya da bir şey kaldırırken idrar kaçırmayı azaltmaya yardım edebilir. Bu egzersizler kadınlar ve erkekler için. Zamanlayıcı size ne zaman sıkıp ne zaman gevşeyeceğinizi sesle ve görüntüyle söyler; bir seans, seçtiğiniz ayarlara göre yaklaşık 1–4 dakika sürer.</p>
-    <p class="meta">Son güncelleme: 18 Aralık 2026</p>
+    <p class="meta">Son güncelleme: 29 Aralık 2026</p>
   </div>
 </header>
 
@@ -50,7 +50,7 @@ PF_BODY = f'''<header class="page">
         <div class="stat"><b>10 × 10 sn</b><span>Ulaşılacak hedef: 10 saniyelik 10 yavaş sıkma; başta daha azıyla başlanır</span></div>
         <div class="stat"><b>10 hızlı</b><span>Ardından 10 kısa ve hızlı sıkma</span></div>
         <div class="stat"><b>Günde 3–4 kez</b><span>Kaslar yorulana kadar çalışın</span></div>
-        <div class="stat"><b>En az 3 ay</b><span>Kasların güçlenmesi için gereken düzenli çalışma süresi</span></div>
+        <div class="stat"><b>En az 3 ay</b><span>Kasların güçlenmesine yardım eden düzenli çalışma süresi</span></div>
       </div>
     </div>
   </section>
@@ -149,7 +149,7 @@ PF_BODY = f'''<header class="page">
           <li>Sıkmalar arasında tam gevşememek.</li>
         </ul>
         <h2 style="margin-top:22px">Püf noktası</h2>
-        <p class="soft">Öksürmeden, hapşırmadan, gülmeden ya da ağır bir şey kaldırmadan hemen önce ve o sırada pelvik taban kaslarınızı sıkın. Bu alışkanlık kaçırmayı azaltmaya ya da önlemeye yardım eder. 10 saniyelik 10 sıkmayı rahatça yapabildiğinizde egzersizleri ayakta, çömelirken ya da bir adım öne çıkarken de deneyin.</p>
+        <p class="soft">Öksürürken, hapşırırken, gülerken ya da ağır bir şey kaldırırken pelvik taban kaslarınızı sıkmayı deneyin. Bu, idrar kaçırmayı azaltmaya ya da önlemeye yardımcı olabilir. 10 saniyelik 10 sıkmayı tamamlayabildiğinizde egzersizleri ayakta, çömelirken ya da bir adım öne çıkarken de deneyin.</p>
       </div>
     </div>
   </section>

@@ -2407,18 +2407,18 @@ NEWS = [
  dict(il=IL_ISLET, g="gen", cat="Diyabet", date="Haziran 2025",
       title="Tip 1 diyabette kök hücreden üretilen insülin hücreleri",
       text="Vertex'in geliştirdiği zimislecel, kök hücreden laboratuvarda üretilen ve insülin salgılayan adacık hücrelerinden oluşuyor. Tam doz alan 12 hastanın 10'u bir yılın sonunda insülin iğnesine ihtiyaç duymadı; 12 hastanın tamamında HbA1c %7'nin altına indi ve ağır şeker düşmesi yaşanmadı.",
-      point="Hücrelerin reddedilmemesi için bağışıklık baskılayıcı ilaç kullanmak gerekiyor. Çalışmada iki hasta hayatını kaybetti; biri bu ilaçlara bağlı bir enfeksiyon nedeniyle. Faz III çalışmaları sürüyor.",
+      point="Hücrelerin reddedilmemesi için bağışıklık baskılayıcı ilaç kullanmak gerekiyor. Çalışmada iki hasta hayatını kaybetti; biri bu ilaçlara bağlı bir enfeksiyon nedeniyle. Çalışmanın faz 3 bölümü sürüyor.",
       src=[("New England Journal of Medicine, Haziran 2025", "https://www.nejm.org/doi/abs/10.1056/NEJMoa2506549"), ("HCPLive", "https://www.hcplive.com/view/zimislecel-enables-insulin-independence-in-10-participants-with-type-1-diabetes"), ("MedCity News, 23 Haziran 2025", "https://medcitynews.com/2025/06/vertex-pharmaceuticals-type-1-diabetes-cell-therapy-zimislecel-insulin-vrtx/")]),
  dict(il=IL_DNA, g="gen", cat="Genetik", date="2025–2026",
       title="Tek bir bebek için tasarlanan gen tedavisi",
       text="ABD'de KJ adlı bir bebekte, vücutta amonyak birikmesine yol açan nadir bir genetik hastalık (CPS1 eksikliği) vardı. Araştırmacılar bebeğin kendi mutasyonunu düzelten kişiye özel bir gen düzenleme tedavisini yaklaşık altı ayda geliştirip uyguladı.",
       point="Çok nadir hastalıklar için “her hastaya özel” tedavi üretmenin mümkün olduğunu gösteren ilk örneklerden biri.",
-      src=[("Innovative Genomics Institute, 2026", "https://innovativegenomics.org/news/crispr-clinical-trials-2026/"), ("NBC News, 15 Mayıs 2025", "https://www.nbcnews.com/health/health-news/pennsylvania-baby-first-receive-personalized-gene-therapy-rcna207100"), ("Penn Medicine, 15 Mayıs 2025", "https://pennmedicine.org/news/worlds-first-patient-treated-with-personalized-crispr-therapy")]),
+      src=[("NBC News, 15 Mayıs 2025", "https://www.nbcnews.com/health/health-news/pennsylvania-baby-first-receive-personalized-gene-therapy-rcna207100"), ("Penn Medicine, 15 Mayıs 2025", "https://pennmedicine.org/news/worlds-first-patient-treated-with-personalized-crispr-therapy")]),
  dict(il=IL_CRISPR, g="gen", cat="Genetik", feat=True, date="2026",
       title="CRISPR tedavileri klinikte",
       text="Onaylı ilk CRISPR tedavisi Casgevy, orak hücreli anemi ve beta talasemide kullanılıyor. Avrupa İlaç Ajansı'nın değerlendirdiği çalışmalarda orak hücre hastalarının 29'unun 28'i en az bir yıl ağrı krizi yaşamadı, talasemi hastalarının 42'sinin 39'u en az bir yıl kan nakline ihtiyaç duymadı. Vücut içinde doğrudan yapılan gen düzenlemesinde de umut verici sonuçlar var.",
       point="Talasemi ve orak hücreli anemi Türkiye'de özellikle Akdeniz bölgesinde sık görülüyor. Tedavi pahalı ve her merkezde uygulanamıyor.",
-      src=[("Innovative Genomics Institute, 2026", "https://innovativegenomics.org/news/crispr-clinical-trials-2026/"), ("FDA, 8 Aralık 2023", "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease"), ("Avrupa İlaç Ajansı (EMA), 15 Aralık 2023", "https://www.ema.europa.eu/en/news/first-gene-editing-therapy-treat-beta-thalassemia-and-severe-sickle-cell-disease")]),
+      src=[("Innovative Genomics Institute, Mart 2024", "https://innovativegenomics.org/news/crispr-clinical-trials-2024/"), ("FDA, 8 Aralık 2023", "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease"), ("Avrupa İlaç Ajansı (EMA), 15 Aralık 2023", "https://www.ema.europa.eu/en/news/first-gene-editing-therapy-treat-beta-thalassemia-and-severe-sickle-cell-disease")]),
 ]
 
 NEWS_CSS = """
@@ -2536,7 +2536,7 @@ def card(n):
 
 NEWS_FAQ = [
  ("Günde 10.000 adım atmak şart mı?", "Hayır. 2026'da yayımlanan büyük bir gözlem çalışmasında en düşük risk günde 7.500–10.000 adım atanlarda görüldü; ama günde 5.000'den az adım atanlarda bile adımların bir kısmını tempolu atmak daha düşük riskle ilişkiliydi. 10.000 adım hedefi kanıttan çok 1960'lardaki bir Japon adımsayar kampanyasından geliyor. Bugünkü adım sayınızı kademeli artırmak ve bir kısmını tempolu yürümek iyi bir başlangıçtır."),
- ("Alzheimer kan testiyle anlaşılabilir mi?", "ABD'de FDA, Mayıs 2025'ten bu yana beyindeki amiloid ve tau değişikliklerini kandan ölçen dört testin kullanımına izin verdi. Ancak bu testler yalnızca hafıza şikâyeti olan kişilerde, hekim değerlendirmesinin parçası olarak kullanılmak üzere izin aldı; şikâyeti olmayan sağlıklı kişilerde tarama için uygun değildir."),
+ ("Alzheimer kan testiyle anlaşılabilir mi?", "ABD'de FDA, Mayıs 2025'ten bu yana kandaki amiloid ve tau proteinlerini ölçerek beyinde amiloid birikimi olasılığını tahmin eden dört testin kullanımına izin verdi. Bu testler tek başına tanı koydurmaz ve yalnızca bilişsel yakınması ya da belirtisi olan kişilerde, hekim değerlendirmesinin parçası olarak kullanılmak üzere izin aldı; şikâyeti olmayan sağlıklı kişilerde tarama için uygun değildir."),
  ("Trontinemab onaylı bir Alzheimer ilacı mı?", "Hayır, henüz onaylı değildir; büyük faz III çalışmaları sürmektedir. Erken faz verilerine göre yüksek dozu alan hastaların yaklaşık %91–92'sinde 28 haftada beyindeki amiloid birikimi eşik değerin altına indi. Az sayıda hastada beyinde mikro kanama gibi yan etkiler izlendi."),
  ("Mamografiyi artık yapay zekâ mı okuyacak?", "Hayır. İsveç'teki MASAI çalışmasında yapay zekâ radyologların yerine değil, onlara destek olarak kullanıldı. Bu düzende kanserlerin daha fazlası taramada yakalandı, iki tarama arasında ortaya çıkan kanserler %12 azaldı ve yanlış alarm oranı artmadı."),
  ("Domuz organları insanlara nakledilebiliyor mu?", "Henüz deneysel. ABD'de bir hastaya nakledilen genetiği düzenlenmiş domuz böbreği onu 271 gün diyalizden uzak tuttu ve ardından insan böbreği nakline köprü oldu. Bu yöntemin güvenliği ve kalıcılığı klinik çalışmalarda araştırılıyor."),
@@ -2553,7 +2553,7 @@ NEWS_BODY = f'''<header class="page">
     <p class="eyebrow">Bilim gündemi</p>
     <h1>Geleceğin tıbbı, bugün</h1>
     <p class="lede">Tıbbın öncü alanlarındaki önemli gelişmelerin kısa ve anlaşılır özetleri. Her haberin altında kaynağı var.</p>
-    <p class="meta">Son güncelleme: 28 Aralık 2026</p>
+    <p class="meta">Son güncelleme: 29 Aralık 2026</p>
   </div>
 </header>
 <main>
