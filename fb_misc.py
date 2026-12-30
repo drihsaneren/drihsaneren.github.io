@@ -3,7 +3,7 @@ def rep(old,new,cnt=1):
     global s
     assert s.count(old)==cnt,(old[:70],s.count(old)); s=s.replace(old,new)
 # hızlı test: başlık + yaş 18
-rep('<h3>Bedeniniz kaç yaşında gösteriyor?</h3>','<h3>Gerçek yaşınız kaç?</h3>')
+rep('<h3>Bedeniniz kaç yaşında gösteriyor?</h3>','<h3>Hareket sağlığınız ne durumda?</h3>')
 rep('<div class="qt-val"><span id="qt-age-v">45</span><small>yaş</small></div>\n            <input type="range" id="qt-age" min="18" max="90" step="1" value="45" aria-label="Yaşınız">',
     '<div class="qt-val"><span id="qt-age-v">18</span><small>yaş</small></div>\n            <input type="range" id="qt-age" min="18" max="90" step="1" value="18" aria-label="Yaşınız">')
 rep('<form id="qt-form" novalidate>','<form id="qt-form" novalidate autocomplete="off">')

@@ -14,6 +14,7 @@ Kullanıcı skolyoz sayfasında art arda hata buldu (belirsiz "büyümenin önem
 7. **Görseller/çizimler** ekran görüntüsüyle bakılarak anatomik doğruluk açısından kontrol edilir.
 8. Raporda neyin birincil kaynaktan, neyin ikincil kaynaktan doğrulandığı ve neyin çıkarıldığı açıkça yazılır.
 9. **Kaynaksız gerekçe/açıklama** (ör. "tutulmayı önler", "enfeksiyon riskini artırır"): kaynağın kendi ifadesine çevrilir; kaynakta karşılığı yoksa çıkarılır. Kullanıcıya sorulmaz, kesin düzeltme sayılır (kullanıcı onayı, 8 Aralık 2026). Klinik deneyim kutuları bunun dışındadır.
+11. **Sormadan uygula (kullanıcı, 30 Aralık 2026: "bana sormadan ekle tüm bunları, her gün sorulacak şeyler oluyor"):** denetimde çıkan yorum/öneri maddeleri (yumuşatma, acil uyarısı ekleme, tutarlılık, kaynaksız vaadi çıkarma, kaynak notu) kaynağa dayanarak doğrudan uygulanır, kullanıcıya sorulmaz; raporda listelenir. Dokunulmayanlar: klinik deneyim kutuları, kişisel bölümler (logo, Ben kimim, unvan, iletişim), tasarım.
 10. **Ölüm ifadesi:** okura dönük risk cümlelerinde "ölüm riski" yerine **"hayati risk"** yazılır (EN "risk to life"); sayılar ve "ilişkili" gibi ifade gücü kaynağa uygun kalır (kullanıcı onayı, 8 Aralık 2026).
 
 ## Kurulum (yeni oturum)
@@ -961,3 +962,5 @@ Aynı gün: Katılım belgelerinin altına "Kişisel gelişim sertifikaları" (A
 29 Aralık 2026: günlük denetim — Bilim gündemi son parça (sayfa tamamlandı), eklem hipermobilitesi (yeniden; EDS ölçütleri Mart/Nisan 2027'ye ertelendi — o zaman yeniden denetlenecek), pelvik taban zamanlayıcısı (kaynaklar açıldı, tamamlandı) (DENETIM.md). Tabloda "denetlenmedi" kalmadı; sıradaki: piriformis (kısmen). IGI "crispr-clinical-trials-2026" adresi doğrulanamadı, kaldırıldı. Çeviri tur121. Sonraki batch: tur122 (önce i18n/done içindeki en büyük numaraya bakın).
 
 30 Aralık 2026: günlük denetim — piriformis sendromu (kaynaklar açıldı, tamamlandı), ana sayfanın sağlık içeriği ve örnek reçete (ikisi tabloya ilk kez eklendi) (DENETIM.md). Hızlı test kaynağı `site/index.bak_fb.html` (qt_widget.py tek seferlik yama; JS metinlerinin EN karşılığı `i18n/js.json`), Longevity kartları `fb_lx.py`, reçete `recete.orig.html` (EN: en/exercise-plan.html, make_en üretir). Yeni oturumda `pip install qrcode --break-system-packages` gerekti. Tabloda olmayan son içerik sayfası: bilgi.html (sıradaki öneri). Çeviri tur122 + tur122r. Sonraki batch: tur123 (önce i18n/done içindeki en büyük numaraya bakın).
+
+30 Aralık 2026 (2): kullanıcı soruları kaldırdı — yorum gerektiren öneriler de sorulmadan uygulanıyor (İÇERİK KALİTE KONTROLÜ madde 11, DENETIM.md günlük yöntem 4). Bugünkü 3 sayfanın sorularının hepsi uygulandı. Çeviri tur123. Sonraki batch: tur124 (önce i18n/done içindeki en büyük numaraya bakın).

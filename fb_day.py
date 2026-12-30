@@ -65,11 +65,11 @@ BANDS = [
     ("g", "Yeşil", "Gününüz rahat akıyor",
      'Yaşınıza göre günlük hareketleriniz çok iyi. Korumak için <a href="bilgi.html#kendine-iyi-bak">Kendine iyi bak</a> bölümüne göz atabilirsiniz.'),
     ("y", "Sarı", "İlk sinyaller var",
-     "Bazı anlar zorlamaya başlamış. Bu evrede başlanan birkaç haftalık düzenli egzersiz genellikle belirgin fark yaratır."),
+     "Bazı anlar zorlamaya başlamış. Bu evre düzenli egzersize başlamak için iyi bir zaman."),
     ("o", "Turuncu", "Günlük hayatınız kısıtlanıyor",
      "Ağrı ve zorlanma günlük işlerinizi etkiliyor. Kapsamlı bir değerlendirme ve size özel bir program zamanı."),
     ("r", "Kırmızı", "Destek alma zamanı",
-     "Günün birçok anında belirgin zorlanıyorsunuz. Bununla yaşamak zorunda değilsiniz: önce bir hekim değerlendirmesi, ardından evde düzenli rehabilitasyon öneririm."),
+     "Günün birçok anında belirgin zorlanıyorsunuz. Önce bir hekim değerlendirmesi, ardından evde düzenli rehabilitasyon öneririm."),
 ]
 zones = "".join(f'<span class="z {b}">{nm}</span>' for b, nm, _, _ in BANDS)
 heads = "\n".join(f'            <h3 class="gh-title" data-b="{b}" hidden><span class="gh-band {b}">{nm} bölge</span>{t}</h3>' for b, nm, t, _ in BANDS)
@@ -96,7 +96,7 @@ SEC = f'''  <section id="bir-gun" class="day-sec">
             <div class="gh-scale" aria-hidden="true"><div class="gh-bar">{zones}</div><i class="gh-pin" id="gh-pin"></i></div>
 {heads}
 {msgs}
-            <p class="gh-flag" id="gh-flag" hidden>Her gece uykunuzu bölen ağrıyı ayrıca bir hekime göstermenizi öneririm.</p>
+            <p class="gh-flag" id="gh-flag" hidden>Uykunuzu sık sık bölen ağrıyı ayrıca bir hekime göstermenizi öneririm.</p>
             <div class="gh-top" id="gh-topw" hidden><p class="gh-k">En çok zorlandığınız anlar</p><ul id="gh-top"></ul></div>
             <p class="gh-meta">Puan <b id="gh-score">0</b> / {MAX} · <span id="gh-agel"></span> yaş grubu</p>
             <div class="gh-acts"><a class="cta" href="#tanisma">Sonucumu birlikte yorumlayalım</a><button type="button" class="cta ghost" id="gh-again">Yeniden başla</button></div>
@@ -242,7 +242,7 @@ JS = r'''<script>
     var pin = document.getElementById('gh-pin'); pin.style.left = '0%';
     requestAnimationFrame(function(){ requestAnimationFrame(function(){ pin.style.left = ((band + f) * 25) + '%'; }); });
     [].forEach.call(res.querySelectorAll('[data-b]'), function(el){ el.hidden = el.getAttribute('data-b') !== B[band]; });
-    document.getElementById('gh-flag').hidden = ans[N - 1] !== 3;
+    document.getElementById('gh-flag').hidden = ans[N - 1] < 2;
     document.getElementById('gh-score').textContent = tot;
     document.getElementById('gh-agel').textContent = steps[0].querySelectorAll('.gh-o')[age || 0].textContent;
     items.sort(function(a, b){ return b[0] - a[0] || a[1] - b[1]; });

@@ -84,7 +84,7 @@ PI_BODY = f'''<header class="page">
         <h2>Tanı neden zor?</h2>
         <p class="soft">2010’da 55 çalışmayı inceleyen sistematik derlemeye göre bu konudaki yayınlar çoğunlukla olgu serilerinden ve anlatı türünde derlemelerden oluşuyor. En sık bildirilen dört bulgu kalça ağrısı, kalçada siyatik çentik üzerinde basınca hassasiyet, oturunca artan ağrı ve piriformis kasını geren hareketlerle ortaya çıkan ağrıydı.</p>
         <p class="soft">2018’deki güncel derlemeye göre eldeki çalışmalardan belirtilerin ve muayene testlerinin ne kadar doğru sonuç verdiği konusunda bir sonuca varılamıyor; düz bacak kaldırma testinde kısıtlılık olması bu tanıyı dışlamıyor; bu kısıtlılık, piriformis sendromu bildirilen hastalarda da sık görülen bulgular arasında.</p>
-        <p class="soft">Siyatik sinir kalçanın derininde yalnızca piriformis kasıyla değil; başka kaslar, lifli bantlar ya da damarlarla da sıkışabilir. Bu yüzden uzmanlar bugün bu tabloyu daha geniş bir adla, “derin gluteal sendrom” olarak ele almayı tercih ediyor.</p>
+        <p class="soft">Siyatik sinir kalçanın derininde yalnızca piriformis kasıyla değil; başka kaslar, lifli bantlar ya da damarlarla da sıkışabilir. Bu yüzden 2015’teki bir derlemeye göre bu tablo bugün daha geniş bir adla, “derin gluteal sendrom” olarak ele alınıyor.</p>
       </div>
       <div>
         <h2>Ne kadar sık?</h2>
@@ -99,7 +99,7 @@ PI_BODY = f'''<header class="page">
       <div class="kinds">
         <div class="kind"><span class="n">1</span><h3>Etkinliği düzenleyin</h3><p>Belirtileri artıran etkinliğe bir süre ara verebilirsiniz. Siyatik ağrısında uzun süre oturmamak ya da yatmamak da önerilir.</p></div>
         <div class="kind"><span class="n">2</span><h3>Germe ve güçlendirme</h3><p>Germe ve güçlendirme egzersizleri önerilir; germe egzersizlerinde her pozisyonu 30 saniye tutabilirsiniz.</p></div>
-        <div class="kind"><span class="n">3</span><h3>Tenis topuyla masaj</h3><p>Duvara yaslanarak ya da yerde, kalçanızın altına bir tenis topu koyup hassas bölgeye hafifçe masaj yapabilirsiniz.</p></div>
+        <div class="kind"><span class="n">3</span><h3>Tenis topuyla masaj</h3><p>Kalça kaslarınıza tenis topuyla masaj yapabilirsiniz.</p></div>
         <div class="kind"><span class="n">4</span><h3>Buz, sıcak, ağrı kesici</h3><p>Düzenli aralıklarla 20 dakikalık buz uygulaması yangıyı (inflamasyonu) azaltmaya, sıcak uygulama esnekliği artırmaya yardımcı olabilir. Ağrı kesici kullanmanız gerekiyorsa hekiminize danışın.</p></div>
       </div>
       <p class="soft" style="margin-top:18px">Belden bacağa yayılan ağrı için <a href="bel-fitigi.html">bel fıtığı</a>, kalçanın dış yanındaki ağrı için <a href="kalca-yan-agrisi.html">kalça yan ağrısı</a> rehberine bakabilirsiniz.</p>
@@ -110,7 +110,7 @@ PI_BODY = f'''<header class="page">
     <div class="wrap">
       <p class="eyebrow">Evde egzersiz</p>
       <h2>Kalçayı rahatlatan altı egzersiz</h2>
-      <p class="soft">Hareketleri yavaş ve kontrollü yapın. Bacaktaki uyuşma ya da karıncalanma artarsa o hareketi bırakabilir, bir hekime ya da fizyoterapiste danışabilirsiniz.</p>
+      <p class="soft">Hareketleri yavaş ve kontrollü yapın. Bacaktaki uyuşma ya da karıncalanma artarsa o hareketi bırakabilir, bir hekime ya da fizyoterapiste danışabilirsiniz. Tekrar sayıları ve süreler genel önerilerdir; germe egzersizlerindeki 30 saniye dışında bir kaynağa dayanmaz.</p>
       {ex_grid(["pi_str", "slump", "bridge", "pi_abd", "sideplank", "hext"])}
     </div>
   </section>
@@ -127,10 +127,10 @@ PI_BODY = f'''<header class="page">
       <h2>Ne zaman hekime başvurmalı?</h2>
       <ul class="dots redflags">
         <li>Ağrı birkaç haftada düzelmiyor, kötüleşiyor ya da günlük işlerinizi engelliyorsa</li>
-        <li>Acil: siyatik ağrısı iki bacakta birden varsa</li>
-        <li>Acil: iki bacakta ciddi ya da giderek artan güçsüzlük veya uyuşma varsa</li>
-        <li>Acil: cinsel organların ya da makatın çevresinde uyuşma varsa</li>
-        <li>Acil: idrar ya da dışkı kontrolünde yeni bir sorun varsa</li>
+        <li>Acil servise başvurun: siyatik ağrısı iki bacakta birden varsa</li>
+        <li>Acil servise başvurun: iki bacakta ciddi ya da giderek artan güçsüzlük veya uyuşma varsa</li>
+        <li>Acil servise başvurun: cinsel organların ya da makatın çevresinde uyuşma varsa</li>
+        <li>Acil servise başvurun: idrar ya da dışkı kontrolünde yeni bir sorun varsa</li>
       </ul>
       {CTA_CARD("Kalça ve bacak ağrınız", "piriformis sendromu")}
     </div>

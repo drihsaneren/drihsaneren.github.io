@@ -190,8 +190,8 @@ ICO = {
     "flex": '<path d="M4 18c4-8 12-8 16 0M8 12l-2-5M16 12l2-5"/>',
     "walk": '<circle cx="13" cy="4.5" r="1.8"/><path d="M11 21l2-6 3 3v3M13 15l-1-5 3-2 2 3 3 1M10 10l-3 1-1 3"/>',
 }
-PLAN = [("leg", "Bacak gücü", "Haftada 3 gün, hızlı kalkış odaklı güç çalışması"),
-        ("ank", "Ayak bileği", "Her gün 5 dakika mobilite ve germe"),
+PLAN = [("leg", "Bacak gücü", "Haftada 3 gün kuvvet; 5. haftadan itibaren hızlı kalkış (güç) çalışması"),
+        ("ank", "Ayak bileği", "Her gün yaklaşık 10 dakika mobilite ve germe"),
         ("flex", "Esneklik ve asimetri", "Sol tarafa ek set, kalça ve baldır esnekliği"),
         ("walk", "Günlük yaşam", "Günde 7.000+ adım, günde kilo başına 1,2 g protein")]
 pl = "".join(f'<li style="--i:{i}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">{ICO[ic]}</svg><div><b>{t}</b><span>{d}</span></div></li>'

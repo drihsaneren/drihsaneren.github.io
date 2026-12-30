@@ -43,7 +43,7 @@ new_head = f'''      <div class="lx" id="lx">
         <ul class="lx-stats">
 {tiles}
         </ul>
-        <p class="lx-proof"><b>Tahmin değil, ölçüm.</b> Her göstergenin arkasında yayımlanmış bir çalışma var; sonuçlarınız yazılı bir raporla sizde kalır.</p>
+        <p class="lx-proof"><b>Ölçüme dayanır.</b> Her göstergenin arkasında yayımlanmış bir çalışma var; sonuçlarınız yazılı bir raporla sizde kalır. Bu bulgular gözlem çalışmalarından gelir; bir göstergeyi iyileştirmenin riski ne kadar azalttığı ayrıca kanıtlanmış değildir.</p>
         <p class="lx-hope">{LEAF}<span><b>İyi haber:</b> Genlerinizi değiştiremezsiniz; kas gücünüzü, dengenizi ve yürüyüşünüzü ise her yaşta geliştirebilirsiniz.</span></p>
         <p class="lx-foot"><a href="#hizli-test">2 dakikalık hızlı testi deneyin ↓</a><span>Tahlillerin yerini tutmaz, onları tamamlar.</span></p>
       </div>'''
