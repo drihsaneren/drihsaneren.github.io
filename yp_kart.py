@@ -7,7 +7,7 @@ for _a, _b in [
  ("Bir hastayı nasıl yürütürüz?", "How do we help someone walk?"), ("Korse, yürüteç, baston: hepsi bir destek. Denge laboratuvarında açıp kapatın, farkı görün.", "Brace, walker, cane: each is a support. Switch them on and off in the balance laboratory and see the difference."), ("Hastayı yürütmek", "Helping someone walk"),
  ("Kişiye özel yürüyüş analizi", "Personal gait analysis"), ("Nedir, nasıl yapılır, beş çeşidi neyi ölçer? Kanıt nerede güçlü, nerede satış cümlesi?", "What is it, how is it done and what do its five types measure? Where is the evidence strong, and where is it a sales pitch?"), ("Yürüyüş analizi", "Gait analysis"),
  ("Duruş atölyesi", "The posture workshop"), ("Baş, sırt ve bel ayarlarıyla oynayın, yükün nereye kaydığını görün. Duruşu güçlendiren altı hareket.", "Adjust the head, back and lower back and see where the load goes. Six exercises for posture."),
- ("Core bölgesi: gövdenin çekirdeği", "The core: kernel of the trunk"), ("Core nedir, kelime nereden gelir, kol kalkmadan önce karın gerçekten kasılıyor mu? Egzersizleriyle.", "What is the core, where does the word come from, and does the abdomen really tighten before the arm moves? With exercises."), ("Core bölgesi", "The core"),
+ ("Core bölgesi: gövdenin çekirdeği", "The core: kernel of the trunk"), ("Core nedir, kelime nereden gelir, kolunuz kalkmadan önce bedeniniz neye hazırlanır? Egzersizleriyle.", "What is the core, where does the word come from, and what does your body prepare for before the arm moves? With exercises."), ("Core bölgesi", "The core"),
  ("Kinetik zincir ve egzersiz türleri", "The kinetic chain and types of exercise"), ("Açık ve kapalı zincir, fonksiyonel egzersiz, aerobik, kalistenik: ne demek, ne işe yarar?", "Open and closed chain, functional exercise, aerobic, calisthenics: what do they mean and what are they for?"), ("Kinetik zincir", "Kinetic chain"),
  ("Destek atlası: ortez ve protez", "The support atlas: orthoses and prostheses"), ("Boyunluktan yürüme cihazına, korseden proteze: ne işe yarar, ne zaman gerekir, nelere dikkat edilir?", "From collars to walking braces, from corsets to prostheses: what they do, when they are needed and what to watch for."), ("Ortez ve protez atlası", "Orthosis and prosthesis atlas"),
  ("Kişiye özel tabanlık", "Custom insoles"), ("Kime gerçekten yarar, hazır tabanlıktan farkı var mı, nasıl yapılır? Basınç haritasında deneyin.", "Who really benefits, are they different from ready-made ones and how are they made? Try it on the pressure map."),
@@ -41,4 +41,9 @@ for _k in [_x for _x in list(YP_PAIRS) if _x.startswith("Yaşlı bir hastayı y�
     T(_k + " " + OBS_TAIL, YP_PAIRS[_k] + " I share this as my own observation, not as a research finding; not everyone may respond in the same way.")
 for _s in (GF_SRC, WH_SRC, HW_SRC, GA_SRC, PO_SRC, CO_SRC, KZ_SRC, OP_SRC, TB_SRC):   # kaynakçalar zaten İngilizce
     for _x in _s: YP_PAIRS.setdefault(_x, _x)
+for _a, _b, _c, _d in [("1. Derin karın kası", "vincin ayakları açılır", "1. Deep abdominal muscle", "the crane’s feet go down"), ("2. Omuz kası", "piston güç verir", "2. Shoulder muscle", "the piston powers up"), ("3. Kol hareket eder", "yük kalkar", "3. The arm moves", "the load rises")]:
+    T(f"{_a}<small>{_b}</small>", f"{_c}<small>{_d}</small>")
+for _a, _b, _m, _w in [("Rakete ulaşan güç", "Power that reaches the racket", "p", 92), ("Omuz ve dirseğe binen yük", "Load on the shoulder and elbow", "l", 34)]:
+    T(f'{_a}<i><b data-m="{_m}" style="width:{_w}%"></b></i>', f'{_b}<i><b data-m="{_m}" style="width:{_w}%"></b></i>')
+for _k, _v in list(WH_LIT.items()): T("<b>Işıklanan yerler:</b>" + _v, "<b>Lit up:</b>" + YP_PAIRS[_v])
 yp_dump()
