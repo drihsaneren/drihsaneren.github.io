@@ -213,6 +213,14 @@
   [
    "// 10 saniye geri sayım (denge)",
    "// 10-second countdown (balance)"
+  ],
+  [
+   "'Kaynaktaki ortalama değerler yalnızca 60 yaş ve üzeri için verilmiştir.'",
+   "'The averages in the source are given only for people aged 60 and over.'"
+  ],
+  [
+   "'Bir ayağınızda 10 saniye durabildiniz; araştırmada iki ayaktan biriyle 10 saniye durabilmek yeterli sayıldı.'",
+   "'You managed 10 seconds on one leg; in the study, standing for 10 seconds on either leg counted as a pass.'"
   ]
  ]
 }

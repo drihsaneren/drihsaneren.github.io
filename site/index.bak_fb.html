@@ -1082,8 +1082,8 @@
     var balTxt = ['İkisinde de 10 saniye duramadınız', 'Yalnızca bir ayakta 10 saniye', 'İki ayakta da 10 saniye'][bal];
     var stTxt = st === 'x' ? 'Değerlendirilmedi' : ['1,5 dakikadan uzun', '1–1,5 dakika', '1 dakikadan kısa'][p4];
     var rows = [
-      [cls(p1), 'Kas gücü · 5 kez kalkıp oturma: ' + stsTxt, 'Yaş grubunuzun ortalaması yaklaşık ' + fmt1(norm) + ' sn.' + fall],
-      [cls(bal), 'Denge · tek ayak: ' + balTxt, bal === 2 ? 'Orta ve ileri yaşta 10 saniye tek ayak üzerinde durabilmek iyi bir işarettir.' : 'Orta ve ileri yaşta 10 saniye tek ayak üzerinde duramamak, bir izlem çalışmasında daha yüksek hayati riskle ilişkili bulundu. Denge, egzersizle hızla gelişir.'],
+      [cls(p1), 'Kas gücü · 5 kez kalkıp oturma: ' + stsTxt, (a < 60 ? 'Kaynaktaki ortalama değerler yalnızca 60 yaş ve üzeri için verilmiştir.' : 'Yaş grubunuzun ortalaması yaklaşık ' + fmt1(norm) + ' sn.') + fall],
+      [cls(bal), 'Denge · tek ayak: ' + balTxt, bal === 2 ? 'Orta ve ileri yaşta 10 saniye tek ayak üzerinde durabilmek iyi bir işarettir.' : bal === 1 ? 'Bir ayağınızda 10 saniye durabildiniz; araştırmada iki ayaktan biriyle 10 saniye durabilmek yeterli sayıldı.' : 'Orta ve ileri yaşta 10 saniye tek ayak üzerinde duramamak, bir izlem çalışmasında daha yüksek hayati riskle ilişkili bulundu. Denge, egzersizle hızla gelişir.'],
       [cls(p3), 'Günlük hareket: ' + (s >= 15000 ? '15.000+' : fmtN(s)) + ' adım', 'Yaşınız için faydanın en yüksek olduğu aralık günde ' + tgtTxt + ' adım.'],
       [cls(p4), 'Kondisyon · 4 kat merdiven: ' + stTxt, p4 === null ? 'Bu test sonuca katılmadı.' : '1 dakikanın altı iyi kondisyonu, 1,5 dakikanın üstü geliştirilmesi gereken bir kondisyonu gösterir.']
     ];

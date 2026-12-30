@@ -15,13 +15,13 @@ _ex2("pi_abd", "abd", "Yan yatarak bacak kaldırma", "Yan yatın, alttaki dizini
 
 PI_FAQ = [
  ("Siyatik ile piriformis sendromu aynı şey mi?", "Hayır. Siyatik, siyatik sinir boyunca bacağa yayılan ağrının adıdır ve en sık nedeni bel fıtığıdır. Piriformis sendromunda ise sinirin kalçadaki piriformis kası tarafından sıkıştırıldığı düşünülür; 2010’daki bir derlemenin yazarları ortopedi pratiğinde siyatik ağrılarının %1’inin ya da daha azının bu nedenle olduğunu tahmin ediyor, ancak tahminler çalışmadan çalışmaya değişiyor. Bel fıtığı için bel fıtığı rehberimize bakabilirsiniz."),
- ("Uzun oturmak kötüleştirir mi?", "Oturunca, özellikle sert bir sandalyede artan ağrı bu sendromun tipik özelliklerindendir. Uzun süre oturmanız gerekiyorsa sık sık kalkıp hareket edebilir, sert yüzeyler yerine daha yumuşak bir yüzeyde oturmayı deneyebilirsiniz."),
+ ("Uzun oturmak kötüleştirir mi?", "Oturunca, özellikle sert bir sandalyede artan ağrı bu sendromun tipik özelliklerindendir. Siyatik ağrısında uzun süre oturmamak ya da yatmamak önerilir; uzun süre oturmanız gerekiyorsa ara ara kalkıp hareket edebilirsiniz."),
  ("Hangi test tanı koydurur?", "Tek başına tanı koyduran bir test yok. Muayenede kullanılan pek çok test tanımlanmış, ancak ne kadar doğru sonuç verdikleri konusunda henüz kesin bir sonuca varılamıyor. Tanı, belirtiler ve muayene bulguları birlikte değerlendirilerek ve bel kaynaklı nedenler de düşünülerek konur."),
- ("İğne ya da ameliyat gerekir mi?", "Çoğu zaman egzersiz ve etkinliği düzenlemekle başlanır. Bazı durumlarda kortizon iğnesi yardımcı olabilir; ameliyat ise çok nadiren gerekir."),
+ ("İğne ya da ameliyat gerekir mi?", "Çoğu zaman egzersiz ve etkinliği düzenlemekle başlanır. Zaman zaman kortizon iğnesi yardımcı olabilir; ameliyat ise çok nadiren gerekir."),
 ]
 
 PI_SRC = [
- "Hopayian K, Song F, Riera R, Sambandan S. The clinical features of the piriformis syndrome: a systematic review. Eur Spine J. 2010;19(12):2095–2109. " + ext("https://pmc.ncbi.nlm.nih.gov/articles/PMC2997212", "PMC2997212") + ". Tam rapor: " + ext("https://ueaeprints.uea.ac.uk/id/eprint/34961/1/PS_SR_Full_report.pdf", "ueaeprints.uea.ac.uk") + ".",
+ "Hopayian K, Song F, Riera R, Sambandan S. The clinical features of the piriformis syndrome: a systematic review. Eur Spine J. 2010;19(12):2095–2109. " + ext("https://pmc.ncbi.nlm.nih.gov/articles/PMC2997212", "PMC2997212") + ". Full report: " + ext("https://ueaeprints.uea.ac.uk/id/eprint/34961/1/PS_SR_Full_report.pdf", "ueaeprints.uea.ac.uk") + ".",
  "Hopayian K, Danielyan A. Four symptoms define the piriformis syndrome: an updated systematic review of its clinical features. Eur J Orthop Surg Traumatol. 2018;28(2):155–164. " + ext("https://ueaeprints.uea.ac.uk/id/eprint/92822", "ueaeprints.uea.ac.uk") + ".",
  "Martin HD, Reddy M, Gómez-Hoyos J. " + ext("https://doi.org/10.1093/jhps/hnv029", "Deep gluteal syndrome") + ". J Hip Preserv Surg. 2015;2(2):99–107.",
  "NHS Lothian. " + ext("https://policyonline.nhslothian.scot/wp-content/uploads/2025/02/Piriformis-Syndrome.pdf", "Piriformis syndrome") + ". January 2025.",
@@ -34,7 +34,7 @@ PI_BODY = f'''<header class="page">
     <p class="eyebrow">Hastalık rehberi</p>
     <h1>Piriformis sendromu</h1>
     <p class="lede">Piriformis, kalçanın derininde, bacağı dışa döndüren bir kastır; siyatik sinir bu kasın yakınından, bazen de içinden geçer. Piriformis sendromunda sinirin bu kas tarafından sıkıştırıldığı düşünülür. Bu sendrom, kalçada oturunca artan ve bacağın arkasına yayılabilen bir ağrıyla kendini gösterir. Tartışmalı bir tanıdır; siyatik ağrısı çok daha sık olarak bel fıtığından kaynaklanır.</p>
-    <p class="meta">Son güncelleme: 18 Aralık 2026</p>
+    <p class="meta">Son güncelleme: 30 Aralık 2026</p>
   </div>
 </header>
 
@@ -68,6 +68,9 @@ PI_BODY = f'''<header class="page">
           <li>Siyatik sinirin piriformis kası tarafından sıkıştırılması.</li>
           <li>Etkinliğin miktarında ya da şiddetinde ani artış.</li>
           <li>Bacaktaki başka bir yaralanmayı telafi etmeye çalışmak.</li>
+        </ul>
+        <p class="soft">Riski artıranlar:</p>
+        <ul class="dots">
           <li>Koşu ve sıçrama sporları, uzun yürüyüş, merdiven ya da yokuş çıkmak.</li>
           <li>Kas gücünün ya da esnekliğin yetersiz olması.</li>
         </ul>
@@ -80,12 +83,12 @@ PI_BODY = f'''<header class="page">
       <div>
         <h2>Tanı neden zor?</h2>
         <p class="soft">2010’da 55 çalışmayı inceleyen sistematik derlemeye göre bu konudaki yayınlar çoğunlukla olgu serilerinden ve anlatı türünde derlemelerden oluşuyor. En sık bildirilen dört bulgu kalça ağrısı, kalçada siyatik çentik üzerinde basınca hassasiyet, oturunca artan ağrı ve piriformis kasını geren hareketlerle ortaya çıkan ağrıydı.</p>
-        <p class="soft">2018’deki güncel derlemeye göre eldeki çalışmalardan belirtilerin ve muayene testlerinin ne kadar doğru sonuç verdiği konusunda bir sonuca varılamıyor; düz bacak kaldırma testinin normal çıkması bu tanıyı dışlamıyor.</p>
+        <p class="soft">2018’deki güncel derlemeye göre eldeki çalışmalardan belirtilerin ve muayene testlerinin ne kadar doğru sonuç verdiği konusunda bir sonuca varılamıyor; düz bacak kaldırma testinde kısıtlılık olması bu tanıyı dışlamıyor; bu kısıtlılık, piriformis sendromu bildirilen hastalarda da sık görülen bulgular arasında.</p>
         <p class="soft">Siyatik sinir kalçanın derininde yalnızca piriformis kasıyla değil; başka kaslar, lifli bantlar ya da damarlarla da sıkışabilir. Bu yüzden uzmanlar bugün bu tabloyu daha geniş bir adla, “derin gluteal sendrom” olarak ele almayı tercih ediyor.</p>
       </div>
       <div>
         <h2>Ne kadar sık?</h2>
-        <p class="soft">Kesin bilinmiyor. 2010’daki derlemenin yazarları, ortopedi pratiğinde siyatik ağrıları içinde piriformis sendromunun payını %1 ya da daha az olarak tahmin etti. Aynı derlemede, piriformis sendromunun bel fıtığına oranı için hastane ve uzmanlık merkezlerinden bildirilen tahminler ise %1’in altından yaklaşık %15’e kadar değişiyor. Siyatik ağrısının en sık nedeni bel fıtığıdır; dar kanal ve bel kayması da siyatik yapabilir. Bu yüzden belden kaynaklanan nedenler de düşünülmelidir.</p>
+        <p class="soft">Kesin bilinmiyor. 2010’daki derlemenin yazarları, ortopedi pratiğinde siyatik ağrıları içinde piriformis sendromunun payını %1 ya da daha az olarak tahmin etti. Aynı derlemedeki hastane kaynaklı diğer tahminler farklı hasta gruplarına dayanıyor; %15’e varan daha yüksek tahminleri yazarlar güvenilir bulmuyor. Siyatik ağrısının en sık nedeni bel fıtığıdır; dar kanal ve bel kayması da siyatik yapabilir. Bu yüzden belden kaynaklanan nedenler de düşünülmelidir.</p>
       </div>
     </div>
   </section>
@@ -94,10 +97,10 @@ PI_BODY = f'''<header class="page">
     <div class="wrap">
       <h2>Neler iyi gelir?</h2>
       <div class="kinds">
-        <div class="kind"><span class="n">1</span><h3>Etkinliği düzenleyin</h3><p>Belirtileri artıran etkinliğe bir süre ara verebilirsiniz. Uzun süre oturuyorsanız sık sık kalkıp hareket etmek rahatlatabilir.</p></div>
-        <div class="kind"><span class="n">2</span><h3>Germe ve güçlendirme</h3><p>Kalçayı geren egzersizlerde her pozisyonu 30 saniye tutabilirsiniz. Güçlendirme egzersizleri kalçanın yükü daha iyi taşımasına yardım eder.</p></div>
+        <div class="kind"><span class="n">1</span><h3>Etkinliği düzenleyin</h3><p>Belirtileri artıran etkinliğe bir süre ara verebilirsiniz. Siyatik ağrısında uzun süre oturmamak ya da yatmamak da önerilir.</p></div>
+        <div class="kind"><span class="n">2</span><h3>Germe ve güçlendirme</h3><p>Germe ve güçlendirme egzersizleri önerilir; germe egzersizlerinde her pozisyonu 30 saniye tutabilirsiniz.</p></div>
         <div class="kind"><span class="n">3</span><h3>Tenis topuyla masaj</h3><p>Duvara yaslanarak ya da yerde, kalçanızın altına bir tenis topu koyup hassas bölgeye hafifçe masaj yapabilirsiniz.</p></div>
-        <div class="kind"><span class="n">4</span><h3>Buz, sıcak, ağrı kesici</h3><p>20 dakikalık buz uygulaması ağrıyı, sıcak uygulama esnekliği destekleyebilir. Ağrı kesici kullanmanız gerekiyorsa hekiminize danışın.</p></div>
+        <div class="kind"><span class="n">4</span><h3>Buz, sıcak, ağrı kesici</h3><p>Düzenli aralıklarla 20 dakikalık buz uygulaması yangıyı (inflamasyonu) azaltmaya, sıcak uygulama esnekliği artırmaya yardımcı olabilir. Ağrı kesici kullanmanız gerekiyorsa hekiminize danışın.</p></div>
       </div>
       <p class="soft" style="margin-top:18px">Belden bacağa yayılan ağrı için <a href="bel-fitigi.html">bel fıtığı</a>, kalçanın dış yanındaki ağrı için <a href="kalca-yan-agrisi.html">kalça yan ağrısı</a> rehberine bakabilirsiniz.</p>
     </div>

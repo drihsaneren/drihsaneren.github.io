@@ -21,11 +21,11 @@ IC = {
 ST = [
     ("grip", "%16", "Kavrama gücü", "Her 5 kg düşüşte hayati riskteki artış. Tansiyondan daha güçlü bir gösterge.",
      "https://doi.org/10.1016/S0140-6736(14)62000-6", "Lancet 2015 · 139.691 kişi"),
-    ("walk", "%12", "Yürüme hızı", "Her 0,1 m/sn daha hızlı yürüyüşte hayati riskteki azalma.",
+    ("walk", "%12", "Yürüme hızı", "Olağan yürüme hızı her 0,1 m/sn daha yüksek olanlarda hayati riskteki azalma (65 yaş ve üzeri).",
      "https://jamanetwork.com/journals/jama/fullarticle/644554", "JAMA 2011 · 34.485 kişi"),
     ("bal", "%84", "Tek ayak dengesi", "10 saniye tek ayakta duramayanlarda hayati riskteki artış.",
      "https://doi.org/10.1136/bjsports-2021-105360", "BJSM 2022 · 1.702 kişi"),
-    ("floor", "6 kat", "Yerden kalkma", "Yerde oturup kalkma testinde düşük puanda kalp-damar kaynaklı hayati risk.",
+    ("floor", "6 kat", "Yerden kalkma", "Yerde oturup kalkma testinde 0–4 puan alanlarda, tam puan alanlara göre kalp-damar kaynaklı hayati risk.",
      "https://academic.oup.com/eurjpc/article/33/12/2170/8163161", "Eur J Prev Cardiol 2026 · 4.282 kişi"),
 ]
 tiles = "\n".join(f'''          <li style="--i:{i}"><svg class="lx-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false">{IC[ic]}</svg><b class="lx-n">{n}</b><span class="lx-l">{l}</span><p>{t}</p><a class="lx-src" href="{h}" target="_blank" rel="noopener">{src}</a></li>'''
