@@ -220,7 +220,7 @@ CSS = """
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto} *{animation:none!important;transition:none!important}}
 """
 
-KOSE_PAGES = {"ampute-rehabilitasyonu.html", "diz-bursiti.html", "polimiyalji-romatika.html", "bobrek-hastaligi-egzersiz.html", "dusuk-el.html", "gut-hastaligi.html", "dusuk-ayak.html", "ayak-basparmagi-kireclenmesi.html", "boyunda-omurilik-basisi.html", "kompleks-bolgesel-agri-sendromu.html", "uylukta-uyusma.html", "astim-egzersiz.html", "dirsek-bursiti.html", "tarsal-tunel-sendromu.html", "torasik-cikis-sendromu.html", "miyofasiyal-agri.html", "stres-boyun-bel.html", "dis-sikma.html", "zayiflama-ilaci-ve-kas.html", "uzun-covid.html", "kosucu-dizi.html", "yuksek-tansiyon.html", "yogun-bakim-sonrasi.html", "diyabette-egzersiz.html", "omurga-kirigi.html", "dupuytren-kontrakturu.html", "kalp-yetmezligi.html", "pelvik-organ-sarkmasi.html", "beyin-sarsintisi.html", "periferik-arter-hastaligi.html", "bilgi.html", "bebeklerde-tortikolis.html", "besinci-metatars-kirigi.html", "omuz-ucu-yaralanmasi.html", "cekic-parmak.html", "kasik-zorlanmasi.html", "kaburga-kirigi.html", "bel-fitigi-ameliyati-sonrasi.html", "buyume-agrilari.html", "koprucuk-kemigi-kirigi.html", "ayak-bilegi-kirigi.html", "baldir-kasi-zorlanmasi.html", "omuz-kireclenmesi.html", "asil-tendonu-kopmasi.html", "kubital-tunel-sendromu.html", "diz-kapagi-cikigi.html", "sever-hastaligi.html", "karin-kasi-ayrilmasi.html", "omuzda-kirec-birikmesi.html", "boyun-incinmesi.html", "el-kireclenmesi.html", "eklem-hipermobilitesi.html", "el-bilegi-kirigi.html", "morton-noromasi.html", "osgood-schlatter.html", "sakroiliak-eklem-agrisi.html", "arka-uyluk-zorlanmasi.html", "kaval-kemigi-agrisi.html", "boyun-tutulmasi.html", "ganglion-kisti.html", "gece-bacak-kramplari.html", "kurek-kemigi-arasi-agri.html", "baker-kisti.html", "kambur-durus.html", "piriformis-sendromu.html", "omuz-cikigi.html", "atlet-dizi.html", "kalca-sikismasi.html", "boyun-duzlesmesi.html", "kuyruk-sokumu-agrisi.html", "huzursuz-bacak.html", "bel-kaymasi.html", "sarkopeni.html", "demans-egzersiz.html", "golfcu-dirsegi.html", "guillain-barre.html", "halluks-valgus.html", "tetik-parmak.html", "duztabanlik.html", "omurilik-yaralanmasi.html", "de-quervain.html", "diyabetik-noropati.html", "kalca-yan-agrisi.html", "lenfodem.html", "yuz-felci.html", "titreme.html", "surekli-usume.html", "romatoid-artrit.html", "kalp-rehabilitasyonu.html", "koah.html", "on-capraz-bag.html", "dost-molasi.html", "stres.html", "donuk-omuz.html", "boyun-agrisi.html", "boyun-fitigi.html", "bel-agrisi.html", "bel-fitigi.html", "diz-kireclenmesi.html", "inme-rehabilitasyonu.html", "topuk-dikeni.html", "omuz-sikismasi.html", "karpal-tunel-sendromu.html", "dusme-onleme.html", "protez-sonrasi.html", "masa-basi.html", "kalca-kireclenmesi.html", "tenisci-dirsegi.html", "kemik-erimesi.html", "ayak-bilegi-burkulmasi.html", "sabah-rutini.html", "hareket.html", "uyku.html", "parkinson.html", "kalca-kirigi.html", "kanser-egzersiz.html", "menisku-yirtigi.html", "fibromiyalji.html", "bas-donmesi.html", "ankilozan-spondilit.html", "diz-onu-agrisi.html", "asil-tendinopatisi.html", "bas-agrisi.html", "skolyoz.html", "rotator-manset-yirtigi.html", "cene-eklemi.html", "idrar-kacirma.html", "gebelikte-bel-agrisi.html", "dar-kanal.html", "multipl-skleroz.html", "otur-kalk-testi.html", "duvar-oturusu.html", "ic-cekis.html", "doga-recetesi.html", "bag-kurmak.html"}
+KOSE_PAGES = {"ortez-protez.html", "kisiye-ozel-tabanlik.html", "kinetik-zincir.html", "core-bolgesi.html", "postur.html", "yuruyus-analizi.html", "hastayi-yurutmek.html", "yurumek-neden-onemli.html", "yuruyus-fazlari.html", "ampute-rehabilitasyonu.html", "diz-bursiti.html", "polimiyalji-romatika.html", "bobrek-hastaligi-egzersiz.html", "dusuk-el.html", "gut-hastaligi.html", "dusuk-ayak.html", "ayak-basparmagi-kireclenmesi.html", "boyunda-omurilik-basisi.html", "kompleks-bolgesel-agri-sendromu.html", "uylukta-uyusma.html", "astim-egzersiz.html", "dirsek-bursiti.html", "tarsal-tunel-sendromu.html", "torasik-cikis-sendromu.html", "miyofasiyal-agri.html", "stres-boyun-bel.html", "dis-sikma.html", "zayiflama-ilaci-ve-kas.html", "uzun-covid.html", "kosucu-dizi.html", "yuksek-tansiyon.html", "yogun-bakim-sonrasi.html", "diyabette-egzersiz.html", "omurga-kirigi.html", "dupuytren-kontrakturu.html", "kalp-yetmezligi.html", "pelvik-organ-sarkmasi.html", "beyin-sarsintisi.html", "periferik-arter-hastaligi.html", "bilgi.html", "bebeklerde-tortikolis.html", "besinci-metatars-kirigi.html", "omuz-ucu-yaralanmasi.html", "cekic-parmak.html", "kasik-zorlanmasi.html", "kaburga-kirigi.html", "bel-fitigi-ameliyati-sonrasi.html", "buyume-agrilari.html", "koprucuk-kemigi-kirigi.html", "ayak-bilegi-kirigi.html", "baldir-kasi-zorlanmasi.html", "omuz-kireclenmesi.html", "asil-tendonu-kopmasi.html", "kubital-tunel-sendromu.html", "diz-kapagi-cikigi.html", "sever-hastaligi.html", "karin-kasi-ayrilmasi.html", "omuzda-kirec-birikmesi.html", "boyun-incinmesi.html", "el-kireclenmesi.html", "eklem-hipermobilitesi.html", "el-bilegi-kirigi.html", "morton-noromasi.html", "osgood-schlatter.html", "sakroiliak-eklem-agrisi.html", "arka-uyluk-zorlanmasi.html", "kaval-kemigi-agrisi.html", "boyun-tutulmasi.html", "ganglion-kisti.html", "gece-bacak-kramplari.html", "kurek-kemigi-arasi-agri.html", "baker-kisti.html", "kambur-durus.html", "piriformis-sendromu.html", "omuz-cikigi.html", "atlet-dizi.html", "kalca-sikismasi.html", "boyun-duzlesmesi.html", "kuyruk-sokumu-agrisi.html", "huzursuz-bacak.html", "bel-kaymasi.html", "sarkopeni.html", "demans-egzersiz.html", "golfcu-dirsegi.html", "guillain-barre.html", "halluks-valgus.html", "tetik-parmak.html", "duztabanlik.html", "omurilik-yaralanmasi.html", "de-quervain.html", "diyabetik-noropati.html", "kalca-yan-agrisi.html", "lenfodem.html", "yuz-felci.html", "titreme.html", "surekli-usume.html", "romatoid-artrit.html", "kalp-rehabilitasyonu.html", "koah.html", "on-capraz-bag.html", "dost-molasi.html", "stres.html", "donuk-omuz.html", "boyun-agrisi.html", "boyun-fitigi.html", "bel-agrisi.html", "bel-fitigi.html", "diz-kireclenmesi.html", "inme-rehabilitasyonu.html", "topuk-dikeni.html", "omuz-sikismasi.html", "karpal-tunel-sendromu.html", "dusme-onleme.html", "protez-sonrasi.html", "masa-basi.html", "kalca-kireclenmesi.html", "tenisci-dirsegi.html", "kemik-erimesi.html", "ayak-bilegi-burkulmasi.html", "sabah-rutini.html", "hareket.html", "uyku.html", "parkinson.html", "kalca-kirigi.html", "kanser-egzersiz.html", "menisku-yirtigi.html", "fibromiyalji.html", "bas-donmesi.html", "ankilozan-spondilit.html", "diz-onu-agrisi.html", "asil-tendinopatisi.html", "bas-agrisi.html", "skolyoz.html", "rotator-manset-yirtigi.html", "cene-eklemi.html", "idrar-kacirma.html", "gebelikte-bel-agrisi.html", "dar-kanal.html", "multipl-skleroz.html", "otur-kalk-testi.html", "duvar-oturusu.html", "ic-cekis.html", "doga-recetesi.html", "bag-kurmak.html"}
 NEWS_PAGES = {"robotik-rehabilitasyon.html", "nobel-2026.html"}   # Bilim gündemi'nin özel sayfaları
 SELF_PAGES = {"baston-yurutec-ayari.html", "kol-bukme-testi.html", "haftalik-hareket-plani.html", "ayak-bilegi-esneklik-testi.html", "ev-guvenligi.html", "topuk-kaldirma-testi.html", "konusma-testi.html", "uzun-yolculuk.html", "kisin-hareket.html", "gorunmez-canta.html", "adim-hedefi.html", "sakatlanmayi-onleyen-isinma.html", "alti-dakika-yurume-testi.html", "tansiyon-gunlugu.html", "denge-antrenmani.html", "yemek-sonrasi-yuruyus.html", "iki-dakika-adim-testi.html", "guc-devresi.html", "dizin-12-sirri.html", "oturma-suresi.html", "dustukten-sonra-kalkma.html", "tempolu-yuruyus.html", "pelvik-taban-zamanlayicisi.html", "dusme-riski-testi.html", "dort-asamali-denge-testi.html", "mola-zamanlayicisi.html", "kalk-yuru-testi.html", "bel-boy-orani.html", "nabiz-olcer.html", "agri-gunlugu.html", "yurume-hizi-testi.html", "sandalye-testi.html", "egzersizde-agri.html", "agriyi-anlamak.html", "hareket-atistirmaliklari.html", "denge-testi.html", "uc-kapi.html", "kucuk-adimlar.html", "kas-gevsetme.html", "ruh-hali-olcumu.html", "ruh-sagligi-egzersiz.html", "dost-molasi.html", "stres.html", "masa-basi.html", "sabah-rutini.html", "hareket.html", "uyku.html", "otur-kalk-testi.html", "duvar-oturusu.html", "ic-cekis.html", "doga-recetesi.html", "bag-kurmak.html"}
 def bar(current):
@@ -246,6 +246,15 @@ def bar(current):
 </header>'''
 
 TOPICS = {
+    "ortez-protez.html": ("Ortez ve protez", "Destek atlası: ortez ve protez"),
+    "kisiye-ozel-tabanlik.html": ("Ortez ve protez", "Kişiye özel tabanlık"),
+    "kinetik-zincir.html": ("Postür ve core", "Kinetik zincir ve egzersiz türleri"),
+    "core-bolgesi.html": ("Postür ve core", "Core bölgesi: gövdenin çekirdeği"),
+    "postur.html": ("Postür ve core", "Duruş atölyesi"),
+    "yuruyus-analizi.html": ("Yürüyüş", "Kişiye özel yürüyüş analizi"),
+    "hastayi-yurutmek.html": ("Yürüyüş", "Bir hastayı nasıl yürütürüz?"),
+    "yurumek-neden-onemli.html": ("Yürüyüş", "Yürümek vücutta neyi değiştirir?"),
+    "yuruyus-fazlari.html": ("Yürüyüş", "Bir adımın sekiz fazı"),
     "baston-yurutec-ayari.html": ("Kendine iyi bak", "Baston ve yürüteç ayarı"),
     "kol-bukme-testi.html": ("Kendine iyi bak", "30 saniye kol bükme testi"),
     "ampute-rehabilitasyonu.html": ("Rehabilitasyon rehberi", "Bacak ampütasyonu sonrası"),
@@ -426,9 +435,18 @@ TOPICS = {
     "nobel-2026.html": ("Bilim gündemi", "2026 Nobel ödülleri"),
 }
 RELATED = {
-    "baston-yurutec-ayari.html": ["ev-guvenligi.html", "dusme-riski-testi.html", "denge-testi.html", "dusme-onleme.html"],
+    "ortez-protez.html": ["kisiye-ozel-tabanlik.html", "hastayi-yurutmek.html", "ampute-rehabilitasyonu.html", "dusuk-ayak.html"],
+    "kisiye-ozel-tabanlik.html": ["yuruyus-analizi.html", "topuk-dikeni.html", "duztabanlik.html", "diyabetik-noropati.html"],
+    "kinetik-zincir.html": ["core-bolgesi.html", "guc-devresi.html", "on-capraz-bag.html", "tenisci-dirsegi.html"],
+    "core-bolgesi.html": ["postur.html", "kinetik-zincir.html", "bel-agrisi.html", "karin-kasi-ayrilmasi.html"],
+    "postur.html": ["core-bolgesi.html", "kambur-durus.html", "masa-basi.html", "yuruyus-fazlari.html"],
+    "yuruyus-analizi.html": ["yuruyus-fazlari.html", "kisiye-ozel-tabanlik.html", "yurume-hizi-testi.html", "kalk-yuru-testi.html"],
+    "hastayi-yurutmek.html": ["baston-yurutec-ayari.html", "ortez-protez.html", "dusme-onleme.html", "ev-guvenligi.html"],
+    "yurumek-neden-onemli.html": ["yuruyus-fazlari.html", "adim-hedefi.html", "tempolu-yuruyus.html", "yemek-sonrasi-yuruyus.html"],
+    "yuruyus-fazlari.html": ["yurumek-neden-onemli.html", "yuruyus-analizi.html", "hastayi-yurutmek.html", "yurume-hizi-testi.html"],
+    "baston-yurutec-ayari.html": ["ev-guvenligi.html", "dusme-riski-testi.html", "denge-testi.html", "dusme-onleme.html", "hastayi-yurutmek.html"],
     "kol-bukme-testi.html": ["sandalye-testi.html", "guc-devresi.html", "sarkopeni.html"],
-    "ampute-rehabilitasyonu.html": ["dusme-onleme.html", "periferik-arter-hastaligi.html", "diyabetik-noropati.html", "ev-guvenligi.html"],
+    "ampute-rehabilitasyonu.html": ["dusme-onleme.html", "periferik-arter-hastaligi.html", "diyabetik-noropati.html", "ev-guvenligi.html", "ortez-protez.html"],
     "diz-bursiti.html": ["diz-onu-agrisi.html", "baker-kisti.html", "gut-hastaligi.html", "dirsek-bursiti.html"],
     "polimiyalji-romatika.html": ["fibromiyalji.html", "romatoid-artrit.html", "donuk-omuz.html", "kemik-erimesi.html"],
     "haftalik-hareket-plani.html": ["hareket.html", "guc-devresi.html", "konusma-testi.html", "kucuk-adimlar.html"],
@@ -438,7 +456,7 @@ RELATED = {
     "gut-hastaligi.html": ["ayak-basparmagi-kireclenmesi.html", "romatoid-artrit.html", "bobrek-hastaligi-egzersiz.html"],
     "ev-guvenligi.html": ["dusme-onleme.html", "dusme-riski-testi.html", "dustukten-sonra-kalkma.html", "baston-yurutec-ayari.html"],
     "topuk-kaldirma-testi.html": ["asil-tendinopatisi.html", "sandalye-testi.html", "denge-testi.html", "ayak-bilegi-esneklik-testi.html"],
-    "dusuk-ayak.html": ["bel-fitigi.html", "diyabetik-noropati.html", "inme-rehabilitasyonu.html", "ev-guvenligi.html", "dusuk-el.html"],
+    "dusuk-ayak.html": ["bel-fitigi.html", "diyabetik-noropati.html", "inme-rehabilitasyonu.html", "ev-guvenligi.html", "dusuk-el.html", "ortez-protez.html"],
     "ayak-basparmagi-kireclenmesi.html": ["halluks-valgus.html", "morton-noromasi.html", "romatoid-artrit.html", "gut-hastaligi.html"],
     "boyunda-omurilik-basisi.html": ["boyun-fitigi.html", "karpal-tunel-sendromu.html", "omurilik-yaralanmasi.html", "ev-guvenligi.html"],
     "konusma-testi.html": ["tempolu-yuruyus.html", "nabiz-olcer.html", "hareket.html", "haftalik-hareket-plani.html"],
@@ -455,7 +473,7 @@ RELATED = {
     "stres-boyun-bel.html": ["gorunmez-canta.html", "boyun-agrisi.html", "bel-agrisi.html", "dis-sikma.html", "fibromiyalji.html", "miyofasiyal-agri.html"],
     "gorunmez-canta.html": ["stres-boyun-bel.html", "uc-kapi.html", "kas-gevsetme.html"],
     "dis-sikma.html": ["cene-eklemi.html", "boyun-agrisi.html", "bas-agrisi.html", "fibromiyalji.html"],
-    "adim-hedefi.html": ["hareket.html", "tempolu-yuruyus.html", "yemek-sonrasi-yuruyus.html"],
+    "adim-hedefi.html": ["hareket.html", "tempolu-yuruyus.html", "yemek-sonrasi-yuruyus.html", "yurumek-neden-onemli.html"],
     "sakatlanmayi-onleyen-isinma.html": ["on-capraz-bag.html", "arka-uyluk-zorlanmasi.html", "ayak-bilegi-burkulmasi.html"],
     "zayiflama-ilaci-ve-kas.html": ["sarkopeni.html", "guc-devresi.html", "diyabette-egzersiz.html"],
     "uzun-covid.html": ["yogun-bakim-sonrasi.html", "ic-cekis.html", "koah.html"],
@@ -475,7 +493,7 @@ RELATED = {
     "pelvik-organ-sarkmasi.html": ["idrar-kacirma.html", "pelvik-taban-zamanlayicisi.html", "karin-kasi-ayrilmasi.html"],
     "beyin-sarsintisi.html": ["boyun-incinmesi.html", "bas-agrisi.html", "bas-donmesi.html"],
     "periferik-arter-hastaligi.html": ["kalp-rehabilitasyonu.html", "dar-kanal.html", "tempolu-yuruyus.html", "ampute-rehabilitasyonu.html"],
-    "bel-agrisi.html": ["kuyruk-sokumu-agrisi.html", "bel-fitigi.html", "ankilozan-spondilit.html", "stres-boyun-bel.html"],
+    "bel-agrisi.html": ["kuyruk-sokumu-agrisi.html", "bel-fitigi.html", "ankilozan-spondilit.html", "stres-boyun-bel.html", "core-bolgesi.html"],
     "bel-fitigi.html": ["bel-fitigi-ameliyati-sonrasi.html", "piriformis-sendromu.html", "bel-agrisi.html", "dar-kanal.html", "uylukta-uyusma.html", "dusuk-ayak.html"],
     "diz-kireclenmesi.html": ["menisku-yirtigi.html", "kalca-kireclenmesi.html", "dizin-12-sirri.html"],
     "boyun-agrisi.html": ["boyun-tutulmasi.html", "boyun-duzlesmesi.html", "boyun-fitigi.html", "dis-sikma.html", "bas-agrisi.html", "stres-boyun-bel.html", "miyofasiyal-agri.html"],
@@ -492,14 +510,14 @@ RELATED = {
     "kanser-egzersiz.html": ["lenfodem.html", "hareket.html"],
     "koah.html": ["kalp-rehabilitasyonu.html", "ic-cekis.html", "kalp-yetmezligi.html", "alti-dakika-yurume-testi.html", "astim-egzersiz.html"],
     "kalp-rehabilitasyonu.html": ["koah.html", "duvar-oturusu.html", "periferik-arter-hastaligi.html", "kalp-yetmezligi.html"],
-    "dusme-onleme.html": ["bas-donmesi.html", "diyabetik-noropati.html", "kalk-yuru-testi.html", "dusme-riski-testi.html", "dustukten-sonra-kalkma.html", "denge-antrenmani.html", "kisin-hareket.html", "ev-guvenligi.html", "baston-yurutec-ayari.html"],
+    "dusme-onleme.html": ["bas-donmesi.html", "diyabetik-noropati.html", "kalk-yuru-testi.html", "dusme-riski-testi.html", "dustukten-sonra-kalkma.html", "denge-antrenmani.html", "kisin-hareket.html", "ev-guvenligi.html", "baston-yurutec-ayari.html", "hastayi-yurutmek.html"],
     "protez-sonrasi.html": ["diz-kireclenmesi.html", "dusme-onleme.html"],
-    "masa-basi.html": ["boyun-agrisi.html", "bel-agrisi.html", "hareket-atistirmaliklari.html", "mola-zamanlayicisi.html"],
+    "masa-basi.html": ["boyun-agrisi.html", "bel-agrisi.html", "hareket-atistirmaliklari.html", "mola-zamanlayicisi.html", "postur.html"],
     "kalca-kireclenmesi.html": ["kalca-sikismasi.html", "kalca-yan-agrisi.html", "protez-sonrasi.html"],
     "tenisci-dirsegi.html": ["golfcu-dirsegi.html", "karpal-tunel-sendromu.html"],
     "kemik-erimesi.html": ["el-bilegi-kirigi.html", "dusme-onleme.html", "kalca-kirigi.html", "sarkopeni.html", "omurga-kirigi.html"],
     "ayak-bilegi-burkulmasi.html": ["besinci-metatars-kirigi.html", "ayak-bilegi-kirigi.html", "topuk-dikeni.html", "dusme-onleme.html", "ayak-bilegi-esneklik-testi.html"],
-    "topuk-dikeni.html": ["duztabanlik.html", "asil-tendinopatisi.html", "tarsal-tunel-sendromu.html"],
+    "topuk-dikeni.html": ["duztabanlik.html", "asil-tendinopatisi.html", "tarsal-tunel-sendromu.html", "kisiye-ozel-tabanlik.html"],
     "omuz-sikismasi.html": ["omuzda-kirec-birikmesi.html", "rotator-manset-yirtigi.html", "donuk-omuz.html"],
     "karpal-tunel-sendromu.html": ["kubital-tunel-sendromu.html", "de-quervain.html", "boyun-fitigi.html", "boyunda-omurilik-basisi.html"],
     "yenilikler.html": ["stres.html", "diz-kireclenmesi.html"],
@@ -514,7 +532,7 @@ RELATED = {
     "lenfodem.html": ["kanser-egzersiz.html", "hareket.html"],
     "de-quervain.html": ["el-kireclenmesi.html", "tetik-parmak.html", "karpal-tunel-sendromu.html"],
     "diyabetik-noropati.html": ["dusme-onleme.html", "surekli-usume.html", "diyabette-egzersiz.html", "tarsal-tunel-sendromu.html", "dusuk-ayak.html", "ampute-rehabilitasyonu.html"],
-    "duztabanlik.html": ["halluks-valgus.html", "topuk-dikeni.html"],
+    "duztabanlik.html": ["halluks-valgus.html", "topuk-dikeni.html", "kisiye-ozel-tabanlik.html"],
     "omurilik-yaralanmasi.html": ["inme-rehabilitasyonu.html", "multipl-skleroz.html", "guillain-barre.html", "robotik-rehabilitasyon.html"],
     "halluks-valgus.html": ["morton-noromasi.html", "duztabanlik.html", "topuk-dikeni.html", "ayak-basparmagi-kireclenmesi.html"],
     "tetik-parmak.html": ["cekic-parmak.html", "ganglion-kisti.html", "de-quervain.html", "karpal-tunel-sendromu.html", "dupuytren-kontrakturu.html"],
@@ -542,7 +560,7 @@ RELATED = {
     "atlet-dizi.html": ["arka-uyluk-zorlanmasi.html", "diz-onu-agrisi.html", "asil-tendinopatisi.html"],
     "omuz-cikigi.html": ["koprucuk-kemigi-kirigi.html", "eklem-hipermobilitesi.html", "rotator-manset-yirtigi.html", "donuk-omuz.html"],
     "piriformis-sendromu.html": ["sakroiliak-eklem-agrisi.html", "bel-fitigi.html", "kalca-yan-agrisi.html"],
-    "kambur-durus.html": ["kurek-kemigi-arasi-agri.html", "skolyoz.html", "masa-basi.html", "omurga-kirigi.html"],
+    "kambur-durus.html": ["kurek-kemigi-arasi-agri.html", "skolyoz.html", "masa-basi.html", "omurga-kirigi.html", "postur.html"],
     "baker-kisti.html": ["menisku-yirtigi.html", "diz-kireclenmesi.html"],
     "kurek-kemigi-arasi-agri.html": ["kaburga-kirigi.html", "kambur-durus.html", "boyun-fitigi.html"],
     "gece-bacak-kramplari.html": ["huzursuz-bacak.html", "uyku.html", "periferik-arter-hastaligi.html"],
@@ -586,7 +604,7 @@ RELATED = {
     "uc-kapi.html": ["kas-gevsetme.html", "ic-cekis.html", "ruh-sagligi-egzersiz.html", "gorunmez-canta.html"],
     "oturma-suresi.html": ["hareket.html", "mola-zamanlayicisi.html", "tempolu-yuruyus.html"],
     "dustukten-sonra-kalkma.html": ["dusme-onleme.html", "dusme-riski-testi.html", "otur-kalk-testi.html"],
-    "tempolu-yuruyus.html": ["yurume-hizi-testi.html", "hareket.html", "hareket-atistirmaliklari.html", "yemek-sonrasi-yuruyus.html", "adim-hedefi.html", "konusma-testi.html"],
+    "tempolu-yuruyus.html": ["yurume-hizi-testi.html", "hareket.html", "hareket-atistirmaliklari.html", "yemek-sonrasi-yuruyus.html", "adim-hedefi.html", "konusma-testi.html", "yurumek-neden-onemli.html"],
     "pelvik-taban-zamanlayicisi.html": ["idrar-kacirma.html", "karin-kasi-ayrilmasi.html", "pelvik-organ-sarkmasi.html"],
     "dusme-riski-testi.html": ["dusme-onleme.html", "dort-asamali-denge-testi.html", "kalk-yuru-testi.html", "ev-guvenligi.html"],
     "dort-asamali-denge-testi.html": ["denge-testi.html", "dusme-riski-testi.html", "dusme-onleme.html", "denge-antrenmani.html"],
@@ -595,7 +613,7 @@ RELATED = {
     "bel-boy-orani.html": ["hareket.html", "hareket-atistirmaliklari.html"],
     "nabiz-olcer.html": ["hareket.html", "yurume-hizi-testi.html", "tansiyon-gunlugu.html", "konusma-testi.html"],
     "agri-gunlugu.html": ["agriyi-anlamak.html", "egzersizde-agri.html"],
-    "yurume-hizi-testi.html": ["sandalye-testi.html", "denge-testi.html", "dusme-onleme.html", "tempolu-yuruyus.html", "iki-dakika-adim-testi.html"],
+    "yurume-hizi-testi.html": ["sandalye-testi.html", "denge-testi.html", "dusme-onleme.html", "tempolu-yuruyus.html", "iki-dakika-adim-testi.html", "yuruyus-fazlari.html"],
     "sandalye-testi.html": ["denge-testi.html", "otur-kalk-testi.html", "dusme-onleme.html", "yurume-hizi-testi.html", "guc-devresi.html", "topuk-kaldirma-testi.html", "kol-bukme-testi.html"],
     "egzersizde-agri.html": ["agriyi-anlamak.html", "asil-tendinopatisi.html", "diz-kireclenmesi.html", "agri-gunlugu.html"],
     "agriyi-anlamak.html": ["egzersizde-agri.html", "bel-agrisi.html", "fibromiyalji.html"],
@@ -1326,7 +1344,7 @@ page("donuk-omuz.html", "Donuk Omuz", "Donuk omuz (adeziv kapsülit) nedir, kiml
      faq_items=OMUZ_FAQ)
 
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "neck_part.py"), encoding="utf-8").read())
-for _p in ("lowback_part.py", "knee_part.py", "stroke_part.py", "heel_part.py", "shoulder_part.py", "cts_part.py", "falls_part.py", "protez_part.py", "desk_part.py", "hip_part.py", "elbow_part.py", "osteo_part.py", "ankle_part.py", "self_part.py", "rehab_part.py", "cond2_part.py", "cond3_part.py", "cond4_part.py", "cond5_part.py", "cond6_part.py", "cond7_part.py", "cond8_part.py", "cond9_part.py", "cond10_part.py", "cond11_part.py", "cond12_part.py", "cond13_part.py", "cond14_part.py", "cond15_part.py", "cond16_part.py", "cond17_part.py", "cond18_part.py", "cond19_part.py", "cond20_part.py", "cond21_part.py", "cond22_part.py", "cond23_part.py", "cond24_part.py", "cond25_part.py", "cond26_part.py", "cond27_part.py", "cond28_part.py", "cond29_part.py", "cond30_part.py", "cond31_part.py", "cond32_part.py", "cond33_part.py", "cond34_part.py", "cond35_part.py", "cond36_part.py", "cond37_part.py", "cond38_part.py", "cond39_part.py", "cond40_part.py", "cond41_part.py", "cond42_part.py", "cond43_part.py", "cond44_part.py", "cond45_part.py", "cond46_part.py", "cond47_part.py", "cond48_part.py", "cond49_part.py", "cond50_part.py", "cond51_part.py", "cond52_part.py", "cond53_part.py", "cond54_part.py", "cond55_part.py", "cond56_part.py", "cond57_part.py", "cond58_part.py", "cond59_part.py", "cond60_part.py", "self2_part.py", "self3_part.py", "knee12_part.py", "mind_part.py", "kapi_part.py", "self4_part.py", "self5_part.py", "self6_part.py", "self7_part.py", "self8_part.py", "self9_part.py", "self10_part.py", "self11_part.py", "self12_part.py", "cond61_part.py", "cond62_part.py", "cond63_part.py", "self13_part.py", "cond64_part.py", "cond65_part.py", "cond66_part.py", "cond67_part.py", "cond68_part.py", "cond69_part.py", "self14_part.py", "cond70_part.py", "cond71_part.py", "cond72_part.py", "self15_part.py", "cond73_part.py", "canta_part.py", "cond74_part.py", "agac_part.py", "cond75_part.py", "self16_part.py", "cond76_part.py", "cond77_part.py", "cond78_part.py", "cond79_part.py", "self17_part.py", "cond80_part.py", "cond81_part.py", "self18_part.py", "cond82_part.py", "cond83_part.py", "cond84_part.py", "self19_part.py", "cond85_part.py", "cond86_part.py", "cond87_part.py", "self20_part.py", "cond88_part.py", "cond89_part.py", "cond90_part.py", "self21_part.py", "robot_part.py", "nobel_part.py"):
+for _p in ("lowback_part.py", "knee_part.py", "stroke_part.py", "heel_part.py", "shoulder_part.py", "cts_part.py", "falls_part.py", "protez_part.py", "desk_part.py", "hip_part.py", "elbow_part.py", "osteo_part.py", "ankle_part.py", "self_part.py", "rehab_part.py", "cond2_part.py", "cond3_part.py", "cond4_part.py", "cond5_part.py", "cond6_part.py", "cond7_part.py", "cond8_part.py", "cond9_part.py", "cond10_part.py", "cond11_part.py", "cond12_part.py", "cond13_part.py", "cond14_part.py", "cond15_part.py", "cond16_part.py", "cond17_part.py", "cond18_part.py", "cond19_part.py", "cond20_part.py", "cond21_part.py", "cond22_part.py", "cond23_part.py", "cond24_part.py", "cond25_part.py", "cond26_part.py", "cond27_part.py", "cond28_part.py", "cond29_part.py", "cond30_part.py", "cond31_part.py", "cond32_part.py", "cond33_part.py", "cond34_part.py", "cond35_part.py", "cond36_part.py", "cond37_part.py", "cond38_part.py", "cond39_part.py", "cond40_part.py", "cond41_part.py", "cond42_part.py", "cond43_part.py", "cond44_part.py", "cond45_part.py", "cond46_part.py", "cond47_part.py", "cond48_part.py", "cond49_part.py", "cond50_part.py", "cond51_part.py", "cond52_part.py", "cond53_part.py", "cond54_part.py", "cond55_part.py", "cond56_part.py", "cond57_part.py", "cond58_part.py", "cond59_part.py", "cond60_part.py", "self2_part.py", "self3_part.py", "knee12_part.py", "mind_part.py", "kapi_part.py", "self4_part.py", "self5_part.py", "self6_part.py", "self7_part.py", "self8_part.py", "self9_part.py", "self10_part.py", "self11_part.py", "self12_part.py", "cond61_part.py", "cond62_part.py", "cond63_part.py", "self13_part.py", "cond64_part.py", "cond65_part.py", "cond66_part.py", "cond67_part.py", "cond68_part.py", "cond69_part.py", "self14_part.py", "cond70_part.py", "cond71_part.py", "cond72_part.py", "self15_part.py", "cond73_part.py", "canta_part.py", "cond74_part.py", "agac_part.py", "cond75_part.py", "self16_part.py", "cond76_part.py", "cond77_part.py", "cond78_part.py", "cond79_part.py", "self17_part.py", "cond80_part.py", "cond81_part.py", "self18_part.py", "cond82_part.py", "cond83_part.py", "cond84_part.py", "self19_part.py", "cond85_part.py", "cond86_part.py", "cond87_part.py", "self20_part.py", "cond88_part.py", "cond89_part.py", "cond90_part.py", "self21_part.py", "yp_common.py", "yp1_part.py", "yp2_part.py", "yp3_part.py", "yp4_part.py", "yp5_part.py", "yp6_part.py", "yp7_part.py", "yp9_part.py", "yp8_part.py", "yp_kart.py", "robot_part.py", "nobel_part.py"):
     exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), _p), encoding="utf-8").read())
 
 # ------------------------------------------------------------------ YENİLİKLER
@@ -2966,6 +2984,24 @@ TH_KAPI = """<svg viewBox="0 0 320 150" aria-hidden="true"><circle cx="160" cy="
 C_KAPI = KC("uc-kapi.html", TH_KAPI, "Kendine iyi bak", "Üç Kapı: beden, nefes, zihin", "Duyguya üç yoldan yaklaşın: hareket, nefes ve bir isim. 6 dakikalık sesli seans, Freud’dan beyin araştırmalarına kanıt pusulası ve ustalardan öğrendiklerimiz.")
 TH_GC = '''<svg viewBox="0 0 320 150" aria-hidden="true"><path d="M60 140 H260" stroke="rgba(236,229,207,.3)" stroke-width="3" stroke-linecap="round"/><circle cx="138" cy="34" r="12" fill="#8fa476"/><path d="M138 48 C134 66 133 86 136 104 M136 104 L128 138 M136 104 L148 138 M137 60 L128 84 L133 104" fill="none" stroke="#8fa476" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="146" y="48" width="50" height="62" rx="13" fill="rgba(216,178,94,.06)" stroke="#d8b25e" stroke-width="2.5" stroke-dasharray="6 5"/><g fill="rgba(236,229,207,.6)"><ellipse cx="160" cy="64" rx="6" ry="4.6"/><ellipse cx="176" cy="63" rx="6" ry="4.6"/><ellipse cx="168" cy="77" rx="6" ry="4.6"/><ellipse cx="156" cy="90" rx="6" ry="4.6"/><ellipse cx="182" cy="88" rx="6" ry="4.6"/></g><ellipse cx="214" cy="40" rx="6" ry="4.6" fill="rgba(236,229,207,.38)"/><ellipse cx="232" cy="22" rx="5" ry="3.8" fill="rgba(236,229,207,.22)"/></svg>'''
 C_GC = KC("gorunmez-canta.html", TH_GC, "Kendine iyi bak", "Görünmez Çanta: boyun, bel ve stres", "Stresin yükü boynunuzda mı, belinizde mi? Gerginlik haritası, 6 dakikalık sesli seans, her gün bir taş ve bir bilim kartı.")
+TH_OP = '''<svg viewBox="0 0 320 150" aria-hidden="true"><path d="M30 138 H290" stroke="#ece5cf" stroke-opacity=".3" stroke-width="3" stroke-linecap="round"/><circle cx="160" cy="22" r="12" fill="#8fa476"/><path d="M160 40 V84 M136 46 H184 M136 46 L126 88 M184 46 L194 88 M150 86 L146 136 M170 86 L174 108" fill="none" stroke="#8fa476" stroke-linecap="round" stroke-linejoin="round" stroke-width="9"/><path d="M143 58 H177 M143 74 H177" fill="none" stroke="#e2ab47" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/><path d="M174 108 V130 H190" fill="none" stroke="#e2ab47" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/><path d="M148 36 H172" fill="none" stroke="#e2ab47" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/></svg>'''
+C_OP = KC("ortez-protez.html", TH_OP, "Ortez ve protez", "Destek atlası: ortez ve protez", "Boyunluktan yürüme cihazına, korseden proteze: ne işe yarar, ne zaman gerekir, nelere dikkat edilir?")
+TH_TB = '''<svg viewBox="0 0 320 150" aria-hidden="true"><path d="M96 126 C78 126 74 108 84 92 C94 76 92 58 96 40 C100 20 132 20 134 44 C136 64 120 80 122 100 C124 118 112 126 96 126 Z" fill="rgba(143,164,118,.3)" stroke="#8fa476" stroke-width="5"/><g fill="#e2ab47"><circle cx="100" cy="108" r="13" fill-opacity=".8"/><circle cx="112" cy="46" r="13" fill-opacity=".7"/></g><path d="M170 112 C190 112 196 78 222 82 C246 86 262 104 288 102 L288 114 C262 118 190 122 170 120 Z" fill="rgba(226,171,71,.35)" stroke="#e2ab47" stroke-width="4" stroke-linejoin="round"/></svg>'''
+C_TB = KC("kisiye-ozel-tabanlik.html", TH_TB, "Ortez ve protez", "Kişiye özel tabanlık", "Kime gerçekten yarar, hazır tabanlıktan farkı var mı, nasıl yapılır? Basınç haritasında deneyin.")
+TH_KZ = '''<svg viewBox="0 0 320 150" aria-hidden="true"><path d="M30 138 H290" stroke="#ece5cf" stroke-opacity=".3" stroke-width="3" stroke-linecap="round"/><path d="M64 134 L92 104 L84 74 L112 48 L158 40 L206 26" fill="none" stroke="#8fa476" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/><g fill="#e2ab47"><circle cx="64" cy="134" r="8"/><circle cx="92" cy="104" r="8"/><circle cx="84" cy="74" r="8"/><circle cx="112" cy="48" r="8"/><circle cx="158" cy="40" r="8"/><circle cx="206" cy="26" r="8"/></g><path d="M222 20 L262 8" fill="none" stroke="#e2ab47" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" stroke-dasharray="4 7"/></svg>'''
+C_KZ = KC("kinetik-zincir.html", TH_KZ, "Postür ve core", "Kinetik zincir ve egzersiz türleri", "Açık ve kapalı zincir, fonksiyonel egzersiz, aerobik, kalistenik: ne demek, ne işe yarar?")
+TH_CO = '''<svg viewBox="0 0 320 150" aria-hidden="true"><ellipse cx="160" cy="34" rx="52" ry="13" fill="none" stroke="#e2ab47" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/><ellipse cx="160" cy="118" rx="52" ry="13" fill="none" stroke="#e2ab47" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/><path d="M108 34 C98 62 98 90 108 118 M212 34 C222 62 222 90 212 118" fill="none" stroke="#8fa476" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/><path d="M160 46 V106" stroke="#ece5cf" stroke-opacity=".8" stroke-width="9" stroke-dasharray="8 5"/><circle cx="160" cy="76" r="26" fill="rgba(226,171,71,.25)"/></svg>'''
+C_CO = KC("core-bolgesi.html", TH_CO, "Postür ve core", "Core bölgesi: gövdenin çekirdeği", "Core nedir, kelime nereden gelir, kol kalkmadan önce karın gerçekten kasılıyor mu? Egzersizleriyle.")
+TH_PO = '''<svg viewBox="0 0 320 150" aria-hidden="true"><path d="M30 138 H290" stroke="#ece5cf" stroke-opacity=".3" stroke-width="3" stroke-linecap="round"/><path d="M160 12 V138" fill="none" stroke="#e2ab47" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" stroke-dasharray="3 8"/><circle cx="166" cy="26" r="13" fill="#8fa476"/><path d="M162 42 C148 56 152 70 160 82 C166 92 158 98 156 104 L160 136 H176 M162 50 L170 78 L176 98" fill="none" stroke="#8fa476" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/></svg>'''
+C_PO = KC("postur.html", TH_PO, "Postür ve core", "Duruş atölyesi", "Baş, sırt ve bel ayarlarıyla oynayın, yükün nereye kaydığını görün. Duruşu güçlendiren altı hareket.")
+TH_GA = '''<svg viewBox="0 0 320 150" aria-hidden="true"><path d="M30 138 H290" stroke="#ece5cf" stroke-opacity=".3" stroke-width="3" stroke-linecap="round"/><g transform="translate(112 0)" fill="none" stroke="#8fa476" stroke-opacity="0.9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><circle cx="4" cy="24" r="9" fill="#8fa476" fill-opacity="0.9" stroke="none"/><path d="M2 38 L0 78 L20 106 L30 134 L42 131 M0 78 L-8 108 L-28 128 L-20 136 M2 46 L-14 66 L-8 82 M2 46 L20 62 L32 60"/></g><path d="M176 40 H292 M176 72 H292 M176 104 H292" stroke="#ece5cf" stroke-opacity=".25" stroke-width="2"/><path d="M178 60 C196 30 208 30 222 58 S252 92 290 44" fill="none" stroke="#e2ab47" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/><path d="M178 100 C200 100 206 62 226 66 S262 116 290 92" fill="none" stroke="#8fa476" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/></svg>'''
+C_GA = KC("yuruyus-analizi.html", TH_GA, "Yürüyüş", "Kişiye özel yürüyüş analizi", "Nedir, nasıl yapılır, beş çeşidi neyi ölçer? Kanıt nerede güçlü, nerede satış cümlesi?")
+TH_HW = '''<svg viewBox="0 0 320 150" aria-hidden="true"><path d="M30 138 H290" stroke="#ece5cf" stroke-opacity=".3" stroke-width="3" stroke-linecap="round"/><g transform="translate(128 0)" fill="none" stroke="#8fa476" stroke-opacity="1" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><circle cx="4" cy="24" r="9" fill="#8fa476" fill-opacity="1" stroke="none"/><path d="M2 38 L0 78 L20 106 L30 134 L42 131 M0 78 L-8 108 L-28 128 L-20 136 M2 46 L-14 66 L-8 82 M2 46 L20 62 L32 60"/></g><path d="M168 64 H204 L212 136 M172 64 L166 136 M168 98 H208" fill="none" stroke="#e2ab47" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/></svg>'''
+C_HW = KC("hastayi-yurutmek.html", TH_HW, "Yürüyüş", "Bir hastayı nasıl yürütürüz?", "Korse, yürüteç, baston: hepsi bir destek. Denge laboratuvarında açıp kapatın, farkı görün.")
+TH_WHY = '''<svg viewBox="0 0 320 150" aria-hidden="true"><path d="M30 138 H290" stroke="#ece5cf" stroke-opacity=".3" stroke-width="3" stroke-linecap="round"/><g transform="translate(160 0)" fill="none" stroke="#8fa476" stroke-opacity="1" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><circle cx="4" cy="24" r="9" fill="#8fa476" fill-opacity="1" stroke="none"/><path d="M2 38 L0 78 L20 106 L30 134 L42 131 M0 78 L-8 108 L-28 128 L-20 136 M2 46 L-14 66 L-8 82 M2 46 L20 62 L32 60"/></g><circle cx="160" cy="75" r="60" fill="none" stroke="#e2ab47" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" stroke-dasharray="3 9"/><g fill="#e2ab47"><circle cx="106" cy="50" r="7"/><circle cx="216" cy="54" r="7"/><circle cx="102" cy="98" r="7"/><circle cx="218" cy="100" r="7"/><circle cx="160" cy="58" r="6"/></g></svg>'''
+C_WHY = KC("yurumek-neden-onemli.html", TH_WHY, "Yürüyüş", "Yürümek vücutta neyi değiştirir?", "Kalpten bağırsağa, beyinden lenfe on uzmanlık alanı ve her birinin arkasındaki araştırma.")
+TH_GF = '''<svg viewBox="0 0 320 150" aria-hidden="true"><path d="M30 138 H290" stroke="#ece5cf" stroke-opacity=".3" stroke-width="3" stroke-linecap="round"/><g transform="translate(74 0)" fill="none" stroke="#e2ab47" stroke-opacity="0.25" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="4" cy="24" r="9" fill="#e2ab47" fill-opacity="0.25" stroke="none"/><path d="M2 38 L0 78 L20 106 L30 134 L42 131 M0 78 L-8 108 L-28 128 L-20 136 M2 46 L-14 66 L-8 82 M2 46 L20 62 L32 60"/></g><g transform="translate(116 0)" fill="none" stroke="#e2ab47" stroke-opacity="0.45" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="4" cy="24" r="9" fill="#e2ab47" fill-opacity="0.45" stroke="none"/><path d="M2 38 L0 78 L20 106 L30 134 L42 131 M0 78 L-8 108 L-28 128 L-20 136 M2 46 L-14 66 L-8 82 M2 46 L20 62 L32 60"/></g><g transform="translate(158 0)" fill="none" stroke="#e2ab47" stroke-opacity="0.7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="4" cy="24" r="9" fill="#e2ab47" fill-opacity="0.7" stroke="none"/><path d="M2 38 L0 78 L20 106 L30 134 L42 131 M0 78 L-8 108 L-28 128 L-20 136 M2 46 L-14 66 L-8 82 M2 46 L20 62 L32 60"/></g><g transform="translate(216 0)" fill="none" stroke="#8fa476" stroke-opacity="1" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><circle cx="4" cy="24" r="9" fill="#8fa476" fill-opacity="1" stroke="none"/><path d="M2 38 L0 78 L20 106 L30 134 L42 131 M0 78 L-8 108 L-28 128 L-20 136 M2 46 L-14 66 L-8 82 M2 46 L20 62 L32 60"/></g></svg>'''
+C_GF = KC("yuruyus-fazlari.html", TH_GF, "Yürüyüş", "Bir adımın sekiz fazı", "Figürü yürütün, durdurun, içine bakın: hangi anda hangi kas çalışır, ağırlık merkezi nasıl ilerler?")
 TH_BST = '''<svg viewBox="0 0 320 150" aria-hidden="true"><path d="M40 136 H280" stroke="#ece5cf" stroke-opacity=".3" stroke-width="4" stroke-linecap="round"/><circle cx="132" cy="22" r="12" fill="#8fa476"/><path d="M132 38 V82 M132 82 L116 132 M132 82 L150 132 M132 44 L156 62 L168 80" fill="none" stroke="#8fa476" stroke-linecap="round" stroke-linejoin="round" stroke-width="9"/><path d="M156 82 H180 M170 82 V130" fill="none" stroke="#e2ab47" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/><path d="M200 82 H218 M200 134 H218 M209 88 V128 M204 93 L209 87 L214 93 M204 123 L209 129 L214 123" fill="none" stroke="#ece5cf" stroke-opacity=".7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>'''
 C_BST = KC("baston-yurutec-ayari.html", TH_BST, "Kendine iyi bak", "Baston ve yürüteç ayarı", "Boyu doğru mu, hangi elde tutulur, merdivende önce hangi bacak? İki ölçüyle ayarlayın.")
 TH_ARM = '''<svg viewBox="0 0 320 150" aria-hidden="true"><path d="M70 126 L150 112 L196 40" fill="none" stroke="#8fa476" stroke-linecap="round" stroke-linejoin="round" stroke-width="20"/><path d="M104 108 C116 88 138 86 148 100" fill="none" stroke="#8fa476" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/><path d="M172 26 L224 58" stroke="#e2ab47" stroke-width="7" stroke-linecap="round"/><path d="M166 34 L178 16 M218 68 L230 48" stroke="#e2ab47" stroke-width="13" stroke-linecap="round"/><path d="M222 118 C250 104 258 82 248 62 M238 68 L247 60 L254 71" fill="none" stroke="#ece5cf" stroke-opacity=".7" stroke-width="4" stroke-dasharray="7 6" stroke-linecap="round"/></svg>'''
@@ -3056,8 +3092,19 @@ def region_filter():
             '</div>')
 REHAB = [C_FALLS, C_PROSTH, C_STROKE, C_SCI, C_GBS, C_HIPFX, C_AMP, C_PARK, C_DEM, C_MS, C_ONCO, C_LYMPH, C_COPD, C_AST, C_CARDIAC, C_PAD, C_HF, C_BH, C_DIA, C_ICU, C_HT, C_LCOV, C_GLP]
 SELF = [C_KNEE12, C_GC, C_BST, C_HP, C_EG, C_ARM, C_AB, C_TK, C_KT, C_YOL, C_KIS, C_MINDEX, C_MOOD, C_PMR, C_BA, C_KAPI, C_DOST, C_SRT, C_BAL, C_B4, C_CST, C_YH, C_AD, C_AW, C_TUG, C_FR, C_GETUP, C_PULSE, C_TG, C_WHTR, C_WALLSIT, C_PFT, C_SNACK, C_GD, C_YY, C_DB, C_ISN, C_TEMPO, C_MOLA, C_PAINU, C_PAINX, C_AG, C_SIGH, C_NATURE, C_SOCIAL, C_MORNING, C_MOVE, C_AH, C_SIT, C_SLEEP, C_STRES, C_DESK]
+YUR = [C_GF, C_WHY, C_HW, C_GA]
+YUR_R = [C_TEMPO, C_AH, C_YY, C_YH, C_TUG, C_BST, C_KIS]
+POS = [C_PO, C_CO, C_KZ]
+POS_R = [C_KY, C_BD, C_SCOLIOSIS, C_DESK, C_MOLA, C_BACK]
+ORT = [C_OP, C_TB]
+ORT_R = [C_AMP, C_DZ, C_FLAT, C_HEEL, C_CTS, C_DE]
 def _kc_info(c):
     return _re.search(r'href="([^"]+)"', c).group(1), _re.search(r"<h3>(.*?)</h3>", c).group(1)
+def yp_cat(i, name, new, rel, text, more):
+    """Büyük kategori bloğu (yürüyüş, postür, ortez): geniş kartlar + ilgili rehber hapları."""
+    big = "".join('<a class="yb" href="' + _kc_info(c)[0] + '">' + _re.search(r"<svg.*?</svg>", c, _re.S).group(0) + "<span><h3>" + _kc_info(c)[1] + "</h3><p>" + _re.search(r"<p>(.*?)</p>", c, _re.S).group(1) + "</p></span></a>" for c in new)
+    pills = "".join(f'<a href="{h}">{PILL[h]}</a>' for h, _ in map(_kc_info, rel))
+    return f'<div class="cat ypc" id="{i}">\n        <h2>{name}</h2>\n        <p>{text}</p>\n        <div class="ybs">{big}</div>\n        <div class="ybp"><span>{more}</span>{pills}</div>\n      </div>'
 def agr_cards():
     """Kartlar + (liste görünümünde görünen) bölge başlıkları. Kart ilk bölge etiketinin başlığı altında durur."""
     names = dict(REGIONS); out = []; last = None
@@ -3126,6 +3173,15 @@ PULSE_JS = """<script>
 </script>
 """
 PILL = {
+    "ortez-protez.html": "Ortez ve protez atlası",
+    "kisiye-ozel-tabanlik.html": "Kişiye özel tabanlık",
+    "kinetik-zincir.html": "Kinetik zincir",
+    "core-bolgesi.html": "Core bölgesi",
+    "postur.html": "Duruş atölyesi",
+    "yuruyus-analizi.html": "Yürüyüş analizi",
+    "hastayi-yurutmek.html": "Hastayı yürütmek",
+    "yurumek-neden-onemli.html": "Yürümenin faydaları",
+    "yuruyus-fazlari.html": "Yürüyüşün fazları",
     "baston-yurutec-ayari.html": "Baston ayarı",
     "kol-bukme-testi.html": "Kol bükme testi",
     "ampute-rehabilitasyonu.html": "Bacak ampütasyonu",
@@ -3361,6 +3417,25 @@ HUB_CSS = HOME_CSS + """
     font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--foil)}
   .hub[data-view="list"] .kose > .grp:first-child{margin-top:2px}
 """
+HUB_CSS += """
+  .ybs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .yb{display:grid;grid-template-columns:42% minmax(0,1fr);border:1px solid var(--line-strong);border-radius:18px;overflow:hidden;text-decoration:none;color:var(--ink);background:var(--ground-2);transition:transform .25s ease,box-shadow .25s ease,border-color .25s}
+  .yb svg{width:100%;height:100%;min-height:150px;display:block;background:radial-gradient(90% 110% at 50% 100%,rgba(226,171,71,.2),transparent 70%),#182316}
+  .yb span{padding:18px;display:block}
+  .yb h3{font-size:22px;line-height:1.2;margin:0 0 6px}
+  .yb p{margin:0;font-size:15px;line-height:1.5;color:var(--ink-soft)}
+  .yb:hover{transform:translateY(-3px);border-color:var(--gold);box-shadow:0 16px 36px rgba(0,0,0,.3)}
+  .yb:hover h3{color:var(--foil)}
+  .ypc .yb:first-child:nth-last-child(odd){grid-column:1/-1}
+  .ybp{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px}
+  .ybp span{font-size:13px;color:var(--muted);margin-right:4px}
+  .ybp a{border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px;text-decoration:none;color:var(--ink-soft)}
+  .ybp a:hover{color:var(--ink);border-color:var(--gold)}
+  .tabs-s .ts,.tabs-s small{display:none}
+  @media (max-width:760px){.ybs{grid-template-columns:minmax(0,1fr)}.yb{grid-template-columns:112px minmax(0,1fr)}.yb span{padding:14px}.yb h3{font-size:19px}.yb p{font-size:14px;line-height:1.45}.yb svg{min-height:104px}}
+  @media (min-width:1200px){.tabs-s a{padding:7px 9px;font-size:13.5px}}
+  @media (max-width:1199px){.tabs-s{display:flex;flex-wrap:wrap;gap:5px}.tabs-s a{flex:1 1 auto;justify-content:center;padding:7px 9px;font-size:12.5px}.tabs-s small{display:none}.tabs-s .tl{display:none}.tabs-s .ts{display:inline}.tabs-s a:last-child{margin-right:0}}
+"""
 HUB_BODY = f"""<header class="page">
   <div class="wrap">
     <a class="back" href="index.html">{BACK}Ana sayfa</a>
@@ -3374,10 +3449,13 @@ HUB_BODY = f"""<header class="page">
 <nav class="tabs" id="tabs" aria-label="Kategoriler">
   <div class="wrap">
     <div class="tabs-s">
-      <a href="#agrilar"><span>Ağrılar ve hastalıklar</span><small>{len(AGR)}</small></a>
-      <a href="#rehabilitasyon"><span>Evde rehabilitasyon</span><small>{len(REHAB)}</small></a>
-      <a href="#kendine-iyi-bak"><span>Kendine iyi bak</span><small>{len(SELF)}</small></a>
-      <a href="#tipta-yenilikler"><span>Bilim gündemi</span><small>{len(NEWS)}</small></a>
+      <a href="#agrilar"><span class="tl">Ağrılar ve hastalıklar</span><span class="ts" aria-hidden="true">Hastalıklar</span><small>{len(AGR)}</small></a>
+      <a href="#rehabilitasyon"><span class="tl">Evde rehabilitasyon</span><span class="ts" aria-hidden="true">Rehabilitasyon</span><small>{len(REHAB)}</small></a>
+      <a href="#yuruyus"><span class="tl">Yürüyüş</span><span class="ts" aria-hidden="true">Yürüyüş</span><small>{len(YUR) + len(YUR_R)}</small></a>
+      <a href="#postur-core"><span class="tl">Postür ve core</span><span class="ts" aria-hidden="true">Postür, core</span><small>{len(POS) + len(POS_R)}</small></a>
+      <a href="#ortez-protez"><span class="tl">Ortez ve protez</span><span class="ts" aria-hidden="true">Ortez, protez</span><small>{len(ORT) + len(ORT_R)}</small></a>
+      <a href="#kendine-iyi-bak"><span class="tl">Kendine iyi bak</span><span class="ts" aria-hidden="true">Kendine iyi bak</span><small>{len(SELF)}</small></a>
+      <a href="#tipta-yenilikler"><span class="tl">Bilim gündemi</span><span class="ts" aria-hidden="true">Bilim</span><small>{len(NEWS)}</small></a>
     </div>
     <div class="view" role="group" aria-label="Görünüm">
       <button type="button" data-v="list" aria-pressed="true" aria-label="Liste görünümü"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg></button>
@@ -3408,6 +3486,9 @@ HUB_BODY = f"""<header class="page">
           {REHAB_CARDS}
         </div>
       </div>
+      {yp_cat("yuruyus", "Yürüyüş", YUR, YUR_R, "Adımın içini gösteren canlandırmalar, yürümenin vücuda etkisi, bir hastayı güvenle yürütmek ve kişiye özel analiz.", "Yürüyüşle ilgili testler ve araçlar")}
+      {yp_cat("postur-core", "Postür ve core", POS, POS_R, "Duruş, gövdenin çekirdeği ve gücün yerden ele yolculuğu: ne demek, neye yarar, evde nasıl çalışılır?", "Duruşla ilgili rehberler")}
+      {yp_cat("ortez-protez", "Ortez ve protez", ORT, ORT_R, "Korseden proteze 53 desteğin özgün çizimli atlası, kişiye özel tabanlık ve güvenilir yeri tanımanın yolları. Marka adı yok.", "Desteklerin geçtiği rehberler")}
       <div class="cat" id="kendine-iyi-bak">
         <h2>Kendine iyi bak</h2>
         <p>Günlük hayatta kendinize iyi bakmanız için bilimsel kanıta dayanan pratik yöntemler: kendinizi test edebileceğiniz, zamanlayıcıyla birlikte uygulayabileceğiniz ve takip edebileceğiniz küçük araçlarla.</p>

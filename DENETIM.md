@@ -28,6 +28,15 @@ randevu/appointment, eczacı/pharmacist, tel: bağlantısı, "eklem esnekliği",
 ## Sayfa durumu (öncelik sırasıyla; 1 = yüksek risk / çok okunan / çocuk / ilaç geçen)
 | Öncelik | Sayfa | Başlık | Tür | Durum | Tarih | Bulgu (Y/O/D) | Not |
 |---|---|---|---|---|---|---|---|
+| 1 | ortez-protez.html | Destek atlası: ortez ve protez | rehber | denetlenmedi | | | Yeni, 30 Aralık 2026; 53 desteğin 'ne zaman/dikkat' cümleleri; Türkiye yönetmeliği 2011 metninden, güncelliği kontrol edilmeli |
+| 1 | hastayi-yurutmek.html | Bir hastayı nasıl yürütürüz? | rehber | denetlenmedi | | | Yeni, 30 Aralık 2026; yürütme basamakları ve tutuş önerisi klinik uygulama; klinik gözlem kutusu var |
+| 1 | kisiye-ozel-tabanlik.html | Kişiye özel tabanlık | rehber | denetlenmedi | | | Yeni, 30 Aralık 2026; NG226 sayfası açılamadı, cümle NCBI kopyasından |
+| 1 | yuruyus-analizi.html | Kişiye özel yürüyüş analizi | rehber | denetlenmedi | | | Yeni, 30 Aralık 2026; evde video çekimi önerileri klinik uygulama |
+| 1 | yurumek-neden-onemli.html | Yürümek vücutta neyi değiştirir? | rehber | denetlenmedi | | | Yeni, 30 Aralık 2026; on araştırma sayısı |
+| 1 | yuruyus-fazlari.html | Bir adımın sekiz fazı | rehber | denetlenmedi | | | Yeni, 30 Aralık 2026; faz yüzdeleri |
+| 1 | core-bolgesi.html | Core bölgesi | rehber | denetlenmedi | | | Yeni, 30 Aralık 2026; egzersiz dozları |
+| 1 | postur.html | Duruş atölyesi | rehber | denetlenmedi | | | Yeni, 30 Aralık 2026; egzersiz dozları |
+| 1 | kinetik-zincir.html | Kinetik zincir ve egzersiz türleri | rehber | denetlenmedi | | | Yeni, 30 Aralık 2026; kelime kökenleri, tenis servisi sayıları |
 | 1 | skolyoz.html | Skolyoz | Hastalık rehberi | tamamlandı | 28 Ekim 2026 | A: 2/6/12, B: 1/9/14 | tümü düzeltildi (tur32–33); 2 madde açık, aşağıda |
 | 1 | bel-fitigi.html | Bel fıtığı ve siyatik | Hastalık rehberi | tamamlandı | 29 Ekim 2026 | 0/4/9 | 6 düzeltme (tur36); 3 soru, aşağıda |
 | 1 | bel-agrisi.html | Bel ağrısı | Hastalık rehberi | tamamlandı | 29 Ekim 2026 | 1/3/7 | 9 düzeltme (tur36; NICE Temmuz 2026 BDT önerisini kaldırmış); 3 soru ; 30 Ekim: genişletildi + yayın öncesi bağımsız denetim (24 bulgu; 1 yüksek) düzeltildi, tur38 |
