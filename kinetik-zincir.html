@@ -377,9 +377,10 @@
   .lab .co-w{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:12px 14px 14px}
   .lab .co-w button{border-radius:12px;padding:11px 6px}
   @media (max-width:640px){.lab .co-w{grid-template-columns:repeat(2,minmax(0,1fr))}}
-  .co-seq{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:12px 14px 0;font-size:14px}
+  .co-seq{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:12px 14px;font-size:14px}
   .co-seq span{padding:10px 8px;border-radius:12px;border:1px solid var(--line);text-align:center;color:var(--muted);transition:background .12s,color .12s,border-color .12s}
   .co-seq span.on{background:rgba(236,112,36,.28);border-color:#f0905a;color:var(--ink)}
+  .co-seq small{display:block;font-size:12.5px;opacity:.8;margin-top:2px}
   #cop,#co2p{margin-top:14px}
   .pan p.x{color:var(--ink-soft);margin:0 0 8px;font-size:16.5px;max-width:75ch}
   .ety{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:6px 0 18px;font-family:var(--display);font-size:clamp(24px,4.6vw,40px);line-height:1.1}
@@ -390,6 +391,14 @@
   .kz-seq span{padding:10px 6px;border-radius:12px;border:1px solid var(--line);text-align:center;color:var(--muted);transition:background .15s,color .15s,border-color .15s}
   .kz-seq span.on{background:rgba(226,171,71,.3);border-color:var(--gold);color:var(--ink)}
   @media (max-width:640px){.kz-seq{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  .kz-seq.cut span:nth-child(3){border:1px dashed #f0683c;color:#f7b597;text-decoration:line-through;background:rgba(240,104,60,.12)}
+  .kz-seq.cut span:nth-child(4).on,.kz-seq.cut span:nth-child(5).on{background:rgba(236,70,40,.42);border-color:#f0683c}
+  .kz-m{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;padding:12px 16px 16px;font-size:13.5px;color:var(--ink-soft)}
+  .kz-m i{display:block;height:9px;border-radius:9px;background:rgba(236,229,207,.14);overflow:hidden;margin-top:6px}
+  .kz-m b{display:block;height:100%;border-radius:9px;background:var(--gold);transition:width .7s cubic-bezier(.2,.8,.2,1),background .5s}
+  .kz-m b.hot{background:#ec5330}
+  .kz-p{margin-top:14px}
+  #kz .seg{display:flex;flex-wrap:wrap;gap:6px}
   .kz-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
   @media (max-width:760px){.kz-two{grid-template-columns:1fr}}
   .kz-two .ex{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -499,8 +508,8 @@
   <section id="zincir">
     <div class="wrap">
 <h2>Zinciri izleyin</h2>
-<p class="soft">Işık, gücün ayaktan rakete yolculuğudur. Core'u devreden çıkarın, sonraki halkaların ne kadar zorlandığını görün.</p>
-<div class="lab" id="kz"><canvas role="img" aria-label="Tenis servisi atan figür; güç ayaktan rakete halka halka ilerler"></canvas><div class="kz-seq" aria-hidden="true"><span data-s="0">Ayak ve bacak</span><span data-s="1">Kalça</span><span data-s="2">Core</span><span data-s="3">Omuz</span><span data-s="4">Dirsek ve el</span><span data-s="5">Raket</span></div><div class="lab-bar"><button type="button" data-slow aria-pressed="true">Ağır çekim</button><button type="button" data-cut aria-pressed="false">Core'u devreden çıkar</button></div></div><p class="lab-n">Şematik canlandırmadır.</p>
+<p class="soft">Işık, gücün ayaktan rakete yolculuğudur. Core'u devre dışı bırakın: zincir nerede kopuyor, yük nereye biniyor?</p>
+<div class="lab" id="kz"><canvas role="img" aria-label="Tenis servisi atan figür; güç ayaktan rakete halka halka ilerler"></canvas><div class="kz-seq" aria-hidden="true"><span data-s="0">Ayak ve bacak</span><span data-s="1">Kalça</span><span data-s="2">Core</span><span data-s="3">Omuz</span><span data-s="4">Dirsek ve el</span><span data-s="5">Raket</span></div><div class="kz-m" aria-hidden="true"><div>Rakete ulaşan güç<i><b data-m="p" style="width:92%"></b></i></div><div>Omuz ve dirseğe binen yük<i><b data-m="l" style="width:34%"></b></i></div></div><div class="lab-bar"><div class="seg" role="group" aria-label="Core"><button type="button" data-cut="0" aria-pressed="true">Core devrede</button><button type="button" data-cut="1" aria-pressed="false">Core devre dışı</button></div><span class="sp"></span><button type="button" data-slow aria-pressed="true">Ağır çekim</button></div></div><div class="kz-p" aria-live="polite"><div class="pan" data-c="0"><h3>Güç kesintisiz akıyor</h3><p class="x">Bacakta üretilen güç gövdeden geçip omuza ulaşıyor. Omuz yalnızca son itişi ekliyor, top hızla gidiyor.</p></div><div class="pan" data-c="1" hidden><h3>Zincir gövdede kopuyor</h3><p class="x">Bacağın gücü belde dağılıyor, yukarı çok azı geçiyor. Açığı omuz ve dirsek kapatmaya çalışıyor: kırmızı yanan yerler onlar. Top da yavaşlıyor.</p></div></div><p class="lab-n">Şematik canlandırmadır; göstergeler ölçüm değildir.</p>
     </div>
   </section>
   <section>
@@ -786,13 +795,13 @@ var G = (function(){
 })();
 
 
-  var box = document.getElementById('kz'), cv = box.querySelector('canvas'), sq = box.querySelectorAll('[data-s]'), t = G.still ? .56 : .05, slow = true, cut = 0, CU = 0;
+  var box = document.getElementById('kz'), cv = box.querySelector('canvas'), sq = box.querySelectorAll('[data-s]'), t = G.still ? .56 : .05, slow = true, cut = 0, CU = 0, sd = []; for (var si = 0; si < 40; si++) sd.push([Math.random(), Math.random(), Math.random()]);
   function key(T, x){ var i = 0; while (i < T.length - 2 && T[i + 1][0] <= x) i++; var a = T[i], b = T[i + 1], p = T[Math.max(0, i - 1)], q = T[Math.min(T.length - 1, i + 2)], h = b[0] - a[0], k = (x - a[0]) / h, m0 = i ? (b[1] - p[1]) / (b[0] - p[0]) * h : 0, m1 = i < T.length - 2 ? (q[1] - a[1]) / (q[0] - a[0]) * h : 0, k2 = k * k, k3 = k2 * k; return (2 * k3 - 3 * k2 + 1) * a[1] + (k3 - 2 * k2 + k) * m0 + (-2 * k3 + 3 * k2) * b[1] + (k3 - k2) * m1; }
   var HZ = [[0, .525], [.18, .52], [.38, .462], [.5, .515], [.62, .565], [.74, .53], [.88, .505], [1, .525]], LE = [[0, 4], [.2, 0], [.4, -9], [.5, -6], [.62, 11], [.76, 30], [.88, 24], [1, 4]], LO = [[0, .3], [.4, 1.2], [.52, .9], [.64, .2], [1, .3]], KY = [[0, .25], [.4, .02], [.62, .2], [.78, .75], [1, .25]], HX = [[0, -.01], [.38, .0], [.62, .05], [.8, .08], [1, -.01]];
   var RA = [[0, 22], [.2, -30], [.38, -96], [.5, -128], [.56, -160], [.62, -190], [.7, -248], [.8, -312], [.9, -330], [1, -338]], RB = [[0, 96], [.2, -20], [.38, -172], [.5, -62], [.56, -112], [.62, -188], [.7, -262], [.8, -330], [1, -264]], RC = [[0, 110], [.2, -30], [.38, -208], [.5, -14], [.56, -74], [.62, -184], [.7, -290], [.8, -372], [1, -250]];
   var LA = [[0, 34], [.14, 60], [.28, 160], [.42, 168], [.54, 110], [.66, 40], [1, 34]], LB = [[0, 80], [.14, 84], [.28, 166], [.42, 172], [.54, 150], [.66, 120], [1, 80]], FR = [[0, 0], [.6, 0], [.68, .07], [.8, .13], [.9, .05], [1, 0]], JP = [[0, 0], [.52, 0], [.6, .035], [.68, .02], [.75, 0], [1, 0]];
   function fig(x){
-    var d = Math.PI / 180, j = Math.max(0, key(JP, x)), hz = key(HZ, x) + j * .4, hx = key(HX, x), p = G.P({lean: key(LE, x), kyph: Math.max(0, key(KY, x)), lord: key(LO, x), head: -.35 * G.smooth((x - .12) / .2) * (1 - G.smooth((x - .62) / .14))}), sp = G.spine(hx, hz + .018, p), sh = sp.pts[12];
+    var d = Math.PI / 180, j = Math.max(0, key(JP, x)), hz = key(HZ, x) + j * .4, hx = key(HX, x), p = G.P({lean: G.mix(key(LE, x), 5 + key(LE, x) * .25, CU), kyph: G.mix(Math.max(0, key(KY, x)), .5, .7 * CU), lord: G.mix(key(LO, x), .25, .85 * CU), head: -.35 * G.smooth((x - .12) / .2) * (1 - G.smooth((x - .62) / .14))}), sp = G.spine(hx, hz + .018, p), sh = sp.pts[12];
     var bk = Math.max(0, key(FR, x)), tip = G.smooth((x - .42) / .18) * (1 - G.smooth((x - .72) / .15)), near = {x: -.1 + bk * .5, z: .044 + bk * 1.1 + j + tip * .05, f: -(tip * .55 + bk * 5), toe: 0, on: 1}, far = {x: .13, z: .044 + j + tip * .03, f: -tip * .35, toe: 0, on: 1}; if (bk > .01) near.toe = near.f;
     function leg(q, dx){ var h = [hx + dx, hz]; return {h: h, k: G.knee(h[0], h[1], q.x, q.z), a: q}; } function ar(A, B, dx){ var e = [sh[0] + dx + .172 * Math.sin(A * d), sh[1] - .012 - .172 * Math.cos(A * d)]; return {e: e, w: [e[0] + .15 * Math.sin(B * d), e[1] - .15 * Math.cos(B * d)]}; }
     var o = {p: p, near: leg(near, -.012), far: leg(far, .012), sp: sp, sh: sh, hz: hz, an: ar(key(RA, x), key(RB, x), 0), af: ar(key(LA, x), key(LB, x), .02)}, r = key(RC, x) * d, h = o.an.w; o.rk = [h[0] + .3 * Math.sin(r), h[1] - .3 * Math.cos(r)]; o.r = r; return o;
@@ -802,21 +811,32 @@ var G = (function(){
     var f = G.fit(cv), c = f.c, w = f.w, h = f.h, gy = h - 22, K = Math.min((h - 34) / 1.58, w * .7), cx = w * .42, v = function(q){ return [cx + q[0] * K, gy - q[1] * K]; }, o = fig(t), i, n;
     c.clearRect(0, 0, w, h); var g = c.createLinearGradient(0, 0, w, 0); g.addColorStop(0, 'rgba(236,229,207,0)'); g.addColorStop(.5, 'rgba(236,229,207,.45)'); g.addColorStop(1, 'rgba(236,229,207,0)'); c.fillStyle = g; c.fillRect(0, gy, w, 1.5);
     // raketin izi
-    if (t > .44 && t < .86) { c.lineCap = 'round'; for (n = 1; n < 26; n++) { var a = t - n * .0085, b = a + .0085; if (a < .42) break; var p = v(fig(a).rk), q = v(fig(b).rk); c.strokeStyle = 'rgba(226,171,71,' + (.6 * (1 - n / 26)) * (1 - .5 * CU) + ')'; c.lineWidth = K * .03 * (1 - n / 30); c.beginPath(); c.moveTo(p[0], p[1]); c.lineTo(q[0], q[1]); c.stroke(); } }
+    if (t > .44 && t < .86) { c.lineCap = 'round'; for (n = 1; n < 26; n++) { var a = t - n * .0085, b = a + .0085; if (a < .42) break; var p = v(fig(a).rk), q = v(fig(b).rk); c.strokeStyle = 'rgba(226,171,71,' + (.6 * (1 - n / 26)) * (1 - .72 * CU) + ')'; c.lineWidth = K * .03 * (1 - n / 30) * (1 - .6 * CU); c.beginPath(); c.moveTo(p[0], p[1]); c.lineTo(q[0], q[1]); c.stroke(); } }
     c.save(); c.shadowColor = 'rgba(226,171,71,.3)'; c.shadowBlur = 24; c.fillStyle = '#4d5f45'; G.armD(c, v, o, o.af); G.side(c, v, o.far); c.fillStyle = '#8fa476'; G.side(c, v, o.near); G.torso(c, v, o); G.head(c, v, o); c.restore(); G.bones(c, v, o, K, 'rgba(240,234,214,.42)');
     // raket
     var W = o.an.w, r = o.r, hd = [W[0] + .235 * Math.sin(r), W[1] - .235 * Math.cos(r)], H = v(hd); G.line(c, v, W, [W[0] + .16 * Math.sin(r), W[1] - .16 * Math.cos(r)], K * .012, '#ece5cf'); c.save(); c.translate(H[0], H[1]); c.rotate(Math.PI - r); c.beginPath(); c.ellipse(0, 0, K * .05, K * .075, 0, 0, 7); c.strokeStyle = '#e2ab47'; c.lineWidth = K * .011; c.stroke(); c.clip(); c.strokeStyle = 'rgba(236,229,207,.4)'; c.lineWidth = 1; for (i = -4; i < 5; i++) { c.beginPath(); c.moveTo(i * K * .013, -K * .08); c.lineTo(i * K * .013, K * .08); c.moveTo(-K * .06, i * K * .018); c.lineTo(K * .06, i * K * .018); c.stroke(); } c.restore();
     c.fillStyle = '#a6b98d'; G.armD(c, v, o, o.an);
     // top
-    var B, ct = fig(.62), rel = fig(.27).af.w, hit = [ct.an.w[0] + .235 * Math.sin(ct.r) + .02, ct.an.w[1] - .235 * Math.cos(ct.r)]; if (t < .27) { var L = o.af; B = [L.w[0] + .03, L.w[1] + .04]; } else if (t < .62) { var z = (t - .27) / .35; B = [G.mix(rel[0] + .03, hit[0], z), G.mix(rel[1] + .04, hit[1], z) + .52 * z * (1 - z)]; } else { var z2 = (t - .62) * (9 - 3 * CU); B = [hit[0] + z2 * .95, hit[1] - z2 * .22 - z2 * z2 * .05]; } var bp = v(B); if (t > .62 && t < .85) for (i = 1; i < 8; i++) { c.fillStyle = 'rgba(214,226,120,' + (.3 - i * .035) + ')'; c.beginPath(); c.arc(bp[0] - i * K * .035, bp[1] + -i * K * .008, K * .02, 0, 7); c.fill(); } if (t < .62 || t < .9) { c.save(); c.shadowColor = '#e4f08a'; c.shadowBlur = 14; c.fillStyle = '#d6e278'; c.beginPath(); c.arc(bp[0], bp[1], K * .021, 0, 7); c.fill(); c.restore(); }
+    var B, ct = fig(.62), rel = fig(.27).af.w, hit = [ct.an.w[0] + .235 * Math.sin(ct.r) + .02, ct.an.w[1] - .235 * Math.cos(ct.r)]; if (t < .27) { var L = o.af; B = [L.w[0] + .03, L.w[1] + .04]; } else if (t < .62) { var z = (t - .27) / .35; B = [G.mix(rel[0] + .03, hit[0], z), G.mix(rel[1] + .04, hit[1], z) + .52 * z * (1 - z)]; } else { var z2 = (t - .62) * (9 - 6.2 * CU); B = [hit[0] + z2 * .95, hit[1] - z2 * (.22 + .1 * CU) - z2 * z2 * (.05 + 1.1 * CU)]; if (B[1] < .03) B[1] = .03; } var bp = v(B); if (t > .62 && t < .85) for (i = 1; i < 8; i++) { c.fillStyle = 'rgba(214,226,120,' + (.3 - i * .035) * (1 - CU) + ')'; c.beginPath(); c.arc(bp[0] - i * K * .035, bp[1] + -i * K * .008, K * .02, 0, 7); c.fill(); } if (t < .62 || t < .9) { c.save(); c.shadowColor = '#e4f08a'; c.shadowBlur = 14; c.fillStyle = '#d6e278'; c.beginPath(); c.arc(bp[0], bp[1], K * .021, 0, 7); c.fill(); c.restore(); }
     // güç dalgası
     var ch = [[o.near.a.x, o.near.a.z - .02], o.near.k, o.near.h, G.at(o, 3, 0), G.at(o, 8, 0), [o.sh[0], o.sh[1] - .012], o.an.e, o.an.w, hd], tm = [.4, .445, .485, .51, .53, .55, .578, .6, .62], act = -1; for (i = 0; i < 9; i++) if (t >= tm[i]) act = i; var on = t > .36 && t < .78, fade = 1 - G.smooth((t - .64) / .14);
-    c.save(); c.globalCompositeOperation = 'lighter'; for (i = 0; i < 8; i++) { var k = G.smooth((t - tm[i]) / (tm[i + 1] - tm[i])); if (k <= 0 || !on) continue; var weak = i >= 3 ? 1 - .72 * CU : 1, A = ch[i], E = [G.mix(A[0], ch[i + 1][0], k), G.mix(A[1], ch[i + 1][1], k)], over = CU * (i >= 5 && i < 7 ? 1 : 0); [[.05, .12], [.03, .25], [.012, .8]].forEach(function(s){ G.line(c, v, A, E, K * s[0], (over > .3 ? 'rgba(236,70,40,' : 'rgba(243,170,60,') + s[1] * fade * (over > .3 ? 1 : weak) + ')'); }); }
+    c.save(); c.globalCompositeOperation = 'lighter'; for (i = 0; i < 8; i++) { var k = G.smooth((t - tm[i]) / (tm[i + 1] - tm[i])); if (k <= 0 || !on) continue; if (i === 3 && CU > .5) continue; var weak = i >= 3 ? 1 - .86 * CU : 1, A = ch[i], E = [G.mix(A[0], ch[i + 1][0], k), G.mix(A[1], ch[i + 1][1], k)], over = CU * (i >= 5 && i < 7 ? 1 : 0); [[.05, .12], [.03, .25], [.012, .8]].forEach(function(s){ G.line(c, v, A, E, K * s[0], (over > .3 ? 'rgba(236,70,40,' : 'rgba(243,170,60,') + s[1] * fade * (over > .3 ? 1 : weak) + ')'); }); }
     if (on) { for (i = 0; i <= act; i++) { var pp = v(ch[i]), rr = K * (.05 + .05 * Math.max(0, 1 - Math.abs(t - tm[i]) / .05)) * (CU > .5 && (i === 5 || i === 6) ? 1.5 : 1), gg = c.createRadialGradient(pp[0], pp[1], 0, pp[0], pp[1], rr), cl = CU > .5 && (i === 5 || i === 6) ? '236,60,36' : '250,190,90', wk = i > 3 && !(i === 5 || i === 6) ? 1 - .7 * CU : 1; if (CU > .5 && (i === 3 || i === 4)) wk = .15; gg.addColorStop(0, 'rgba(' + cl + ',' + .9 * fade * wk + ')'); gg.addColorStop(1, 'rgba(' + cl + ',0)'); c.fillStyle = gg; c.beginPath(); c.arc(pp[0], pp[1], rr, 0, 7); c.fill(); } } c.restore();
+    // core kapalı: gövdede kopan halka, dağılan güç, zorlanan omuz ve dirsek
+    if (CU > .02) {
+      var c0 = G.at(o, 1.2, .002), c1 = G.at(o, 7, .002), hz0 = v(c0), hz1 = v(c1), cc = v(G.at(o, 4, .004)), pl = .6 + .4 * Math.sin(performance.now() / 170);
+      c.save(); c.globalAlpha = CU; c.lineCap = 'round'; c.strokeStyle = 'rgba(24,35,22,.82)'; c.lineWidth = K * .082; c.beginPath(); c.moveTo(hz0[0], hz0[1]); c.lineTo(hz1[0], hz1[1]); c.stroke(); c.strokeStyle = 'rgba(240,104,60,.9)'; c.lineWidth = Math.max(2, K * .008); c.setLineDash([K * .012, K * .02]); c.stroke(); c.setLineDash([]);
+      c.strokeStyle = '#f7b597'; c.lineWidth = Math.max(2.4, K * .011); var xx = K * .026; c.beginPath(); c.moveTo(cc[0] - xx, cc[1] - xx); c.lineTo(cc[0] + xx, cc[1] + xx); c.moveTo(cc[0] + xx, cc[1] - xx); c.lineTo(cc[0] - xx, cc[1] + xx); c.stroke();
+      c.globalCompositeOperation = 'lighter';
+      var lk = G.smooth((t - .47) / .04) * (1 - G.smooth((t - .74) / .1)); if (lk > .02) for (i = 0; i < 40; i++) { var ag = ((t - .47) * 7 + sd[i][0]) % 1, dr = (sd[i][1] - .5) * .5, sx = v([c0[0] + dr * ag, c0[1] + .02 + sd[i][2] * .06 * ag - .42 * ag * ag]); c.fillStyle = 'rgba(255,190,90,' + (1 - ag) * lk + ')'; c.beginPath(); c.arc(sx[0], sx[1], K * .0065 * (1.3 - ag), 0, 7); c.fill(); }
+      var st = .3 + .7 * G.smooth((t - .5) / .06) * (1 - G.smooth((t - .78) / .12)); [[[o.sh[0], o.sh[1] - .012], .105], [o.an.e, .075]].forEach(function(q){ var s = v(q[0]), rr2 = K * q[1] * (1 + .18 * pl * st), g2 = c.createRadialGradient(s[0], s[1], 0, s[0], s[1], rr2); g2.addColorStop(0, 'rgba(255,72,40,' + .95 * st + ')'); g2.addColorStop(.5, 'rgba(236,60,36,' + .4 * st + ')'); g2.addColorStop(1, 'rgba(236,60,36,0)'); c.fillStyle = g2; c.beginPath(); c.arc(s[0], s[1], rr2, 0, 7); c.fill(); c.strokeStyle = 'rgba(255,150,120,' + .8 * st * (1 - pl * .5) + ')'; c.lineWidth = 2; c.beginPath(); c.arc(s[0], s[1], K * q[1] * (.5 + .4 * pl), 0, 7); c.stroke(); });
+      c.restore();
+    }
     var mp = [0, 0, 1, 2, 2, 3, 4, 4, 5], cm = act < 0 || !on ? -1 : mp[act]; sq.forEach(function(e, n){ e.classList.toggle('on', on && n <= cm && !(cut && n === 2)); });
   }
   box.querySelector('[data-slow]').addEventListener('click', function(){ slow = !slow; this.setAttribute('aria-pressed', slow); });
-  box.querySelector('[data-cut]').addEventListener('click', function(){ cut = cut ? 0 : 1; this.setAttribute('aria-pressed', !!cut); t = G.still ? .6 : .3; draw(0); });
+  var cb = box.querySelectorAll('[data-cut]'), pc = document.querySelectorAll('.kz-p [data-c]'), mP = box.querySelector('[data-m=p]'), mL = box.querySelector('[data-m=l]');
+  cb.forEach(function(b){ b.addEventListener('click', function(){ cut = +b.getAttribute('data-cut'); cb.forEach(function(q){ q.setAttribute('aria-pressed', q === b); }); pc.forEach(function(q){ q.hidden = +q.getAttribute('data-c') !== cut; }); box.querySelector('.kz-seq').classList.toggle('cut', !!cut); mP.style.width = cut ? '38%' : '92%'; mL.style.width = cut ? '94%' : '34%'; mL.classList.toggle('hot', !!cut); t = G.still ? .58 : .36; draw(G.still ? 0 : .001); }); });
   G.loop(cv, draw);
   if ('IntersectionObserver' in window) new IntersectionObserver(function(e){ document.body.classList.toggle('yp-on', e[e.length - 1].isIntersecting); }, {rootMargin:'-25% 0px -10% 0px'}).observe(document.querySelector('.lab'));
 })();
