@@ -2,7 +2,7 @@
  {
   "id": "tur124-0",
   "kind": "text",
-  "tr": "Sağlık Bakanlığı. <a href=\"https://aile.gov.tr/eyhgm/mevzuat/ulusal-mevzuat/yonetmelikler/ismarlama-protez-ve-ortez-merkezleri-ile-isitme-cihazi-merkezleri-hakkinda-yonetmelik/\" target=\"_blank\" rel=\"noopener\">Ismarlama Protez ve Ortez Merkezleri ile İşitme Cihazı Merkezleri Hakkında Yönetmelik</a>. Resmî Gazete, 24 Eylül 2011, sayı 28064."
+  "tr": "Türkiye İlaç ve Tıbbi Cihaz Kurumu. <a href=\"https://www.lexpera.com.tr/mevzuat/yonetmelikler/ismarlama-protez-ve-ortez-merkezleri-ile-isitme-cihazi-merkezleri-hakkinda-yonetmelik\" target=\"_blank\" rel=\"noopener\">Ismarlama Protez ve Ortez Merkezleri ile İşitme Cihazı Merkezleri Hakkında Yönetmelik</a>. Resmî Gazete, 24 Eylül 2011, sayı 28064; son değişiklik 18 Ağustos 2023, sayı 32283."
  },
  {
   "id": "tur124-1",
@@ -652,7 +652,7 @@
  {
   "id": "tur124-130",
   "kind": "text",
-  "tr": "Tek merkezde, uzman gözetiminde yapıldı. Evde yatan bir hastada programı ekibi belirler."
+  "tr": "Tek merkezde yapıldı; sabah seansları gözetimli, akşam seansları gözetimsizdi. Evde yatan bir hastada programı ekibi belirler."
  },
  {
   "id": "tur124-131",
@@ -912,7 +912,7 @@
  {
   "id": "tur124-182",
   "kind": "text",
-  "tr": "Hafif denge sorununda uygundur; standart baston ağırlığın çoğunu taşımak için değildir."
+  "tr": "Hafif denge sorununda uygundur; standart baston ağırlık taşımak için kullanılmamalıdır."
  },
  {
   "id": "tur124-183",
@@ -1132,7 +1132,7 @@
  {
   "id": "tur124-226",
   "kind": "text",
-  "tr": "Kemik erimesi olan kadınlarda sırt ortezi altı ay kullanıldığında kamburluk açısı %11, gövde salınımı %23, ağrı %41 azaldı. Omurga kırığı ve belirgin kamburluğu olan kadınlarla yapılan daha yeni bir çalışmada da ağrı ve kamburluk azaldı."
+  "tr": "Kemik erimesine bağlı omurga kırığı olan kadınlarda denenen iki sırt ortezinden biri altı ay kullanıldığında, başlangıca göre kamburluk açısı %11, gövde salınımı %23, ağrı %41 azaldı. Omurga kırığı ve belirgin kamburluğu olan kadınlarla yapılan daha yeni bir çalışmada da ağrı ve kamburluk azaldı."
  },
  {
   "id": "tur124-227",
@@ -1167,7 +1167,7 @@
  {
   "id": "tur124-233",
   "kind": "text",
-  "tr": "Hastaneye yatan 370 çok yaşlı hastanın yarısı olağan bakım aldı, yarısı günde iki kez kişiye göre ayarlanmış güçlendirme, denge ve yürüyüş egzersizi yaptı. Taburculukta egzersiz grubu günlük yaşam ölçeğinde (Barthel) ortalama 6,9 puan daha iyiydi. Çalışma hastanede ve uzman gözetiminde yapıldı."
+  "tr": "Hastaneye yatan 75 yaş ve üzeri 370 hastanın yarısı olağan bakım aldı, yarısı günde iki kez kişiye göre ayarlanmış güçlendirme, denge ve yürüyüş egzersizi yaptı. Taburculukta egzersiz grubu günlük yaşam ölçeğinde (Barthel) ortalama 6,9 puan daha iyiydi. Çalışma hastanede yapıldı; sabah seansları gözetimli, akşam seansları gözetimsizdi."
  },
  {
   "id": "tur124-234",
@@ -2892,7 +2892,7 @@
  {
   "id": "tur124-578",
   "kind": "text",
-  "tr": "Hayır, ayağın biçimini kalıcı olarak değiştirdiği gösterilmedi. Ağrısı olmayan düztaban çocuklarda özel tabanlık, hazır tabanlık ve yalnızca ayakkabı arasında bir yıl sonra ağrı açısından anlamlı fark bulunmadı. <a href=\"duztabanlik.html\">Düztabanlık rehberi →</a>"
+  "tr": "Hayır, buna dair kanıt yok. Esnek düztabanlığı olan 7–11 yaşlarında 178 çocukla yapılan bir çalışmada özel tabanlık, hazır tabanlık ve kontrol grubu karşılaştırıldı; ağrısı olan çocuklarda 3. ve 12. ayda anlamlı fark bulunmadı ve yazarlar tabanlık kullanımını haklı çıkaracak kanıt görmedi. <a href=\"duztabanlik.html\">Düztabanlık rehberi →</a>"
  },
  {
   "id": "tur124-579",
@@ -3027,7 +3027,7 @@
  {
   "id": "tur124-605",
   "kind": "text",
-  "tr": "NICE rutin olarak önermiyor; eklemde dengesizlik ya da anormal yük varsa ve egzersiz desteksiz yapılamıyorsa düşünülebilir."
+  "tr": "NICE rutin olarak önermiyor; eklemde dengesizlik ya da anormal yük varsa, egzersiz destek olmadan işe yaramıyor ya da uygun değilse ve destek hareketi ve işlevi iyileştirecek gibiyse düşünülebilir."
  },
  {
   "id": "tur124-606",
@@ -3067,7 +3067,7 @@
  {
   "id": "tur124-613",
   "kind": "text",
-  "tr": "Cochrane derlemesi 11 çalışmada 1.332 kişiyi inceledi: ayak ağrısında özel tabanlık bazı durumlarda sahte tabanlıktan iyiydi, ama 2–3. ayda ve 12. ayda hazır tabanlıklardan üstün değildi. Bu yüzden acele etmeyin: ayak biçiminiz sıradansa önce iyi bir hazır tabanlığı deneyin."
+  "tr": "Cochrane derlemesi 11 çalışmada 1.332 kişiyi inceledi: özel tabanlık ağrılı yüksek kavisli ayakta sahte tabanlıktan iyiydi; topuk dikeninde (plantar fasiit) ise 2–3. ayda ve 12. ayda hazır tabanlıklardan üstün görünmedi. Yazarlar kanıtın sınırlı olduğunu belirtiyor. Bu yüzden acele etmeyin: ayak biçiminiz sıradansa önce iyi bir hazır tabanlığı deneyin."
  },
  {
   "id": "tur124-614",
@@ -3477,7 +3477,7 @@
  {
   "id": "tur124-695",
   "kind": "text",
-  "tr": "Etkisi takılan saatle artar. BrAIST çalışmasında korse takanların %72’sinde ameliyat sınırına ulaşılmadı. <a href=\"skolyoz.html\">Skolyoz →</a>"
+  "tr": "Etkisi takılan saatle artar. BrAIST çalışmasında büyüme bitene kadar eğri 50 dereceye ulaşmadan kalanlar korse takanlarda %72, yalnızca izlenenlerde %48 oldu. <a href=\"skolyoz.html\">Skolyoz →</a>"
  },
  {
   "id": "tur124-696",
@@ -3837,7 +3837,7 @@
  {
   "id": "tur124-767",
   "kind": "text",
-  "tr": "NICE rutin önermiyor: eklemde dengesizlik ya da anormal yük varsa ve egzersiz desteksiz yürümüyorsa düşünülür."
+  "tr": "NICE rutin önermiyor: eklemde dengesizlik ya da anormal yük varsa, egzersiz destek olmadan işe yaramıyor ya da uygun değilse ve destek hareketi ve işlevi iyileştirecek gibiyse düşünülür."
  },
  {
   "id": "tur124-768",
@@ -4442,7 +4442,7 @@
  {
   "id": "tur124-888",
   "kind": "text",
-  "tr": "<strong>Cilt:</strong> Her çıkardığınızda bakın. Hafif kızarıklık olağandır; 30 dakikada geçmeyen kızarıklık, su toplaması ya da yara varsa takmayı bırakıp yapan yere başvurun."
+  "tr": "<strong>Cilt:</strong> Her çıkardığınızda bakın. Hafif kızarıklık olağandır; 30 dakikada geçmeyen kızarıklıkta yapan yere başvurun; ortez acıtıyor ya da cildi zedeliyorsa (su toplaması, yara) hemen arayın."
  },
  {
   "id": "tur124-889",
@@ -4452,7 +4452,7 @@
  {
   "id": "tur124-890",
   "kind": "text",
-  "tr": "<strong>Dolaşım ve his:</strong> Uyuşma, soğukluk, morarma ya da artan ağrıda hemen gevşetin; geçmezse aynı gün hekime başvurun."
+  "tr": "<strong>Dolaşım ve his:</strong> Uyuşma, soğukluk, morarma ya da artan ağrıda hemen gevşetin; geçmezse hemen başvurun."
  },
  {
   "id": "tur124-891",
@@ -4567,7 +4567,7 @@
  {
   "id": "tur124-913",
   "kind": "text",
-  "tr": "Reçetenizi ya da raporunuzu ister ve kaydeder"
+  "tr": "Reçetenizi ya da raporunuzu ister ve ona göre çalışır"
  },
  {
   "id": "tur124-914",
@@ -4622,7 +4622,7 @@
  {
   "id": "tur124-924",
   "kind": "text",
-  "tr": "Hazır satılan ürünlerde kutudaki barkodu Sağlık Bakanlığı'nın Ürün Takip Sistemi (ÜTS) uygulamasında okutarak kayıtlı olup olmadığına bakabilirsiniz. Ismarlama cihaz hatalı ya da yanlış uygulandıysa il sağlık müdürlüğüne dilekçeyle başvurabilirsiniz; uygunsuzluk belgelenirse merkez 15 iş günü içinde ücretsiz onarmak, değiştirmek ya da yeniden yapmakla yükümlüdür. Yönetmelikler değişebilir; güncel metni kontrol edin."
+  "tr": "Hazır satılan ürünlerde kutudaki barkodu Sağlık Bakanlığı'nın Ürün Takip Sistemi (ÜTS) uygulamasında okutarak kayıtlı olup olmadığına bakabilirsiniz. Ismarlama cihaz hatalı ya da yanlış uygulandıysa il sağlık müdürlüğüne dilekçeyle başvurabilirsiniz; sevk edildiğiniz devlet hastanesinde uzman hekim raporuyla uygunsuzluk tespit edilirse merkez, bildirimden sonra 15 iş günü içinde ücretsiz onarmak, değiştirmek ya da yeniden yapmakla yükümlüdür. Yönetmelikler değişebilir; güncel metni kontrol edin."
  },
  {
   "id": "tur124-925",
@@ -5117,122 +5117,122 @@
  {
   "id": "tur124-1023",
   "kind": "text",
-  "tr": "National Institute for Health and Care Excellence. <a href=\"https://www.nice.org.uk/guidance/cg124/chapter/recommendations\" target=\"_blank\" rel=\"noopener\">Hip fracture: management (CG124)</a>. 2011, updated 2023."
+  "tr": "Bernhardt J, Langhorne P, Lindley RI, et al. <a href=\"https://pubmed.ncbi.nlm.nih.gov/25892679/\" target=\"_blank\" rel=\"noopener\">Efficacy and safety of very early mobilisation within 24 h of stroke onset (AVERT): a randomised controlled trial</a>. Lancet. 2015;386(9988):46–55."
  },
  {
   "id": "tur124-1024",
   "kind": "text",
-  "tr": "Wren TAL, Tucker CA, Rethlefsen SA, Gorton GE, Õunpuu S. <a href=\"https://researchexperts.utmb.edu/en/publications/clinical-efficacy-of-instrumented-gait-analysis-systematic-review/\" target=\"_blank\" rel=\"noopener\">Clinical efficacy of instrumented gait analysis: systematic review 2020 update</a>. Gait Posture. 2020;80:274–279."
+  "tr": "National Institute for Health and Care Excellence. <a href=\"https://www.nice.org.uk/guidance/cg124/chapter/recommendations\" target=\"_blank\" rel=\"noopener\">Hip fracture: management (CG124)</a>. 2011, updated 2023."
  },
  {
   "id": "tur124-1025",
   "kind": "text",
-  "tr": "Hulleck AA, Menoth Mohan D, Abdallah N, El Rich M, Khalaf K. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC9800936\" target=\"_blank\" rel=\"noopener\">Present and future of gait assessment in clinical practice: towards the application of novel trends and technologies</a>. Front Med Technol. 2022;4:901331."
+  "tr": "Wren TAL, Tucker CA, Rethlefsen SA, Gorton GE, Õunpuu S. <a href=\"https://researchexperts.utmb.edu/en/publications/clinical-efficacy-of-instrumented-gait-analysis-systematic-review/\" target=\"_blank\" rel=\"noopener\">Clinical efficacy of instrumented gait analysis: systematic review 2020 update</a>. Gait Posture. 2020;80:274–279."
  },
  {
   "id": "tur124-1026",
   "kind": "text",
-  "tr": "Relph N, Greaves H, Armstrong R, et al. <a href=\"https://www.cochrane.org/evidence/CD013368_running-shoes-preventing-lower-limb-running-injuries-adults\" target=\"_blank\" rel=\"noopener\">Running shoes for preventing lower limb running injuries in adults</a>. Cochrane Database Syst Rev. 2022;(8):CD013368."
+  "tr": "Hulleck AA, Menoth Mohan D, Abdallah N, El Rich M, Khalaf K. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC9800936\" target=\"_blank\" rel=\"noopener\">Present and future of gait assessment in clinical practice: towards the application of novel trends and technologies</a>. Front Med Technol. 2022;4:901331."
  },
  {
   "id": "tur124-1027",
   "kind": "text",
-  "tr": "Gronda A, Chen C, Abraham S, Avancena G, Portugal S. <a href=\"https://now.aapmr.org/lower-limb-orthotics-therapeutic-footwear/\" target=\"_blank\" rel=\"noopener\">Lower limb orthotics and therapeutic footwear</a>. PM&amp;R KnowledgeNow, AAPM&amp;R. Updated 10 September 2026."
+  "tr": "Relph N, Greaves H, Armstrong R, et al. <a href=\"https://www.cochrane.org/evidence/CD013368_running-shoes-preventing-lower-limb-running-injuries-adults\" target=\"_blank\" rel=\"noopener\">Running shoes for preventing lower limb running injuries in adults</a>. Cochrane Database Syst Rev. 2022;(8):CD013368."
  },
  {
   "id": "tur124-1028",
   "kind": "text",
-  "tr": "Slater D, Korakakis V, O'Sullivan P, Nolan D, O'Sullivan K. <a href=\"https://www.jospt.org/doi/10.2519/jospt.2019.0610\" target=\"_blank\" rel=\"noopener\">“Sit up straight”: time to re-evaluate</a>. J Orthop Sports Phys Ther. 2019;49(8):562–564."
+  "tr": "Gronda A, Chen C, Abraham S, Avancena G, Portugal S. <a href=\"https://now.aapmr.org/lower-limb-orthotics-therapeutic-footwear/\" target=\"_blank\" rel=\"noopener\">Lower limb orthotics and therapeutic footwear</a>. PM&amp;R KnowledgeNow, AAPM&amp;R. Updated 10 September 2026."
  },
  {
   "id": "tur124-1029",
   "kind": "text",
-  "tr": "Katzman WB, Vittinghoff E, Lin F, et al. Targeted spine strengthening exercise and posture training program to reduce hyperkyphosis in older adults: results from the study of hyperkyphosis, exercise, and function (SHEAF) randomized controlled trial. Osteoporos Int. 2017;28(10):2831–2841. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC5873977/\" target=\"_blank\" rel=\"noopener\">PMC</a>."
+  "tr": "Slater D, Korakakis V, O'Sullivan P, Nolan D, O'Sullivan K. <a href=\"https://www.jospt.org/doi/10.2519/jospt.2019.0610\" target=\"_blank\" rel=\"noopener\">“Sit up straight”: time to re-evaluate</a>. J Orthop Sports Phys Ther. 2019;49(8):562–564."
  },
  {
   "id": "tur124-1030",
   "kind": "text",
-  "tr": "Roghani T, Zavieh MK, Manshadi FD, King N, Katzman W. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC5316378\" target=\"_blank\" rel=\"noopener\">Age-related hyperkyphosis: update of its potential causes and clinical impacts—narrative review</a>. Aging Clin Exp Res. 2017;29(4):567–577."
+  "tr": "Katzman WB, Vittinghoff E, Lin F, et al. Targeted spine strengthening exercise and posture training program to reduce hyperkyphosis in older adults: results from the study of hyperkyphosis, exercise, and function (SHEAF) randomized controlled trial. Osteoporos Int. 2017;28(10):2831–2841. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC5873977/\" target=\"_blank\" rel=\"noopener\">PMC</a>."
  },
  {
   "id": "tur124-1031",
   "kind": "text",
-  "tr": "Ponzano M, Tibert N, Bansal S, Katzman W, Giangregorio L. <a href=\"https://link.springer.com/article/10.1007/s11657-021-00998-3\" target=\"_blank\" rel=\"noopener\">Exercise for improving age-related hyperkyphosis: a systematic review and meta-analysis with GRADE assessment</a>. Arch Osteoporos. 2021;16:140."
+  "tr": "Roghani T, Zavieh MK, Manshadi FD, King N, Katzman W. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC5316378\" target=\"_blank\" rel=\"noopener\">Age-related hyperkyphosis: update of its potential causes and clinical impacts—narrative review</a>. Aging Clin Exp Res. 2017;29(4):567–577."
  },
  {
   "id": "tur124-1032",
   "kind": "text",
-  "tr": "Kibler WB, Press J, Sciascia A. <a href=\"https://pubmed.ncbi.nlm.nih.gov/16526831/\" target=\"_blank\" rel=\"noopener\">The role of core stability in athletic function</a>. Sports Med. 2006;36(3):189–198."
+  "tr": "Ponzano M, Tibert N, Bansal S, Katzman W, Giangregorio L. <a href=\"https://link.springer.com/article/10.1007/s11657-021-00998-3\" target=\"_blank\" rel=\"noopener\">Exercise for improving age-related hyperkyphosis: a systematic review and meta-analysis with GRADE assessment</a>. Arch Osteoporos. 2021;16:140."
  },
  {
   "id": "tur124-1033",
   "kind": "text",
-  "tr": "Hodges P. <a href=\"https://www.stmarys.ac.uk/document-library/pdfs/transversus-abdominis-a-different-view-of-the-elephant.pdf\" target=\"_blank\" rel=\"noopener\">Transversus abdominis: a different view of the elephant</a>. Br J Sports Med. 2008;42(12):941–944."
+  "tr": "Kibler WB, Press J, Sciascia A. <a href=\"https://pubmed.ncbi.nlm.nih.gov/16526831/\" target=\"_blank\" rel=\"noopener\">The role of core stability in athletic function</a>. Sports Med. 2006;36(3):189–198."
  },
  {
   "id": "tur124-1034",
   "kind": "text",
-  "tr": "Allison GT, Morris SL, Lay B. <a href=\"https://pubmed.ncbi.nlm.nih.gov/18448877/\" target=\"_blank\" rel=\"noopener\">Feedforward responses of transversus abdominis are directionally specific and act asymmetrically: implications for core stability theories</a>. J Orthop Sports Phys Ther. 2008;38(5):228–237."
+  "tr": "Hodges P. <a href=\"https://www.stmarys.ac.uk/document-library/pdfs/transversus-abdominis-a-different-view-of-the-elephant.pdf\" target=\"_blank\" rel=\"noopener\">Transversus abdominis: a different view of the elephant</a>. Br J Sports Med. 2008;42(12):941–944."
  },
  {
   "id": "tur124-1035",
   "kind": "text",
-  "tr": "Morris SL, Lay B, Allison GT. <a href=\"https://pubmed.ncbi.nlm.nih.gov/22000066/\" target=\"_blank\" rel=\"noopener\">Corset hypothesis rebutted: transversus abdominis does not co-contract in unison prior to rapid arm movements</a>. Clin Biomech. 2012;27(3):249–254."
+  "tr": "Allison GT, Morris SL, Lay B. <a href=\"https://pubmed.ncbi.nlm.nih.gov/18448877/\" target=\"_blank\" rel=\"noopener\">Feedforward responses of transversus abdominis are directionally specific and act asymmetrically: implications for core stability theories</a>. J Orthop Sports Phys Ther. 2008;38(5):228–237."
  },
  {
   "id": "tur124-1036",
   "kind": "text",
-  "tr": "Saragiotto BT, Maher CG, Yamato TP, et al. <a href=\"https://pubmed.ncbi.nlm.nih.gov/26742533/\" target=\"_blank\" rel=\"noopener\">Motor control exercise for chronic non-specific low-back pain</a>. Cochrane Database Syst Rev. 2016;(1):CD012004."
+  "tr": "Morris SL, Lay B, Allison GT. <a href=\"https://pubmed.ncbi.nlm.nih.gov/22000066/\" target=\"_blank\" rel=\"noopener\">Corset hypothesis rebutted: transversus abdominis does not co-contract in unison prior to rapid arm movements</a>. Clin Biomech. 2012;27(3):249–254."
  },
  {
   "id": "tur124-1037",
   "kind": "text",
-  "tr": "Wang XQ, Zheng JJ, Yu ZW, et al. <a href=\"https://pubmed.ncbi.nlm.nih.gov/23284879/\" target=\"_blank\" rel=\"noopener\">A meta-analysis of core stability exercise versus general exercise for chronic low back pain</a>. PLoS One. 2012;7(12):e52082."
+  "tr": "Saragiotto BT, Maher CG, Yamato TP, et al. <a href=\"https://pubmed.ncbi.nlm.nih.gov/26742533/\" target=\"_blank\" rel=\"noopener\">Motor control exercise for chronic non-specific low-back pain</a>. Cochrane Database Syst Rev. 2016;(1):CD012004."
  },
  {
   "id": "tur124-1038",
   "kind": "text",
-  "tr": "Online Etymology Dictionary. <a href=\"https://www.etymonline.com/word/core\" target=\"_blank\" rel=\"noopener\">Core</a>. · Liberman A. <a href=\"https://blog.oup.com/2018/03/exercise-etymological-bodybuilding/\" target=\"_blank\" rel=\"noopener\">An exercise in etymological bodybuilding</a>. OUPblog, March 2018."
+  "tr": "Wang XQ, Zheng JJ, Yu ZW, et al. <a href=\"https://pubmed.ncbi.nlm.nih.gov/23284879/\" target=\"_blank\" rel=\"noopener\">A meta-analysis of core stability exercise versus general exercise for chronic low back pain</a>. PLoS One. 2012;7(12):e52082."
  },
  {
   "id": "tur124-1039",
   "kind": "text",
-  "tr": "Kibler B. <a href=\"https://journal.aspetar.com/en/journals/volume-13-targeted-topic-sports-medicine-in-tennis/understanding-the-kinetic-chain2\" target=\"_blank\" rel=\"noopener\">Understanding the kinetic chain</a>. Aspetar Sports Med J. 2024;13."
+  "tr": "Online Etymology Dictionary. <a href=\"https://www.etymonline.com/word/core\" target=\"_blank\" rel=\"noopener\">Core</a>. · Liberman A. <a href=\"https://blog.oup.com/2018/03/exercise-etymological-bodybuilding/\" target=\"_blank\" rel=\"noopener\">An exercise in etymological bodybuilding</a>. OUPblog, March 2018."
  },
  {
   "id": "tur124-1040",
   "kind": "text",
-  "tr": "Ellenbecker TS, Aoki R. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC7174497\" target=\"_blank\" rel=\"noopener\">Step by step guide to understanding the kinetic chain concept in the overhead athlete</a>. Curr Rev Musculoskelet Med. 2020;13(2):155–163."
+  "tr": "Kibler B. <a href=\"https://journal.aspetar.com/en/journals/volume-13-targeted-topic-sports-medicine-in-tennis/understanding-the-kinetic-chain2\" target=\"_blank\" rel=\"noopener\">Understanding the kinetic chain</a>. Aspetar Sports Med J. 2024;13."
  },
  {
   "id": "tur124-1041",
   "kind": "text",
-  "tr": "Pamboris GM, Pavlou K, Paraskevopoulos E, Mohagheghi AA. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC11180725\" target=\"_blank\" rel=\"noopener\">Effect of open vs. closed kinetic chain exercises in ACL rehabilitation on knee joint pain, laxity, extensor muscles strength, and function: a systematic review with meta-analysis</a>. Front Sports Act Living. 2024;6:1416690."
+  "tr": "Ellenbecker TS, Aoki R. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC7174497\" target=\"_blank\" rel=\"noopener\">Step by step guide to understanding the kinetic chain concept in the overhead athlete</a>. Curr Rev Musculoskelet Med. 2020;13(2):155–163."
  },
  {
   "id": "tur124-1042",
   "kind": "text",
-  "tr": "Liu CJ, Shiroy DM, Jones LY, Clark DO. <a href=\"https://link.springer.com/article/10.1007/s11556-014-0144-1\" target=\"_blank\" rel=\"noopener\">Systematic review of functional training on muscle strength, physical functioning, and activities of daily living in older adults</a>. Eur Rev Aging Phys Act. 2014;11:95–106."
+  "tr": "Pamboris GM, Pavlou K, Paraskevopoulos E, Mohagheghi AA. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC11180725\" target=\"_blank\" rel=\"noopener\">Effect of open vs. closed kinetic chain exercises in ACL rehabilitation on knee joint pain, laxity, extensor muscles strength, and function: a systematic review with meta-analysis</a>. Front Sports Act Living. 2024;6:1416690."
  },
  {
   "id": "tur124-1043",
   "kind": "text",
-  "tr": "Bull FC, Al-Ansari SS, Biddle S, et al. <a href=\"https://bjsm.bmj.com/content/54/24/1451\" target=\"_blank\" rel=\"noopener\">World Health Organization 2020 guidelines on physical activity and sedentary behaviour</a>. Br J Sports Med. 2020;54(24):1451–1462."
+  "tr": "Liu CJ, Shiroy DM, Jones LY, Clark DO. <a href=\"https://link.springer.com/article/10.1007/s11556-014-0144-1\" target=\"_blank\" rel=\"noopener\">Systematic review of functional training on muscle strength, physical functioning, and activities of daily living in older adults</a>. Eur Rev Aging Phys Act. 2014;11:95–106."
  },
  {
   "id": "tur124-1044",
   "kind": "text",
-  "tr": "Online Etymology Dictionary. <a href=\"https://www.etymonline.com/word/aerobic\" target=\"_blank\" rel=\"noopener\">Aerobic</a>, <a href=\"https://www.etymonline.com/word/calisthenics\" target=\"_blank\" rel=\"noopener\">Calisthenics</a>. · Merriam-Webster. <a href=\"https://www.merriam-webster.com/wordplay/origin-of-exercise-words\" target=\"_blank\" rel=\"noopener\">The origins of exercise words</a>."
+  "tr": "Bull FC, Al-Ansari SS, Biddle S, et al. <a href=\"https://bjsm.bmj.com/content/54/24/1451\" target=\"_blank\" rel=\"noopener\">World Health Organization 2020 guidelines on physical activity and sedentary behaviour</a>. Br J Sports Med. 2020;54(24):1451–1462."
  },
  {
   "id": "tur124-1045",
   "kind": "text",
-  "tr": "Morgan MI, Gupta K, Clark M. <a href=\"https://now.aapmr.org/upper-limb-orthotics/\" target=\"_blank\" rel=\"noopener\">Upper limb orthotics</a>. PM&amp;R KnowledgeNow, AAPM&amp;R. Updated 20 November 2025."
+  "tr": "Online Etymology Dictionary. <a href=\"https://www.etymonline.com/word/aerobic\" target=\"_blank\" rel=\"noopener\">Aerobic</a>, <a href=\"https://www.etymonline.com/word/calisthenics\" target=\"_blank\" rel=\"noopener\">Calisthenics</a>. · Merriam-Webster. <a href=\"https://www.merriam-webster.com/wordplay/origin-of-exercise-words\" target=\"_blank\" rel=\"noopener\">The origins of exercise words</a>."
  },
  {
   "id": "tur124-1046",
   "kind": "text",
-  "tr": "National Institute for Health and Care Excellence. <a href=\"https://www.nice.org.uk/guidance/ng226\" target=\"_blank\" rel=\"noopener\">Osteoarthritis in over 16s: diagnosis and management (NG226)</a>. 2022."
+  "tr": "Morgan MI, Gupta K, Clark M. <a href=\"https://now.aapmr.org/upper-limb-orthotics/\" target=\"_blank\" rel=\"noopener\">Upper limb orthotics</a>. PM&amp;R KnowledgeNow, AAPM&amp;R. Updated 20 November 2025."
  },
  {
   "id": "tur124-1047",
@@ -5252,105 +5252,120 @@
  {
   "id": "tur124-1050",
   "kind": "text",
-  "tr": "Vaidya S, Aroojis A, Mehta R. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC8582338\" target=\"_blank\" rel=\"noopener\">Principles of bracing in the early management of developmental dysplasia of the hip</a>. Indian J Orthop. 2021;55(6):1417–1427."
+  "tr": "Merchant R, Singh A, Dala-Ali B, Sanghrajka AP, Eastwood DM. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC8582338\" target=\"_blank\" rel=\"noopener\">Principles of bracing in the early management of developmental dysplasia of the hip</a>. Indian J Orthop. 2021;55(6):1417–1427."
  },
  {
   "id": "tur124-1051",
   "kind": "text",
-  "tr": "Guy’s and St Thomas’ NHS Foundation Trust. <a href=\"https://guysandstthomas.nhs.uk/health-information/ankle-foot-orthosis\" target=\"_blank\" rel=\"noopener\">Ankle foot orthosis</a>. · Oxford University Hospitals. <a href=\"https://www.ouh.nhs.uk/media/vlvjr00j/110170orthoses.pdf\" target=\"_blank\" rel=\"noopener\">Orthoses: information for patients</a>."
+  "tr": "Guy’s and St Thomas’ NHS Foundation Trust. <a href=\"https://guysandstthomas.nhs.uk/health-information/ankle-foot-orthosis\" target=\"_blank\" rel=\"noopener\">Ankle foot orthosis</a>. · Oxford University Hospitals. <a href=\"https://www.ouh.nhs.uk/media/vlvjr00j/110170orthoses.pdf\" target=\"_blank\" rel=\"noopener\">Ankle foot orthoses (AFO): information for patients</a>. August 2025."
  },
  {
   "id": "tur124-1052",
   "kind": "text",
-  "tr": "World Health Organization. <a href=\"https://www.who.int/publications/i/item/9789241512480\" target=\"_blank\" rel=\"noopener\">WHO standards for prosthetics and orthotics</a>. 2017."
+  "tr": "Weinstein SL, Dolan LA, Wright JG, Dobbs MB. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC3913566\" target=\"_blank\" rel=\"noopener\">Effects of bracing in adolescents with idiopathic scoliosis</a>. N Engl J Med. 2013;369(16):1512–1521."
  },
  {
   "id": "tur124-1053",
   "kind": "text",
-  "tr": "World Health Organization. <a href=\"https://www.who.int/news-room/fact-sheets/detail/assistive-technology\" target=\"_blank\" rel=\"noopener\">Assistive technology</a>. Fact sheet."
+  "tr": "World Health Organization. <a href=\"https://www.who.int/publications/i/item/9789241512480\" target=\"_blank\" rel=\"noopener\">WHO standards for prosthetics and orthotics</a>. 2017."
  },
  {
   "id": "tur124-1054",
   "kind": "text",
-  "tr": "Rasenberg N, Riel H, Rathleff MS, Bierma-Zeinstra SMA, van Middelkoop M. <a href=\"https://pubmed.ncbi.nlm.nih.gov/29555795/\" target=\"_blank\" rel=\"noopener\">Efficacy of foot orthoses for the treatment of plantar heel pain: a systematic review and meta-analysis</a>. Br J Sports Med. 2018;52(16):1040–1046."
+  "tr": "World Health Organization. <a href=\"https://www.who.int/news-room/fact-sheets/detail/assistive-technology\" target=\"_blank\" rel=\"noopener\">Assistive technology</a>. Fact sheet."
  },
  {
   "id": "tur124-1055",
   "kind": "text",
-  "tr": "Tran K, Spry C. <a href=\"https://ncbi.nlm.nih.gov/books/NBK549527\" target=\"_blank\" rel=\"noopener\">Custom-made foot orthoses versus prefabricated foot orthoses: a review of clinical effectiveness and cost-effectiveness</a>. Ottawa: CADTH; 2019."
+  "tr": "Rasenberg N, Riel H, Rathleff MS, Bierma-Zeinstra SMA, van Middelkoop M. <a href=\"https://pubmed.ncbi.nlm.nih.gov/29555795/\" target=\"_blank\" rel=\"noopener\">Efficacy of foot orthoses for the treatment of plantar heel pain: a systematic review and meta-analysis</a>. Br J Sports Med. 2018;52(16):1040–1046."
  },
  {
   "id": "tur124-1056",
   "kind": "text",
-  "tr": "1. Derin karın kası<small>vincin ayakları açılır</small>"
+  "tr": "Tran K, Spry C. <a href=\"https://ncbi.nlm.nih.gov/books/NBK549527\" target=\"_blank\" rel=\"noopener\">Custom-made foot orthoses versus prefabricated foot orthoses: a review of clinical effectiveness and cost-effectiveness</a>. Ottawa: CADTH; 2019."
  },
  {
   "id": "tur124-1057",
   "kind": "text",
-  "tr": "2. Omuz kası<small>piston güç verir</small>"
+  "tr": "Whitford D, Esterman A. <a href=\"https://pubmed.ncbi.nlm.nih.gov/17592702/\" target=\"_blank\" rel=\"noopener\">A randomized controlled trial of two types of in-shoe orthoses in children with flexible excess pronation of the feet</a>. Foot Ankle Int. 2007;28(6):715–723."
  },
  {
   "id": "tur124-1058",
   "kind": "text",
-  "tr": "3. Kol hareket eder<small>yük kalkar</small>"
+  "tr": "National Institute for Health and Care Excellence. <a href=\"https://www.nice.org.uk/guidance/ng226\" target=\"_blank\" rel=\"noopener\">Osteoarthritis in over 16s: diagnosis and management (NG226)</a>. 2022."
  },
  {
   "id": "tur124-1059",
   "kind": "text",
-  "tr": "Rakete ulaşan güç<i><b data-m=\"p\" style=\"width:92%\"></b></i>"
+  "tr": "1. Derin karın kası<small>vincin ayakları açılır</small>"
  },
  {
   "id": "tur124-1060",
   "kind": "text",
-  "tr": "Omuz ve dirseğe binen yük<i><b data-m=\"l\" style=\"width:34%\"></b></i>"
+  "tr": "2. Omuz kası<small>piston güç verir</small>"
  },
  {
   "id": "tur124-1061",
   "kind": "text",
-  "tr": "<b>Işıklanan yerler:</b>Kalp, ana atardamar, bacak damarları"
+  "tr": "3. Kol hareket eder<small>yük kalkar</small>"
  },
  {
   "id": "tur124-1062",
   "kind": "text",
-  "tr": "<b>Işıklanan yerler:</b>Beyin, beyincik, omurilik"
+  "tr": "Rakete ulaşan güç<i><b data-m=\"p\" style=\"width:92%\"></b></i>"
  },
  {
   "id": "tur124-1063",
   "kind": "text",
-  "tr": "<b>Işıklanan yerler:</b>Soluk borusu, akciğerler, diyafram"
+  "tr": "Omuz ve dirseğe binen yük<i><b data-m=\"l\" style=\"width:34%\"></b></i>"
  },
  {
   "id": "tur124-1064",
   "kind": "text",
-  "tr": "<b>Işıklanan yerler:</b>Boyun, koltuk altı, karın, kasık ve diz arkasındaki lenf düğümleri, lenf damarları"
+  "tr": "<b>Işıklanan yerler:</b>Kalp, ana atardamar, bacak damarları"
  },
  {
   "id": "tur124-1065",
   "kind": "text",
-  "tr": "<b>Işıklanan yerler:</b>Kemik iliği, timus, dalak, lenf düğümleri, dolaşan savunma hücreleri"
+  "tr": "<b>Işıklanan yerler:</b>Beyin, beyincik, omurilik"
  },
  {
   "id": "tur124-1066",
   "kind": "text",
-  "tr": "<b>Işıklanan yerler:</b>Mide, ince bağırsak, kalın bağırsak"
+  "tr": "<b>Işıklanan yerler:</b>Soluk borusu, akciğerler, diyafram"
  },
  {
   "id": "tur124-1067",
   "kind": "text",
-  "tr": "<b>Işıklanan yerler:</b>Hipofiz, tiroit, böbrek üstü bezi, pankreas, karaciğer, bacak kasları"
+  "tr": "<b>Işıklanan yerler:</b>Boyun, koltuk altı, karın, kasık ve diz arkasındaki lenf düğümleri, lenf damarları"
  },
  {
   "id": "tur124-1068",
   "kind": "text",
-  "tr": "<b>Işıklanan yerler:</b>Bel omurları, kalça, diz ve ayak bileği"
+  "tr": "<b>Işıklanan yerler:</b>Kemik iliği, timus, dalak, lenf düğümleri, dolaşan savunma hücreleri"
  },
  {
   "id": "tur124-1069",
   "kind": "text",
-  "tr": "<b>Işıklanan yerler:</b>Beynin derinindeki duygu bölgeleri"
+  "tr": "<b>Işıklanan yerler:</b>Mide, ince bağırsak, kalın bağırsak"
  },
  {
   "id": "tur124-1070",
+  "kind": "text",
+  "tr": "<b>Işıklanan yerler:</b>Hipofiz, tiroit, böbrek üstü bezi, pankreas, karaciğer, bacak kasları"
+ },
+ {
+  "id": "tur124-1071",
+  "kind": "text",
+  "tr": "<b>Işıklanan yerler:</b>Bel omurları, kalça, diz ve ayak bileği"
+ },
+ {
+  "id": "tur124-1072",
+  "kind": "text",
+  "tr": "<b>Işıklanan yerler:</b>Beynin derinindeki duygu bölgeleri"
+ },
+ {
+  "id": "tur124-1073",
   "kind": "text",
   "tr": "<b>Işıklanan yerler:</b>Bacak kasları ve iskelet"
  },

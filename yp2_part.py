@@ -21,7 +21,7 @@ WH = [ # anahtar, alan, organ, sayı, metin, kanıt, uyarı
  ("mind", T("Ruh sağlığı", "Mental health"), T("Duygu durumu", "Mood"), "%22", T("Günde 7.000 adım atanlarda depresyon belirtileri görülme riski, 2.000 adım atanlara göre %22 daha düşüktü.", "People who took 7,000 steps a day had a 22% lower risk of depressive symptoms than those who took 2,000."), EV_O,
   T("Çökkünlük yaşayan kişi zaten daha az yürüyebilir. Yürüyüş tedavinin yerine geçmez, yanında durur.", "Someone with low mood may already walk less. Walking does not replace treatment; it goes alongside it.")),
  ("age", T("Geriatri", "Geriatrics"), T("Bağımsızlık", "Independence"), T("370 hasta", "370 patients"), T("Hastaneye yatan çok yaşlı hastalarda günde iki kez yapılan güçlendirme, denge ve yürüyüş egzersizleri, yatışla birlikte görülen işlev kaybını geri çevirdi.", "In very old people in hospital, strength, balance and walking exercises twice a day reversed the loss of function that comes with a hospital stay."), EV_R,
-  T("Tek merkezde, uzman gözetiminde yapıldı. Evde yatan bir hastada programı ekibi belirler.", "Done at a single centre under expert supervision. For someone in bed at home, their care team sets the programme.")),
+  T("Tek merkezde yapıldı; sabah seansları gözetimli, akşam seansları gözetimsizdi. Evde yatan bir hastada programı ekibi belirler.", "Done at a single centre; morning sessions were supervised and evening sessions were not. For someone in bed at home, their care team sets the programme.")),
 ]
 WH_LIT = { # figürde ışıklanan yerler
  "heart": T("Kalp, ana atardamar, bacak damarları", "Heart, aorta, leg arteries"), "brain": T("Beyin, beyincik, omurilik", "Brain, cerebellum, spinal cord"),
