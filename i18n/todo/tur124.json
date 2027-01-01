@@ -257,7 +257,7 @@
  {
   "id": "tur124-51",
   "kind": "text",
-  "tr": "Ayakta dururken leğen bölgesinde, kuyruk sokumu kemiğinin üst kısmının yaklaşık 5 cm önündedir. Yürürken yukarı aşağı ve sağa sola yumuşak dalgalar çizer. Şekildeki altın nokta bunu gösterir."
+  "tr": "Ayakta dururken leğen bölgesinde, sağrı kemiğinin (sakrum) ikinci omurunun yaklaşık 5 cm önündedir. Yürürken yukarı aşağı ve sağa sola yumuşak dalgalar çizer. Şekildeki altın nokta bunu gösterir."
  },
  {
   "id": "tur124-52",
@@ -302,7 +302,7 @@
  {
   "id": "tur124-60",
   "kind": "text",
-  "tr": "Ağırlık merkezinin kuyruk sokumu kemiğinin önündeki yaklaşık uzaklığı"
+  "tr": "Ağırlık merkezinin sağrı kemiğinin (sakrum) önündeki yaklaşık uzaklığı"
  },
  {
   "id": "tur124-61",
@@ -467,7 +467,7 @@
  {
   "id": "tur124-93",
   "kind": "text",
-  "tr": "57 çalışmalık derleme. Çok yürüyenler başka açılardan da daha sağlıklı olabilir; bu bir ilişkidir."
+  "tr": "57 çalışmalık derlemede bu sonuç 3 çalışmaya dayanıyor ve kanıtın kesinliği düşük. Çok yürüyenler başka açılardan da daha sağlıklı olabilir; bu bir ilişkidir."
  },
  {
   "id": "tur124-94",
@@ -732,7 +732,7 @@
  {
   "id": "tur124-146",
   "kind": "text",
-  "tr": "Dünya Sağlık Örgütü yetişkinlere haftada en az 150 dakika orta tempolu hareket öneriyor. Araştırmalarda yararın büyük kısmı günde yaklaşık 7.000 adıma kadar ortaya çıkıyor. Bulunduğunuz yerden başlayın: <a href=\"adim-hedefi.html\">adım hedefi hesaplayıcısı</a> size birkaç haftalık bir plan çıkarır."
+  "tr": "Dünya Sağlık Örgütü yetişkinlere haftada en az 150 dakika orta tempolu hareket öneriyor. Birçok sonuçta yararın büyük kısmı günde yaklaşık 5.000–7.000 adıma kadar ortaya çıkıyor; kalp-damar kaynaklı hayati risk ve depresyon belirtilerinde ise adım sayısı arttıkça risk düşük bulunmaya devam ediyor. Bulunduğunuz yerden başlayın: <a href=\"adim-hedefi.html\">adım hedefi hesaplayıcısı</a> size birkaç haftalık bir plan çıkarır."
  },
  {
   "id": "tur124-147",
@@ -782,7 +782,7 @@
  {
   "id": "tur124-156",
   "kind": "text",
-  "tr": "Yürümek için kalp, akciğer, kas, sinir ve eklemlerin birlikte çalışması gerekir. 65 yaş ve üzeri 34.485 kişinin izlendiği dokuz çalışmada, saniyede 0,1 metre daha hızlı yürümek yaklaşık %12 daha düşük hayati riskle ilişkiliydi. Bu yüzden bazı uzmanlar yürüme hızını nabız ve tansiyon gibi bir yaşam bulgusu sayar. <a href=\"yurume-hizi-testi.html\">Kendi hızınızı ölçün →</a>"
+  "tr": "Yürümek için kalp, akciğer, kas, sinir ve eklemlerin birlikte çalışması gerekir. 65 yaş ve üzeri 34.485 kişinin izlendiği dokuz çalışmada, saniyede 0,1 metre daha hızlı yürümek yaklaşık %12 daha düşük hayati riskle ilişkiliydi. Çalışmanın yazarları yürüme hızını canlılığın basit ve kolay ölçülen bir özet göstergesi olarak tanımlar. <a href=\"yurume-hizi-testi.html\">Kendi hızınızı ölçün →</a>"
  },
  {
   "id": "tur124-157",
@@ -1297,7 +1297,7 @@
  {
   "id": "tur124-259",
   "kind": "text",
-  "tr": "Renkli harita tek başına tanı değildir. Kırmızı bölge çoğu zaman olağan yüktür; topuk ve ayak önü herkeste daha çok yük taşır."
+  "tr": "Renkli harita tek başına tanı değildir."
  },
  {
   "id": "tur124-260",
@@ -1532,12 +1532,12 @@
  {
   "id": "tur124-306",
   "kind": "text",
-  "tr": "Ayakkabı seçiminde yararsız"
+  "tr": "Ayakkabı seçiminde muhtemelen fark yaratmıyor"
  },
  {
   "id": "tur124-307",
   "kind": "text",
-  "tr": "Ayak duruşuna göre ayakkabı vermek koşu sakatlıklarını muhtemelen azaltmıyor. Mağazadaki birkaç saniyelik taban taraması bir yürüyüş analizi değildir."
+  "tr": "Ayak duruşuna göre ayakkabı vermek koşu sakatlıklarını muhtemelen azaltmıyor; üç çalışmanın üçü de askerlerde yapıldı. Mağazadaki birkaç saniyelik taban taraması bir yürüyüş analizi değildir."
  },
  {
   "id": "tur124-308",
